@@ -1,0 +1,39 @@
+{
+  "slug": "iphonefix-transfer-1c87d212",
+  "title": "IphoneFix Transfer：扫码把 iPhone 照片和视频传到 Windows",
+  "dek": "Saffet Çelik 的开源工具用 Rust 写成。电脑运行小程序后显示二维码，手机扫码即可经同一 Wi-Fi 传送文件。仓库写明代码由 Claude Fable 5.2 写成。",
+  "overview": "GitHub 仓库 saffetcelik/iphonefix-transfer 的简介是：通过扫描二维码，经 Wi-Fi 把照片和视频从 iPhone 送到 Windows 电脑；不用数据线、不用在手机装应用、不用云；支持 30 种语言；Built with Claude Fable 5.2。README 再次写明，这个程序的代码是用 Anthropic 的 Claude Fable 5.2 写成的。许可为 GPL-3.0。仓库创建于 2026-12-09，语言为 Rust。使用方法分三步：在电脑运行 IphoneFixTransfer.exe，程序自行安装并显示二维码；用 iPhone 相机扫码并打开链接；选择照片和视频，文件保存到电脑桌面的 iPhone 日期文件夹。手机连上后，二维码消失，窗口显示每个文件的进度、已接收列表和打开文件夹的按钮。本次打开了仓库页和 README，没有在 Windows 上实际安装运行。",
+  "background": "作者把产品定位成维修或日常传文件场景里的本地传输工具：不经过 iTunes，不建账户，文件不上传到服务器。README 另有土耳其语章节。发布页提供最新 exe。提交记录显示 1.0.6 起加强大批量传输，1.0.7 把手机端分成照片、视频和文件三个选择入口，1.0.8 处理选择器关闭后的等待界面。",
+  "what_was_built": "一个大约 1 MB、无额外依赖的 Windows 程序。README 列出的能力包括：手机端零安装，页面在 Safari 打开，Android 浏览器也可以；文件只在局域网从手机到电脑；大视频边收边写磁盘；一次可传成百上千个文件，手机会分批发送、断线后自行重试、保持屏幕唤醒，并跳过电脑上已有的文件；同一文件再传会跳过；30 种语言，电脑界面跟 Windows 语言，手机页跟手机语言；浅色和深色主题；后台下载更新，并用 Ed25519 签名校验。系统要求是 Windows 10 或 11，并用 Edge、Chrome 或 Brave 显示窗口；手机和电脑在同一 Wi-Fi；首次可能要允许防火墙。访客网络、酒店网络和部分办公网络若隔离设备，程序无法工作。程序尚未做代码签名，SmartScreen 可能拦截，README 写选择 More info 再 Run anyway。",
+  "tools_and_models": [
+    "Claude Fable 5.2（仓库与 README 写明代码由其写成）",
+    "Rust",
+    "Windows 10/11",
+    "GPL-3.0"
+  ],
+  "process_steps": [
+    "仓库没有公布提示词或逐日开发日志。能核对的是作者声明代码由 Fable 5.2 写成，以及后续版本提交。",
+    "用户侧流程按 README：运行 exe，扫码，选文件，文件落到桌面日期文件夹。",
+    "若传输中断，README 写可以从已完成的位置继续，因为已存在的文件会被跳过。"
+  ],
+  "prompt_or_method_notes": "“代码由 Fable 5.2 写成”是作者声明。README 没有写用了 Claude Code 还是其他客户端，也没有写人工改了多少。Safari 可能把 HEIC 转成 JPEG 并压缩视频，README 在 Good to know 里提到这一点，本次摘录在该句之后被截断。",
+  "result": "公开结果是可下载的 Windows 程序、GPL-3.0 源码和多语言说明。抓取时仓库约 6 个 star、1 个 fork，数字会变。",
+  "limitations": "尚未代码签名。依赖同一局域网，隔离网络不可用。本次没有实测传输速度或大批量稳定性。没有费用和提示词。",
+  "how_to_try": "打开 https://github.com/saffetcelik/iphonefix-transfer ，按 README 下载最新 IphoneFixTransfer.exe。需要 Windows，以及与 iPhone 相同的 Wi-Fi。防火墙提示按 README 选择允许。",
+  "who_its_for": "想在不装手机应用、不走云盘的情况下，把 iPhone 照片视频拷到 Windows 的人。",
+  "source_notes": "依据 2026-12-21 打开的 GitHub 仓库、README 和提交摘要。高清截图拍的是该仓库页。",
+  "sources": [
+    {
+      "url": "https://github.com/saffetcelik/iphonefix-transfer",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示词、客户端和人工修改比例。",
+    "费用与开发时长。",
+    "README 后半关于 HEIC 和压缩的完整说明。",
+    "macOS 或 Linux 版本。"
+  ],
+  "detail_level": "high"
+}

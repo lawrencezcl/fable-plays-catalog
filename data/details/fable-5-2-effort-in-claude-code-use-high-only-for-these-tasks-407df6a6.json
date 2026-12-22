@@ -1,0 +1,31 @@
+{
+  "slug": "fable-5-2-effort-in-claude-code-use-high-only-for-these-tasks-407df6a6",
+  "title": "在 Claude Code 里，Fable 5.2 日常用 medium，长任务再开 high",
+  "dek": "作者在 Claude Code v2.1.322 上跑了 24 次带隐藏用例的 PHP 任务。各档都做对了，差别主要在费用和时间：high 大约贵一倍，xhigh 大约贵七倍。",
+  "overview": "wmedia.es 文章《Fable 5.2 effort in Claude Code: use high only for these tasks》写：Claude Code 启动 Fable 5.2 时默认 medium，而 API 默认 high；给 Fable 5.1 存过的档位不会带到 5.2。作者用带隐藏边界情况的任务做了 24 次运行，每一档都全部做对；high 的成本大约是两倍，xhigh 大约是七倍。文章建议日常保持 medium；若要把一项长任务放下不管，打开 /effort，选 high，再按 s，只作用于当前会话。xhigh 只在自己测出收益后再用。",
+  "background": "文章引用 Anthropic 的 Fable 5.2 指南：各档思考量可能因模型而异，应从新测量，而不是沿用为 Fable 5.1 或 Opus 5.5 调好的设置。作者把指南中的档位用途转述为：low 适合来回快问和子代理，medium 适合日常互动编码，high 适合难编码、研究和长时间无人值守，xhigh 留给已经测出收益的最难长任务，max 用于测量上限。",
+  "what_was_built": "这不是一个终端用户产品，而是一组对照实验。三道任务沿用作者此前 Opus 5.5 努力档基准：关闭开放重定向、修复按月续费、正确读取 Excel 和 Google Sheets 导出的 CSV。提示里不列出边界情况，每道题用模型看不见的隐藏用例评分，分别是 45、20 和 23 例，合计 88 例。",
+  "tools_and_models": "实验环境是 Claude Code v2.1.322 和 Fable 5.2。命令使用非交互 claude -p，指定 --model fable 和 --effort，并限制只能改文件和运行 php。",
+  "process_steps": [
+    "准备三道不暴露隐藏用例的 PHP 任务。",
+    "在 low、medium、high、xhigh 四档上各跑两轮，共 24 次。",
+    "用隐藏用例检查是否全部通过，并记录费用、API 时间和思考 token。",
+    "据此给出日常用 medium、长任务临时开 high 的操作建议。"
+  ],
+  "prompt_or_method_notes": "文章给出中位费用和该档 6 次合计：low 隐藏用例 100%，单次中位 0.52 美元，合计 2.79 美元、6.3 分钟；medium 单次 0.49 美元，合计 3.01 美元、6.9 分钟；high 单次 0.76 美元，合计 5.84 美元、14.6 分钟；xhigh 单次 3.12 美元，合计 22.25 美元、61.1 分钟。24 次全部通过 88 例。一次 xhigh 的开放重定向跑了 20 分钟 API 时间、32 轮、6.99 美元，结果与 medium 两分钟内得到的 45/45 相同。权限外的 shell 命令会被拒绝，low 档合计出现 10 次，xhigh 档 29 次。",
+  "result": "在这组任务上，提高努力档没有提高正确率，只增加花费和等待。作者因此建议先留在 Claude Code 给 Fable 5.2 的默认 medium。",
+  "limitations": "任务都是带隐藏测试的 PHP 修复，不能直接外推到游戏、三维或超长代理。作者还写，指南所说 high 以上几乎每句都先思考，在该版 Claude Code 里对一句问候并不成立。与 Opus 5.5 的旧实验条件不同，作者提醒只能比倍数。",
+  "how_to_try": "阅读 https://wmedia.es/en/tips/claude-code-fable-5-2-effort-level 。在 Claude Code 里可先用 /effort status 查看当前档，再按文章建议决定是否只为某个会话改到 high。",
+  "who_its_for": "适合已经在 Claude Code 里使用 Fable 5.2、想知道提高 effort 会不会只是更贵的读者。",
+  "source_notes": "主来源是 wmedia.es 文章。详稿转述了实验设置、表格数字和作者建议。",
+  "sources": [
+    "https://wmedia.es/en/tips/claude-code-fable-5-2-effort-level"
+  ],
+  "unknowns": [
+    "三道任务的完整提示词正文这次没有另行下载。",
+    "max 档没有出现在这 24 次对照表里。",
+    "这组 PHP 任务之外的收益，文章没有测量。",
+    "文章后半关于问候是否思考的完整对照句，公开摘录在问候例子之后被截断，细节要以原文后半为准。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "claude-fable-5-2-beats-minecraft-in-5h-38m-d8497efa",
+  "title": "Claude Fable 5.2 用 5 小时 38 分钟打通《我的世界》",
+  "dek": "Zork 发布约 5 小时 38 分钟的公开录像，并在 Hugging Face 放出四局通关数据。数据卡写明 Fable 5.2 这一局游戏内时间 5:37:20，现实时间 21 小时，死亡 67 次。",
+  "overview": "YouTube 视频《Claude Fable 5.2 Beats Minecraft in 5h 38m》由 Zork 于 2026-12-17 发布，时长 20291 秒。简介把四局获胜记录的对话和逐帧数据放到 https://huggingface.co/datasets/zork4/llm-minecraft-runs ，并说明游戏框架代码尚未开源，作者还在清理。数据卡写：四个模型各自在 Minecraft Java Edition 26.3 里空手开局，只用键盘和鼠标打死末影龙；模型思考时游戏冻结。",
+  "background": "这不是“让模型写一个 Minecraft 游戏”，而是让模型实际游玩并通关。同一数据集还收录 GPT-6.3 Astra、GPT-6.1 Sol、GPT-6.2 Astra 的通关局。作者明确说每模型只有一局，条件也不完全相同，所以这不是排名；没通关的局没有放入。",
+  "what_was_built": "公开物是一条完整通关录像，以及一份 CC BY 4.0 数据集。Fable 5.2 局的 run_id 为 fable-06，开始日期 2026-12-09，客户端为 Claude Code 2.1.322。数据集包含规则与接口说明、完整对话、加密的隐藏推理、命令与输出、模型看过的截图、中英字幕、全部帧上的键鼠/坐标/血量/背包/视听信息、token 用量和世界种子。",
+  "tools_and_models": "视频关键词含 minecraft 与 claude-fable-5.2。数据卡表格写 Claude Fable 5.2 使用 Claude Code 2.1.322。对照局分别使用 Codex CLI 的不同版本。游戏版本是 Java Edition 26.3。",
+  "process_steps": [
+    "模型从空背包进入 Minecraft Java Edition 26.3。",
+    "只允许使用键盘和鼠标，不能走额外游戏接口之外的捷径；具体接口说明在数据集的 FORMAT.md。",
+    "模型思考期间游戏暂停，因此游戏内时间与现实时间分开计算。",
+    "Fable 5.2 局在游戏内 5 小时 37 分 20 秒、现实 21 小时后打死末影龙，期间死亡 67 次。",
+    "作者把该局录像发到 YouTube，中文字幕版本放在哔哩哔哩 BV1q6s26ZEQC 的第 6 P。",
+    "作者公开四局数据，并声明框架代码稍后才开源。"
+  ],
+  "prompt_or_method_notes": "数据卡说每局文件夹里有给模型的规则、游戏 API 说明，以及客户端系统提示。本次文章不粘贴这些长文本。作者提醒：让 AI 分析数据前先读 FORMAT.md。隐藏推理以客户端加密形式保存，作者称自己也读不了。",
+  "result": "视频标题把成绩写成 5h 38m；数据卡精确写成 5:37:20 游戏时间、21 小时现实时间、67 次死亡。同表中 GPT-6.3 Astra 为 1:12:48 / 12 小时 / 7 死，GPT-6.1 Sol 为 3:48:29 / 33 小时 / 21 死，GPT-6.2 Astra 为 4:46:12 / 21 小时 / 33 死。作者强调这不是排名。",
+  "limitations": "只有一局，条件不完全相同，失败局未公开。框架代码尚未开源。视频页本身几乎只有数据集链接，过程细节要到数据集里看。本次没有重放全部 5 小时录像。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=e-qfM_1n48g ，或打开数据集 https://huggingface.co/datasets/zork4/llm-minecraft-runs 查看 fable-06。中文字幕版见 https://www.bilibili.com/video/BV1q6s26ZEQC/?p=6 。",
+  "who_its_for": "关心模型能否长时间操作三维游戏、并希望核对原始轨迹而不是只看剪辑的人。",
+  "source_notes": "依据 YouTube 观看页的标题、简介、时长和发布日期，以及作者在简介中指向的 Hugging Face 数据卡。没有把加密推理或完整字幕写入本文。",
+  "sources": [
+    "https://www.youtube.com/watch?v=e-qfM_1n48g",
+    "https://huggingface.co/datasets/zork4/llm-minecraft-runs",
+    "https://www.bilibili.com/video/BV1q6s26ZEQC/?p=6"
+  ],
+  "unknowns": [
+    "Fable 局的世界种子和具体提示全文",
+    "思考暂停之外还有哪些与其他局不同的设置",
+    "框架代码何时开源",
+    "未通关尝试的次数"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "xda-介绍用-fable-5-2-做出的九十七-kb-可游泳水下模拟-44a6c874",
+  "title": "XDA：用 Fable 5.2 做出的 97 KB 可游泳水下模拟",
+  "dek": "XDA 报道 Reddit 用户 Any-Reputation8118 用 Claude Fable 5.2 做出 Abyssal Garden：浏览器里可游的水下世界，单文件约 97 KB。",
+  "overview": "文章由 Simon Batt 于 2026-11-15 发布。它转述 ClaudeAI 子版块上的展示：Abyssal Garden 是可在浏览器里游泳的水下世界，含海带林、沉船、石质鲸尾、蝠鲼和鱼群，以及从水面下来的光。",
+  "background": "报道把卖点放在体积和程序化生成。文章称所有画面在加载时由代码生成，没有图片、三维模型、声音文件或外部库。",
+  "what_was_built": "一个约 97 KB 的 HTML 水下模拟。XDA 写 Claude 写了全部代码，并且会检查自己的画面，避免明显视觉错误。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "单文件 HTML"
+  ],
+  "process_steps": [
+    "项目从一条提示起步。XDA 说提示全文可在项目的 GitHub 仓库阅读，但文章正文没有给出仓库地址。",
+    "之后的提示补上菜单、碰撞和画质选项。",
+    "作者在 Reddit 展示，XDA 再写成新闻并指向试玩页。"
+  ],
+  "prompt_or_method_notes": "公开报道没有贴提示词原文。后续迭代被概括为菜单、碰撞和画质。",
+  "result": "XDA 称可以去 Abyssal Garden 页面游泳，但正文没有写出完整 URL。本次没有独立测帧率。",
+  "limitations": "这是新闻转述，不是作者原帖全文。没有仓库地址、费用或耗时。评论里有人质疑文章只是转贴 Reddit。",
+  "how_to_try": "阅读 https://www.xda-developers.com/someone-used-claude-to-generate-a-stunning-underwater-sim-thats-only-97-kb-in-size/ 。",
+  "who_its_for": "想看极小体积、纯代码水下场景被新闻转述成什么样子的人。",
+  "source_notes": "依据 XDA 正文。未打开 Reddit 原帖或项目仓库。",
+  "sources": [
+    "https://www.xda-developers.com/someone-used-claude-to-generate-a-stunning-underwater-sim-thats-only-97-kb-in-size/"
+  ],
+  "unknowns": [
+    "项目 GitHub 和试玩页的准确地址。",
+    "提示词原文。",
+    "耗时、费用和后续提示次数。"
+  ],
+  "detail_level": "medium"
+}

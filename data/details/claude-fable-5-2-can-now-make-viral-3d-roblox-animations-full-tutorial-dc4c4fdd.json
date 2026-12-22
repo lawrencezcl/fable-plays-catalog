@@ -1,0 +1,28 @@
+{
+  "slug": "claude-fable-5-2-can-now-make-viral-3d-roblox-animations-full-tutorial-dc4c4fdd",
+  "title": "RandomAI：用 Fable 5.2 做 Roblox 三维故事动画的公开教程",
+  "dek": "视频简介写：Claude Fable 5.2 现在可以做会传播的三维 Roblox 故事动画。作者说会带观众走完从故事、角色到场景、动画、配音和成片的过程。更细的套件放在社群里，简介没有步骤细节。",
+  "overview": "视频标题是 Claude Fable 5.2 Can Now Make Viral 3D Roblox Animations (Full Tutorial)，作者 RandomAI。简介把这类频道写成正在 YouTube 上获得大量观看，并说以前要学很久三维动画和 Roblox Studio。",
+  "background": "作者同时推广私人的三维 Roblox 动画套件，入口是 RandomAI 社群。",
+  "what_was_built": "能确认的是作者声称可以用 Fable 5.2 做这类动画。具体片名、时长和成片地址，简介没有写。",
+  "tools_and_models": "简介点名 Claude Fable 5.2。没有点名配音工具或剪辑软件。",
+  "process_steps": [
+    "作者称将带观众走完制作过程。",
+    "作者列出的范围包括故事、角色、场景、动画、配音和最终视频。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词，也没有逐步配置说明。套件内容本次没有打开。",
+  "result": "公开结果是一条教程视频和范围说明。成片质量要看视频。",
+  "limitations": "来源薄，且带销售入口。没有观看视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=iqpqTWW98NU 。公开简介没有给出成片下载地址。",
+  "who_its_for": "适合想确认这条教程把 Roblox 三维动画流程归到 Fable 5.2 的读者。它不够当说明书。",
+  "source_notes": "事实来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=iqpqTWW98NU"
+  ],
+  "unknowns": [
+    "具体步骤、提示词、工具链和费用没有公开在简介里。",
+    "示例动画的片名没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

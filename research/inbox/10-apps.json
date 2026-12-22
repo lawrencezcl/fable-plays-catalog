@@ -1,0 +1,744 @@
+{
+  "slice": "10-apps",
+  "queries": [
+    "GitHub About/README naming Claude Fable 5.2 for public apps and sites",
+    "Original launch posts recovered from api.fxtwitter.com for public demo URLs",
+    "Live demo URLs named by those posts or repositories",
+    "DuckDuckGo HTML: Fable 5.2 site:producthunt.com",
+    "Product Hunt search: Fable 5.2",
+    "Awesome Fable 5.2 web pages and tools list, used only as a lead list"
+  ],
+  "items": [
+    {
+      "title": "Robotics Lab",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "Movez",
+      "source_urls": [
+        "https://robotics-lab-app.vercel.app/",
+        "https://api.fxtwitter.com/0xMovez/status/2120239217880268919"
+      ],
+      "summary_zh": "浏览器里的机器人入门站。打开后能在 Arduino Uno R3 页面上旋转、标注、装配和测验，并切换另外七块板，包括 Raspberry Pi 4。",
+      "how_zh": "作者原帖写用 Fable 5.2 做了这个交互站点，并说八块板的三维模型都由模型用代码生成。页面分区有 Boards、Workbench、Lesson、Quiz 和 Compare。",
+      "why_zh": "发布次日就有可打开的教学站，原帖明确把制作和三维模型生成归到 Fable 5.2。",
+      "evaluation_zh": "打开后 Arduino Uno 的视角、Labels、Find the part、Assemble 和测验入口都在。没有实际接电路或做完测验。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "X-Ray Mirror",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "Hashem Al-Ghaili",
+      "source_urls": [
+        "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+        "https://hashem-al-ghaili.github.io/xray-mirror/",
+        "https://api.fxtwitter.com/HashemGhaili/status/2120202746121085321"
+      ],
+      "summary_zh": "用摄像头对着脸，在浏览器里叠上颅骨、脑和肌肉。仓库写这是单个网页，解剖模型来自公开的 BodyParts3D。",
+      "how_zh": "仓库简介写 Built with Claude Fable 5.2。早先核对到的原帖写 I built an X-ray mirror using Claude Fable 5.2，并说明张嘴时下颌会跟着动。",
+      "why_zh": "有公开仓库和线上页，来源直接点名 Fable 5.2。",
+      "evaluation_zh": "线上页能看到 Start camera，以及 Skull、Brain、Muscles 切换。没有开摄像头实测追踪。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "RoverKit",
+      "category": "app",
+      "date": "2026-11-13",
+      "author": "Dilum Sanjaya",
+      "source_urls": [
+        "https://roverkit.vercel.app/",
+        "https://api.fxtwitter.com/DilumSanjaya/status/2121286147393651085"
+      ],
+      "summary_zh": "分步教人搭机器人小车的网页。打开时停在零件步骤，可选 Arduino UNO 或 ESP32，后面还有电机、层板、驱动板、接线、代码和驾驶。",
+      "how_zh": "作者原帖写 Built with Fable 5.2，并写有模拟器、可改场地和可视化代码讲解。打开的页面链到他的账号，并列出十个步骤和可勾选的亚克力底盘。",
+      "why_zh": "完整的装配教学应用，原帖把制作归到 Fable 5.2。",
+      "evaluation_zh": "中文零件页和步骤按钮都能看到。没有把小车装完或跑模拟。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Origami Helper",
+      "category": "app",
+      "date": "2026-11-11",
+      "author": "りょうま",
+      "source_urls": [
+        "https://origamihelper.com/zh/",
+        "https://api.fxtwitter.com/ryoma_nakajima/status/2120472383241011323"
+      ],
+      "summary_zh": "边看边折的三维折纸教程站。中文页列出忍者飞镖、纸飞机、方纸盒等作品，并写有三十一件作品入口。",
+      "how_zh": "作者原帖写用刚发布的 Claude Fable 5.2 从零做这个应用，一天完成，可从任意角度看折叠，并写了增强现实和免费、不用注册。",
+      "why_zh": "上线日与模型发布窗口重合，原帖明确把整站制作归到 Fable 5.2。",
+      "evaluation_zh": "中文页能打开作品列表和语言切换。没有逐件走完折叠，也没有试增强现实。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "typed.page",
+      "category": "app",
+      "date": "2026-11-09",
+      "author": "Claire Vo",
+      "source_urls": [
+        "https://typed.page/",
+        "https://api.fxtwitter.com/clairevo/status/2119905651359142132"
+      ],
+      "summary_zh": "浏览器里的打字机。打开后能选机型，并看到打字放松、边打边放大、铃铛、音效和音乐等开关。",
+      "how_zh": "作者原帖写这是她用 Fable 5.2 做的作品，可以敲或点字、设计时、用修正带、看提示卡，并在几种场景里打字，页面可本地保存或下载。",
+      "why_zh": "发布当天就有可打开的写作工具，原帖直接点名 Fable 5.2。",
+      "evaluation_zh": "打开后机型 Pullman、Riviera、Studio 68 和上述开关都在。没有实际打完一页。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "seats.movie",
+      "category": "app",
+      "date": "2026-11-19",
+      "author": "Sunith",
+      "source_urls": [
+        "https://seats.movie/",
+        "https://api.fxtwitter.com/sunithvs_/status/2123496822400532982"
+      ],
+      "summary_zh": "查电影座位的网站。页面标题写三维座位视野和更好的影院座位，打开后能选城市，并看到 Mumbai、Delhi-NCR 等入口。",
+      "how_zh": "作者原帖写这是 Claude Fable 5.2 连续跑五天后的结果，并给出网页，以及所称的 iOS 和 Android 版本。这次只打开了网页。",
+      "why_zh": "已上线的选座工具，原帖把多日连续构建归到 Fable 5.2。",
+      "evaluation_zh": "网页能选城市和搜索座位。没有登录，也没有打开影厅三维画面或安装手机应用。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Fieldnote CRM",
+      "category": "app",
+      "date": "2026-11-16",
+      "author": "DejvDesign",
+      "source_urls": [
+        "https://fieldnote-crm-pi.vercel.app/",
+        "https://api.fxtwitter.com/dejvdesign/status/2122335319634874710"
+      ],
+      "summary_zh": "客户关系演示台。打开后是账户页，侧边有总览、信号、表格、笔记、洞察和剧本，并有 Copilot 入口。",
+      "how_zh": "作者原帖写这套仪表盘的实时交互是用 Claude Fable 5.2 做的，并给出线上地址。页面上还能看到草稿外联和总结上周通话这类快捷操作。",
+      "why_zh": "公开可点的业务界面，原帖直接写明 Fable 5.2。",
+      "evaluation_zh": "账户页和上述栏目都在。没有逐项验证助手回答或数据是否来自真实客户。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "CRT Ident",
+      "category": "app",
+      "date": "2026-11-30",
+      "author": "Amir Mušić",
+      "source_urls": [
+        "https://crt-ident.vercel.app/",
+        "https://api.fxtwitter.com/AmirMushich/status/2127549864737399142"
+      ],
+      "summary_zh": "把自己的名字做成偏 1986 年显像管气质的台标动画。打开后能改名字、第二行和年份，并选颜色和画幅。",
+      "how_zh": "作者原帖写他用 Claude Fable 5.2 做了能生成这类动画的工具，并给出线上地址。",
+      "why_zh": "小而完整的生成工具，原帖把制作归到 Fable 5.2。",
+      "evaluation_zh": "播放、时间轴、Name、Second line、Year，以及红、琥珀、绿、冰蓝和三种画幅都在。没有导出文件。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Galatasaray 座位视野",
+      "category": "app",
+      "date": "2026-11-12",
+      "author": "Izzet",
+      "source_urls": [
+        "https://gsplan.org/",
+        "https://api.fxtwitter.com/molenbeek84/status/2120847639411331097"
+      ],
+      "summary_zh": "RAMS Park 的座位说明站。可以选分区、排和座位，再从该座位看球场，并查看比赛和分区类别。",
+      "how_zh": "作者原帖写买票时想知道某个座位看球场是什么样，找不到现成地方后用 Claude Fable 5.2 写出来并上线。",
+      "why_zh": "面向真实场馆的选座辅助站，原帖把编写和上线归到 Fable 5.2。",
+      "evaluation_zh": "打开后分区下拉、排、座位和“从我的座位看”按钮都在。没有逐区核对视野是否与实景一致。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "omage-1",
+      "category": "app",
+      "date": "2026-11-17",
+      "author": "James Bickerton",
+      "source_urls": [
+        "https://www.omage1.xyz/",
+        "https://api.fxtwitter.com/jamesmbickerton/status/2122688041219133815"
+      ],
+      "summary_zh": "浏览器里的便携合成器操作面板。打开后能调音量、四色编码器和速度，并切换合成、鼓、磁带和混音。",
+      "how_zh": "作者原帖写让 Fable 5.2 把 OP-1 Field 重做成浏览器应用，并写明这是非官方致敬。",
+      "why_zh": "可立即打开的音乐工具，原帖明确要求并用 Fable 5.2 完成重建。",
+      "evaluation_zh": "旋钮、模式按钮和快捷键入口都在。没有外接设备完整演奏。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Music Maker",
+      "category": "app",
+      "date": "2026-11-21",
+      "author": "Hashem Al-Ghaili",
+      "source_urls": [
+        "https://hashem-al-ghaili.github.io/music-maker/",
+        "https://github.com/Hashem-Al-Ghaili/music-maker",
+        "https://api.fxtwitter.com/HashemGhaili/status/2124135871293329809"
+      ],
+      "summary_zh": "打开后标题是 String Mirror。页面有升降调、录制、鼓点和播放入口。仓库说明写可以在空中拉弦、选乐器并用手指弹。",
+      "how_zh": "作者原帖写这件空气乐器是 Made with Claude Fable 5.2，并描述捏合拉弦、二十四种乐器、拨弦和循环录制。仓库简介本身没有再写模型名，制作归属以原帖为准。",
+      "why_zh": "可打开的摄像头乐器，原帖把制作归到 Fable 5.2，并有公开源码。",
+      "evaluation_zh": "线上页能看到音调、录制和 Boom bap、House、Lo-fi 等按钮。没有开摄像头实测。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Assetora",
+      "category": "app",
+      "date": "2026-11-27",
+      "author": "Marcel",
+      "source_urls": [
+        "https://assetora.vercel.app/",
+        "https://api.fxtwitter.com/marcelkargul/status/2126119817849815490"
+      ],
+      "summary_zh": "房产运营界面。打开后侧边有首页、收款、维修、收件箱、房源、租户、交易、财务、佣金和报表。",
+      "how_zh": "作者原帖写大约两天用 Next.js 做完整仪表盘，借助 Claude Fable 5.2 和两套设计实现技能，并给出线上地址。",
+      "why_zh": "两天做出可打开的业务后台，原帖点名 Fable 5.2。",
+      "evaluation_zh": "上述栏目和若干人名都能看到。没有接真实账务，也没有核对每项数字。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Ambient Town",
+      "category": "app",
+      "date": "2026-11-09",
+      "author": "Kieran Klaassen",
+      "source_urls": [
+        "https://frontier.every.to/experiments/ambient-town",
+        "https://ambient.town/",
+        "https://api.fxtwitter.com/kieranklaassen/status/2119868196773929160"
+      ],
+      "summary_zh": "Every Frontier 上的实验说明页，链到 ambient.town。原帖把它写成一套氛围音乐工作站。",
+      "how_zh": "作者原帖开头写 Fable 5.2 很有创造力，并说自己用大约一周的晚上做出这套工作站，提到打击垫控制器、多路麦克风、效果器、合成器，以及会按描述加声音的助手。",
+      "why_zh": "发布当天的个人创作工具，原帖把这次制作放在 Fable 5.2 的语境里。",
+      "evaluation_zh": "说明页能打开，并有 Try it Ambient Town。ambient.town 标题能加载，但页面结构是空的，没有试用。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Enter the Matrix",
+      "category": "app",
+      "date": "2026-12-05",
+      "author": "noclipepe",
+      "source_urls": [
+        "https://noclipepe.com/matrix/",
+        "https://github.com/noclipepe/enter-the-matrix"
+      ],
+      "summary_zh": "把摄像头或本地视频变成立体下落的代码雨。起始页提供摄像头和视频文件入口，并写明在本机运行。",
+      "how_zh": "仓库写整个工具由 Claude Fable 5.2 根据对话做成，没有手写代码；起步提示加几轮反馈，大约二十五分钟。",
+      "why_zh": "有公开源码和可打开演示，仓库直接写明由 Fable 5.2 完成。",
+      "evaluation_zh": "线上起始页能看到 CAMERA、VIDEO FILE 和本地运行说明。没有开摄像头看实际画面。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Alpenglow Ridge",
+      "category": "app",
+      "date": "2026-12-10",
+      "author": "Code Bear",
+      "source_urls": [
+        "https://realcodebear.github.io/fable-5-2-alpenglow-ridge-ski-resort-website/",
+        "https://github.com/realcodebear/fable-5-2-alpenglow-ridge-ski-resort-website"
+      ],
+      "summary_zh": "虚构滑雪场的滚动网站。打开后有 Mountain、Film、Shop、Stay、Summer 和订票入口。",
+      "how_zh": "仓库写代码由 Claude Fable 5.2 在 Claude Code 里写成，图像主要由 Nano Banana 3 制作。说明写这是虚构场馆。",
+      "why_zh": "完整可浏览的品牌站，来源写明 Fable 5.2 负责写代码。",
+      "evaluation_zh": "线上导航都在。没有把整页滚动动画逐段核对。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Francis Turbine Explorer",
+      "category": "app",
+      "date": "2026-11-15",
+      "author": "cyrilremacle-byte",
+      "source_urls": [
+        "https://cyrilremacle-byte.github.io/francis-turbine-explorer/",
+        "https://github.com/cyrilremacle-byte/francis-turbine-explorer"
+      ],
+      "summary_zh": "讲混流式水轮机如何工作的三维展陈。打开后有导览、探索机器和调节出力三个模式，并可切换英语和法语。",
+      "how_zh": "仓库简介写 Built with Claude Fable 5.2。说明写导览有六章和测验，并且不用外部三维素材。",
+      "why_zh": "有公开仓库和线上展陈，来源点名 Fable 5.2。",
+      "evaluation_zh": "三个模式和语言按钮都在。没有把导览章节走完。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "3D Showdeck",
+      "category": "app",
+      "date": "2026-11-28",
+      "author": "dr-jun",
+      "source_urls": [
+        "https://github.com/dr-jun/3d-showdeck",
+        "https://dr-jun.github.io/3d-showdeck/demo/"
+      ],
+      "summary_zh": "把演示做成单个可离线打开的三维页面，并提供一套制作方法。演示索引页分开列出两次示例运行。",
+      "how_zh": "仓库简介写 Built with Claude Fable 5.2。正文又分开写：示例第一次运行和 stage-kit 来自 Fable 5.2，第二次运行和方法说明来自 Opus 5.5。提交记录最早可见 11 月 28 日。",
+      "why_zh": "公开的演示工具，来源把 Fable 5.2 的贡献和后来用其他模型完成的部分分开写了。",
+      "evaluation_zh": "演示索引页能打开，并标出两次运行。没有把整场演示播完。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "印度维生素选购页",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "Sneha Prabhu",
+      "source_urls": [
+        "https://itspsneha.com/supplements",
+        "https://api.fxtwitter.com/itspsneha/status/2120048494761451974"
+      ],
+      "summary_zh": "整理印度在售镁、维生素 B12、鱼油和维生素 D 批次的公开检测结果，并对照标签剂量。页面写明不是医疗建议。",
+      "how_zh": "页面写 Claude Fable 5.2 读了 109 个批次的公开检测报告，多数与标签相符，二十个对不上。作者原帖写想用真实任务测试这个模型，大约一小时后读了一百多份报告并做成这个页面。",
+      "why_zh": "有可打开的研究结果页，页面和原帖都把阅读报告与成页归到 Fable 5.2。",
+      "evaluation_zh": "打开后能看到选购说明、标签读法和全部批次入口。没有逐份打开检测报告复核数字。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Best Seat in the House",
+      "category": "app",
+      "date": "2026-11-11",
+      "author": "Ryan Sael",
+      "source_urls": [
+        "https://sael.net/seat-arena/",
+        "https://api.fxtwitter.com/RyanSael/status/2120544205558915329"
+      ],
+      "summary_zh": "演唱会场馆选座页。打开后写着约两万个座位的场馆，空座按票价着色，并可切换场馆、平面图和座位视野。",
+      "how_zh": "作者原帖写这是完全可交互的座位图，由 Fable 5.2 建成，买票前能看到每个座位的视野。",
+      "why_zh": "发布后两天的选座原型，原帖直接写 built by Fable 5.2。",
+      "evaluation_zh": "场馆、平面图和座位视野入口都在。没有实际点开某一个座位的视野。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "How FSD Drives",
+      "category": "app",
+      "date": "2026-11-22",
+      "author": "Kevin Bai",
+      "source_urls": [
+        "https://zkevinbai.com/apps/tesla-fsd",
+        "https://api.fxtwitter.com/zkevinbai/status/2124626274367005100"
+      ],
+      "summary_zh": "讲解辅助驾驶看到什么的三维页面。标题写七路摄像头输入，中间是一套网络，输出转向和速度。",
+      "how_zh": "作者原帖写让 Claude Fable 5.2 做了完整的辅助驾驶模拟，包含七路摄像头。页面列出所用三维模型的授权。",
+      "why_zh": "可打开的讲解应用，原帖把整套模拟归到 Fable 5.2。这里按应用收录。",
+      "evaluation_zh": "打开后能看到章节入口和模型来源。导览按钮当时不可用，没有把七路画面逐一核对。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "AI 文本检测器",
+      "category": "app",
+      "date": "2026-11-29",
+      "author": "Samuel Fitoussi",
+      "source_urls": [
+        "https://samuelfitoussi.com/detecteur",
+        "https://api.fxtwitter.com/SamuelFitouss10/status/2127114106000101415"
+      ],
+      "summary_zh": "粘贴一段较长文本后做判断。页面提供人类文本、Claude 文本和混合文本的示例，并说明仍会有误报。",
+      "how_zh": "作者原帖写和 Fable 5.2 一起做成这个检测器：先把句子收成另一种语言的要点，再改写三次，把改写和原文比较。他还报告了自己测试里的误报和检出比例。",
+      "why_zh": "可打开的检测工具，原帖把构建过程归到与 Fable 5.2 的协作。",
+      "evaluation_zh": "粘贴框、分析和三个示例按钮都在。没有用新文本复测作者给出的比例。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Hexagonal Earth",
+      "category": "app",
+      "date": "2026-11-18",
+      "author": "Alex Van de Sande",
+      "source_urls": [
+        "https://hexagonal.earth/",
+        "https://api.fxtwitter.com/avsa/status/2123123638551392755"
+      ],
+      "summary_zh": "按六边形铺开的世界地图集。打开后可换卫星、地形、高程、国界和气候分区，站点署名 Alex Van de Sande。",
+      "how_zh": "作者原帖写他用高程、水深、湿度和河流等数据做底图，再用 fable 5.2 生成许多三维像素小物件并放到场景里。原帖没有写出站点域名；打开的站点是他署名的六边形地图集。",
+      "why_zh": "公开地图工具。原帖把物件生成归到 fable 5.2，站点作者与发帖人一致。",
+      "evaluation_zh": "地图控件和来源说明都在。没有导出图片核对最终画面。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Auden 1941 诗歌课复原站",
+      "category": "app",
+      "date": "2026-11-14",
+      "author": "Ethan Mollick",
+      "source_urls": [
+        "https://auden-english-135.netlify.app/",
+        "https://api.fxtwitter.com/emollick/status/2121641417483169934"
+      ],
+      "summary_zh": "W. H. Auden 1941 年诗歌课的浏览站，分课程、作品和书架。页面写明由 Claude 制作，且没有 Auden 学者核对过。",
+      "how_zh": "作者原帖写让 Fable 5.2 复原这门课，模型在 Internet Archive 找到一本相关旧书，并用反复全文检索逐行阅读。站点本身只写由 Claude 制作。",
+      "why_zh": "可打开的课程复原站，原帖把复原工作归到 Fable 5.2。",
+      "evaluation_zh": "打开后课程入口和来源说明都在。没有核对课表是否与原书一致。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Where Is Everybody?",
+      "category": "app",
+      "date": "2026-11-11",
+      "author": "Ethan Mollick",
+      "source_urls": [
+        "https://where-is-everybody-fermi.netlify.app/",
+        "https://api.fxtwitter.com/emollick/status/2120359214157603139"
+      ],
+      "summary_zh": "围绕费米悖论的长页。可以切换几种出发前提，并看到“我们自身的存在能说明什么”等章节。",
+      "how_zh": "作者原帖写让 Fable 5.2 和另一模型去处理费米悖论，并给出 Fable 5.2 这一版的地址。打开的页面写分析和文字由 Claude 完成，没有在可见结构里再次写出 5.2。",
+      "why_zh": "可打开的研究讲解站，原帖把这一版归到 Fable 5.2。",
+      "evaluation_zh": "前提切换和章节入口都在。没有逐条核对文中引用的数据。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Glasslight",
+      "category": "app",
+      "date": "2026-12-02",
+      "author": "Aurélien",
+      "source_urls": [
+        "https://aureliengmz.github.io/glasslight/",
+        "https://github.com/Aureliengmz/glasslight",
+        "https://api.fxtwitter.com/Aurelien_Gz/status/2128158126171881721"
+      ],
+      "summary_zh": "一杯水的网页实验。页面标题写 late sun 里的一杯水。作者同时公开了源码。",
+      "how_zh": "作者原帖先写 fable 5.2 is something else，再说应要求开源上次的玻璃折射实验，并给出仓库和演示地址。仓库页标题没有再写模型名。",
+      "why_zh": "有公开源码和演示。制作归属主要来自原帖把这次开源和 Fable 5.2 放在同一条里，语气强于明确的“用它写成”。",
+      "evaluation_zh": "演示页标题能打开，并看到作者和工作室链接。画面主体没有进入页面结构，没有拖动杯子实测。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Mainline 开局训练",
+      "category": "app",
+      "date": "2026-11-12",
+      "author": "Inspire111",
+      "source_urls": [
+        "https://inspire111.github.io/learn-chess-openings/",
+        "https://github.com/Inspire111/learn-chess-openings"
+      ],
+      "summary_zh": "在浏览器里练国际象棋开局。打开后可按名称、变例或开局编号搜索，并能看到西西里、西班牙等条目和各自的谱线数量。这是开局练习器。",
+      "how_zh": "仓库简介写这个应用是用 Claude Fable 5.2 一起做成的。说明列出开局数量，以及离开棋谱会被纠正。首次可见提交在 11 月 12 日。",
+      "why_zh": "有公开仓库和已上线的练习页，来源点名 Fable 5.2。",
+      "evaluation_zh": "线上页能搜索并看到开局列表。没有实际走完一条开局线。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "PC Build Lab",
+      "category": "app",
+      "date": "2026-11-11",
+      "author": "Tetriss",
+      "source_urls": [
+        "https://tetriss22.github.io/pc-build-lab/",
+        "https://api.fxtwitter.com/Tetriss112/status/2120520587411935288"
+      ],
+      "summary_zh": "在浏览器里按八步装电脑：放处理器、涂硅脂、装散热、插内存、装固态硬盘、插显卡、接电源、开机。另有课程和失误说明入口。",
+      "how_zh": "作者原帖写 Fable 5.2 做了这个三维实验室，并说每个零件都是模型用代码生成的三维。他还写了可以故意不涂硅脂、插错内存槽或漏接显卡供电。",
+      "why_zh": "可打开的装机教学应用，原帖把三维零件和整站归到 Fable 5.2。",
+      "evaluation_zh": "八个安装步骤和视角按钮都在。没有把安装或三种失误演示走完。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "OpenVibes 机器人课程",
+      "category": "app",
+      "date": "2026-12-07",
+      "author": "Khairallah AL-Awady",
+      "source_urls": [
+        "https://openvibes.si/robotics",
+        "https://api.fxtwitter.com/eng_khairallah1/status/2129959413373173790"
+      ],
+      "summary_zh": "十六章免费机器人课。打开后能从坐标旋转进入，后面有变换、正运动学、逆运动学、动力学、控制和卡尔曼滤波等章节。",
+      "how_zh": "作者原帖写用 Fable 5.2 做了这个交互站点，并说所有三维模型都由代码生成。课程页标题写十六章、十六个互动。",
+      "why_zh": "完整的公开课程应用，原帖点名 Fable 5.2。页面本身没有再次写出模型名。",
+      "evaluation_zh": "打开后能看到章节目录和开始第一章。没有逐章完成互动。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "歸藏个人站",
+      "category": "app",
+      "date": "2026-12-06",
+      "author": "歸藏",
+      "source_urls": [
+        "https://www.guizang.ai/",
+        "https://api.fxtwitter.com/op7418/status/2129473465493471252"
+      ],
+      "summary_zh": "设计师歸藏的个人网站。打开后有作品、文章、碎碎念、在用、友链和关于。",
+      "how_zh": "作者原帖写重新做了个人站，主要用到 Fable 5.2、Google Neon 和 Opus 5.5，素材用了即梦和 Tripo 的命令行工具。这不是单一模型完成的站点。",
+      "why_zh": "公开个人站，原帖把这次重做的主要模型之一写成 Fable 5.2。",
+      "evaluation_zh": "打开后导航和栏目都在。无法从页面判断各部分分别由哪个模型完成。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "One Heartbeat",
+      "category": "app",
+      "date": "2026-11-13",
+      "author": "bader",
+      "source_urls": [
+        "https://clockendbader.github.io/fable-builds/heartbeat/",
+        "https://api.fxtwitter.com/clockendbader/status/2121246903207961069"
+      ],
+      "summary_zh": "会跳的三维心脏教学页。打开后能看到血流路径说明和教学声明，当时心脏仍显示正在由代码生成。",
+      "how_zh": "作者原帖写 Claude Fable 5.2 用一条提示做出这个会跳的三维心脏，有心电和压力曲线、心音，并可比较正常、房颤、传导阻滞和主动脉瓣狭窄。页面提示区有 Prompt 按钮，可见文字没有再次写出 5.2。",
+      "why_zh": "可打开的医学教学演示，原帖点名 Fable 5.2。",
+      "evaluation_zh": "打开后教学声明和心率相关控件在，四种病种没有在当时的结构里完整展开。没有听到心音。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "IphoneFix Transfer",
+      "category": "app",
+      "date": "2026-12-09",
+      "author": "Saffet Çelik",
+      "source_urls": [
+        "https://github.com/saffetcelik/iphonefix-transfer"
+      ],
+      "summary_zh": "Windows 工具：电脑显示二维码，手机扫码后经同一网络把照片和视频传到电脑。说明写不用数据线、手机应用或网盘，并有发行版下载。",
+      "how_zh": "仓库简介和说明都写 Built with Claude Fable 5.2，并写程序代码是用该模型写的。流程是电脑开服务、手机选文件、按日期存到桌面文件夹。",
+      "why_zh": "有公开仓库和可下载程序的实用工具，来源写明 Fable 5.2。",
+      "evaluation_zh": "只打开了仓库说明和下载入口，没有在 Windows 上安装实测传输。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Read Aloud",
+      "category": "app",
+      "date": "2026-12-09",
+      "author": "Pari Nannapaneni",
+      "source_urls": [
+        "https://github.com/pari/ReadAloud"
+      ],
+      "summary_zh": "Chrome 扩展：朗读网页正文，高亮当前句和词，并跟着滚动。可用系统声音，也可自行配置云端声音。尚未上架扩展商店。",
+      "how_zh": "打开的仓库简介写 Made with Fable 5.2。说明写如何从源码加载，以及正文提取、高亮和朗读控制。",
+      "why_zh": "有公开源码的浏览器工具，来源点名 Fable 5.2。",
+      "evaluation_zh": "只打开了仓库说明。扩展未上架，没有在 Chrome 里加载实测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "trymesh",
+      "category": "app",
+      "date": "2026-11-25",
+      "author": "lksv",
+      "source_urls": [
+        "https://github.com/lksv/trymesh"
+      ],
+      "summary_zh": "浏览器里的参数化三维建模试验：草图约束、拉伸旋转、孔和倒角，以及按历史修改。作者写明这是概念验证，不是成品。",
+      "how_zh": "仓库写这是用 Claude Fable 5.2 做的实验。正文分开写：Fable 5.2 做架构、工作包设计和设计评审，Opus 5.5 写了很多实现。历史从 11 月 13 日到 12 月 2 日，仓库创建日是 11 月 25 日。",
+      "why_zh": "完整的建模试验仓库，来源把 Fable 5.2 的分工写清楚了。",
+      "evaluation_zh": "只打开了仓库说明。没有找到并打开公开托管演示，也没有本地编译运行。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Form Whisperer",
+      "category": "app",
+      "date": "2026-11-23",
+      "author": "Liron Sher",
+      "source_urls": [
+        "https://github.com/lironsher/form-whisperer"
+      ],
+      "summary_zh": "上传纸质表格的 PDF 或照片后，用希伯来语对话逐项填写，再把内容写回原表。仓库写面向不方便自己填表的人。",
+      "how_zh": "仓库简介写在特拉维夫的 Fable 5.2 Build Day 做成。说明又写运行时由 Claude Fable 5.2 看表格图像、找填写位置。公开材料没有单独写“代码由该模型写成”。本地打开，没有公开托管地址。",
+      "why_zh": "无障碍填表应用。制作归属来自 Build Day 名称和说明里的模型用途，比“Built with”更间接。",
+      "evaluation_zh": "只打开了仓库说明。应用要在本地启动，没有实际填一张表。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "¿Dónde estoy?",
+      "category": "app",
+      "date": "2026-11-15",
+      "author": "alexm3133",
+      "source_urls": [
+        "https://github.com/alexm3133/donde-estoy"
+      ],
+      "summary_zh": "越野跑或徒步时分享实时位置，让等待的人看到预计到达时间。说明写到达时间按当时配速和剩余爬升、下降来估。",
+      "how_zh": "仓库简介写 Built with Claude Fable 5.2。说明写了分享链接，并用本地容器看演示。",
+      "why_zh": "有完整产品说明的位置分享应用，来源点名 Fable 5.2。",
+      "evaluation_zh": "只打开了仓库。没有公开线上实例，没有跑演示。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Choir practice",
+      "category": "app",
+      "date": "2026-11-15",
+      "author": "Corstiaan",
+      "source_urls": [
+        "https://github.com/Corstiaan/choir-practise"
+      ],
+      "summary_zh": "合唱团练习站：每个声部可单独听、混音、减速、循环，并让高亮跟着纸质谱走。仓库提醒乐谱有授权，站点应只给持有乐谱的人。",
+      "how_zh": "仓库简介写 Built with Claude Fable 5.2。说明写静态站点可直接打开，以及如何从乐谱文件生成歌曲。",
+      "why_zh": "面向具体排练的练习工具，来源点名 Fable 5.2。",
+      "evaluation_zh": "只打开了仓库说明。没有找到并打开对外公开的合唱团站点。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Parley",
+      "category": "app",
+      "date": "2026-11-11",
+      "author": "masamunecode",
+      "source_urls": [
+        "https://github.com/masamunecode/parley"
+      ],
+      "summary_zh": "用 Rust 和桌面界面库做的聊天应用外观。说明写只有界面，离线，也不连接真实聊天服务。",
+      "how_zh": "仓库写由 Claude Fable 5.2 在 Claude Code 里根据一条提示、四十四分钟写成，应用代码没有人写。",
+      "why_zh": "短时间做出的桌面界面样本，来源写明模型和用时。",
+      "evaluation_zh": "只打开了仓库说明。没有在本机编译运行。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Tacet",
+      "category": "app",
+      "date": "2026-11-13",
+      "author": "masamunecode",
+      "source_urls": [
+        "https://github.com/masamunecode/tacet"
+      ],
+      "summary_zh": "团队聊天演示：一个助手读讨论，难点是不该说话时保持安静。附带对照实验，比较普通提示和这套更克制的提示。",
+      "how_zh": "仓库写 Claude Fable 5.2 用三十一分钟、两条提示做成聊天界面、助手说明和测试程序。作者也写公司、人物和聊天应用是编的。",
+      "why_zh": "带可复查测试记录的应用实验，来源写明由 Fable 5.2 建成。",
+      "evaluation_zh": "只打开了仓库说明和作者的保留意见。没有重新跑那些调用。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Kaleido",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "benjamint08",
+      "source_urls": [
+        "https://github.com/benjamint08/kaleido",
+        "https://github.com/benjamint08/kaleido/commits"
+      ],
+      "summary_zh": "在终端里播放本地音乐的开源播放器。说明写它会读取封面颜色并改界面配色，下面有频谱。首次提交在 2026 年 11 月 10 日。",
+      "how_zh": "打开的仓库简介写 Made with Fable 5.2。说明写首次运行后可用命令重新打开同一批文件夹。",
+      "why_zh": "发布次日就有的本地工具，来源点名 Fable 5.2。",
+      "evaluation_zh": "打开了仓库页和提交记录。没有在终端里实际播放音乐。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Custom Suit Studio",
+      "category": "app",
+      "date": "2026-11-11",
+      "author": "KooEmmanuel",
+      "source_urls": [
+        "https://github.com/KooEmmanuel/custom-suit-studio",
+        "https://github.com/KooEmmanuel/custom-suit-studio/commits/main"
+      ],
+      "summary_zh": "虚构定制西装品牌的三维店面演示：从衣架选西装、放进袋子、结账，再看订单从打包到送达。说明写付款页不收真实卡号。",
+      "how_zh": "仓库简介写演示店由 Claude Fable 5.2 配合 rail-to-door 技能做成。说明写用本地服务打开，品牌是虚构的。唯一提交在 11 月 11 日。",
+      "why_zh": "有公开源码的电商演示，来源点名 Fable 5.2。",
+      "evaluation_zh": "只打开了仓库。说明要求本地提供页面，没有打开公开托管店面。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "edtrawl-cla",
+      "category": "app",
+      "date": "2026-11-16",
+      "author": "kleinbuild",
+      "source_urls": [
+        "https://github.com/kleinbuild/edtrawl-cla",
+        "https://github.com/kleinbuild/edtrawl-cla/commits/main"
+      ],
+      "summary_zh": "面向加州教育岗位的命令行搜索工具，重点看通勤时间。说明写它用公开学校名单和招聘启事，并估算往返车程。",
+      "how_zh": "打开的仓库简介写这一平行构建完全在 Claude Code 中、由 Fable 5.2 编排代理完成。提交从 11 月 16 日开始。",
+      "why_zh": "有公开源码的实用检索工具，来源写明 Fable 5.2 负责编排。",
+      "evaluation_zh": "只打开了仓库和提交记录。没有在本机跑搜索。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "pingpong",
+      "category": "app",
+      "date": "2026-12-18",
+      "author": "WaywardSkylark",
+      "source_urls": [
+        "https://github.com/WaywardSkylark/pingpong",
+        "https://github.com/WaywardSkylark/pingpong/commits/main"
+      ],
+      "summary_zh": "给自己几台电脑用的指挥台。仓库简介写有远程终端、传文件、共享任务聊天、看板和手机页，面向 Windows 和 Linux。",
+      "how_zh": "仓库简介写 Made using Claude Fable 5.2 and Opus 5.5。可见提交从 12 月 18 日的版本提交开始。",
+      "why_zh": "有发行说明的多机工具，来源写明用了 Fable 5.2，同时也写了另一模型。",
+      "evaluation_zh": "只打开了仓库和提交记录。没有在 Windows 或 Linux 上安装。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "NOVA MART",
+      "category": "app",
+      "date": "2026-12-06",
+      "author": "onnipunnel-sudo",
+      "source_urls": [
+        "https://github.com/onnipunnel-sudo/ecommerce-fable-5-2",
+        "https://github.com/onnipunnel-sudo/ecommerce-fable-5-2/commits/main"
+      ],
+      "summary_zh": "仓库里的电商演示站，名称是 NOVA MART。这次没有找到并打开单独的公开店铺域名。",
+      "how_zh": "仓库简介写 NOVA MART 电商网站由 Fable 5.2 经 Infinall 建成。提交记录在 12 月 6 日加入该站点。",
+      "why_zh": "公开仓库直接把建站归到 Fable 5.2。",
+      "evaluation_zh": "只打开了仓库和提交记录。没有打开可购物的线上店铺，页面功能未经试用。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "DRIVE ANYWHERE",
+      "reason": "打开 noclipepe.com/city 后是可选地点生成三维城市并驾驶，主形态是驾驶游戏，不收入应用切片。"
+    },
+    {
+      "title": "Product Hunt 上的 Fable 5.2 发布",
+      "reason": "打开 Product Hunt 搜索页时停在安全验证，没有看到可核对的产品条目。"
+    },
+    {
+      "title": "PULP DAW",
+      "reason": "聚合列表有条目，但这次没有打开能证明用 Fable 5.2 建成的原始页面。"
+    },
+    {
+      "title": "Chatarunga 国际象棋引擎",
+      "reason": "公开描述写的是 Fable 和其他工具，没有单独确认 Fable 5.2。"
+    },
+    {
+      "title": "Promptronic 3000",
+      "reason": "已打开的材料没有把该合成器的制作明确写成 Fable 5.2。"
+    },
+    {
+      "title": "gtm-knowledge-brain",
+      "reason": "已有描述是运行在 Claude Fable 5.2 上，不是用它建成。"
+    },
+    {
+      "title": "Fable 5.2 作品聚合列表",
+      "reason": "awesome 列表和 fablelist 是索引，不是用该模型建成的应用。"
+    },
+    {
+      "title": "Saltline 等游戏仓库",
+      "reason": "游戏不在本切片范围。"
+    },
+    {
+      "title": "Claudia Gallery 与各类单页视觉实验",
+      "reason": "聚合列表有链接，但这次没有逐条打开原帖核对 Fable 5.2 制作归属。"
+    },
+    {
+      "title": "MiaAI 七十六个单文件页面",
+      "reason": "这是作品合集，没有作为单一应用逐页打开核对。"
+    },
+    {
+      "title": "House Bangers",
+      "reason": "原帖文字没有在这次续写里重新核对，没有收入。"
+    }
+  ],
+  "stopped_because": "已写入能打开公开地址、并且来源写明 Fable 5.2 的应用与网站核对子集。Product Hunt 被安全验证拦住；X 页面本身是空的，原帖文字改从公开的 fxtwitter 接口读取。GitHub 接口随后触发未登录限额，其余仓库日期改看提交页。聚合列表里其余条目、只写 Fable 而未写 5.2 的项目、游戏，以及没打开原始来源的候选，都没有收入。这不是全部公开作品清单。"
+}

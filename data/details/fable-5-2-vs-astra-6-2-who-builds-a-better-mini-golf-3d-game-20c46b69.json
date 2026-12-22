@@ -1,0 +1,33 @@
+{
+  "slug": "fable-5-2-vs-astra-6-2-who-builds-a-better-mini-golf-3d-game-20c46b69",
+  "title": "Fable 5.2 与 Astra 6.2：谁做出更好的三维迷你高尔夫",
+  "dek": "两个模型都开 High，用同一条单文件 HTML 提示生成可玩的三维迷你高尔夫球洞。简介写 Fable 做出狗腿洞，Astra 做出岛屿主题球场，并给出浏览器试玩地址。",
+  "overview": "视频标题是《Fable 5.2 vs Astra 6.2: Who Builds a Better Mini Golf 3D game?》。简介说，测试比较两个模型如何做程序化生成，并比较生成时间、文件大小和球场设计质量。作者写到可以观看 Fable 5.2 做出狗腿洞、Astra 6.2 做出岛屿主题球场。成片只有 72 秒。抓取时约 26 次观看，发布日期为 2026-11-19，页面没有评论。本次读了简介和试玩链接，没有打开试玩页逐洞比较。",
+  "background": "作者是 Alexandra Henning | Data, AI & Software。简介把这条短片定位为给开发者和爱好者看的快速三维原型对照。标题问谁做得更好，但简介没有直接写出胜负句。",
+  "what_was_built": "公开材料展示两个可玩的三维迷你高尔夫球洞：Fable 5.2 的狗腿洞，以及 Astra 6.2 的岛屿主题球场。作者提供浏览器试玩页，让观众自己选更想玩哪一个。",
+  "tools_and_models": "简介点名 Fable 5.2 和 Astra 6.2，并写明两边都开 High。任务形式是单条 HTML 文件提示。没有写明所用的三维库名称。",
+  "process_steps": [
+    "让两个模型都在 High 档，根据同一条单文件 HTML 提示生成可玩球洞。",
+    "比较生成时间、文件大小和球场设计。",
+    "展示 Fable 5.2 的狗腿洞和 Astra 6.2 的岛屿主题球场。",
+    "把实际小游戏放到浏览器里供观众试玩。",
+    "请观众在评论里选出更想玩的球场。"
+  ],
+  "prompt_or_method_notes": "简介把方法写成同一条单文件提示、同样的 High 档。完整提示词没有出现在简介里。生成时间和文件大小被列为比较维度，但简介没有写出具体数字。",
+  "result": "公开结果是两个可试玩的球洞和一条对照短片。简介没有公布哪边更快、文件更大，也没有写出作者自己的最终选择。",
+  "limitations": "视频很短，简介没有给出提示词、耗时数字或文件大小。试玩页本次没有打开核验。没有评论可作为补充说明。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=QfjOOBOr9Js 观看对照，或到 https://alexandrahenningtech.com/mini-golf-battle/ 试玩。公开页没有贴出完整提示词。",
+  "who_its_for": "适合想看两个模型用同一条提示做三维小游戏时，设计和体量会有什么差别的读者。现有公开文字不够还原完整提示。",
+  "source_notes": "主来源是 YouTube 观看页。详稿只写简介明确提到的设定、球洞类型和试玩地址，没有根据标题补写胜负。",
+  "sources": [
+    "https://www.youtube.com/watch?v=QfjOOBOr9Js",
+    "https://alexandrahenningtech.com/mini-golf-battle/"
+  ],
+  "unknowns": [
+    "完整提示词没有公开。",
+    "两边的生成时间和文件大小没有写出数字。",
+    "作者是否判定某一方更好，简介没有写明。",
+    "本次没有打开试玩页。"
+  ],
+  "detail_level": "source-read"
+}

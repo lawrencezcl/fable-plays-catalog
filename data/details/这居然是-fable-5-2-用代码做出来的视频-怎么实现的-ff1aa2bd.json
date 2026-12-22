@@ -1,0 +1,35 @@
+{
+  "slug": "这居然是-fable-5-2-用代码做出来的视频-怎么实现的-ff1aa2bd",
+  "title": "轩辕的编程宇宙：拆解 Fable 5.2 用代码做出的视频",
+  "dek": "B 站视频标题直接问：这居然是 Fable 5.2 用代码做出来的视频，怎么实现的。简介只留了动画制作网站 svganimate.ai。",
+  "overview": "UP 主轩辕的编程宇宙。视频长 512 秒。页面能看到播放器和标题，画面里出现过带参数滑杆的演示，以及「慕晴骑自行车」一类代码动画场景。简介没有写步骤。",
+  "background": "这类内容属于代码生成动画，而不是拍摄素材。具体实现要以视频讲解为准。",
+  "what_was_built": "一支讲解向视频，讨论 Fable 5.2 如何用代码做出视频动画。",
+  "tools_and_models": [
+    "Claude Fable 5.2，标题如此写",
+    "svganimate.ai，简介给出的相关网站"
+  ],
+  "process_steps": [
+    "公开文本只确认了标题、时长和简介链接。",
+    "视频画面显示作者在演示可调参数的动画界面。"
+  ],
+  "prompt_or_method_notes": "本次没有拿到完整口播或字幕，不能补写实现步骤。",
+  "result": "公开结果是讲解视频本身。",
+  "limitations": "来源薄。不能从标题推断用了哪些库或提示。",
+  "how_to_try": "https://www.bilibili.com/video/BV1VXsU6bEx3",
+  "who_its_for": "想看中文讲解、了解代码动画如何做出来的人。",
+  "source_notes": "依据 2026-12-21 打开的 B 站页标题、简介和可见画面。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.bilibili.com/video/BV1VXsU6bEx3",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "口播中的完整实现步骤。",
+    "svganimate.ai 与这支片子的具体关系。",
+    "用了哪些提示。"
+  ],
+  "detail_level": "thin"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "meng-to-用-claude-code-和-fable-5-2-两天做出回合制-three-js-游戏-610ab4c6",
+  "title": "Meng To：Fable 5.2 两天做出回合制 Three.js 游戏，并自行生成四个角色模型",
+  "dek": "作者称 Fable 5.2 用两天建成这款回合制 Three.js 游戏。角色方面，他把每个角色的图片和 Hi3D MCP 交给 Claude Code，模型自己做出四个 3D 模型。",
+  "overview": "Meng To 在 2026-11-19 发帖，并附上约 35 秒的演示视频。帖文说 Fable 5.2 两天建成这个回合制 three.js 游戏。他还尝试了新的角色做法：把每个角色的图片和 Hi3D MCP 交给 Claude Code，然后只是看着，模型自行做出全部四个 3D 模型。",
+  "background": "作者介绍自己在教设计师写代码、教开发者做设计，并维护 three.js 相关模板。原帖没有给出游戏名称、试玩地址或提示词。",
+  "what_was_built": "一款回合制 Three.js 游戏，以及四个由模型根据角色图片生成的 3D 角色。帖文没有描述战斗规则或关卡。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Three.js",
+    "Hi3D MCP",
+    "角色参考图"
+  ],
+  "process_steps": [
+    "用 Fable 5.2 在两天内制作回合制 Three.js 游戏。",
+    "为角色准备每个角色的图片。",
+    "把图片和 Hi3D MCP 交给 Claude Code。",
+    "作者称自己随后只是观看，模型自行做出四个 3D 模型。",
+    "作者表示后面会说明过程，原帖本身没有展开逐步记录。"
+  ],
+  "prompt_or_method_notes": "原帖没有贴出游戏提示或角色生成提示。能核对的是周期、工具组合和作者对角色管线的描述。",
+  "result": "作者公开了演示视频和制作周期。本次没有打开可玩地址，因为原帖没有给出。",
+  "limitations": "帖文较短。没有费用、effort 档位或失败次数。目录曾提到同日回复帖补充了先生成假截图再迭代的做法，原帖正文没有写这一点。",
+  "how_to_try": "查看 https://x.com/MengTo/status/2123355714693521766 及帖中视频。",
+  "who_its_for": "关心 Fable 5.2 做 Three.js 游戏，以及根据角色图自动出 3D 模型的人。",
+  "source_notes": "依据原帖文本和公开视频信息。未找到原帖中的试玩链接。",
+  "sources": [
+    "https://x.com/MengTo/status/2123355714693521766"
+  ],
+  "unknowns": [
+    "游戏名称和试玩地址。",
+    "提示词。",
+    "两天里人工介入了多少。",
+    "四个角色模型的精度和绑定情况。"
+  ],
+  "detail_level": "medium"
+}

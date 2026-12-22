@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-built-a-pixel-art-shooter-in-godot-with-sprite-fusion-the-resul-5454375c",
+  "title": "Shatter Arena：Fable 5.2 约三小时做出的 Godot 像素射击",
+  "dek": "Letta Corporation 的视频简介写：Claude Fable 5.2 用大约 3 小时在 Godot 里做出像素竞技场射击 Shatter Arena。全部精灵来自 Sprite Fusion MCP：7 种武器各 3 套皮肤、8 种敌人及其碎块。火柴人完全程序化，每种武器用自己的方式打碎敌人。",
+  "overview": "视频标题是 Claude Fable 5.2 Built a Pixel Art Shooter in Godot With Sprite Fusion (The Result Is OUTSTANDING)，频道 Letta Corporation。简介把作品命名为 Shatter Arena，并给出大约 3 小时的制作时间。源码、设计文档和确切提示被放进作者社群，不在公开简介里展开。",
+  "background": "这是带赞助的 Godot 游戏开发视频。简介推广 Sprite Fusion，并给出折扣码。频道介绍与海豚游戏那条相同，作者是 Marco Paoletta。",
+  "what_was_built": "简介确认的是一款像素竞技场射击。武器 7 种，每种 3 套皮肤；敌人 8 种，并包含它们碎裂后的部件。火柴人不是现成精灵，而是程序化生成。每种武器打碎敌人的方式不同。",
+  "tools_and_models": "点名的是 Claude Fable 5.2、Godot 和 Sprite Fusion MCP。",
+  "process_steps": [
+    "作者称 Claude Fable 5.2 在 Godot 中制作 Shatter Arena，大约 3 小时。",
+    "作者称全部精灵来自 Sprite Fusion MCP。",
+    "简介列出 7 种武器、每种 3 套皮肤，以及 8 种敌人及其碎块。",
+    "简介称火柴人完全程序化，每种武器以不同方式打碎敌人。"
+  ],
+  "prompt_or_method_notes": "公开简介没有贴提示词。确切提示和设计文档被放到付费或社群页面，本次没有打开该社群核对。",
+  "result": "能确认的是一条展示视频，以及简介里的时长、武器和敌人数量。标题里的 OUTSTANDING 是作者评价。",
+  "limitations": "没有观看成片。源码不在简介给出的公开仓库里。3 小时是作者说法。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=5R5otCz11Bw 。简介把源码、设计文档和提示指向 https://lettacorporation.com/skool/shatter-arena 。",
+  "who_its_for": "适合想看 Godot 加像素素材生成工具如何做出可玩射击的人。公开文字不够完整复现。",
+  "source_notes": "事实来自 YouTube 播放器简介。观看页 429。",
+  "sources": [
+    "https://www.youtube.com/watch?v=5R5otCz11Bw"
+  ],
+  "unknowns": [
+    "提示词和设计文档不在公开简介里。",
+    "游戏是否可公开下载，简介没有写。",
+    "费用没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "kevin-ngo-用-fable-5-2-做单文件程序化开放世界-rpg-a14917d1",
+  "title": "Kevin Ngo 请 Fable 5.2 做可在浏览器玩的程序化开放世界 RPG",
+  "dek": "作者称整作装进大约 300kB 的单个 HTML，每个像素由着色器绘制，并给出 GitHub Pages 试玩地址。评论里有人质疑“单文件”和“着色器出图”的说法。",
+  "overview": "Kevin Ngo 在 2026-11-25 发帖，称自己请 Fable 5.2 做一个可在浏览器玩的程序化开放世界 RPG。帖文只有两句核心说明：体积约 300kB 的单个 HTML，以及每个像素由着色器绘制。试玩地址是 kevintngo.github.io/procedural-rpg/ 。",
+  "background": "作者主页写自己是 fal 的创意工程师。这条帖是他一系列 Fable 5.2 游戏演示中的一条。公开帖没有写出任务、职业、地图规则或提示词。",
+  "what_was_built": "一个可公开打开的程序化开放世界 RPG 页面。作者强调体积和绘制方式。有玩家回复说自己玩了很久并做完任务，同时认为镜头跟随和鼠标视角还需要打磨，但可玩且有趣。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "浏览器",
+    "GitHub Pages 试玩页"
+  ],
+  "process_steps": [
+    "作者请 Fable 5.2 制作程序化开放世界 RPG。",
+    "把可玩版本放到 GitHub Pages。",
+    "在 X 上公布体积、着色器绘制和试玩链接。"
+  ],
+  "prompt_or_method_notes": "原帖没有给出提示词或制作时长。",
+  "result": "作品可公开试玩。作者声称单文件约 300kB、像素由着色器绘制。评论区有人认为除 HTML 外还加载了 JS、CSS、音频和字体，并认为着色器出图是现代三维游戏的常规做法。这些是评论观点，不是作者补充说明。",
+  "limitations": "帖文很短。本次没有打开试玩页核对实际请求了哪些文件，也没有通关。",
+  "how_to_try": "打开 https://kevintngo.github.io/procedural-rpg/ ，原帖见 https://x.com/kevin_t_ngo/status/2125321244686029289 。",
+  "who_its_for": "想试玩超小体积浏览器 RPG，并自行核对作者体积说法的人。",
+  "source_notes": "依据 X 原帖和页面上可见的试玩链接、评论。未完整游玩。",
+  "sources": [
+    "https://x.com/kevin_t_ngo/status/2125321244686029289",
+    "https://kevintngo.github.io/procedural-rpg/"
+  ],
+  "unknowns": [
+    "提示词和制作时长。",
+    "实际发布目录里是否只有一个 HTML 文件。",
+    "游戏的任务和战斗规则。"
+  ],
+  "detail_level": "medium"
+}

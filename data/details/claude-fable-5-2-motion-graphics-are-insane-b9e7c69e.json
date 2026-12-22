@@ -1,0 +1,29 @@
+{
+  "slug": "claude-fable-5-2-motion-graphics-are-insane-b9e7c69e",
+  "title": "Vlad Sateev：Fable 5.2 动态图形演示",
+  "dek": "视频标题写 Claude Fable 5.2 的动态图形很夸张。公开简介几乎只有作者社区链接。",
+  "overview": "视频于 2026-11-10 发布，时长约 482 秒。页面章节从 Introduction to the test 开始。",
+  "background": "评论里有人问作者如何让模型听见声音，因为通常只能看到波形或技术参数。这是观众提问，不是作者写出的方法。",
+  "what_was_built": "一段动态图形测试。公开文字没有写出成片内容、工具链或对照对象。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者发布测试视频。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词、步骤或费用。",
+  "result": "视频已公开。文字页不足以复述测试结论。",
+  "limitations": "没有字幕。没有项目链接。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=THyCC0ve87w 。",
+  "who_its_for": "想自己看片判断这条动效演示的人。",
+  "source_notes": "依据 YouTube 标题和极短简介。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=THyCC0ve87w"
+  ],
+  "unknowns": [
+    "测试具体比了什么。",
+    "用了哪些软件。",
+    "提示词和费用。"
+  ],
+  "detail_level": "low"
+}

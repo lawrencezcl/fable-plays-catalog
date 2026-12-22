@@ -1,0 +1,33 @@
+{
+  "slug": "fable-5-2-remakes-roblox-rivals-4817a964",
+  "title": "Oofzyx：只用三条提示，让 Fable 5.2 在 Roblox 里重做 Rivals",
+  "dek": "视频简介提出的问题是：Claude Fable 5.2 能否只用 3 条提示重做 Roblox Rivals。章节按 Prompt 1、Prompt 2、Prompt 3 推进，公开页没有贴出提示原文。",
+  "overview": "Oofzyx 在 2026-11-20 发布约 14 分 45 秒的视频。简介问 Fable 5.2 能否只用三条提示重做 Rivals，并请观众看到最后看最终版本。章节时间是：开场 0:00，第一条提示 0:15，第二条 6:33，第三条 11:59，片尾 14:35。作者同时放了 ForgeGUI 链接。",
+  "background": "这是 Roblox / Roblox Studio 方向的公开演示。页面没有给出游戏链接、仓库或费用。",
+  "what_was_built": "按标题，目标是重做 Roblox Rivals。最终版本是否可玩、还原到什么程度，简介没有用文字描述，只说看到最后。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Roblox",
+    "简介中的 ForgeGUI"
+  ],
+  "process_steps": [
+    "作者先提出三条提示能否完成重做。",
+    "视频按三条提示依次推进，每条提示占据数分钟。",
+    "片尾展示最终版本。"
+  ],
+  "prompt_or_method_notes": "三条提示的原文未出现在简介中。",
+  "result": "作者把最终版本留到视频结尾。公开文字没有给出评分或对照模型。",
+  "limitations": "没有字幕。没有公开提示、工程文件或试玩地址。本次没有观看完整视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=49TPUd_foBM 。",
+  "who_its_for": "想看 Fable 5.2 在 Roblox 里用很少提示重做现有玩法的观众。",
+  "source_notes": "依据 YouTube 标题、简介和章节。未获取字幕。",
+  "sources": [
+    "https://www.youtube.com/watch?v=49TPUd_foBM"
+  ],
+  "unknowns": [
+    "三条提示的原文。",
+    "最终游戏是否可公开游玩。",
+    "耗时、费用和人工修改量。"
+  ],
+  "detail_level": "low"
+}

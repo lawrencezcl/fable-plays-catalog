@@ -1,0 +1,30 @@
+{
+  "slug": "i-made-fable-5-2-gpt-6-astra-opus-5-5-build-4-games-raw-results-d4f92c00",
+  "title": "Krystian：三个模型各用一条提示做四款游戏，原始结果放在视频里",
+  "dek": "视频简介写：让 Fable 5.2、GPT-6 Astra 和 Opus 5.5 用同一套四款游戏、每款一条提示、不做修改，分别做塔防、炮战、挖矿合成和三维五人足球。每款的玩法、耗时、token 和 API 费用，以及作者认为谁更会做游戏，都要看视频。公开简介没有给出数字。",
+  "overview": "视频标题是 I Made Fable 5.2, GPT-6 Astra & Opus 5.5 Build 4 Games (RAW RESULTS)，作者 Krystian Wojtarowicz AI。简介说会展示每款游戏怎么玩，以及每次构建的时间、token 和 API 成本。",
+  "background": "作者同时推广自己的社群。简介写可以在社群页试玩全部 12 款游戏，并免费拿到 4 条提示。视频里也插入了赞助链接。",
+  "what_was_built": "能从简介确认的是 12 款游戏：三个模型各做四款。四款分别是塔防、炮战、挖矿合成和三维五人足球。没有修改轮次。",
+  "tools_and_models": "点名 Claude Fable 5.2、GPT-6 Astra 和 Claude Opus 5.5。简介没有写开发环境。",
+  "process_steps": [
+    "作者让三个模型分别用一条提示做同一款游戏。",
+    "每款游戏只给一条提示，不做修改。",
+    "四款游戏依次是塔防、炮战、挖矿合成和三维五人足球。",
+    "作者说会展示玩法、时间和成本，并给出结论。"
+  ],
+  "prompt_or_method_notes": "四条提示本身不在公开简介里，简介把它们放在社群页。章节里有 stats and pricing、四款游戏和 final results and verdict，但数字没有写进简介。",
+  "result": "公开简介没有宣布哪个模型胜出，也没有写出耗时或费用。结论要看视频。",
+  "limitations": "没有观看视频。费用和 token 不在公开简介里。游戏试玩入口在作者社群。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=P66vdBlPi7w 。简介给出的试玩和提示入口是 https://www.skool.com/ai-systems-starter/classroom/8de5e4c3?md=4e73407ea60241d8a5149e9f7915f366 。",
+  "who_its_for": "适合想知道这次对比测了哪四款游戏、公开文字写到哪一步的人。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。没有把简介里没有的胜负写成事实。",
+  "sources": [
+    "https://www.youtube.com/watch?v=P66vdBlPi7w"
+  ],
+  "unknowns": [
+    "每款游戏的耗时、token 和费用没有出现在简介里。",
+    "作者最终认为哪个模型更好，简介没有写。",
+    "本次没有观看视频，也没有打开社群试玩页。"
+  ],
+  "detail_level": "source-thin"
+}

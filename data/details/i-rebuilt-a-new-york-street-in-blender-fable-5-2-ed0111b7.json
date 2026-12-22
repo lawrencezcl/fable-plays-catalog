@@ -1,0 +1,35 @@
+{
+  "slug": "i-rebuilt-a-new-york-street-in-blender-fable-5-2-ed0111b7",
+  "title": "用 Fable 5.2 在 Blender 里重建雨后的华盛顿街",
+  "dek": "Kaiwan Shaban 的视频简介写：从空场景和六张参考照片出发，请 Fable 5.2 协助把 DUMBO 的华盛顿街做成可编辑的 Blender 场景。起始提示要求先停在体块和一张完成的宽幅静帧，等作者反馈后再扩展或做动画。",
+  "overview": "视频标题是 I Rebuilt a New York Street in Blender - Fable 5.2。作者想看 Fable 5.2 能否帮他把面向曼哈顿桥的华盛顿街重建成可编辑 Blender 场景。他从空场景和六张参考照片开始，经过体块、灯光、湿鹅卵石和镜头运动。最终镜头是所建场景的 Blender 渲染。",
+  "background": "视频由 Higgsfield 赞助。章节包括从视口到渲染、实验说明、Shibuya 案例、连接 Higgsfield MCP、六张照片和 brief、灯光研究、第一次体块、给 Claude 反馈、街道细节、测试镜头运动、渲染动画，以及作者会把这套方法用在哪里。",
+  "what_was_built": "公开文字确认的是一个名为 DUMBO After the Rain 的小型 Blender 测试：华盛顿街望向曼哈顿桥。起始提示要求可编辑体块、一个强镜头、湿鹅卵石、克制的水洼、旧砖、凹进的窗户、暖光、冷影和轻微雾气，并要求建筑忠实于照片。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Blender、Higgsfield MCP，以及 Cycles。提示要求先确认能访问 Blender 和 Higgsfield MCP，再通过 MCP 选一个合适的图像模型做一张灯光研究，并在生成前显示费用。",
+  "process_steps": [
+    "作者准备空场景和六张 JPG 参考，并规定每张照片的用途。",
+    "起始提示要求先确认 Blender 与 Higgsfield MCP 可用。",
+    "通过 MCP 做一张灯光研究，生成前先报费用。",
+    "从空场景做可编辑体块，并展示一个主镜头。",
+    "再细化镜头里看得到的部分，加入湿街、砖墙、灯光和雾。",
+    "用 Cycles 确认能在兼容 GPU 上渲染，保存 .blend，并输出一张 TIFF 和一张 PNG。",
+    "提示要求停在体块和这一张完成帧，等待反馈后再扩展或动画。",
+    "章节显示作者后来给了反馈、补了街道细节、测试了镜头运动并渲染了动画。"
+  ],
+  "prompt_or_method_notes": "简介完整贴出了起始提示，并要求模型简短报告用过的提示和做过的改动。后续反馈的原话没有全部贴出。视频有赞助声明。",
+  "result": "公开结果是一条从视口做到渲染的过程视频。简介说最终镜头是 Blender 渲染。建筑是否足够忠实，要看片子。",
+  "limitations": "没有观看成片。后续提示、总时长和总费用没有写在简介里。赞助关系已标明。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=eK4OoFE5uOQ 。简介没有给出 .blend 下载地址。",
+  "who_its_for": "适合想按参考照片、让模型在 Blender 里先出体块和单帧、再根据反馈推进的人。",
+  "source_notes": "实验说明、章节和起始提示来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=eK4OoFE5uOQ"
+  ],
+  "unknowns": [
+    "后续反馈原话没有全部公开在简介里。",
+    "总耗时和总费用没有写。",
+    "工程文件是否公开，简介没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-read"
+}

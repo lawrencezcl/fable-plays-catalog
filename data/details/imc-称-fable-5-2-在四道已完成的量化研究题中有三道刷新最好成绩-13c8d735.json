@@ -1,0 +1,30 @@
+{
+  "slug": "imc-称-fable-5-2-在四道已完成的量化研究题中有三道刷新最好成绩-13c8d735",
+  "title": "IMC 的 Marquis Wong：Fable 5.2 在四道已完成的量化研究题里有三道刷新最好成绩",
+  "dek": "这句话出现在 Anthropic 发布页的测试者引语里。发言人是 IMC 的 Principal AI Engineer Marquis Wong。",
+  "overview": "发布页收录了研究和分析机构的书面评价。Marquis Wong 写道：用 Fable 5.1 时，他们第一次看到模型提出真正有新意的研究想法；Fable 5.2 延续了这一点，既再次给出他们在 5.1 上印象深刻的那个洞察，又提出第二个全新角度。",
+  "background": "这段评价被放在发布页的研究与分析部分，和其他交易、研究机构的引语并列。同一部分还写 Jump Trading 用接近自家研究任务的代理评测测试了 Fable 5.2。",
+  "what_was_built": "公开文字没有给出四道题的题目、数据或代码。能核对的只有成绩说法，以及作者希望把它用于高影响、长时程研究任务，或用来协调其他模型团队。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "对照提及的 Claude Fable 5.1"
+  ],
+  "process_steps": [
+    "公开来源没有写出这四道题怎么做。"
+  ],
+  "prompt_or_method_notes": "没有提示词、评分细则或题目名称。",
+  "result": "IMC 的公开说法是：在他们已经做完的四道量化研究题里，Fable 5.2 有三道取得新的最好成绩。",
+  "limitations": "这是发布页转载的机构评价，不是可复现的公开基准。没有分数表。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 中研究与分析部分的 IMC 引语。",
+  "who_its_for": "想核对这条机构评价原文的人。",
+  "source_notes": "依据 Anthropic 发布页上的 Marquis Wong 引语。未展开其他机构评价。",
+  "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "四道题分别是什么。",
+    "最好成绩相对谁而言。",
+    "评测是否可公开复现。"
+  ],
+  "detail_level": "low"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "the-county-b94b601a",
+  "title": "The County：Fable 5.2 按一条提示做成并上线的土豆农场策略游戏",
+  "dek": "仓库写这是 TheMizeGuy 的 PotatoBench 参赛作品。提示只有一句：做一款完整的浏览器土豆农场游戏并上线，之后的设计、模拟、美术、声音、测试和部署都由模型完成。",
+  "overview": "The County 被写成可以当策略游戏来玩的土豆农场。开局有六块地、一名农夫和银行欠条。镜头在土地上方，玩家选地块下命令，人去执行。作物在地下生长，看不见；天气自己变化；挖出来那天才知道收成。",
+  "background": "仓库明确写：这是 Fable 5.2 在 Claude Code 里完成的 PotatoBench 条目。基准由 TheMizeGuy 制作。",
+  "what_was_built": "之后可以租地或买地，把树林清成田，雇用有技能和脾气的人，盖土豆库、机棚和包装棚，并签下必须履约的合同。春季计划里选定的种植、培土、巡田、试挖、收获和搬运可以自动进行；玩家做喷药、浇水、杀秧、出售或入库，以及春季的全部决定。页面用 three.js 画土地，声音用 Web Audio 合成。模拟是确定性的，同一套代码用于游戏、测试和机器人。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "three.js",
+    "Web Audio"
+  ],
+  "process_steps": [
+    "基准规则是一条提示，之后由模型负责全部制作。",
+    "仓库写设计、模拟、美术、声音、测试和部署都由 Fable 5.2 完成。",
+    "成品部署到 GitHub Pages 供浏览器游玩。"
+  ],
+  "prompt_or_method_notes": "公开提示只有仓库引用的那一句。仓库还列出设计文档、模拟规则文档、平衡机器人锦标赛和截图质检工具，说明成品按这些关卡验收，但没有写出模型内部的逐步对话。",
+  "result": "游戏可在 https://themizeguy.github.io/fable-5.2-potatobench/ 打开。新农场提供可跳过的引导第一年。",
+  "limitations": "没有费用和耗时。本次打开试玩页时看到农场标题画面，没有完整游玩一季。",
+  "how_to_try": "打开 https://themizeguy.github.io/fable-5.2-potatobench/ 。源码和操作说明见 https://github.com/TheMizeGuy/fable-5.2-potatobench 。",
+  "who_its_for": "想核对单提示浏览器策略游戏，或阅读这套农场模拟源码的人。",
+  "source_notes": "依据 GitHub README 和试玩页。",
+  "sources": [
+    "https://themizeguy.github.io/fable-5.2-potatobench/",
+    "https://github.com/TheMizeGuy/fable-5.2-potatobench"
+  ],
+  "unknowns": [
+    "制作耗时和费用。",
+    "PotatoBench 对其他模型的对照结果。",
+    "完整提示是否只有这一句。"
+  ],
+  "detail_level": "high"
+}

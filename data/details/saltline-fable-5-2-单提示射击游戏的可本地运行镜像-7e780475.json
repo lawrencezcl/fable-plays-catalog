@@ -1,0 +1,44 @@
+{
+  "slug": "saltline-fable-5-2-单提示射击游戏的可本地运行镜像-7e780475",
+  "title": "Saltline 镜像：单文件射击游戏，数字来自 Felix Rieseberg 的原帖",
+  "dek": "仓库 KDayInSummer/saltline-fable-5.2 是一份本地运行镜像。README 写游戏由 Claude Fable 5.2 做成，运行由 Anthropic 的 Felix Rieseberg 布置，并于 2026-11-09 发到 X。按他的帖子：一条提示、没有人工反馈、大约 8 小时、约 270 万输出 token 和 4.45 亿输入 token、按 API 价格约 550 美元。镜像作者声明这些数字未经他核对。",
+  "overview": "游戏是一个雨夜集装箱港口里的小型浏览器第一人称射击：切断三个上行中继，同时躲避无人机 Gulls 和机器狗 Hounds。整个游戏是一个约 1.4 MB 的 index.html，内含 three.js，字体从 Google Fonts 加载，没有其他外部素材。模型、声音和贴图都被写成由代码生成。",
+  "background": "原可玩工件在 claude.ai。镜像页还给出演示地址 https://realcodebear.github.io/saltline-fable-5.2/ 。作者写游戏代码没有改动，只去掉了 claude.ai 的框架运行脚本，并补上 doctype、字符集和 viewport，让文件能当普通网页打开。",
+  "what_was_built": "一份可本地打开的 Saltline。玩法是在一个关卡里完成三个中继目标。README 没有写操作说明，只说点击页面以捕获鼠标并开始声音。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Felix Rieseberg 布置的运行",
+    "three.js",
+    "单文件 HTML"
+  ],
+  "process_steps": [
+    "原作者用一条提示运行 Fable 5.2，并公开工件。",
+    "镜像作者把工件改成可脱离 claude.ai 框架运行的单页。",
+    "本地用 python3 -m http.server 8731 打开，再访问 localhost:8731。"
+  ],
+  "prompt_or_method_notes": "镜像 README 没有收录提示原文。8 小时、token 和 550 美元都标明是原作者自己的数字。",
+  "result": "公开结果是可本地运行的镜像和一份说明。本次没有启动本地服务器试玩。",
+  "limitations": "这是镜像，不是原作者仓库。数字未经镜像作者核对。本次没有打开原 X 帖核对全文。",
+  "how_to_try": "阅读 https://github.com/KDayInSummer/saltline-fable-5.2 。本地按 README 启动服务器。演示地址写为 https://realcodebear.github.io/saltline-fable-5.2/ 。",
+  "who_its_for": "想在本地打开这款单文件射击游戏，并分清哪些数字来自原帖的读者。",
+  "source_notes": "依据镜像仓库 README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/KDayInSummer/saltline-fable-5.2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/KDayInSummer/saltline-fable-5.2/HEAD/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "原提示全文。",
+    "原帖是否还写了别的限制。",
+    "演示站是否与镜像文件一致。",
+    "实际游玩时长。"
+  ],
+  "detail_level": "high"
+}

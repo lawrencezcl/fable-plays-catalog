@@ -1,0 +1,33 @@
+{
+  "slug": "用-claude-fable-5-2-写成的-windows-下载管理器-71d1d7f8",
+  "title": "HukukFix：README 写明用 Claude Fable 5.2 写成的 Windows 下载管理器",
+  "dek": "saffetcelik 的开源项目 HukukFix İndirme Yöneticisi 是面向 Windows 的免费下载管理器和 Chrome 扩展。仓库简介和 README 都写代码由 Claude Fable 5.2 写成。",
+  "overview": "GitHub 仓库 saffetcelik/hukukfix-indirme-yoneticisi 创建于 2026-11-24，主语言 Go，许可证 MIT，主题含 wails、chrome-extension、download-manager。README 用土耳其语说明：它像 Internet Download Manager 一样把文件拆成多连接下载，没有授权费、试用期和广告。截图说明对应 1.3.1 主窗口。",
+  "background": "作者把程序定位成免费开源替代。浏览器扩展尚未上架 Chrome 商店，需要手动以未打包扩展加载。程序目前没有代码签名，首次运行时 Windows SmartScreen 可能拦截。",
+  "what_was_built": "一个单文件 Windows 程序 HukukFixDM.exe，会自己安装到 %LOCALAPPDATA%\\HukukFixDM，并创建桌面和开始菜单快捷方式。功能包括最多 32 连接的动态分片、暂停续传、队列和限速、Chrome/Edge/Brave 接管下载、页面视频捕获、HLS 下载与合并、系统托盘、深浅色、土耳其语和英语界面，以及带 Ed25519 签名校验的自动更新。",
+  "tools_and_models": "README 写明用 Claude Fable 5.2 开发。可见提交里，至少有一条 README 截图提交带有 Co-Authored-By: Claude Opus 5.5，说明后续也用过另一模型。技术栈是 Go、Wails、纯 HTML/CSS/JS 界面，以及 Manifest V3 扩展。",
+  "process_steps": [
+    "从 GitHub Releases 下载 HukukFixDM.exe 并运行，程序自行安装。",
+    "用“新下载”、Ctrl+V 或拖放添加链接。关闭窗口后程序留在系统托盘。",
+    "在设置的浏览器页打开 Chrome 扩展页，打开开发者模式，加载 %LOCALAPPDATA%\\HukukFixDM\\extension。",
+    "连接成功后，主窗口右下角显示浏览器已连接。",
+    "自动更新默认开启：启动 10 秒后检查，之后每 6 小时一次；失败则 10 分钟后重试。",
+    "从源码编译只需 Go，运行 build.ps1。",
+    "作者提供 go test 和端到端测试脚本，覆盖安装、下载、浏览器桥、界面、签名更新和卸载。"
+  ],
+  "prompt_or_method_notes": "仓库没有公开当初的提示词。能核对的是 README 里的功能、版本说明和测试范围。作者明确不支持 YouTube、DRM 内容和直播，这类页面不会出现下载按钮。",
+  "result": "公开结果是可下载的 Windows 程序、扩展安装步骤和到 1.3.1 的版本说明。1.3.1 把列表改成带表头的表格，端到端测试写到 149 步。本次没有在 Windows 上安装运行。",
+  "limitations": "仅面向 Windows。扩展需手动加载。程序未做代码签名。部分后期提交出现 Opus 5.5 署名，Fable 5.2 与 Opus 5.5 的分工没有逐条拆开。自动更新依赖作者保管的签名私钥，README 写私钥不在仓库里。",
+  "how_to_try": "打开 https://github.com/saffetcelik/hukukfix-indirme-yoneticisi ，按 README 下载发行版或从源码编译。",
+  "who_its_for": "需要 Windows 多连接下载、浏览器接管和视频捕获，并且愿意手动装扩展的人。",
+  "source_notes": "依据仓库页、README 和公开提交。没有运行安装包。",
+  "sources": [
+    "https://github.com/saffetcelik/hukukfix-indirme-yoneticisi"
+  ],
+  "unknowns": [
+    "Fable 5.2 与 Opus 5.5 各自改了哪些版本",
+    "提示词和总耗时",
+    "当前最新发行版号是否仍是 README 所写的 1.3.1"
+  ],
+  "detail_level": "source-read"
+}

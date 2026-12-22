@@ -1,0 +1,31 @@
+{
+  "slug": "fable-5-2-first-impressions-11321157",
+  "title": "Arena 的 Peter：用一百多次生成看 Fable 5.2 的第一印象",
+  "dek": "视频简介写：Peter 用一百多次生成测试 Fable 5.2，对照实际使用中的 Opus。范围包括细致的三维世界、可玩游戏、网站界面、数据可视化和代码生成的动画。简介点出 2618 美元的古罗马项目、用 Blender 渲染的塔桥，以及用一百种方式画他的狗。网站界面的进步被写成不那么明显。",
+  "overview": "视频标题是 Fable 5.2 | First Impressions，作者 Arena。提示词放在 github.com/petergpt/3d-prompt-collection。",
+  "background": "章节从第一印象开始，经过真实感、价格、镜头、艺术理解、游戏、网站界面、数据可视化，到最后结论。",
+  "what_was_built": "能确认的是一期对照评测，不是单一作品。简介没有写出古罗马项目的完整过程，只给出费用和名称。",
+  "tools_and_models": "点名 Fable 5.2 和 Opus。塔桥一段点名 Blender。",
+  "process_steps": [
+    "作者称做了一百多次生成。",
+    "作者称会看场景连贯、镜头和视觉讲解。",
+    "作者称会比较生成费用，并指出 Opus 仍占优的地方。",
+    "作者把用过的提示放到公开仓库。"
+  ],
+  "prompt_or_method_notes": "简介没有贴具体提示。完整结论在视频里。",
+  "result": "简介给出的公开判断是：网站界面进步不明显。最终谁更好，要看视频里的结论段。",
+  "limitations": "没有观看视频。本次没有打开提示词仓库逐条核对。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=QwaU4yU0PdQ 。提示词见 https://github.com/petergpt/3d-prompt-collection 。",
+  "who_its_for": "适合想知道这期第一印象测了哪些项目、公开文字写到哪一步的人。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=QwaU4yU0PdQ",
+    "https://github.com/petergpt/3d-prompt-collection"
+  ],
+  "unknowns": [
+    "一百多次生成的完整名单和逐项费用，简介没有列出。",
+    "最终结论的具体措辞在视频里。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "claude-fable-5-2-is-insane-for-ai-filmmaking-4-ways-to-use-it-now-f0b1482c",
+  "title": "Jon Filmmaking：Fable 5.2 做 AI 影片的四种用法",
+  "dek": "作者给出四种用法：用 Claude 和 Blender 控制镜头，再拿去当 Seedance 参考；在 Claude 项目里发展故事和人物；把视频模型的提示规范交给 Claude；以及通过 MCP 让 Claude 协助 DaVinci Resolve 剪辑。",
+  "overview": "频道 Jon Filmmaking 在 2026 年 11 月 11 日发布约 10 分 39 秒的视频。说明写：Claude Fable 5.2 能帮你做出更好的 AI 影片，范围从在 Blender 里控制镜头运动，到改进 Seedance 2.5 提示，再到在 DaVinci Resolve 里剪辑。作者说会拆四种实用用法、展示结果，并分享让这些流程有用的提示技巧。说明列出观众将学到的内容：Claude 和 Blender 如何先搭场景并控制镜头，再把它当作 Seedance 参考；如何在 Claude Project 里发展故事、人物和观众钩子；为什么把视频模型的提示指南和最佳实践交给 Claude 能改善提示；以及 Claude 如何通过 MCP 连接 DaVinci Resolve 协助剪辑。说明还写，观众会看到 Blender 到 Seedance 的中世纪小镇例子，以及一条 AI 协助剪过的时间线。章节是总述、Claude 加 Blender 的镜头控制、故事人物和钩子、更好的 Seedance 2.5 提示、以及用 Resolve 做 AI 剪辑。本次没有字幕，不转述成片质量和口头评价。",
+  "background": "作者同时推广自己的 Skool 课程，以及 Higgsfield、OpenArt、TopView。说明请观众回答：镜头控制、故事、提示还是剪辑，哪一项对你的片子最有用。",
+  "what_was_built": "一套面向 AI 短片的工作流讲解，而不是一部单独成片的制作档案。公开例子是中世纪小镇从 Blender 到 Seedance，以及一条 AI 剪过的时间线。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender",
+    "Seedance 2.5",
+    "DaVinci Resolve",
+    "MCP"
+  ],
+  "process_steps": [
+    "先在 Blender 里搭场景并设计镜头运动。",
+    "把结果当作后续视频模型的参考。",
+    "在 Claude 项目里发展故事、人物和钩子。",
+    "把目标视频模型的提示指南交给 Claude。",
+    "通过 MCP 连接剪辑软件，协助处理时间线。"
+  ],
+  "prompt_or_method_notes": "说明强调给 Claude 视频模型的提示规范，会改善它写出的提示。完整提示和 MCP 配置没有贴出。",
+  "result": "公开结果是四种用法的教程视频。",
+  "limitations": "没有字幕，具体成片质量和耗时未知。推广链接需要读者自己计入。",
+  "how_to_try": "https://www.youtube.com/watch?v=phEg77DwNvQ",
+  "who_its_for": "做 AI 短片、想把模型和传统三维、剪辑软件接起来的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=phEg77DwNvQ",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "示例镜头的完整提示。",
+    "Resolve MCP 的具体操作。",
+    "中世纪小镇例子的完成度。"
+  ],
+  "detail_level": "medium"
+}

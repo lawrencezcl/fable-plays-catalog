@@ -1,0 +1,38 @@
+{
+  "slug": "国产3a-原来是套壳-claude-fable-5-2-一句话做的-1-4mb-fps-游戏-原版到底是怎么做出来的-522c5a1c",
+  "title": "Gary 曹淦：拆解被传成「国产 3A」的 1.4MB 浏览器射击游戏",
+  "dek": "作者说，朋友圈里流传的 1.4MB「几猫国产 3A」FPS 是套壳，原版是 Anthropic 工程师 Felix Rieseberg 用 Fable 5.2 做的 Saltline。他用同一模型把源代码拆开看。",
+  "overview": "视频约 6 分钟。章节从套壳判断，到一句话、8 小时，再到 1.4MB 里装了什么、画面和声音怎么来、精致感从哪来、8 小时没人管怎么不跑偏，以及几种说法该打几折。说明给出原帖和两个 claude.ai 作品链接：一次生成版，以及作者后来又修了两小时的版本。",
+  "background": "说明写：8 小时、token 数和约 550 美元按 API 价折算，都是原作者自述。逐行比对用的英文原版来自公开镜像，原版 6199 行里有 6106 行与「几猫」版本一字不差。画面在 Mac mini 上实录，游玩由脚本操作，旁白是 AI 配音。",
+  "what_was_built": "一支溯源和拆解视频，不是新游戏。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "原版 Saltline 演示"
+  ],
+  "process_steps": [
+    "先判断流传版本是不是原作。",
+    "再看一句话和八小时的来源。",
+    "拆 1.4MB 的内容构成。",
+    "看画面、声音和精致感。",
+    "看长时间无人值守为何没有跑偏。",
+    "对流传说法分别打折。"
+  ],
+  "prompt_or_method_notes": "原作者的一句话提示没有在这支视频说明里全文给出。",
+  "result": "公开结论是流传版本与 Saltline 高度重合，并给出比对数字。",
+  "limitations": "比对依赖公开镜像。550 美元等数字是转述，不是本视频重新计价。",
+  "how_to_try": "https://www.youtube.com/watch?v=15NBmmQZmuc 。原帖和作品链接见视频说明。",
+  "who_its_for": "想分清二创传播和原作来源的中文读者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明和章节。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=15NBmmQZmuc",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "口播里对每一章的具体打折理由。",
+    "镜像页是否仍在。"
+  ],
+  "detail_level": "high"
+}

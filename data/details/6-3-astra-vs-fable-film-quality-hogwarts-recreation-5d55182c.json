@@ -1,0 +1,33 @@
+{
+  "slug": "6-3-astra-vs-fable-film-quality-hogwarts-recreation-5d55182c",
+  "title": "只用代码复刻霍格沃茨：GPT-6.3 Astra 与 Fable 5.2 对照",
+  "dek": "Aidan Stanik 的视频简介写明：两边都只用代码、不用 Blender 也不用 Unreal，去尽量逼真地复刻霍格沃茨。章节列出提示、飞行路径、C++ 与 Apple Metal、代码建模、管弦配乐和并排比较。",
+  "overview": "视频标题是 6.3 Astra vs Fable: Film-Quality Hogwarts Recreation，作者 Aidan Stanik。简介原文是：把 GPT-6.3 Astra 和 Claude Fable 5.2 放在一起，看谁能只用代码做出最逼真的霍格沃茨复刻。作者特别写了 No Blender. No Unreal Engine. Just AI and code。目录旧摘要把 Unreal Engine 和 Blender 写成制作环境，与简介相反。",
+  "background": "简介说结果相当惊人，但没有在文字里宣布谁赢。作者把灵感指向另一条 YouTube 视频，并推广自己的免费资源社群。观看页本次 429，事实来自播放器简介和章节。",
+  "what_was_built": "公开文字确认的是两段电影感复刻：一段由 GPT-6.3 Astra 完成，一段由 Claude Fable 5.2 完成。章节显示两边都做了完整成片，随后并排比较，并分析镜头运动、模型做错了什么，以及作者的最终判断。",
+  "tools_and_models": "简介点名 GPT-6.3 Astra 与 Claude Fable 5.2，并强调只用代码。章节还出现 C++ and Apple Metal、GPU Rendering and Open-Source Tools、Creating the Orchestral Soundtrack。具体用了哪套开源工具、谁写了着色或渲染代码，简介没有逐项点名。",
+  "process_steps": [
+    "作者设定对照：两个模型都只用代码复刻霍格沃茨，不用 Blender，也不用 Unreal Engine。",
+    "章节显示先给出提示和飞行路径，再解释为什么用 C++ 和 Apple Metal。",
+    "两边都用代码创建三维模型，并各自走出不同做法。",
+    "章节包含 GPU 渲染、开源工具，以及管弦配乐的制作。",
+    "先做初步测试和改进，再分别播放 Astra 与 Fable 的完整电影。",
+    "最后并排比较，分析镜头，指出模型做错的地方，并给出作者判断。"
+  ],
+  "prompt_or_method_notes": "章节有 The Prompt and Flight Path，但简介没有贴出提示词全文，也没有写出飞行路径坐标。配乐如何生成、渲染在哪块 GPU 上完成，文字没有写。",
+  "result": "能确认的是一条带完整章节的对照视频：两边都交出了电影感成片，作者随后比较镜头并给出判断。谁更接近电影质感、错在哪里，要看视频，公开文字没有复述结论。",
+  "limitations": "没有观看成片，也没有逐字稿。不能根据标题断定哪边更好。章节提到 What the AI Got Wrong，但没有列出具体错误。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Z0uAKvoijK8 。简介没有给出可运行源码或试玩地址。",
+  "who_its_for": "适合想看两个模型如何只用代码做建筑飞行镜头的人。它不是 Blender 或 Unreal 工作流教程。",
+  "source_notes": "简介和章节来自 YouTube 播放器接口。没有把目录里误写的 Unreal、Blender 当成制作工具。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Z0uAKvoijK8"
+  ],
+  "unknowns": [
+    "提示词和飞行路径全文没有公开在简介里。",
+    "作者最终判断谁更好，文字没有写。",
+    "开源渲染工具、GPU 型号和配乐做法没有写明。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

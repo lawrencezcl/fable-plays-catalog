@@ -1,0 +1,44 @@
+{
+  "slug": "francis-turbine-explorer-1ca562ef",
+  "title": "Francis Turbine Explorer：仓库描述写由 Fable 5.2 做成的水轮机讲解",
+  "dek": "GitHub 描述写这是讲解 Francis 水轮发电机如何工作的交互三维展品，有导览、可探索的剖切和爆炸视图、实时功率计算，并提供英文和法文；描述末尾写 Built with Claude Fable 5.2。README 正文讲展品结构和准确性，没有写制作过程。",
+  "overview": "线上演示在 https://cyrilremacle-byte.github.io/francis-turbine-explorer/ 。README 把展品写成三种相连模式：六章加测验的导览、探索机器、控制功率。运行需要 npm install，然后 npm run dev；另有测试、生产构建，以及打成单个 HTML 的构建。README 写不需要 API 密钥、付费服务或外部三维资产。",
+  "background": "模型署名出现在 GitHub 描述，不在 README 正文。README 的架构表把物理、布局、几何、材质、水流、场景、状态、双语词典和界面拆到不同目录。物理部分包括功率方程、示意性流量模型和同步转速，并且是带测试的纯函数。",
+  "what_was_built": "一个双语教学展品。几何是程序化生成的蜗壳、导叶、转轮叶片和尾水管。场景支持剖切、爆炸视图、标签、水流迹线和镜头编排。翻译文件 fr.ts 按 en.ts 的类型来写。",
+  "tools_and_models": [
+    "仓库描述中的 Claude Fable 5.2",
+    "程序化三维几何",
+    "GSAP 镜头编排",
+    "英文与法文字典"
+  ],
+  "process_steps": [
+    "仓库描述声称用 Fable 5.2 做成。",
+    "README 没有写出提示或会话。",
+    "使用者按 README 安装依赖并启动开发服务器，或构建静态展品。",
+    "测试命令覆盖物理、几何和翻译。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。README 另有准确性说明，强调哪些是教学示意，但制作日志不在其中。",
+  "result": "公开结果是可打开的演示和可本地构建的仓库。本次没有完整走完导览和测验。",
+  "limitations": "制作过程空白。本次没有核对物理公式是否与真实机组一致。",
+  "how_to_try": "打开 https://cyrilremacle-byte.github.io/francis-turbine-explorer/ ，或克隆 https://github.com/cyrilremacle-byte/francis-turbine-explorer 后按 README 运行。",
+  "who_its_for": "想看水力机械如何被做成可剖切、可调功率的网页展品的读者。",
+  "source_notes": "依据线上演示页、GitHub 描述和 README。高清截图拍的是演示页。",
+  "sources": [
+    {
+      "url": "https://cyrilremacle-byte.github.io/francis-turbine-explorer/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/cyrilremacle-byte/francis-turbine-explorer",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 具体写了哪些部分。",
+    "提示和耗时。",
+    "导览六章各自讲什么，本次没有逐章记录。"
+  ],
+  "detail_level": "medium"
+}

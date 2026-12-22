@@ -1,0 +1,35 @@
+{
+  "slug": "is-fable-5-2-actually-better-than-opus-5-5-it-cost-me-2-632-to-find-out-f54de96f",
+  "title": "同一款大逃杀加六个功能：Fable 5.2 账单 2314 美元，Opus 5.5 为 318 美元",
+  "dek": "Max Blade 让 Fable 5.2 和 Opus 5.5 给同一款 battle royale 做同样六个功能，盲测后公布账单。标题写总花费 2632 美元，简介把两边账单分开写成 2314 和 318。",
+  "overview": "视频发布于 2026-11-21，时长 1796 秒。简介写：同样的提示、同样的游戏，每次构建最多三小时。六个功能是标题画面、能打碎冰冻角色的冰冻枪、会升起冰墙的手雷、暴风雪、踩上去会破的冰湖，以及长毛猛犸首领。每轮颜色会打乱，作者和直播观众在揭晓前不知道是谁做的。",
+  "background": "作者想回答贵的 Claude 是否真的更好。完整直播另有链接。作者还给出自己的多智能体应用 Katana，以及记录各模型游戏和分数的 slopmaxing.com。",
+  "what_was_built": "同一游戏上的六轮功能对照，外加盲猜和账单揭晓。不是一款从零发布的新游戏。",
+  "tools_and_models": "Claude Fable 5.2 与 Claude Opus 5.5。简介没有写具体客户端，但作者长期做编程对照。",
+  "process_steps": [
+    "选定同一款 battle royale 作为底子。",
+    "用同一条提示，让两个模型分别做六个功能，每次最多三小时。",
+    "每轮打乱颜色，作者和聊天室先盲评。",
+    "揭晓是谁做的。",
+    "按 API 价格核对账单。",
+    "给出结论。"
+  ],
+  "prompt_or_method_notes": "简介强调 same prompt。页面没有贴出六条提示全文。盲测规则包括打乱颜色。",
+  "result": "简介写作者 6 次全猜对，聊天室猜对 2 次，第 5 轮是五五开。API 价格账单为 Fable 5.2 2314 美元、Opus 5.5 318 美元。标题里的 2632 美元正好是两者相加。谁在哪些功能上更好，要看正片揭晓，简介没有逐轮写出胜者。",
+  "limitations": "这是作者自己的游戏、自己的盲测，不是第三方基准。账单按 API 价格计算，不等于套餐实付。本文没有看完 30 分钟成片，因此不补写每轮画面评价。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=x-t-mbEbxJU 。完整直播：https://youtu.be/gWXz1LeNFEo 。分数页：https://slopmaxing.com 。",
+  "who_its_for": "想比较 Fable 5.2 与 Opus 5.5 做游戏功能时的观感和费用的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。没有观看完整成片。",
+  "sources": [
+    "https://www.youtube.com/watch?v=x-t-mbEbxJU",
+    "https://youtu.be/gWXz1LeNFEo",
+    "https://slopmaxing.com"
+  ],
+  "unknowns": [
+    "六条提示全文",
+    "每轮盲评的具体胜负",
+    "使用的客户端和努力程度",
+    "作者最终口头结论的完整表述"
+  ],
+  "detail_level": "source-read"
+}

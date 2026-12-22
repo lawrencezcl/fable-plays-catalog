@@ -1,0 +1,31 @@
+{
+  "slug": "snowflake-称-fable-5-2-在-103-道数据工程基准上表现最强-6f072956",
+  "title": "Snowflake 称 Fable 5.2 是他们在 103 道数据工程基准上测过的最强模型",
+  "dek": "Anthropic 发布页引用 Snowflake 的 Bala Kasiviswanathan：Fable 5.2 在开源基准 data-eng-bench 的 103 道数据工程题上表现最强，多次运行都稳定，并且通过了他们给出的每一道交互式编程任务。",
+  "overview": "Anthropic 在 2026 年 11 月 9 日发布《Claude Fable 5.2 and Claude Mythos 5.2》。页面在早期测试者评价部分收录了 Snowflake 副总裁 Bala Kasiviswanathan 的话：Claude Fable 5.2 是他们在 data-eng-bench 上测到的最强模型。该基准是 Snowflake 的开源数据工程基准，包含 103 道题。引文还说，它在重复运行中都能稳定解题，并且通过了他们给出的每一道交互式编程任务。",
+  "background": "发布页把 Fable 5.2 和 Mythos 5.2 写成同一底层模型的两个版本，Fable 带有更强的网络安全和生物防护。页面同时给出价格、速度和其他客户评价。Snowflake 这条是客户引语，不是完整基准报告。",
+  "what_was_built": "这条记录对应的是一项模型评测结论，不是一个可打开的数据产品。公开页没有列出 103 道题的题目、通过率表或和其他模型的逐项对比。",
+  "tools_and_models": "引语点名 Claude Fable 5.2 和 data-eng-bench。发布页没有写 Snowflake 使用的运行环境、努力档或是否允许工具调用。",
+  "process_steps": [
+    "Snowflake 在自己的开源数据工程基准上测量 Fable 5.2。",
+    "重复运行以观察是否稳定。",
+    "另外给出交互式编程任务。",
+    "把结论提供给 Anthropic 发布页。"
+  ],
+  "prompt_or_method_notes": "公开引语没有给出评分细则、失败题或对照模型名单。因此不能从这一段写出具体正确率。",
+  "result": "发布页保留的结果是：在 Snowflake 已测量的范围内，Fable 5.2 是他们见过的最强模型，重复运行稳定，交互式编程任务全部通过。",
+  "limitations": "这是发布页上的客户引语，缺少完整榜单。本次没有打开 data-eng-bench 仓库核对题目。引语没有写测试日期和模型设置。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 中 Snowflake 的那段评价。若要复测，需要另行找到 data-eng-bench 的公开题目，发布页本身没有附链接。",
+  "who_its_for": "适合想核对官方发布页如何转述 Snowflake 数据工程评价的读者。",
+  "source_notes": "主来源是 Anthropic 发布页上的 Snowflake 引语。详稿没有把「最强」扩写成未公布的分数。",
+  "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "103 道题的通过率和失败题。",
+    "对照了哪些模型。",
+    "测试时的努力档、工具和运行环境。",
+    "data-eng-bench 的公开仓库地址，发布页这段没有给出。"
+  ],
+  "detail_level": "source-read"
+}

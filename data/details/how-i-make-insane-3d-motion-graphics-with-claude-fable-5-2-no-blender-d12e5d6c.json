@@ -1,0 +1,43 @@
+{
+  "slug": "how-i-make-insane-3d-motion-graphics-with-claude-fable-5-2-no-blender-d12e5d6c",
+  "title": "五级教程：在一次 Claude 对话里用 Fable 5.2 做三维动态图形",
+  "dek": "视频简介写这是面向初学者的五级指南，全部在一次 Claude 对话里完成。作者连接 Higgsfield MCP，依次做交互式 Three.js 粒子动画、用 Seedance 2.5 做的三维产品发布预告、把 Blender 场景变成写实镜头、房地产三维飞越，以及可滚动的实时三维网站。",
+  "overview": "YouTube 视频标题是《How I Make Insane 3D Motion Graphics with Claude Fable 5.2 (No Blender)》。简介称不需要 Blender 或 After Effects 技能，每条提示都在免费指南里。别墅、ÉCLORA 品牌和产品被声明为教程用的虚构内容。视频含 Higgsfield 赞助信息。",
+  "background": "章节从介绍 Fable 5.2 和三维动画开始，然后讲 Claude 如何生成三维场景、如何连接 Higgsfield，再进入五个级别，最后谈价格和优惠。标题写 No Blender，但第三级章节又写把 Blender 场景变成写实电影镜头，简介也把这一级写成 Directing 3D Scenes with Blender Integration。两者同时出现在公开文字里。",
+  "what_was_built": "按简介，教程产出五类东西：可交互的三维粒子、奢侈香水广告、带 Blender 集成的三维场景、由静帧照片做出的房地产飞越、带三维动画的房地产网站。简介没有描述每一级的具体画面。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Higgsfield MCP",
+    "Three.js",
+    "Seedance 2.5",
+    "第三级提到的 Blender 集成"
+  ],
+  "process_steps": [
+    "在 Claude 中连接 Higgsfield MCP。",
+    "第一级：从文字生成可交互的三维粒子。",
+    "第二级：做 AI 生成的奢侈香水广告。",
+    "第三级：结合 Blender 指导三维场景。",
+    "第四级：从静态照片做房地产飞越。",
+    "第五级：做带三维动画的房地产网站。"
+  ],
+  "prompt_or_method_notes": "简介说每条提示都在免费指南中，但指南本身不在本次打开的来源里，因此不转述提示内容。",
+  "result": "这是一条教程视频。公开结果是作者声称可以按五级做出上述作品。本次没有观看成片，也没有下载指南。",
+  "limitations": "没有字幕。标题与第三级关于 Blender 的说法需要看视频才能解释。费用数字不在简介里。含赞助。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=L9eiF325454 。简介还给出免费 playbook 和 Claude skill 的链接。",
+  "who_its_for": "想按分级教程了解 Fable 5.2 加 Higgsfield 如何做三维动态图形的初学者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=L9eiF325454",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "五级各自的提示原文。",
+    "第三级实际是否离开 Blender。",
+    "费用和耗时。",
+    "成片质量。"
+  ],
+  "detail_level": "medium"
+}

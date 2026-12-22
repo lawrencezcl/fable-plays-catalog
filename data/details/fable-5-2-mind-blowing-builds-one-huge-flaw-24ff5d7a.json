@@ -1,0 +1,36 @@
+{
+  "slug": "fable-5-2-mind-blowing-builds-one-huge-flaw-24ff5d7a",
+  "title": "四件别人做成的作品，外加一个大缺点：模型太担心自己在被测试",
+  "dek": "Ultra 频道试了四件已公开的 Fable 5.2 作品，看自己到底愿意交出多少工作。简介把大缺点写成：模型太担心被测试，于是反复自我怀疑。",
+  "overview": "YouTube 视频 QEFfo0V2Hc4，频道 Ultra: AI Tech, Tools & Experiments，目录日期 2026-11-10。简介说 Anthropic 的新前沿模型刚发布，人们已经用它做完整游戏、动画电影，以及用一两条提示生成数百个三维世界。作者试了其中四件，看自己真正愿意把多少工作交出去。接着他写出隐患：一个太担心自己正在被测试的 AI，会再三怀疑自己。他举的例子是 Ethan Mollick 的代理最后写出 87,500 词的规则手册，以及 Matt Shumer 直到隐私政策先就位，才让它提交代码改动。",
+  "background": "章节包括体素引擎、Aegis: Last Light、Tessera、Portals、Portals 代理如何工作、作者对 Fable 5.2 的担忧，以及他会不会用。简介给出四件作品的试玩或说明链接，以及 Mollick 文章、官方发布页、系统卡和另一则 OpenAI 事件说明。",
+  "what_was_built": "这是评测和试玩视频，不是作者自己新做的游戏。四件被试点名的作品是 Matt Shumer 的 Voxel Engine 与 Aegis: Last Light、Senko Rašić 的 Tessera、Ethan Mollick 的 Portals。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者选出四件已公开作品来试。",
+    "分别试玩或查看体素引擎、Aegis、Tessera 和 Portals。",
+    "再讨论 Portals 代理如何工作。",
+    "最后谈自我怀疑这个缺点，以及自己会不会用。"
+  ],
+  "prompt_or_method_notes": "87,500 词规则手册和隐私政策先行，是简介对他人案例的转述，不是本视频作者自己的实验记录。",
+  "result": "简介没有写出作者最终会不会用。结论在“Would I use it?”一章，本次没有转写。",
+  "limitations": "没有观看完整视频。四件作品本身的制作细节要以各自原页为准。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=QEFfo0V2Hc4 。试玩链接见视频简介。",
+  "who_its_for": "想看一组公开 Fable 作品被第三方试玩，并听到“过度自我怀疑”这一批评的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=QEFfo0V2Hc4",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者最终是否会用 Fable。",
+    "四件作品试玩后的具体评价。",
+    "规则手册字数是否经原作者确认。"
+  ],
+  "detail_level": "medium"
+}

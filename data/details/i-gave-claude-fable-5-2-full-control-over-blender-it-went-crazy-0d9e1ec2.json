@@ -1,0 +1,34 @@
+{
+  "slug": "i-gave-claude-fable-5-2-full-control-over-blender-it-went-crazy-0d9e1ec2",
+  "title": "Zinho Automates 把 Blender 交给 Fable 5.2 控制",
+  "dek": "简介几乎只给章节：设置之后，依次做电影镜头、世界与游戏、产品广告和动作场面，再讲插件和规则。公开文字没有写出提示词、成败或具体作品名。",
+  "overview": "视频《I Gave Claude Fable 5.2 Full Control Over Blender (It went Crazy)》由 Zinho Automates 发布。简介第一句重复标题，并附上 Higgsfield 与 Blender 链接，以及一个提供设置指南和免费提示词的社群。章节是：片头、设置、用例一电影镜头、用例二世界搭建和游戏、用例三产品广告、用例四动作场面、插件、规则、片尾。抓取时片长 742 秒，约 6.5 万次观看，发布日期为 2026-11-13。",
+  "background": "公开简介把重点放在章节和工具链接上，没有用段落说明作者如何把「完全控制」交给模型，也没有写出每个用例做成了什么。",
+  "what_was_built": "按章节，视频展示四类 Blender 用例：电影镜头、世界与游戏、产品广告、动作场面。具体场景、模型和是否可下载，简介没有写。",
+  "tools_and_models": "标题和简介点名 Claude Fable 5.2 和 Blender。简介还出现 Higgsfield MCP 链接。没有写明使用哪一个 Blender MCP 或插件；「Plugin」只是章节名。",
+  "process_steps": [
+    "先做设置。",
+    "做电影镜头用例。",
+    "做世界搭建和游戏用例。",
+    "做产品广告用例。",
+    "做动作场面用例。",
+    "再讲插件和规则。"
+  ],
+  "prompt_or_method_notes": "简介提到社群里有设置指南和免费提示词，但观看页本身没有贴出这些提示。规则章节存在，规则内容没有写在简介里。",
+  "result": "公开结果是一条带四个用例的演示视频。简介没有给出耗时、费用、失败案例或作者结论。",
+  "limitations": "公开文字薄，不能还原操作步骤。字幕抓取为 0 字。社群内容本次没有打开。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=SrD8B54VbaA 。公开简介没有提供工程文件。",
+  "who_its_for": "适合想先按章节了解这期 Blender 演示覆盖哪些用例的观众。",
+  "source_notes": "主来源是 YouTube 观看页。因为简介缺少作品细节，详稿把未知项列出，没有按标题补写「失控」的具体表现。",
+  "sources": [
+    "https://www.youtube.com/watch?v=SrD8B54VbaA"
+  ],
+  "unknowns": [
+    "四个用例各自做成了什么。",
+    "完整提示词和插件名称。",
+    "规则章节的具体内容。",
+    "耗时、费用和失败情况。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "thin-source"
+}

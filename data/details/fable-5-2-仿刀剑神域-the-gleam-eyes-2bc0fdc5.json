@@ -1,0 +1,35 @@
+{
+  "slug": "fable-5-2-仿刀剑神域-the-gleam-eyes-2bc0fdc5",
+  "title": "HexinWang：用 Fable 5.2 做的刀剑神域向演示",
+  "dek": "B 站标题是「Fable5.2 仿刀剑神域-The Gleam Eyes 青眼恶魔74」。简介为空，时长约 4 分 30 秒。截图停在雾中的巨大剪影，底部字幕写「太阳熄灭之后的第三百个冬天。」",
+  "overview": "UP 主 HexinWang。页面标题是「Fable5.2 仿刀剑神域-The Gleam Eyes 青眼恶魔74」，发布时间 2026-11-16 13:24:58，标注含 AI 生成内容。抓取时约 9967 次播放、140 赞、14 硬币、74 收藏、42 转发。简介没有可读正文。页面合集里还有同一作者的其他 Fable5.2 演示，例如守望先锋 Demo、骑马、使命召唤、目前最很 demo、赛车、守望先锋Demo-骑马与砍杀-千人战场，以及生成地狱火摇滚节奏设计肉鸽 demo。高清截图里，播放器停在偏蓝的雾景：中央是巨大剪影，字幕写「太阳熄灭之后的第三百个冬天。」没有字幕全文，不能描述战斗过程或制作步骤。",
+  "background": "粉丝向演示通常不能代表原作授权。页面没有给出可玩链接。标题里的「青眼恶魔74」是页面自己的写法，公开材料没有解释这个编号。",
+  "what_was_built": "一支约四分半的演示视频。公开可见的一帧是雾中巨影和一句字幕。",
+  "tools_and_models": [
+    "Claude Fable 5.2，标题如此写"
+  ],
+  "process_steps": [
+    "公开材料没有步骤。"
+  ],
+  "prompt_or_method_notes": "不能从标题补写提示或引擎。",
+  "result": "公开结果是视频页。",
+  "limitations": "来源很薄。本次没有看完整支视频，只记录了标题、合集列表和截图里可见的一帧。",
+  "how_to_try": "https://www.bilibili.com/video/BV1ZRsn6pEt3",
+  "who_its_for": "想看该作者这支演示的人。",
+  "source_notes": "依据 2026-12-21 打开的 B 站页面。高清截图拍的是视频页，登录弹窗已关掉，播放器底部仍有登录提示条，标题和演示画面可读。",
+  "sources": [
+    {
+      "url": "https://www.bilibili.com/video/BV1ZRsn6pEt3",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "用了什么引擎。",
+    "是否可玩。",
+    "制作过程。",
+    "是否一次生成。",
+    "「青眼恶魔74」具体指什么。"
+  ],
+  "detail_level": "thin"
+}

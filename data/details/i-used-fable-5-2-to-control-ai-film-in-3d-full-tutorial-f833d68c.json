@@ -1,0 +1,34 @@
+{
+  "slug": "i-used-fable-5-2-to-control-ai-film-in-3d-full-tutorial-f833d68c",
+  "title": "Sirio 用 Fable 5.2、three.js 和 Seedance 按镜头控制 AI 影片",
+  "dek": "这是一条完整教程：用代码搭三维摄影机场景，再把它交给 Seedance 当引导。作者写了失败测试、后来起作用的修正、素描方法和视频方法的差别，以及整个项目大约 2500 美元和 48 小时。",
+  "overview": "视频《I Used Fable 5.2 to Control AI Film in 3D (full tutorial)》由 Sirio 发布。简介说，这是一套按镜头在三维里控制 AI 影片的完整教程和工作流，用 Claude、three.js 和 Seedance 2.5 做成，后者现在能生成原生 4K。作者用代码搭三维摄影机场景，不用 Blender，再把它作为引导交给 Seedance，并展示模型如何跟随摄影机、剪切和时长。他写自己会讲每一个失败的测试、让流程真正可用的修正、素描方法、成本，以及如何把它做成产品。整个项目被作者写成 2500 美元和 48 小时工作。项目以开源方式放出。抓取时片长 2843 秒，约 6.5 万次观看，发布日期为 2026-11-09。",
+  "background": "标题点名 Fable 5.2，简介正文更多写 Claude。章节从开场影片、为什么摄影机控制很难、思路、第一条视频路线、哪里出错、修正办法、实际操作、镜头库，讲到发送视频的真实成本、第二条素描路线、两种流程对照、第三条提示路线、成本和时间、做成产品、规模和利润、皮肤放大对照、为什么免费放出，以及今晚就能做的事。",
+  "what_was_built": "公开结果是一套可复制的 previs 项目，简介说有 137 个模板，并给出开源地址。作者还开源了项目文件夹、提示和模板，许可写 MIT。",
+  "tools_and_models": "标题和简介涉及 Fable 5.2 或 Claude、three.js、Seedance 2.5，以及 Tein 上的 API 和 MCP。作者明确说这条路线不需要 Blender。",
+  "process_steps": [
+    "用 three.js 和 Claude 在代码里搭三维摄影机场景。",
+    "先尝试把视频送给模型，发现它会去模仿身体动作。",
+    "改用作者称为 pill 的修正，让跳跃动作可用。",
+    "再比较素描引导和直接提示。",
+    "核算视频路线和素描路线的成本，包括输入秒数也会计费。",
+    "把提示、照片和摄影机收成可复用模板，并讨论放大到更多片段时的成本。"
+  ],
+  "prompt_or_method_notes": "简介把关键方法写成：不要只靠文字提示摄影机，而是提供三维引导；直接送视频时模型容易抄身体，所以需要额外修正；素描在某些构图上更合适。完整提示和模板在开源页，不在简介正文里。",
+  "result": "作者给出的项目总账是约 2500 美元和 48 小时。教程承诺看完后可以复制项目、改一个摄影机设置并生成自己的镜头。",
+  "limitations": "字幕抓取为 0 字。2500 美元和 48 小时来自作者简介，本次没有拆开账单。开源页本次没有逐个打开 137 个模板。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=NViEiNQfRIM 。开源项目入口写在简介中的 https://app.tein.ai/open-source/previs 。",
+  "who_its_for": "适合想按镜头控制 AI 视频摄影机、又希望先看失败案例再看修正方法的创作者。",
+  "source_notes": "主来源是 YouTube 观看页和简介列出的开源入口。详稿转述了作者写出的流程、成本和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=NViEiNQfRIM",
+    "https://app.tein.ai/open-source/previs"
+  ],
+  "unknowns": [
+    "完整提示词和 137 个模板的细节，需要打开开源页。",
+    "2500 美元里 Claude 与 Seedance 各占多少。",
+    "Fable 5.2 在各步骤中的具体分工，简介更多写 Claude。",
+    "本次没有观看完整教程，也没有实际生成镜头。"
+  ],
+  "detail_level": "source-read"
+}

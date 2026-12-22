@@ -1,0 +1,33 @@
+{
+  "slug": "meng-to-用-fable-5-2-把-three-js-公寓重建到-blender-32058b50",
+  "title": "Meng To 用 Fable 5.2 把自己的 Three.js 公寓重建进 Blender",
+  "dek": "原帖写他用 Fable 5.2 在 Blender 里重做了自己的 three.js 公寓，并称这比他已经很着迷的 Opus 5.5 更快、更准、更省 token。",
+  "overview": "Meng To 在 2026-11-11 发帖：他用 Fable 5.2 在 Blender 里重做了自己的 three.js 公寓。帖子引用了他更早的一条：他曾用 Opus 5.5 把公寓做成可在浏览器里走动的 three.js 场景，方便给教程录像，并能改灯光和渲染风格，物体都是按评分系统用代码做的。",
+  "background": "这条记录的是从已有网页三维场景回到 Blender，而不是从零设计公寓。",
+  "what_was_built": "公开文字只说公寓被重建到 Blender。具体房间、材质和是否可再导出，帖子没有展开。帖子附带视频。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender",
+    "先前用 Opus 5.5 做成的 three.js 公寓"
+  ],
+  "process_steps": [
+    "作者先有用 Opus 5.5 做成的交互式 three.js 公寓。",
+    "再用 Fable 5.2 把这座公寓重建到 Blender。",
+    "他把结果发到 X，并附上视频。"
+  ],
+  "prompt_or_method_notes": "帖子没有提示词，也没有费用。",
+  "result": "作者公开了重建结果，并给出自己的速度和效率判断。本次没有观看完整视频。",
+  "limitations": "没有制作步骤。视频画面本次只在帖子预览里看到加载状态，不能当成已核对的成片。",
+  "how_to_try": "阅读 https://x.com/MengTo/status/2120316203738829180 。",
+  "who_its_for": "想看已有 Three.js 场景被重建进 Blender 的人。",
+  "source_notes": "依据 Meng To 原帖及其引用帖。",
+  "sources": [
+    "https://x.com/MengTo/status/2120316203738829180"
+  ],
+  "unknowns": [
+    "提示词和耗时。",
+    "Blender 文件是否公开。",
+    "重建后的精度如何验收。"
+  ],
+  "detail_level": "medium"
+}

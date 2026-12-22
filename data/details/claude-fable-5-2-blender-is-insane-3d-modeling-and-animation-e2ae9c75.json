@@ -1,0 +1,42 @@
+{
+  "slug": "claude-fable-5-2-blender-is-insane-3d-modeling-and-animation-e2ae9c75",
+  "title": "九段 Blender 演示合集：鸟飞、浮岛、表情、步态和可走公寓",
+  "dek": "Abiodun 发布约 9 分钟视频，汇总不同作者用 Claude Fable 5.2 和 Blender 做的九类三维作品，并写明有的演示还接了 Higgsfield 或浏览器技术。",
+  "overview": "视频发布于 2026-11-15，时长 535 秒。简介列出将要看到的内容：用 Claude、Blender 和 Higgsfield 做的电影感鸟飞；浮岛和飞行生物的幻想世界；在已有绑定角色上生成面部表情；行走、奔跑、跳跃；后空翻和超级英雄落地；把建筑图变成可走的三维公寓；饮料建模和产品广告；配合 Higgsfield 的跳伞动作广告；低多边形浮岛环境。",
+  "background": "这是 The AI Playbook 的一期评论合集。简介写明原始演示和画面属于各自作者，本视频提供独立评论。作者也预告会谈到不自然的角色动作、动画穿模，以及仍需改进的几何。",
+  "what_was_built": "一条合集视频。简介点名的原始视频包括 Zinho Automates、Aidan Stanik、Construction AI Accelerator 和 Code Bear 的作品。",
+  "tools_and_models": "Claude Fable 5.2、Blender。部分演示还用了 Higgsfield。关键词里出现 Blender MCP，但正文没有把每一次演示都写成使用了 MCP。",
+  "process_steps": [
+    "介绍作者们做出了什么。",
+    "看电影感鸟飞动画。",
+    "看浮岛幻想世界。",
+    "看角色动画实验。",
+    "看面部表情。",
+    "看走、跑、跳。",
+    "看后空翻和超级英雄落地。",
+    "看施工图变成可互动公寓。",
+    "看三维产品和饮料广告。",
+    "看配合 Higgsfield 的跳伞广告。",
+    "看低多边形浮岛。",
+    "给出总结。"
+  ],
+  "prompt_or_method_notes": "这是二手合集。各原作的提示词、耗时和费用没有出现在这份简介里。",
+  "result": "公开页列出九段演示和四条原始视频链接。查阅时播放约 949。本次没有打开全部原作。",
+  "limitations": "合集不能代替原作说明。局限部分只写了会讨论，没有在简介里逐条给出结论。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=KzTjvtjJD7Q 。简介中的原作包括 https://youtu.be/SrD8B54VbaA 、https://youtu.be/eUmiy54xhqQ 、https://youtu.be/i3BVK_LaWJc 和 https://youtu.be/Pzni9r49_hY 。",
+  "who_its_for": "想快速看到多位作者如何把 Fable 5.2 接到 Blender 的人。",
+  "source_notes": "依据 YouTube 标题、简介、章节和作者列出的原作链接。",
+  "sources": [
+    "https://www.youtube.com/watch?v=KzTjvtjJD7Q",
+    "https://youtu.be/SrD8B54VbaA",
+    "https://youtu.be/eUmiy54xhqQ",
+    "https://youtu.be/i3BVK_LaWJc",
+    "https://youtu.be/Pzni9r49_hY"
+  ],
+  "unknowns": [
+    "各原作的提示和费用",
+    "作者对每段演示的具体评分",
+    "哪些演示实际使用了 Blender MCP"
+  ],
+  "detail_level": "source-read"
+}

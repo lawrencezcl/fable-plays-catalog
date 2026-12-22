@@ -1,0 +1,34 @@
+{
+  "slug": "jacobson-猜想的反例-74a8c7e0",
+  "title": "Jacobson 猜想的反例：论文写明构造与证明由 Fable 5.2 发现",
+  "dek": "Jason Fang 与 Jason Bell 在 arXiv:2612.17947 给出左右诺特复代数反例。摘要写构造和证明由 Claude Fable 5.2 发现，所用研究笔记借助 ChatGPT-6 Astra 生成。",
+  "overview": "论文题为 A counterexample to Jacobson’s conjecture，提交于 2026-12-11，分类 math.RA，共 15 页。摘要说：作者构造了一个左右诺特的复代数，其 Jacobson 根的各次幂之交非零，从而否定 Jacobson 猜想。两位作者均属滑铁卢大学纯数学系。",
+  "background": "Jacobson 在 1956 年询问：对任意右诺特环，Jacobson 根的各次幂之交是否为零。交换诺特环可由 Krull 相交定理得到肯定答案。Small 在 1965 年的三角矩阵构造随后被 Herstein 用来给出右诺特反例，并引出左右都诺特的版本，后者通常就叫 Jacobson 猜想。论文回顾了 Jategaonkar、Cauchon、Lenagan 等人的部分肯定结果。",
+  "what_was_built": "论文给出定理：存在一个左右诺特的复代数，其 Jacobson 根的幂交非零。策略是先找两个诺特局部代数和一个两边有限生成的双模，使根的幂与该双模相交后仍非零，再做成三角矩阵环。构造用到差算子环的 idealizer 子环，以及形式 Borel 变换的初等性质。",
+  "tools_and_models": "摘要点名 Claude Fable 5.2 和 ChatGPT-6 Astra。AI 声明把前期工具写成 ChatGPT，后期写成 Claude，没有在声明正文里重复完整型号，但摘要把型号写全了。",
+  "process_steps": [
+    "第一作者用数月时间尝试若干条通向 Jacobson 猜想的路线。",
+    "前期使用 ChatGPT，积累了一批研究笔记。",
+    "后期改用 Claude 阅读这些材料并探索新路线。",
+    "与 Claude 合作大约十天后，Claude 找到构成论文基础的构造和证明。",
+    "随后在 Claude 和 ChatGPT 协助下把证明简化。",
+    "第二作者声明自己没有参与构造或证明的发现，只协助行文和文献定位。",
+    "作者表示不计划投传统期刊，第一作者会继续相关问题；署名方式是因为现行期刊政策不允许把 AI 列为作者。"
+  ],
+  "prompt_or_method_notes": "论文公开了数学构造，但没有公开提示词、会话记录或十天合作的逐日安排。能核对的方法说明就是摘要和文末 AI Declaration。",
+  "result": "公开结果是一篇 15 页预印本和其中的反例定理。arXiv 页面提供 PDF、实验性 HTML 和 TeX 源。DOI 为 10.48550/arXiv.2612.17947，提交时标注 pending registration。",
+  "limitations": "这是预印本，页面没有同行评审记录。AI 声明没有给出可复现的人机对话。数学细节应以论文正文为准，本文不转写证明。",
+  "how_to_try": "阅读摘要页 https://arxiv.org/abs/2612.17947 ，或打开 PDF / HTML 全文。关心发现过程的人应同时读文末 AI Declaration。",
+  "who_its_for": "环论读者，以及想了解 Fable 5.2 是否被用于提出可发表数学构造的人。",
+  "source_notes": "依据 arXiv 摘要页和 HTML 全文中的摘要、引言结构与 AI Declaration。没有把证明段落整段搬进本文。",
+  "sources": [
+    "https://arxiv.org/abs/2612.17947",
+    "https://arxiv.org/html/2612.17947"
+  ],
+  "unknowns": [
+    "提示词与完整会话",
+    "十天合作中人工验证的具体步骤",
+    "是否有独立数学家复核该反例"
+  ],
+  "detail_level": "source-read"
+}

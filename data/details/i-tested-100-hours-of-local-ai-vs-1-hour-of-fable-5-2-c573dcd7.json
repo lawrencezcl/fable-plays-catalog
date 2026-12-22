@@ -1,0 +1,38 @@
+{
+  "slug": "i-tested-100-hours-of-local-ai-vs-1-hour-of-fable-5-2-c573dcd7",
+  "title": "Max Blade 用本地模型跑 100 小时，再给 Fable 5.2 一小时做同类跑酷游戏",
+  "dek": "视频简介写本地 Inkling 2 Mini 花 100 小时做三维地铁跑酷；Fable 5.2 被限制在恰好一小时，做出 SUNDASH。",
+  "overview": "Max Blade 在简介里写：他给 Mac Studio 上完全免费的本地模型 100 小时，去做一款三维 Subway Surfers 式游戏；再给当时他认为最好的付费模型 Fable 5.2 一小时去超过它。视频由 OpenGame 赞助。",
+  "background": "本地模型是 Inkling 2 Mini 26B，约 20 GB，在作者的 Mac Studio Ultra 上大约每秒 26 个 token。本地侧还用了 Blender 建模、ChatGPT 出的 69 张参考渲染，以及 Mixamo 动画。",
+  "what_was_built": "本地模型自己做了全部 80 个 Blender 模型，并写出全部 Three.js 代码，一次只做一个小资产。光是火车就超过五小时、18 轮。第一夜作者丢给它一张巨大任务清单，全部失败。24 小时后有了第一版可玩构建，但手脚断开、不会动。100 小时后有五个世界，各有配乐，游戏会越跑越快。Fable 这一侧用 extra high 推理，被脚本在正好一小时切断；不能用声音包、音乐包、API 或资产生成器，也不能碰 Inkling 建好的文件夹。作者写他在开录前没有看过、也没有玩过 Fable 的游戏。Fable 做出的游戏名叫 SUNDASH。",
+  "tools_and_models": [
+    "Inkling 2 Mini 26B",
+    "Claude Fable 5.2",
+    "Blender",
+    "Three.js",
+    "Mixamo",
+    "ChatGPT 图像参考",
+    "Katana"
+  ],
+  "process_steps": [
+    "本地模型在 Mac Studio 上按小资产逐步建模和写代码。",
+    "100 小时后得到五个世界的跑酷游戏。",
+    "再给 Fable 5.2 恰好一小时，且切断外部素材和本地模型的文件夹。",
+    "作者按章节先试玩 SUNDASH，再做对照结论。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出完整提示词。能核对的约束是：Fable 被限时一小时，且不能使用本地模型已经做好的资产。作者还写如果视频到 500 赞，会再给 Fable 完整 100 小时。",
+  "result": "作者把对照做成公开视频，并请观众说更喜欢哪一边。简介没有写出他最终判定谁更好。",
+  "limitations": "本次没有完整观看成片。100 小时和一小时都是作者说法。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=FxQ5TK94ttg 。",
+  "who_its_for": "想看本地小模型和 Fable 5.2 在同一类三维跑酷游戏上，时间和条件不对等时各自做出什么的人。",
+  "source_notes": "依据 YouTube 简介和章节。未观看完整成片。",
+  "sources": [
+    "https://www.youtube.com/watch?v=FxQ5TK94ttg"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "作者最终更喜欢哪一边。",
+    "SUNDASH 是否公开可玩。"
+  ],
+  "detail_level": "medium"
+}

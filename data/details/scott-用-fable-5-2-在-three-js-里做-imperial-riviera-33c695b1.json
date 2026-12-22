@@ -1,0 +1,28 @@
+{
+  "slug": "scott-用-fable-5-2-在-three-js-里做-imperial-riviera-33c695b1",
+  "title": "Scott 用 Fable 5.2 在 Three.js 里做 Imperial Riviera",
+  "dek": "Scott 的帖文只有一句：Imperial Riviera 做在 Three.js 里，用的是 fable 5.2，并说一点超现实能带出惊奇和幻想感。没有提示词、源码或制作步骤。",
+  "overview": "原帖作者是 Scott（@scottstts）。全文是：Imperial Riviera in threejs, made with fable 5.2, bit of surrealness just brings out that sense of wonder and fantasy。帖文带有媒体，但文字没有描述场景内容、操作或完成度。",
+  "background": "这是一条作品展示帖，不是教程。作者没有说明 Imperial Riviera 是游戏、漫游场景还是短片。",
+  "what_was_built": "能确认的只有作品名 Imperial Riviera，以及它做在 Three.js 里、使用了 Fable 5.2。其余画面细节要看帖文媒体，公开文字没有写。",
+  "tools_and_models": "帖文点名 threejs 和 fable 5.2。没有提到其他模型、引擎或素材工具。",
+  "process_steps": [
+    "作者发帖称 Imperial Riviera 用 Fable 5.2 做在 Three.js 里。",
+    "作者称一点超现实能带出惊奇和幻想感。"
+  ],
+  "prompt_or_method_notes": "没有提示词，没有迭代记录，没有费用。",
+  "result": "公开结果是一条带媒体的短帖。作品是否可玩、是否开源，帖文没有写。",
+  "limitations": "来源极薄。不能从这一句推出场景结构、耗时或完成度。",
+  "how_to_try": "查看 https://x.com/scottstts/status/2128550217502900642 。帖文没有给出独立试玩地址。",
+  "who_its_for": "只适合想确认这条公开帖确实把 Imperial Riviera 归到 Fable 5.2 和 Three.js 的读者。",
+  "source_notes": "正文来自 fxtwitter 返回的帖文。没有把媒体画面里可能出现、但文字没写的内容补进去。",
+  "sources": [
+    "https://x.com/scottstts/status/2128550217502900642"
+  ],
+  "unknowns": [
+    "作品是游戏、场景还是影片，帖文没有写。",
+    "提示词、源码、耗时和费用都没有写。",
+    "是否可公开游玩，帖文没有写。"
+  ],
+  "detail_level": "source-thin"
+}

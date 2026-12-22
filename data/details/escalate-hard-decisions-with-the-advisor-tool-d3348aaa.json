@@ -1,0 +1,33 @@
+{
+  "slug": "escalate-hard-decisions-with-the-advisor-tool-d3348aaa",
+  "title": "Claude Code 顾问工具：把难题交给 Fable 5.2",
+  "dek": "官方文档说明如何让主模型在关键节点询问更强的顾问。Fable 5.2 可以当顾问，但主模型若已是 Fable 5.2，顾问也只能是 Fable 5.2。该工具已弃用，并给出关闭日期。",
+  "overview": "这篇文档标题是 Escalate hard decisions with the advisor tool。它描述 Claude Code 里的 advisor：主模型在任务中途咨询第二个、通常更强的模型。顾问能看到完整对话，包括每次工具调用和结果，再把建议交回主模型。文档把 Fable 列为可担任顾问的模型，并单独写了 Fable 5.2 的版本要求和用量积分同意。",
+  "background": "文档说顾问适合长、多步任务：多数回合是常规工作，但方案质量决定结果。例子包括大型重构、错误反复出现的调试，以及希望在宣布完成前做独立检查的任务。短任务、或每个回合都需要最强模型的工作，文档建议改用 /model 换主模型。文档同时写明：Claude Code 里的顾问已弃用。Claude 订阅和 Anthropic Console 账号在 2027 年 1 月 5 日 UTC 关闭；通过 AWS Marketplace 计费的企业组织在 2027 年 1 月 20 日 UTC 关闭。Claude Platform on AWS 以及 Anthropic 托管的 Google Cloud 上的 Claude 模型，在 Claude Code v2.1.353 或更高版本时于 2027 年 1 月 20 日 UTC 关闭。文档建议改选一个足够强的单一主模型。若关闭后仍要用，可把环境变量 CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR 设为 1 并重启，这要求 Claude Code v2.1.353 或更高。",
+  "what_was_built": "这不是某个用户作品，而是一套官方工作流。顾问在 Anthropic 基础设施上作为服务端工具运行，订阅和 API 计费账号都能用。用户选择顾问模型，Claude 决定何时调用。文档给出三种启用方式：会话中用 /advisor，在设置里写 advisorModel，或启动时加 --advisor。关闭用 /advisor off，或在选择器里选 No advisor。也可用 CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1 彻底关掉。",
+  "tools_and_models": "文档点名的产品是 Claude Code。顾问可用别名 fable、opus、sonnet，也可写完整模型 ID。Fable 5.2 需要 Claude Code v2.1.321 或更高；Fable 5.1 需要 v2.1.257 或更高。主模型与顾问有能力排序：顾问必须不低于主模型。表中写明，主模型为 Fable 5.2 时，可接受的顾问只有 Fable 5.2。Haiku 4.5 可以调用顾问，但不能当顾问。子代理会继承已配置的顾问，并按自己的模型做同样的配对检查。",
+  "process_steps": [
+    "确认账号走 Anthropic API、Claude Platform on AWS，或 Anthropic 托管的 Google Cloud Claude 模型。文档写明顾问不在 Amazon Bedrock、Google Cloud 的 Agent Platform 或 Microsoft Foundry 上提供。",
+    "用 /advisor、advisorModel 或 --advisor 指定顾问。无参数的 /advisor 会打开选择器；确认句以 Advisor set to 开头。",
+    "若主模型是 Fable 5.2，只能再选 Fable 5.2 当顾问。文档写 Claude Code 不会把 Opus 或 Sonnet 顾问接到 Fable 主模型上。",
+    "部分套餐要把 Fable 顾问用量记到 usage credits。尚未同意时，/advisor fable 不会保存；若 Fable 已写在 advisorModel 里，请求会在没有顾问的情况下发出。同意方式是运行 /model fable 并选择继续使用 Fable。",
+    "长任务里，模型往往在定方案前、错误反复出现时、或准备宣布完成前询问顾问。也可以在提示里直接要求 consult the advisor before you continue。没有设置可以强制或限制调用次数。",
+    "会话里会出现 Advising 行。结果分 Reviewed、Declined、Unavailable。可读建议可按 Ctrl+O 查看。"
+  ],
+  "prompt_or_method_notes": "文档说调用时机由模型决定，不是固定规则。主模型通常会听从顾问，但若建议与证据冲突，例如建议的步骤执行失败，或文件内容与建议不符，主模型会指出冲突，而不是无条件照做。启用或关闭顾问不会使主模型的提示缓存失效；顾问自己读取对话则每次都重新处理，调用之间不复用缓存。",
+  "result": "公开结果是一份仍可查阅、但已标记弃用的操作说明。它把 Fable 5.2 明确写成顾问选项，并给出配对表、计费方式和界面反馈。文档没有给出某次真实项目的耗时、费用或成功率。",
+  "limitations": "工具已弃用并有关闭日期。主模型不支持顾问、请求的模型不能当顾问、availableModels 白名单排除该模型，或请求 Fable 但尚未完成用量积分同意时，带 --advisor 的前台启动会报错退出；后台会话则会在没有顾问的情况下启动。若顾问能力低于主模型，会话仍会启动，但主模型不带顾问。API 若拒绝已挂上的配对，Claude Code 会去掉顾问重发，用户可能看不到错误。除非在 AWS 或 Anthropic 托管的 Google Cloud 上，顾问还依赖从 Anthropic 拉取的功能开关；关掉该拉取的变量（例如 DISABLE_TELEMETRY）会让会话没有这个开关。",
+  "how_to_try": "阅读 https://code.claude.com/docs/en/advisor 。在支持的 Claude Code 会话里可试 /advisor fable。试用前先看文档里的弃用日期、Fable 版本要求和用量积分同意。不要把这次文档阅读当成对某次项目效果的复测。",
+  "who_its_for": "适合已经在用 Claude Code、想在关键节点请更强模型看一眼完整对话的人。它不适合寻找某个现成游戏或演示站的读者。",
+  "source_notes": "全文依据 2026 年 12 月重新打开的 advisor 文档。日期、版本号、配对表和弃用说明都来自该页。没有另外打开 Claude API 的 advisor 工具页去核对响应里的用量字段。",
+  "sources": [
+    "https://code.claude.com/docs/en/advisor",
+    "https://code.claude.com/docs/en/advisor.md"
+  ],
+  "unknowns": [
+    "文档没有给出顾问调用的典型次数、延迟或单次费用。",
+    "关闭日期之后，环境变量续用在各套餐上是否仍可用，本次没有实测。",
+    "没有打开 API 文档核对 advisor token 在响应里如何报告。"
+  ],
+  "detail_level": "source-read"
+}

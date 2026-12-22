@@ -1,0 +1,50 @@
+{
+  "slug": "can-ai-build-a-real-minecraft-dimension-d71fcd05",
+  "title": "同一提示、最高 effort：让两个 Claude 各做一版我的世界维度",
+  "dek": "vis 让 Fable 5.2 和 Opus 5.5 用同一提示、最高 effort、不限时，各做一个带新方块、生物、物品和天空鲸鱼 boss 的真实模组，再亲自进去打。",
+  "overview": "YouTube 频道 vis 发布《Can AI Build a Real Minecraft Dimension?》，时长约 945 秒。简介写：我的世界要到 2027 年才会再出新维度，所以作者让两个 AI 各自做一版。Claude Fable 5.2 和 Claude Opus 5.5 拿到同一提示，都是 max effort、不限时，任务是做出真正的模组，包含自己的方块、生物、物品和天空鲸鱼 boss。然后作者必须把两边都玩一遍，并尝试打倒它们。简介给出模组和完整提示的领取页，并写明运行条件是 Minecraft Java Edition 26.3，加上 Fabric Loader 和 Fabric API，安装步骤在该页。作者同时声明这些是粉丝模组，不是 Mojang 或 Microsoft 的官方产品。章节依次为：介绍、进入维度 A、探索维度 A、维度 A 的 boss、进入维度 B、探索维度 B、维度 B 的 boss、哪边赢。置顶评论再次给出模组和提示地址，并说作者自己没能在不掉下去的情况下打过鲸鱼 boss。",
+  "background": "这是同题对照，比较的是两个 Claude 模型，而不是 Fable 对其他厂商模型。作者把任务设成“真实模组”，而不是只做一段展示视频。目录把它归到 game。",
+  "what_was_built": "两边各自交出一个可安装的我的世界模组，都应包含独立方块、生物、物品和天空鲸鱼 boss。视频按维度 A、维度 B 分别展示进入方式、探索过程和 boss 战。简介没有写哪边对应哪个模型，需要看片才能对应。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Minecraft Java Edition 26.3",
+    "Fabric Loader 与 Fabric API",
+    "max effort，不限时"
+  ],
+  "process_steps": [
+    "给两个模型同一提示，effort 都开到 max，不设时限。",
+    "要求做出真实模组：自有方块、生物、物品和天空鲸鱼 boss。",
+    "作者分别进入两个维度，探索后再打各自的 boss。",
+    "最后比较哪边更好。简介没有写出胜负结论。",
+    "观众可从作者给出的页面领取两个模组和完整提示，并按该页步骤安装。"
+  ],
+  "prompt_or_method_notes": "简介承诺提供 exact prompt，但观看页本身没有贴出提示全文。本次没有打开领取页核对提示。运行客户端、是否多轮、是否人工改模组，简介都没写。",
+  "result": "公开结果是一条约 15 分 45 秒的试玩对照视频，以及作者提供的两个可玩模组入口。作者在置顶评论承认自己没能干净利落地打过鲸鱼 boss。",
+  "limitations": "本次没有安装模组，也没有观看完整成片，因此不能转述哪边获胜或两边维度的具体差异。提示全文在第三方页面，观看页未直接给出。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=yudh_QOKFrM 。若要自己玩，按简介前往 https://visbuilds.com/v/real-minecraft-dimension/ 领取模组和提示，并准备 Java 版 26.3 与 Fabric。",
+  "who_its_for": "想看大模型能否做出可安装、可战斗的我的世界模组，并接受同题对照的玩家和开发者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、简介、章节、时长和置顶评论。没有把视频口播写成已核验细节。高清截图来自该观看页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=yudh_QOKFrM",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://visbuilds.com/v/real-minecraft-dimension/",
+      "role": "author-promised-mods-and-prompt",
+      "accessed": "2026-12-21",
+      "note": "简介和置顶评论给出的领取页。本次没有打开该页核对提示和安装步骤全文。"
+    }
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "维度 A / B 分别对应哪个模型。",
+    "作者最终判定谁赢。",
+    "制作耗时和费用。",
+    "是否经过人工修改。",
+    "领取页当前是否仍可下载。"
+  ],
+  "detail_level": "medium"
+}

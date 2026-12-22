@@ -1,0 +1,34 @@
+{
+  "slug": "ironvale-8982d71f",
+  "title": "Ironvale：21 条短提示做成的三维即时战略，仓库写每一行都由 Fable 5.2 完成",
+  "dek": "SharpWizard 的仓库写明，这款浏览器三维即时战略由 Claude Fable 5.2 在 Claude Code 中根据 21 条白话请求写成，没有游戏引擎，也没有人手写代码。",
+  "overview": "可玩页写 Built entirely with Claude Fable 5.2 in Claude Code。游戏内容是采集、建造、经过三个时代并击败 Crimson March。可以玩故事战役，也可以在五种地图、四种尺寸上打遭遇战。README 后来把战役扩成三条、共 10 章，并说明当前面向带鼠标键盘的电脑。",
+  "background": "仓库创建于 2026-11-11。三维模型来自 poly.pizza 上的开放授权作品，包括 CC0 和需要署名的 CC-BY 3.0。原始 glb 不在仓库里，只保留烘焙后的模型包。完整提示列表在 PROMPTS.md。",
+  "what_was_built": "一款可在浏览器玩的 RTS，另有可离线运行的 Windows 单文件 Ironvale.exe。功能包括科技树、编队、攻击移动、昼夜、天气、存档和教程提示。五个阵营各有独特单位和建筑。",
+  "tools_and_models": "Claude Fable 5.2、Claude Code、three.js r128。模型来自 Quaternius、Kenney 等作者。",
+  "process_steps": [
+    "作者用 21 条短的白话请求驱动 Fable 5.2。",
+    "模型写出游戏代码，并使用下载后烘焙的开放模型。",
+    "做出故事战役和遭遇战。",
+    "加入地图主题、野生动物、建筑升级和视角控制。",
+    "把游戏发布到 GitHub Pages，并提供 Windows 便携程序。",
+    "在 PROMPTS.md 中公开全部提示和自制建议。"
+  ],
+  "prompt_or_method_notes": "仓库说提示是短的 plain-language requests，全文在 PROMPTS.md。本文没有把 21 条提示逐条抄出。",
+  "result": "试玩页可打开。README 写若帧率持续低于 26 fps，会自动降低画质。电脑玩家若没有城镇中心且士兵少于 3 人，45 秒后投降。本次没有打完一局。",
+  "limitations": "触控和小屏布局存在，但作者写尚未在真实手机或平板上测试，因此暂不支持移动端。没有制作时长和费用。本次没有逐条阅读 PROMPTS.md 全文。",
+  "how_to_try": "玩 https://sharpwizard.github.io/ironvale/ 。仓库 https://github.com/SharpWizard/ironvale 。Windows 程序在 latest release。",
+  "who_its_for": "想看多轮短提示如何堆出一款完整浏览器 RTS，并且模型资产来自开放库的人。",
+  "source_notes": "依据可玩页、仓库 README 和提交说明。",
+  "sources": [
+    "https://sharpwizard.github.io/ironvale/ironvale.html",
+    "https://github.com/SharpWizard/ironvale",
+    "https://sharpwizard.github.io/ironvale/"
+  ],
+  "unknowns": [
+    "21 条提示的全文细节",
+    "制作时长和费用",
+    "人工是否改过任何代码"
+  ],
+  "detail_level": "source-read"
+}

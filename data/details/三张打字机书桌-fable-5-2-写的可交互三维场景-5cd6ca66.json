@@ -1,0 +1,38 @@
+{
+  "slug": "三张打字机书桌-fable-5-2-写的可交互三维场景-5cd6ca66",
+  "title": "三张打字机书桌：1897、1927、1962，声音和音乐都由代码生成",
+  "dek": "README 写这是浏览器里的三张书桌，每张都有可打字的打字机、同时代的唱机和一间房间。三维场景用 three.js，声音和音乐在运行时由代码生成，仓库里没有音频文件和图像文件。文中写明 Written by Claude Fable 5.2。",
+  "overview": "仓库 az9713/fable-5.2-typewriter-demos 的线上演示是 https://az9713.github.io/fable-5.2-typewriter-demos/ 。三套场景分别是 1897 年的新闻编辑部、1927 年的写作间和 1962 年的办公室，对应 Remington Standard No. 2、Remington Portable No. 2 和 IBM Selectric。作者写灵感来自 Claire Vo 在 How I AI 的评测视频。",
+  "background": "页面可以从磁盘直接打开，不需要本地服务器，但需要联网加载 three.js 0.186.1。第一次按键或点击只启动机器和声音，不会打出字。1897 和 1927 的机器在打得太快时会卡键，README 写真实机器也是这样。",
+  "what_was_built": "三个可切换的交互场景，三种视图：Machine、Line 和 Room。功能包括新纸、把纸页存在浏览器里并导出、触屏键盘、两套机器声音，以及 listen.html 试听页。检查脚本用数字核对声音和机械，不检查画面。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "three.js 0.186.1",
+    "代码合成的声音和音乐"
+  ],
+  "process_steps": [
+    "README 声明代码由 Fable 5.2 写成。",
+    "没有公布提示或会话。",
+    "使用者打开线上演示，或下载后直接打开 index.html。",
+    "可用 Node 运行 check.mjs 等脚本。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。reference.md 被写成对机器、唱机和房间的研究笔记，并标明哪些数值是估计。",
+  "result": "公开结果是可打开的演示和一份写明限制的 README。本次没有实际打字试听。",
+  "limitations": "许多机械和声音数值是估计。某些音乐种子会丢掉第一个低音或和弦。1927 的 Line 视图里色带导轨会挡住第二行开头。触屏没有在真机上测过。帧率只在一台带独立显卡的笔记本上测过。",
+  "how_to_try": "打开 https://az9713.github.io/fable-5.2-typewriter-demos/ ，或阅读 https://github.com/az9713/fable-5.2-typewriter-demos 。",
+  "who_its_for": "想看无素材三维场景如何把老式打字机做成可交互页面的读者。",
+  "source_notes": "依据 GitHub README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/az9713/fable-5.2-typewriter-demos",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和耗时。",
+    "作者是否改过模型写出的代码。",
+    "实测帧率的具体数字。"
+  ],
+  "detail_level": "high"
+}

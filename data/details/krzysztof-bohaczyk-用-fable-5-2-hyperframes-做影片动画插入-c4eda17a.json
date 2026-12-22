@@ -1,0 +1,41 @@
+{
+  "slug": "krzysztof-bohaczyk-用-fable-5-2-hyperframes-做影片动画插入-c4eda17a",
+  "title": "Krzysztof Bohaczyk 用 Fable 5.2 和 HyperFrames 做影片动画插入",
+  "dek": "波兰语教程说明：插入镜头不用图形软件，图形和声音一起生成。流程是参考、把风格存成 skill、分镜、出图和出声，最后在 HyperFrames 里做成动画并渲染 MP4。",
+  "overview": "Krzysztof Bohaczyk 在 2026 年 11 月 24 日发布约 18 分 27 秒的教程，标题大意是 Claude Fable 5.2 很擅长做动画。说明写他影片里的插入镜头不靠图形软件，连图形和声音一起完成。步骤包括：参考，把风格存成 skill，分镜，图形和声音，最后用 HyperFrames 做动画并渲染 MP4。Higgsfield MCP 让 Claude 在一次对话里写动画，并自己生成图形和音效；说明称可访问三十多种图像、视频和声音模型，不必自备 API 密钥。一条插入镜头的图形和声音花费不到 13 点额度。作者推荐 Higgsfield Ultra。说明提供本集全部提示的 artifact 链接，以及 HyperFrames 的 Claude Code 插件安装命令。材料与 Higgsfield 合作。本次没有看完波兰语口播，也没有打开提示 artifact。",
+  "background": "章节先问这段动画如何做成、影片为何需要插入镜头、Fable 5.2 能做什么，然后比较 HyperFrames 和 Remotion，再讲如何接入 MCP、如何保存风格、为何先做分镜、如何生成图形和声音、如何组装和检查，以及起步须知和套餐选择。",
+  "what_was_built": "一套给影片加动画插入的工作流，以及教程里展示的那段动画。说明没有单独给出成片下载。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Higgsfield MCP",
+    "HyperFrames，说明写用 HTML 做动画，可预览时间线并渲染 MP4",
+    "Claude Code 插件形式的 HyperFrames"
+  ],
+  "process_steps": [
+    "先准备参考，并把动画风格保存为 skill。",
+    "在生成任何东西之前先做分镜。",
+    "在对话里通过 Higgsfield MCP 生成图形和声音。",
+    "用 HyperFrames 组装动画，预览时间线，渲染 MP4。",
+    "作者称会检查动画。检查标准没有写在说明里。"
+  ],
+  "prompt_or_method_notes": "提示按说明放在 https://claude.ai/artifact/5zpnEof6e24W4VhexFx3Tk ，本次没有打开。不到 13 credits 是作者对这一条插入镜头的估算。",
+  "result": "公开结果是教程视频、提示链接和插件安装命令。",
+  "limitations": "口播未看完。合作内容可能影响套餐推荐。没有美元费用。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=phXw2gqKGK8 。说明中的插件命令是 claude plugin marketplace add heygen-com/hyperframes 以及 claude plugin install hyperframes@hyperframes。",
+  "who_its_for": "想在讲解视频里加代码动画插入、并让模型一并生成图和声音的作者。",
+  "source_notes": "依据 2026-12-21 打开的视频说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=phXw2gqKGK8",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示 artifact 的正文。",
+    "成片是否另有下载。",
+    "人工修改比例。",
+    "整集制作总费用。"
+  ],
+  "detail_level": "medium"
+}

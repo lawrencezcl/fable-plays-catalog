@@ -1,0 +1,41 @@
+{
+  "slug": "claude-devri-m-yaptı-fable-5-2-three-js-48d972ff",
+  "title": "土耳其语拆解：Fable 5.2 带起的 Three.js 作品潮，以及“一条提示做完”是否属实",
+  "dek": "Forn AI 发布约 11 分钟视频，逐条打开别人用 Fable 5.2 和 Three.js 做的场景、游戏、房间短片、传送门和 splat 街道，并对照自己的刹车街道短片初稿和终稿。",
+  "overview": "视频发布于 2026-11-16，时长 654 秒。简介用土耳其语说明：先解释 Three.js 是什么，再给出下载量变化。作者写 Three.js 包的月下载量在 2025 年 5 月是 790 万，2026 年 10 月是 1.025 亿，并附上 npm 下载接口。随后拆解幻想场景、蠕虫游戏、代码房间短片、世界间传送门、Atlas 世界模型和 splat 街道。",
+  "background": "这是一条评论和拆解视频，不是单一作品发布。简介写明：片中展示的例子属于原作者，只用短片段做评论；频道自己的作品只有刹车街道短片，以及为本视频搭建的三维讲解场景。",
+  "what_was_built": "一条导览视频。被点名的公开作品包括 Scott 的 Astral Realm、Amir Mušić 的 Worm Rider、Leon Lin 的 Room at Dawn 和 Unsung Vale，以及 Ian Curtis 的传送门和三种风格街道等。",
+  "tools_and_models": "Fable 5.2、Three.js。简介还提到 Blender、Gaussian splatting、Atlas、Spark 2.0，以及 three.js r186 的 splat 支持。",
+  "process_steps": [
+    "说明 Fable 5.2 与 Three.js 热潮。",
+    "解释 Three.js，以及这波热潮如何开始。",
+    "拆解幻想场景和蠕虫游戏。",
+    "拆解用代码搭建的房间短片。",
+    "讨论使用现成零件会不会让工作变小。",
+    "拆解世界间传送门。",
+    "解释 Atlas 世界模型和 splat。",
+    "展示 Atlas 加 Fable 做出的可走街道。",
+    "追问“一条提示就做完了”是否成立，并给出时长和修改轮次。",
+    "对照自己刹车短片的第一版和最终版。",
+    "讨论 Three.js 能否替代 Blender。",
+    "用产品页、包装原型和讲解短片说明可以从哪里开始。"
+  ],
+  "prompt_or_method_notes": "简介把“一条提示”当成需要核对的说法，并说会展示背后的时间和修改轮次。具体数字若只在正片里，本文不补写。",
+  "result": "公开页给出完整章节和原作者链接。查阅时播放约 1.06 万。本次没有逐条重做这些作品。",
+  "limitations": "下载量数字来自作者引用的 npm 数据，本次没有重新拉取。本文没有看完正片，因此不转述片中对各作品的具体批评。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=r6Jtftdauy4 。简介里列出了各原作链接，例如 Worm Rider 仓库 https://github.com/amirmushichge/worm-rider 和 Room at Dawn 仓库 https://github.com/Leonxlnx/room-at-dawn 。",
+  "who_its_for": "想把最近的 Three.js 演示放回原作者和修改过程里看的人。",
+  "source_notes": "依据 YouTube 标题、简介、章节和作者列出的来源链接。",
+  "sources": [
+    "https://www.youtube.com/watch?v=r6Jtftdauy4",
+    "https://github.com/amirmushichge/worm-rider",
+    "https://github.com/Leonxlnx/room-at-dawn",
+    "https://github.com/Leonxlnx/unsung-vale"
+  ],
+  "unknowns": [
+    "正片中给出的各作品制作时长",
+    "作者自己刹车短片用了哪一次模型会话",
+    "npm 下载量是否按作者引用的区间复核"
+  ],
+  "detail_level": "source-read"
+}

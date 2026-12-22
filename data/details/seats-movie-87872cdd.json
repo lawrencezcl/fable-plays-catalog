@@ -1,0 +1,33 @@
+{
+  "slug": "seats-movie-87872cdd",
+  "title": "seats.movie：作者称 Claude Fable 5.2 连续跑了多日，做出选座网站和应用",
+  "dek": "Sunith 在 2026-11-19 发帖写 What happens Claude Fable 5.2 runs 24x5 days，并给出网站、iOS 应用和 Android 应用。网站本身是免费的影院选座和三维座位预览工具。",
+  "overview": "seats.movie 首页写：在订票前用三维查看座位；系统会检查你所在城市的每一场，找出仍空着的最佳座位，标准是居中、距离合适、座位相邻。页面列出孟买、德里、班加罗尔等印度城市。另有 iPhone 和 Android 应用入口，以及 Chrome 扩展，可在 BookMyShow 和 District 上叠加三维座位视图。",
+  "background": "作者帖把制作周期写成 24 乘 5 天，也就是按帖面理解是连续多日运行。网站页脚写明与任何订票站或院线无隶属、无背书。产品定位是先选座，再去原订票站下单。",
+  "what_was_built": "一个按城市搜索电影和场次的网站，能给仍空着的居中座位排序，提供三维和二维座位图，并有过滤：只要中间、不要太近、座位相邻、价格上限、时段。另有提醒、收藏影院和应用版。",
+  "tools_and_models": "作者帖点名 Claude Fable 5.2。网站页没有再次写模型名。三维座位视图在网页和 Chrome 扩展里提供。",
+  "process_steps": [
+    "作者让 Fable 5.2 按帖面所说连续运行多日。",
+    "做出可公开访问的 seats.movie 网站。",
+    "上线 iOS 和 Android 应用，入口在 seats.movie/get。",
+    "提供 Chrome 扩展，把三维座位视图带到部分订票站。",
+    "用户选好座位后，再到原来的订票网站付款。"
+  ],
+  "prompt_or_method_notes": "帖子没有公开提示词、会话次数或人工改动。网站页也没有制作手记。",
+  "result": "网站、应用入口和扩展说明目前可打开。作者帖查阅时约 1.2 万次观看、133 个赞。本次没有实际选座或安装应用。",
+  "limitations": "“24x5 days”是作者自己的说法，页面没有给出运行日志。座位数据依赖外部影院和订票信息，页脚也声明非官方。",
+  "how_to_try": "打开 https://seats.movie/ ，选择城市和电影。应用入口 https://seats.movie/get 。作者帖：https://x.com/sunithvs_/status/2123496822400532982 。",
+  "who_its_for": "在支持城市看电影、想先看座位视野再订票的人。",
+  "source_notes": "依据网站首页可见文字和作者公开帖。",
+  "sources": [
+    "https://seats.movie/",
+    "https://x.com/sunithvs_/status/2123496822400532982"
+  ],
+  "unknowns": [
+    "提示词和具体开发过程",
+    "24x5 days 的准确含义和是否连续无人值守",
+    "座位数据来源接口",
+    "人工修改幅度"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,462 @@
+{
+  "slice": "01-official",
+  "queries": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/search?q=Fable+5.2",
+    "https://www.anthropic.com/sitemap.xml",
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "https://www.anthropic.com/claude/fable",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/news/announcements",
+    "https://www.anthropic.com/news/product",
+    "https://claude.com/",
+    "https://claude.com/sitemap.xml",
+    "https://claude.com/customers",
+    "https://claude.com/resources/articles",
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2",
+    "https://claude.com/changelog/fast-mode-fable-5-2",
+    "https://code.claude.com/docs/en/changelog",
+    "https://code.claude.com/docs/llms.txt",
+    "https://docs.anthropic.com/en/docs/about-claude/models -> https://platform.claude.com/docs/en/models/overview",
+    "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+    "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2",
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+    "https://platform.claude.com/docs/llms.txt",
+    "https://claude.dev/blog/",
+    "https://www.youtube.com/@claude/search?query=Fable+5.2",
+    "https://www.youtube.com/@anthropic-ai/search?query=Fable+5.2"
+  ],
+  "items": [
+    {
+      "title": "Anthropic 工程师用较早版本 Fable 5.2 把关键生产服务从 Python 迁到 Rust",
+      "category": "coding",
+      "date": "2026-11-09",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "官方发布页称，一组运行较早版本 Fable 5.2 的智能体，把一项关键生产服务从 Python 迁到了 Rust。",
+      "how_zh": "发布页只写到由智能体团队完成迁移，未在该页展开具体仓库、提示词或验收步骤。",
+      "why_zh": "官方把它当作 Fable 5.2 能承担高价值、原本过慢或过贵软件项目的内部例证。",
+      "evaluation_zh": "这是 Anthropic 自己的发布叙述，不是独立复现。页面称迁移后服务更高效、更可靠，启动大约快 26 倍。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "从空文件夹出发，Fable 5.2 协调千余子代理做出可启动的原型操作系统",
+      "category": "coding",
+      "date": "2026-11-09",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "发布页称，一名 Anthropic 工程师让 Fable 5.2 设计原型操作系统；模型从空文件夹起步，协调超过 1000 个子代理，连续工作八天。",
+      "how_zh": "官方描述其写代码、测试和审查，最终做出能在笔记本上启动的系统，包含机器核心、磁盘/键盘/网络驱动、持久文件存储、窗口、登录界面、安装程序和内置 Claude 功能。",
+      "why_zh": "用来展示长时程、多智能体软件工程，而不是单轮补全。",
+      "evaluation_zh": "官方称系统可启动，并附演示视频。这仍是发布方实验，页面未给出独立第三方验收。",
+      "evaluation_basis": "source",
+      "video_url": "https://assets.claude.com/36cbf7ed8431034d95a61bc6757fa975b26f0daf.webm"
+    },
+    {
+      "title": "Unity 创意技术负责人称 Fable 5.2 能从零搭建更高质量 3D 场景并按视觉参考重建体验",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "Sam Zhang, Creative Technologist, Unity（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://www.anthropic.com/claude/fable"
+      ],
+      "summary_zh": "官方发布页引用 Unity 的 Sam Zhang：Fable 5.2 能完成以往模型吃力的任务，最清楚的例子是从零做更高质量 3D 场景，以及按视觉参考重建体验。",
+      "how_zh": "引语称它在更难的游戏开发任务上会持续迭代改进，而不是卡住。页面未给出具体游戏名、引擎版本或可运行产物链接。",
+      "why_zh": "这是官方客户故事里少数直接点到游戏开发与 3D 场景的 Fable 5.2 用例。",
+      "evaluation_zh": "证据是发布页上的具名客户引语，不是公开可玩的成品说明。claude.com 上检索到的 Unity 客户页返回 404，未能另核一份独立客户长文。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Uber 工程师称用 Fable 5.2 跑完 10–12 小时安全审计并产出修复 PR",
+      "category": "workflow",
+      "date": "2026-11-09",
+      "author": "Andrew Mager, Staff Engineer, Agentic Systems, Uber（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "发布页引用 Uber 的 Andrew Mager：他让 Fable 5.2 跑了一次约 10 到 12 小时的安全审计，模型派出约 170 个审查代理，交回书面报告、修复拉取请求和一份政策提案。",
+      "how_zh": "引语强调它会做到任务真正完成，而不是停在看起来合理的检查点，并能自我纠正、承认缺口。",
+      "why_zh": "展示长时间无人值守审计与文档密集工作流。",
+      "evaluation_zh": "这是官方刊出的客户引语。同一发布页也写明 Fable 5.2 的防护会拦截大多数网络安全相关任务，因此该引语与产品防护说明需要对照阅读，不能直接当成可复现的攻防教程。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Oracle 用 Fable 5.2 生成能算出正确国家债务汇总的企业 SQL",
+      "category": "app",
+      "date": "2026-11-09",
+      "author": "Liyu Gong, Senior Manager of Machine Learning, Oracle（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "Oracle 的 Liyu Gong 在发布页表示，一次把国家债务摘要、还款记录和区域基准合在一起的测试里，Fable 5.2 生成的 SQL 返回了预期结果。",
+      "how_zh": "引语称另外两个模型生成的 SQL 也能跑通，但把国家级汇总金额加错，结果约为预期的 5 到 8 倍。",
+      "why_zh": "用来说明企业 SQL 生成里，算对业务口径比“能执行”更重要。",
+      "evaluation_zh": "官方客户引语，未公开完整查询、表结构或第三方复测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "iGent 称 Fable 5.2 单次会话做出核心可被机器证明的虚拟机监视器",
+      "category": "coding",
+      "date": "2026-11-09",
+      "author": "Sean Ward, Co-Founder and CEO, iGent（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://www.anthropic.com/claude/fable"
+      ],
+      "summary_zh": "iGent 联合创始人兼 CEO Sean Ward 称，Fable 5.2 在单次会话中做出 hypervisor，其核心被数学证明能把共享一台机器的虚拟计算机隔离开。",
+      "how_zh": "引语称有超过 3500 条机器检查证明覆盖各种情况，而不只是抽测；并称模型能把大问题拆成可证明的片段再拼回去。",
+      "why_zh": "把形式化验证和系统软件构建放在同一个官方客户故事里。",
+      "evaluation_zh": "官方刊出的客户说法，页面未附证明仓库或独立审计报告。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Snowflake 称 Fable 5.2 在 103 道数据工程基准上表现最强",
+      "category": "coding",
+      "date": "2026-11-09",
+      "author": "Bala Kasiviswanathan, VP of AI and Developer Experience, Snowflake（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "Snowflake 的 Bala Kasiviswanathan 称，Fable 5.2 是他们在开源基准 data-eng-bench（103 道数据工程题）上测到的最强模型。",
+      "how_zh": "引语称它在重复运行中稳定解题，并通过了他们给出的全部交互式编程任务。",
+      "why_zh": "对应数据工程编码，而不是泛泛的“更聪明”。",
+      "evaluation_zh": "客户自建基准上的官方引语。已打开的 claude.com/customers/snowflake 页面未出现 Fable 5.2 字样，不能当作同一份 5.2 客户长文。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Jump Trading 在接近自有量化研究的代理评测里，让 Fable 5.2 同时承担写代码、协调、规划和提交任务",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Anthropic；Lucas Baker, Head of LLM R&D, Jump Trading（引用于发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "发布页称 Jump Trading 用接近其量化研究任务的代理评测来试 Fable 5.2，并把它放进类似自家研究流程的 harness。",
+      "how_zh": "官方写到，有一次运行里模型同时扮演写代码、协调、规划和提交任务的角色；以往模型往往要人工按各模型长短重新分配角色。Jump 的 Lucas Baker 还称，内部研究自动化基准上它比第二名低约 10% 误差。",
+      "why_zh": "展示研究系统里多角色协作，而不只是单点答题。",
+      "evaluation_zh": "发布方转述加客户引语，未公开该内部基准细节。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Balyasny 用 Fable 5.2 追查一家机构如何测试核心系统集成，并指出提问本身可能误导",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Ashish Malik, AI Researcher, Balyasny Asset Management（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "Balyasny 的 Ashish Malik 称，一次评测里他们让 Fable 5.2 调查某机构如何测试核心技术系统中的新集成。",
+      "how_zh": "引语称模型追到了正确来源，没有夸大证据，并指出问题的提法可能误导。",
+      "why_zh": "投研场景里，官方强调克制和不把未知说成已知。",
+      "evaluation_zh": "客户引语，未给出被调查机构或完整问答记录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Discovered Materials 称 Fable 5.2 把 Quantum ESPRESSO 声子计算平均加速约 36 倍",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Akash Ramdas, Co-Founder, Discovered Materials（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://www.anthropic.com/claude/fable"
+      ],
+      "summary_zh": "Discovered Materials 联合创始人 Akash Ramdas 称，Fable 5.2 把 Quantum ESPRESSO 的声子代码在同一块 GPU 上平均加速到原版的约 36 倍。",
+      "how_zh": "引语称 13 个基准用例从 3.3 小时降到不到 4 分钟，并称这一加速比 Fable 5.1 高 3 到 4 倍。",
+      "why_zh": "材料筛选里声子计算很贵，实验室常因此跳过稳定性检查；该故事针对的是把既有科研代码跑快。",
+      "evaluation_zh": "客户引语中的性能数字，页面未附完整优化补丁或独立复测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "IMC 称 Fable 5.2 在四道已完成的量化研究题中有三道刷新最好成绩",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Marquis Wong, Principal AI Engineer, IMC（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "IMC 的 Marquis Wong 称，Fable 5.2 延续了 Fable 5.1 提出新研究想法的趋势，并在他们已完成的四道量化研究题里有三道拿到新的最好成绩。",
+      "how_zh": "引语称它既保留了他们欣赏的 Fable 5.1 洞见，又提出第二个全新角度；他们希望把它用于高影响、长时程研究，或协调其他模型团队。",
+      "why_zh": "量化研究场景下的官方客户反馈。",
+      "evaluation_zh": "客户自评，题目内容和评分方式未公开。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Harvey 称 Fable 5.2 在 I-9 合规审查中给出更可执行的纠正指引",
+      "category": "workflow",
+      "date": "2026-11-09",
+      "author": "Niko Grupen, Head of AI Research, Harvey（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://www.anthropic.com/claude/fable"
+      ],
+      "summary_zh": "Harvey 的 Niko Grupen 称，在一次 I-9 合规审查中，Fable 5.2 给客户的方向比 Fable 5.1 更清楚。",
+      "how_zh": "引语称它指出需要立即处理的员工，并说明每项问题如何纠正、该由谁行动。",
+      "why_zh": "法律工作流里，官方强调可执行的实务指引，而不是泛泛合规摘要。",
+      "evaluation_zh": "客户引语，不是公开的完整审查样本。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fundamental Research Labs 用 Fable 5.2 从 10-K 填预测模型并核对加总错误",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Jeffrey Liu, Member of Technical Staff, Fundamental Research Labs（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "Fundamental Research Labs 的 Jeffrey Liu 称，有一项任务要求 Fable 5.2 把公司 10-K 财务数据填进预测模型。",
+      "how_zh": "模板没写某指标该用报告值还是计算值；引语称模型从单元格格式推断作者意图，发现分区数字加总对不上报告总额，并且每个单元格都填对了。他们称其评测得分 91%，第二名 86%。",
+      "why_zh": "财务文件到模型表格的判断题，而不只是摘录。",
+      "evaluation_zh": "客户评测数字与个案描述，完整评测集未在该页公开。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Box 称 Fable 5.2 在贷款申请材料中发现工资入账与银行余额不一致",
+      "category": "workflow",
+      "date": "2026-11-09",
+      "author": "Yashodha Bhavnani, VP of AI Products, Box（引用于 Anthropic 发布页）",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "Box 的 Yashodha Bhavnani 称，测试中 Fable 5.2 能找出不一致、贯通整套文件，并按证据调整建议。",
+      "how_zh": "举例是审阅贷款申请附件时，它标出工资入账和银行对账单余额对不上，方便核贷人员决定下一步查什么。",
+      "why_zh": "文档工作流里的交叉核对，而不是单文件摘要。",
+      "evaluation_zh": "客户测试引语。已打开的 claude.com/customers/box 页面未出现 Fable 5.2。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 按短提示设计三台可工作的电子原型：音箱电话、语音助手中枢和掌上虚拟宠物",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "Anthropic Science；合作方 Diode Computers",
+      "source_urls": [
+        "https://www.anthropic.com/research/claude-electronics-design",
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://www.youtube.com/watch?v=vdYynH177h0"
+      ],
+      "summary_zh": "Anthropic 与 Diode 合作，让 Fable 5.2 设计三台电子设备：USB 音箱电话、家用语音助手中枢和电池供电的掌上虚拟宠物。官方称原型在数周使用后仍能工作。",
+      "how_zh": "研究页写明，模型根据简短提示写规格、画原理图、布局并布线四层电路板、做可 3D 打印外壳、写固件并准备物料清单；Diode 按设计文件制板，并在模型指导下组装测试。板上无需电气修改即可工作。",
+      "why_zh": "把硬件工程从读手册推进到可制造原型，是发布期最完整的实物演示之一。",
+      "evaluation_zh": "官方与合作方报告。页面同时写明这些仍是早期原型，尚未做电气验证、天线调试、热测试或认证，也不是量产设计。YouTube 官方频道 Claude 于 2026-11-09 发布语音助手中枢演示，说明由一段话提示完成布线、CAD 外壳和固件。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=vdYynH177h0"
+    },
+    {
+      "title": "约 1000 个早期 Fable 5.2 智能体在约 30 小时内形式化费马大定理证明",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Anthropic；claude.dev 博文作者 Barry Zhang、Tianyi Peng、Elle Najt、Keller Scholl、Lance Martin",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+        "https://claude.dev/blog/unhobbling-agent-harnesses/",
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      "summary_zh": "发布页称，一支约 1000 个 Fable 5.2 代理的团队在 30 小时内完成费马大定理的形式化；claude.dev 技术博文把同一实验写成 28.7 小时，并说明用的是早期版本 Fable 5.2。",
+      "how_zh": "博文称每个代理在无网络沙箱中工作，命令和改文件先经分类器检查；团队拿到 60 条待证陈述、一句经典路线草图、相关定义和先前形式化中的 47 条已证引理，并被指定领导与协助角色，其余如何证明和如何组织由代理自己决定。它们用 shell、Lean、Git 和共享 Postgres 协作。",
+      "why_zh": "对照 9 月那次依赖专用平台和研究者指导、历时 11 天的形式化，展示更通用工具下的长时程多智能体协作。",
+      "evaluation_zh": "官方实验报告。发布页写 30 小时，博文写 28.7 小时，并称输出 token 约为原先三分之一、证明长度约为七分之一。同设置下 Opus 5.5 在 18 小时完成约 26%，再给 12 小时后几乎没有继续推进。这不是新的数学证明，而是把已有证明写成可机器检查的形式。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 控制机器人完成魔方、拧瓶盖和画机器人等任务",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "发布页称，Fable 5.2 控制的机器人完成了解魔方、拧开瓶盖、画一幅机器人图等任务，且这些机器人任务并非专门训练过。",
+      "how_zh": "页面附演示视频，并报告公开基准 RoboDojo Sim：用相机图像控制模拟双臂机器人。官方内部按最高可用 effort 运行，Fable 5.2 得 64.9%。",
+      "why_zh": "把模型能力从软件延伸到实体操作演示。",
+      "evaluation_zh": "官方演示与内部跑分。发布页脚注说明 RoboDojo 分数来自 Anthropic 自己的运行，且各模型用最高可用 effort。",
+      "evaluation_basis": "source",
+      "video_url": "https://assets.claude.com/55746b9b0dd3e76d36a38998162cc852d5f92edc.webm"
+    },
+    {
+      "title": "claude.dev 演示：Fable 5.2 把街巷照片写成绘图程序逐层画完",
+      "category": "coding",
+      "date": "2026-11-09",
+      "author": "Addy Osmani；演示作者 Lance Martin（claude.dev）",
+      "source_urls": [
+        "https://claude.dev/blog/which-claude-model-should-you-build-with/"
+      ],
+      "summary_zh": "Anthropic 开发者博客 claude.dev 的模型选择文章展示：Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2 各自根据一张街巷照片，写出调用自写绘图引擎的 Python 程序，从第一层画到成品。",
+      "how_zh": "文章把这组并排结果标为 Demo by Lance Martin，用来比较不同模型在同一视觉重建任务上的产出，而不是单独的产品发布会。",
+      "why_zh": "这是官方开发者博客上可核对的具体演示，对应“用代码生成图像/视觉重建”。",
+      "evaluation_zh": "官方博客演示，页面未给出完整源码仓库或第三方评分。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "claude.dev 演示：Fable 5.2 用十六种画法展示游戏引擎如何构建一个 3D 世界",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "Addy Osmani；演示作者 Dan Fein（claude.dev）",
+      "source_urls": [
+        "https://claude.dev/blog/which-claude-model-should-you-build-with/"
+      ],
+      "summary_zh": "同一篇官方开发者博客写明：Fable 5.2 展示游戏引擎如何构建世界，把同一个 3D 场景画成十六种样子，从线框、像素画到光线追踪，并标注每种技法。",
+      "how_zh": "文章将其标为 Demo by Dan Fein，作为模型能力对照图，而不是一款可下载游戏的发行说明。",
+      "why_zh": "官方材料里与游戏引擎/3D 场景直接相关的演示。",
+      "evaluation_zh": "官方博客图示说明，页面没有给出可运行游戏链接或独立评测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "claude.dev 演示：同一项目里由 Fable 5.2 负责把网店从 JavaScript 迁到 TypeScript",
+      "category": "coding",
+      "date": "2026-11-09",
+      "author": "Addy Osmani；演示作者 Dan Fein（claude.dev）",
+      "source_urls": [
+        "https://claude.dev/blog/which-claude-model-should-you-build-with/"
+      ],
+      "summary_zh": "claude.dev 用一个项目演示四款模型分工：Fable 5.2 把在线商店从 JavaScript 迁到 TypeScript，Opus 5.5 做月订阅，Sonnet 5.5 写商品页，Haiku 5.5 分类客户消息。",
+      "how_zh": "文章写明 Opus 5.5 要等 Fable 5.2 的新代码到位后才开始做功能，用来说明按任务难度拆分模型，而不是全程只用最贵模型。",
+      "why_zh": "这是官方给出的 Claude Code / 平台工作流示例，任务本身是具体的代码迁移。",
+      "evaluation_zh": "官方教学演示，不是第三方客户上线报告。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 求解两个黑洞物理开放问题",
+      "category": "research",
+      "date": "2026-11-17",
+      "author": "Anthropic Science",
+      "source_urls": [
+        "https://www.anthropic.com/research/claude-black-hole-physics",
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ],
+      "summary_zh": "Anthropic 研究页称，Claude Fable 5.2 解决了两个与黑洞和量子引力相关的理论物理开放问题。",
+      "how_zh": "第一题是完成 2003 年就已提出、但一直没算完的计算：在很小、时空不再有确定形状的模型宇宙里，确认形成黑洞的转变仍然是突变。官方称 Claude 组织一小组自身副本，几乎每一步都独立算两遍，并对照已知结果。第二题是它从数值结果里看出前人没注意到的规律，借用其他领域的谱曲线方法，给出模 bootstrap 最简版本下最轻黑洞质量上限的精确值，并证明该上限不能再降低。",
+      "why_zh": "发布后单独成文的科研用例，比发布页摘要更完整。",
+      "evaluation_zh": "官方研究叙述，并指向预印本。页面明确说这两项结果都不直接描述我们的宇宙，也没有实际应用，只是推进长期理论探索。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "多伦多大学博士生用 Fable 5.2 在公共望远镜档案中找到新的矮行星候选体",
+      "category": "research",
+      "date": "2026-12-08",
+      "author": "Nolan Koblischke（Anthropic 研究页刊出的说明）",
+      "source_urls": [
+        "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+      ],
+      "summary_zh": "Anthropic 研究页刊出 Nolan Koblischke 的说明：Fable 5.2 于 11 月初发布后，他让模型在公共数据里寻找海王星外天体；不到五小时，模型找到一个很亮的新矮行星候选体。",
+      "how_zh": "文章称模型自己写了 shift-and-stack 软件，重点处理拥挤星场里的星光扣除，并在真实图像中植入假目标来测试；随后在银河亮带的北天区搜索，每个天区尝试多达 25000 条可能路径。候选体先后在 TESS、ZTF、Pan-STARRS 中被再次找到，后又在 Subaru 图像的预测位置得到确认。作者把测量提交给 Minor Planet Center。",
+      "why_zh": "这是发布后由外部研究者完成、并由官方研究频道发表的具体科学用例。",
+      "evaluation_zh": "官方刊出的发现说明，不是已获正式命名的矮行星公告。文章估计该天体直径约 700 到 900 公里。MIT 团队独立在更广搜索中找到同一目标，双方后来合并测量并提高轨道精度；文章也写明 MIT 使用了若干 Claude 模型和 Codex 协助分析代码，但没有让 AI 主导搜索。",
+      "evaluation_basis": "source",
+      "video_url": "https://assets.claude.com/65040097c167a95bbee8c126debe898ffd59cbc6.mp4"
+    },
+    {
+      "title": "Anthropic 用 Fable 5.2 做 14 项内部测试，比较 10/30/100 代理团队的完成速度",
+      "category": "research",
+      "date": "2026-12-15",
+      "author": "The Anthropic Institute",
+      "source_urls": [
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      "summary_zh": "Anthropic Institute 在 12 月 15 日的文章中，用 Claude Fable 5.2 做了 14 项内部测试，比较 10、30、100 个代理的团队分别跑 180、60、18 小时后的表现。",
+      "how_zh": "图注说明这些测试用于拟合“团队扩展因子”：更大团队要多快才能达到较小团队的分数。文章还再次提到用 1000 个代理在 30 小时内形式化费马大定理。",
+      "why_zh": "这是发布后官方对 Fable 5.2 多智能体工作方式的后续实证，而不只是上市当天的能力形容词。",
+      "evaluation_zh": "官方内部测试。文章同时报告更早时期的平台规模和代码合并比例，那些总量数字并不都特指 Fable 5.2；本条只收录明确写在 Fable 5.2 上的 14 项测试。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "产品事实（不计入 showcase 用例）：Fable 5.2 定价、速度、可用性与 Claude Code 默认模型",
+      "reason": "官方变更日志和产品页写明 2026-11-09 起 Fable 5.2 全面可用，API ID 为 claude-fable-5-2，输入/输出约 $8/$40 每百万 token，缓存读取 $0.20，输出可比 Fable 5.1 快最多约 30%，并提供最高约 2.5 倍速的 fast mode。Claude Code 2.1.321（2026-11-09）将其设为默认 Fable 模型并给出 1M context。这些是产品事实，不是具体作品或演示。来源：https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2 ；https://claude.com/changelog/fast-mode-fable-5-2 ；https://code.claude.com/docs/en/changelog ；https://www.anthropic.com/claude/fable ；https://platform.claude.com/docs/en/models/fable-5-2/overview"
+    },
+    {
+      "title": "产品事实：Claude Code 2.1.345 在密码分析防护触发时把 Fable 5.2 切到 Fable 5.1",
+      "reason": "2026-12-10 的 Claude Code 变更日志只记录防护切换行为，没有展示用例。来源：https://code.claude.com/docs/en/changelog"
+    },
+    {
+      "title": "Introducing Claude Fable 5.2 / Meet Claude Fable 5.2",
+      "reason": "官方 Claude YouTube 频道 2026-11-09 的发布短片，页面描述主要是能力与适用场景说明，没有单独可核对的具体作品。https://www.youtube.com/watch?v=6a1QSJlsYpU ；https://www.youtube.com/shorts/4sV2Wzo1V1s"
+    },
+    {
+      "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
+      "reason": "2026-11-11 官方视频讲如何在 Claude Code 里选择模型，属于用法说明，不是一个具体建成的用例。https://www.youtube.com/watch?v=C33hJGt-ySg"
+    },
+    {
+      "title": "Everything new in Claude this month",
+      "reason": "2026-11-23 官方月度回顾提到上月发布了 Fable 5.2，但是产品更新汇总，不是独立用例。https://www.youtube.com/watch?v=EuOg5f_Egns"
+    },
+    {
+      "title": "Claude Mythos 5.2 网络安全与衣壳结构案例",
+      "reason": "发布页的 Firefox/Mozilla、Rubrik、CVE 再发现，以及衣壳结构预测和对应 YouTube 视频，官方明确写的是 Mythos 5.2；同一页还说明 Fable 5.2 会拦截大多数网络安全任务。按“必须明确是 Fable 5.2”排除。https://www.anthropic.com/claude-fable-and-mythos-5-2 ；https://www.youtube.com/watch?v=FMbXUxn_nBw ；https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+    },
+    {
+      "title": "Formalizing Fermat's Last Theorem（2026-09-04）",
+      "reason": "该研究页发布于截止日期之前，正文把所用模型写成大致相当于 Fable 5.1 的内部研究模型，没有把这次 11 天形式化写成 Fable 5.2。https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+    },
+    {
+      "title": "Claude reveals ECDSA curve origins / Designing more efficient quantum circuits with Claude",
+      "reason": "两页均发布于 2026-10-16，早于 2026-11-09；量子电路页还写的是 Claude Opus。发布页虽链到这些研究，但不能把旧文算进本切片。https://www.anthropic.com/research/ecdsa-curve-origins ；https://www.anthropic.com/research/designing-efficient-quantum-circuits"
+    },
+    {
+      "title": "Migrating our Messages API to Rust",
+      "reason": "2026-11-25 工程博文详细写了 Messages API 从 Python 迁到 Rust，但正文没有出现 Fable 5.2。不能把它自动等同于发布页那次“较早版本 Fable 5.2 迁移生产服务”。https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "reason": "2026-12-17 官方科学项目，只写与 Claude agents 合作，没有明确 Fable 5.2。https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "Using a chaos loop to harden the Claude Docs launch",
+      "reason": "claude.dev 2026-11-17 文章写的是“大致相当于 Fable 5.2 的内部研究模型”，并用 Fable 5.2 标价估算成本，没有明确说实际运行的就是 Fable 5.2。https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+    },
+    {
+      "title": "How Block orchestrates Claude Fable across thousands of pull requests 等旧 Fable 客户故事",
+      "reason": "claude.com 文章索引和客户故事页能看到 Fable / Fable 5 相关旧文，但打开的 Snowflake、Box、Cognition 客户页以及资源列表都没有把这些故事写成 Fable 5.2。https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests ；https://claude.com/customers/snowflake ；https://claude.com/customers/box ；https://claude.com/customers/cognition"
+    },
+    {
+      "title": "Vercel / Shopify / Datadog / Cognition / XTX Markets 的发布页引语",
+      "reason": "这些引语明确提到 Fable 5.2，但内容停留在意图理解、员工级工程师体验、事故指挥、少幻觉或“量化研究有进步”，没有给出可核对的具体作品或任务结果，故不单列。https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+      "title": "Claude Fable 产品页上的能力描述",
+      "reason": "https://www.anthropic.com/claude/fable 写了编码、智能体、科研、金融、3D/硬件等适用方向和基准表，属于能力页；其中可核对的具体演示已分别收入 items，纯营销表述不单列。"
+    },
+    {
+      "title": "Prompting Claude Fable 5.2 与 What's new / system card",
+      "reason": "官方文档和系统卡说明提示、迁移、防护与评测方法，没有单独的公开作品演示。https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2 ；https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2 ；https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card"
+    },
+    {
+      "title": "How Claude performs on robotics tasks / Project Vend Phase two / Model Hardware Standard",
+      "reason": "这些官方页面或早于截止日期，或未明确 Fable 5.2。机器人 5.2 演示只采用发布页上写明 Fable 5.2 的段落。https://www.anthropic.com/research/claude-plays-robotics ；https://www.anthropic.com/research/project-vend-2 ；https://www.anthropic.com/news/model-hardware-standard-research-preview"
+    },
+    {
+      "title": "Can coding agents accelerate social science? / Working with AI",
+      "reason": "发布后研究页讨论 Claude / Claude Code 的使用，但正文未明确 Fable 5.2。https://www.anthropic.com/research/social-science-rct ；https://www.anthropic.com/research/working-with-ai"
+    },
+    {
+      "title": "Anthropic YouTube 频道检索到的 Fable 5 / Fable 5.1 视频",
+      "reason": "https://www.youtube.com/@anthropic-ai 搜索 Fable 5.2 时，页面给出的是 Introducing Claude Fable 5.1 与 Introducing Claude Fable 5，属于旧型号。Fable 5.2 官方视频出现在 Claude 频道。"
+    }
+  ],
+  "stopped_because": "已检索本切片限定的官方入口：anthropic.com 新闻/研究/站点地图与站内搜索、claude.com 变更日志/客户故事/文章、code.claude.com 变更日志与文档索引、docs.anthropic.com（实际跳转到 platform.claude.com）的 Fable 5.2 文档、claude.dev 官方开发者博客，以及 Claude / Anthropic YouTube 频道。截止日期后能核对到、且明确写出 Fable 5.2 的具体用例，主要集中在 11 月 9 日发布页、同日硬件研究页、11 月 17 日黑洞物理、12 月 8 日矮行星、12 月 15 日智能体扩展，以及 claude.dev 的多智能体与模型选择演示。未再发现新的、点名 Fable 5.2 的官方客户长文。YouTube 命令行抓取失败，但已在浏览器中打开官方视频页核对标题、频道和上传日期。非官方社区作品不在本切片范围内。"
+}

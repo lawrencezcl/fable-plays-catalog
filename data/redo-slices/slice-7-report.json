@@ -1,0 +1,70 @@
+{
+  "slice": "slice-7",
+  "slice_file": "data/redo-slices/slice-7.json",
+  "details_written": 79,
+  "hd_screenshots_ok": 77,
+  "hd_failed": 2,
+  "detail_level_counts": {
+    "source-read": 65,
+    "thin-source": 14
+  },
+  "hd_spec": {
+    "width": 1920,
+    "jpeg_quality": 86,
+    "format": "jpg"
+  },
+  "notes": [
+    "Every slice slug has a detail JSON under data/details/{slug}.json.",
+    "HD screenshots were captured at 1920px wide. Existing media/screenshots files were 1280px wide and were not reused.",
+    "Failed captures were not replaced with placeholder images.",
+    "Reddit live pages were blocked; readable Wayback snapshots were used when they showed the real post.",
+    "X pages often showed a login sidebar, but the tweet text and media were still visible and were kept as source screenshots."
+  ],
+  "failures": [
+    {
+      "slug": "让-claude-帮忙做了个打字游戏-d5599114",
+      "hd": false,
+      "reason": "sspai post and its Wayback snapshot both resolve to a membership login wall. The public search page is not the post itself, so no HD file was kept."
+    },
+    {
+      "slug": "一个-html-文件-打开竟然是个射击游戏-085bb1d6",
+      "hd": false,
+      "reason": "CSDN returned a security-verification slider and HTTP 521. Wayback has no snapshot of the article."
+    }
+  ],
+  "retries": [
+    {
+      "slug": "黑神话-制作人都玩上头了-github-上这-2-个开源项目有点东西-1a62d71b",
+      "result": "ok",
+      "url": "https://juejin.cn/post/7716495339984912419"
+    },
+    {
+      "slug": "we-re-a-huge-fan-of-microsoft-flight-sim-2024-but-the-crash-physics-always-disap-063c8c11",
+      "result": "ok",
+      "url": "https://web.archive.org/web/20261211064347/https://www.reddit.com/r/ClaudeAI/comments/1yi1z7i/were_a_huge_fan_of_microsoft_flight_sim_2024_but/",
+      "note": "Earlier Wayback capture was an offline interstitial and was replaced with the archived Reddit post."
+    },
+    {
+      "slug": "clauded-my-fable-over-3-weeks-straight-to-make-a-fast-and-strong-general-purpose-61538009",
+      "result": "ok",
+      "url": "https://web.archive.org/web/20261210184111/https://www.reddit.com/r/ClaudeAI/comments/1ydsam9/clauded_my_fable_over_3_weeks_straight_to_make_a/",
+      "note": "Earlier Wayback capture was an offline interstitial and was replaced with the archived Reddit post."
+    }
+  ],
+  "thin_source_slugs": [
+    "the-ninth-wave-bce3e106",
+    "chatgpt-6-2-astra-vs-claude-fable-5-2-make-minecraft-shaders-4a65954d",
+    "claude-fable-5-2-is-insane-at-3d-animations-2965b043",
+    "sourany-phomhome-用一条提示让-fable-5-2-做出深海探索网站-abyss-7ae90a1f",
+    "让-claude-帮忙做了个打字游戏-d5599114",
+    "i-gave-claude-fable-5-2-full-control-over-blender-it-went-crazy-0d9e1ec2",
+    "this-guy-asked-fable-5-2-to-go-wild-making-a-game-and-it-made-a-pong-clone-b6f42a1d",
+    "claude-fable-5-2-first-look-can-it-build-a-3d-arpg-game-with-three-js-live-day-1-018a49bd",
+    "一个-html-文件-打开竟然是个射击游戏-085bb1d6",
+    "i-gave-claude-fable-5-2-full-control-of-my-roblox-game-ba30c735",
+    "这回是真的了-fable-5-2-一句话做-3a-射击游戏-ec7f138b",
+    "fable-5-2-纯代码炫技短片-万物-d5ea4ab4",
+    "alum-builder-ce572a11",
+    "claude-fable-5-2-built-a-call-of-duty-style-game-from-one-prompt-6bcc5765"
+  ]
+}

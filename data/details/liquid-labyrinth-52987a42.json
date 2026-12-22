@@ -1,0 +1,41 @@
+{
+  "slug": "liquid-labyrinth-52987a42",
+  "title": "Liquid Labyrinth：转动三维迷宫，让液滴流到出口",
+  "dek": "maze.bbbit.cc 上的游戏让你倾斜迷宫，重力把液滴拉向屏幕下方，目标是黄色出口。GitHub 仓库简介写这是 Fable 5.2 的示例游戏。",
+  "overview": "页面标题 Liquid Labyrinth。操作是拖动旋转，Shift+拖或 Q/E 滚动，滚轮缩放。难度 Easy / Normal。尺寸 3 到 13 的奇数档。外形有立方、球、菱形。同一种子生成同一迷宫，也可复制分享链接。",
+  "background": "README 用日文写：转动三维迷宫，用重力把流动的液体导向出口，规格在 docs/SPEC.md。仓库 tuki0918/maze-exit，主页就是游戏站。抓取时 0 星、7 次提交。",
+  "what_was_built": "可调的迷宫外观：玻璃、磨砂、骨架。轨迹可显示滑过的面或中心线。画面可平滑或像素。可开关声音、高亮最近移动。结束后显示步数、最短路、最好时间和种子。",
+  "tools_and_models": [
+    "Claude Fable 5.2，仓库简介如此写",
+    "前端构建，README 使用 npm"
+  ],
+  "process_steps": [
+    "公开仓库用 npm install、npm run dev、npm test、npm run build。",
+    "测试针对迷宫生成。",
+    "分享链接带 seed、size、shape 参数。"
+  ],
+  "prompt_or_method_notes": "仓库没有贴提示或制作用时。规格文件本次没有全文展开。",
+  "result": "可在浏览器打开的迷宫游戏和示例仓库。",
+  "limitations": "「sample game」只说明它被当作 Fable 示例，没有说明人改了多少。",
+  "how_to_try": "https://maze.bbbit.cc 和 https://github.com/tuki0918/maze-exit 。",
+  "who_its_for": "想看短小三维益智示例的人。",
+  "source_notes": "依据 2026-12-21 打开的游戏页和仓库。高清截图拍的是游戏页。",
+  "sources": [
+    {
+      "url": "https://maze.bbbit.cc",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/tuki0918/maze-exit",
+      "role": "repo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "原提示。",
+    "SPEC.md 全文是否公开可引。",
+    "制作时长。"
+  ],
+  "detail_level": "medium"
+}

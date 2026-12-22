@@ -1,0 +1,39 @@
+{
+  "slug": "can-fable-5-2-and-astra-6-2-make-a-rell-seas-type-game-in-7-days-b3f275a6",
+  "title": "七天能不能做出 Rell Seas 一类游戏：公开页几乎只留下标题和试玩链接",
+  "dek": "Salami 的约十分钟视频标题同时点名 Fable 5.2 和 Astra 6.2，并给出 Roblox 游戏 REALEST SEA。简介没有写出分工、提示或结论。",
+  "overview": "YouTube 频道 Salami 于 2026 年 11 月 30 日前后发布视频，标题为 “Can FABLE 5.2 and ASTRA 6.2 make a RELL SEAS type game in 7 days”。观看页时长约 10 分 9 秒，页面分类显示 AI assisted game development。简介几乎只有标题本身，外加 Discord、游戏链接 https://www.roblox.com/games/80513965521891/REALEST-SEA ，以及标签 ai、claude、chatgpt、roblox、bloxfruits。没有章节。因此公开文字能支持的，只是：作者把这次尝试写成七天挑战，同时提到两个模型，并公开了一个名为 REALEST SEA 的 Roblox 游戏。",
+  "background": "标题把目标写成 Rell Seas 类型的游戏。简介标签里出现 bloxfruits，但没有说明这次作品和某一具体商业游戏的关系。评论区有人讨论地图、战斗、动画和何时发布，这些是观众意见，不是制作说明。",
+  "what_was_built": "按标题和简介，作者公开了一个可进入的 Roblox 游戏页，以及一段展示这次尝试的视频。两个模型各自做了什么、最后做成什么样，观看页文字没有写。",
+  "tools_and_models": [
+    "标题点名的 Fable 5.2",
+    "标题点名的 Astra 6.2",
+    "简介给出的 Roblox 游戏 REALEST SEA"
+  ],
+  "process_steps": [
+    "公开文字没有制作步骤。",
+    "能核对的只有：发布视频，并在简介里给出 Roblox 游戏链接。"
+  ],
+  "prompt_or_method_notes": "没有提示词、订阅方式、是否并行或先后使用两个模型的说明。评论里有人询问作者用的是订阅还是 API，观看页没有给出回答文本。",
+  "result": "公开结果是一段约十分钟的视频和一个 Roblox 游戏入口。七天说法只出现在标题里，本次没有独立核验工期。",
+  "limitations": "简介过薄，且本次没有看完整成片、也没有进入 Roblox 游戏。不能根据标题补写谁赢、做了哪些系统或两个模型如何分工。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=UcKHYRrTbU0 。游戏页见简介中的 REALEST SEA 链接。",
+  "who_its_for": "想追踪 Roblox 向、多模型限期试做记录，并能接受来源很薄的读者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、简介、时长和页面可见文字。评论只用于说明公开讨论存在，不作为制作事实。高清截图拍的是该观看页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=UcKHYRrTbU0",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "两个模型如何分工。",
+    "七天是否属实。",
+    "提示词、工具链和费用。",
+    "游戏当前是否仍可玩、完成度如何。",
+    "视频里作者给出的结论。",
+    "字幕或口播内容。"
+  ],
+  "detail_level": "thin"
+}

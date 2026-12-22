@@ -1,0 +1,370 @@
+{
+  "slice": "11-workflows",
+  "queries": [
+    "\"Claude Code\" \"Fable 5.2\" workflow OR subagents OR refactor",
+    "\"Fable 5.2\" \"Claude Code\" /effort",
+    "\"Fable 5.2\" \"/fast\" Claude Code",
+    "\"Claude Code\" \"Fable 5.2\" MCP",
+    "\"Fable 5.2\" \"subagents\" Claude Code migration",
+    "\"Fable 5.2\" \"Claude Code\" hooks OR MCP OR migration OR refactor",
+    "site:flaviocopes.com Fable 5.2",
+    "site:simonwillison.net \"Fable 5.2\" Claude Code",
+    "HN Algolia: \"Fable 5.2\" \"Claude Code\"",
+    "HN Algolia: \"Fable 5.2\" subagents",
+    "GitHub search: Fable 5.2 claude code",
+    "YouTube: Claude Code Fable 5.2 workflow"
+  ],
+  "items": [
+    {
+      "title": "Prompting Claude Fable 5.2",
+      "category": "workflow",
+      "date": "2026-11-09",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2"
+      ],
+      "summary_zh": "官方提示指南把 Fable 5.2 在编码与智能体场景里的常见偏差逐项对应到可改的提示和 harness：努力档、提前收工、审批、代码归属、长回合沉默、子代理数量、谨慎规则堆积、旧模型提示迁移、终稿可读性和拒答。文末给出迁移时的起步顺序。",
+      "how_zh": "先把 effort 明确设到 high，再用自己的评测同时跑 medium 和 xhigh。迁移前通读从旧模型带来的系统提示、skills、agent 文件、记忆和笔记，删掉或重测文中列出的旧写法。再用最长的智能体任务观察：是否提前停、是否多要审批、是否长时间不说话、是否过度派生子代理、是否只追加而不整理代码。每次只加一类对应文本并测效果和 token。低或中档的智能体任务可加“把整件事做完”的说明；希望模型整理结构时再写明代码由它长期维护。继续工作时写出具体动作，而不是只回 continue。子代理过多时先改邀请委派的提示，再考虑改子代理工具说明。",
+      "why_zh": "这是 Fable 5.2 发布后官方对长跑编码和多智能体 harness 的直接操作说明，覆盖本切片关心的 effort、子代理和旧提示迁移。",
+      "evaluation_zh": "步骤具体、并给出内部测试方向，例如提前停工减少、重复代码合并比例上升，以及输出 token 增加。这些是官方内部结果，不是独立复现。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
+      "category": "workflow",
+      "date": "2026-11-09",
+      "author": "Addy Osmani",
+      "source_urls": [
+        "https://claude.dev/blog/which-claude-model-should-you-build-with/"
+      ],
+      "summary_zh": "Anthropic 开发者博客给出按任务选模型、再按需要混用的做法。日常工程从 Opus 5.5、medium 起步；大型重构、迁移、架构规划和带领多个子代理时再上 Fable 5.2。文中用一个网店项目示范：Fable 5.2 负责从 JavaScript 迁到 TypeScript，其他模型做功能、页面和分类。",
+      "how_zh": "先按任务表选起始模型和 effort。换模型前先调 effort：Opus 5.5 在 medium 不够就试 high，再考虑升到 Fable。换模型时在自然断点切换，Claude Code 里可先 /compact，或带着短计划开新会话，避免整段历史按新模型重写缓存。子代理在定义文件里写 model，例如 haiku；没写 model 的子代理才看 CLAUDE_CODE_SUBAGENT_MODEL。把找文件、跑测试、读日志这类容易核对的活交给小模型，改代码和判断留在主模型。若要探索保持便宜，可自建名为 Explore 且 model 为 haiku 的子代理。",
+      "why_zh": "官方把 Fable 5.2 放进 Claude Code 的分工流程，并写明大型迁移和子代理编排该怎么切。",
+      "evaluation_zh": "这是厂商建议，不是第三方对照实验。文中引用的 FrontierCode 分数也是官方数字，需要在自己的仓库上再测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Model configuration: select Fable 5.2 and set effort",
+      "category": "workflow",
+      "date": "2026-12-20",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://code.claude.com/docs/en/model-config"
+      ],
+      "summary_zh": "Claude Code 模型配置文档写明如何把会话切到 Fable 5.2，以及 /effort 如何保存或只作用于当前会话。Fable 5.2 需要 Claude Code v2.1.321 或更高。页面日期按查阅日记录，因为这是持续更新的文档。",
+      "how_zh": "在会话里运行 /model fable，或用 claude --model fable 启动。若走 Claude apps gateway，改用 /model claude-fable-5-2。确认版本不低于 v2.1.321。用 /effort 打开滑条，或直接写档位名；Enter 会把该档存成该模型的默认，s 只作用于本会话（需 v2.1.257 或更高）。用 /effort status 查看当前档。/effort ultracode 打开的是动态工作流编排，不是模型本身的 effort 档。",
+      "why_zh": "这是 /model fable 与 /effort 的官方操作路径，后续社区文章都依赖这两步。",
+      "evaluation_zh": "文档给出可执行命令和版本门槛。它不报告某次重构的结果。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Speed up responses with fast mode",
+      "category": "workflow",
+      "date": "2026-12-20",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://code.claude.com/docs/en/fast-mode"
+      ],
+      "summary_zh": "官方文档说明 Fable 5.2 的 fast mode 如何在 Claude Code 里打开。它要求 Claude Code v2.1.321 或更高。在 Fable 5.2 上，仅在设置里写 fastMode 不够，必须在使用该模型时运行 /fast。",
+      "how_zh": "先确认当前模型是支持 fast mode 的 Fable 5.2 或 Opus 5.5，且版本满足要求。交互会话中运行 /fast；/fast on 只打开本会话、不存成默认。从其他模型切到 Fable 5.2 时，fast mode 会关掉，除非你是在 Fable 5.2 上打开的，这时再运行 /fast。若组织要求每次会话单独确认，则每场都要再开。非交互运行需按文档同时传入模型和 fast 相关标志。",
+      "why_zh": "本切片明确要求覆盖 /fast，而这是 Fable 5.2 在 Claude Code 中的官方开关步骤。",
+      "evaluation_zh": "文档写的是开关、持久化和版本条件。它没有给出某次编码任务在 fast mode 下的实测结果。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Create custom subagents: model choice when the parent runs Fable",
+      "category": "workflow",
+      "date": "2026-12-20",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://code.claude.com/docs/en/sub-agents"
+      ],
+      "summary_zh": "子代理文档说明主会话跑 Fable 时，内置 Explore 跟哪一个模型，以及如何把子代理固定到指定模型。订阅、Console，以及经 ANTHROPIC_BASE_URL 访问的 LLM gateway 上，Explore 会改跑 opus 别名对应的 Opus；Bedrock、Google Cloud Agent Platform、Foundry、Claude Platform on AWS 和 Claude apps gateway 上则仍留在 Fable。",
+      "how_zh": "主会话切到 Fable 后，先看自己的接入方式，确认 Explore 是否已经落到 Opus。若要探索走更便宜的模型，建一个名为 Explore 的用户或项目子代理，并写上自己的 model。只设置 CLAUDE_CODE_SUBAGENT_MODEL 不会改内置 Explore 和 Plan。若要所有子代理（含 Explore）都用同一模型，同时设置该变量和 CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1，且需要 v2.1.257 或更高。",
+      "why_zh": "这是 Fable 主会话下子代理模型解析的官方规则，社区里的“Fable 规划、其他模型干活”都建立在这套规则上。",
+      "evaluation_zh": "规则写得很具体，并区分接入方式。文档没有给出某次项目的成本对比。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Escalate hard decisions with the advisor tool",
+      "category": "workflow",
+      "date": "2026-12-20",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://code.claude.com/docs/en/advisor"
+      ],
+      "summary_zh": "advisor 文档说明如何让主模型在关键节点询问更强的顾问模型。Fable 5.2 可以作为顾问，但需要 Claude Code v2.1.321 或更高，并且 Fable 作顾问时只接受 Fable 5.2 作为顾问。该工具已标记弃用，文档给出了关闭日期。",
+      "how_zh": "用 /advisor、settings 里的 advisorModel，或启动参数 --advisor 指定顾问。顾问可用别名 fable，或完整模型 ID。长任务里，主模型在定方案前、反复报错时、或准备宣布完成前可以询问顾问；顾问能看到完整对话和工具结果。部分套餐要把 Fable 顾问用量记到 usage credits，需先同意。若账号还没同意，带 --advisor 的后台会话可能在没有顾问的情况下启动。",
+      "why_zh": "这是 Claude Code 里把 Fable 5.2 用作顾问、而不是主模型的官方工作流。",
+      "evaluation_zh": "文档写明适用场景和限制。工具已弃用，且文档建议改用 /model 选一个足够强的主模型。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "How to use Fable as the orchestrator and Opus as the executor in Claude Code",
+      "category": "coding",
+      "date": "2026-11-14",
+      "author": "Flavio Copes",
+      "source_urls": [
+        "https://flaviocopes.com/fable-orchestrator/"
+      ],
+      "summary_zh": "Flavio 在 Claude Code 里让 Fable 5.2 做主会话的规划和验收，把具体改代码交给 Opus 5.5 子代理。他用自己的 Mac 应用 Clip Joiner 做了一次真实任务：让引擎和命令行工具能读取并拼接 trail camera 的 AVI。",
+      "how_zh": "用 /model 选 Fable 5.2，或启动时指定模型；若只想本会话使用，在选择器里按 s。启动子代理前设置 CLAUDE_CODE_SUBAGENT_MODEL，作者示例是 claude-opus-5-5；若要强制所有子代理都用该模型，再加 CLAUDE_CODE_SUBAGENT_MODEL_FORCE。提示末尾写明：Fable 负责计划和架构，把每项任务交给 Opus 子代理，子代理工作时主会话等待，回来后先验收再派下一项。任务跑起来后用 /tasks 看子代理实际模型。作者这次用 claude --model claude-fable-5-2，并允许自动接受编辑，同时预先放行测试和构建命令。",
+      "why_zh": "这是发布后少见的、带完整设置和一次真实重构结果的多智能体编码记录。",
+      "evaluation_zh": "作者报告：会话约 55 分钟，2472 项检查通过，应用构建成功。五种工人都跑在 Opus 5.5。同一次任务上，Fable 单独跑更便宜也更快；编排方案主要降低了 Fable 自己的花费，总价和时间都更高。每种设置只跑了一次。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Splitting a coding task across models cost me more than using one",
+      "category": "coding",
+      "date": "2026-12-06",
+      "author": "Flavio Copes",
+      "source_urls": [
+        "https://flaviocopes.com/one-model-for-everything/"
+      ],
+      "summary_zh": "Flavio 在同一 Mac 应用上对比“Fable 5.2 单独做完整项任务”和“拆给更小模型”。两次真实任务里，拆分都比 Fable 单独完成更贵。他也记录了社区常见拆法：Fable 或 Opus 做协调，小模型做搜索、改代码或测试。",
+      "how_zh": "先选定一个有明确终点的任务，例如测试通过、构建成功。一种跑法是 Fable 5.2 单独完成。另一种是在提示里让 Fable 做计划和设计，并把搜索或跑测试交给子代理，或让 Opus 子代理写代码。用 Claude Code 的 json 输出按模型汇总费用，再用同样的测试和构建亲自复查。作者建议按整项任务选一个模型，而不是默认按步骤拆开。",
+      "why_zh": "它用可核对的编码任务检验发布后流行的多智能体拆分，补上了只有配置、没有对照结果的文章。",
+      "evaluation_zh": "作者报告：重排片段任务上，Haiku 子代理拆分贵约 40%，耗时约两倍。AVI 拼接任务上，Haiku 拆分贵约 16%，Opus 实现者拆分贵约 30%。三种结果他都重新跑过测试和构建。每种设置每项任务只跑一次，时间只能粗看。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "How to Use Claude Fable 5.2 in Claude Code",
+      "category": "workflow",
+      "date": "2026-12-03",
+      "author": "Kevin Riedl",
+      "source_urls": [
+        "https://wavect.io/blog/coding-with-claude-fable-5/"
+      ],
+      "summary_zh": "Wavect 把 Fable 5.2 放进 Claude Code 的四段流程：便宜模型先摸清仓库，Fable 做迁移计划和风险，Opus 或 Sonnet 做重复修改，Fable 再做终审。文中还写了 plan mode、按任务选 effort、用 skill 做迁移审查、用 hook 固定必须发生的检查，以及用 worktree 并行比较几种实现。页面显示初发 2026-07-02，最近复核 2026-12-03，正文已按 Fable 5.2 和 Claude Code v2.1.321 改写。",
+      "how_zh": "用 claude --model claude-fable-5-2 启动，或在选择器里选 Fable 5.2，并用 /model 核对当前模型。大改动先进入只读计划：选定 Fable，按需要提高 effort，要求先画依赖、分开实施步骤和验收步骤，并指出哪些部分可交给更便宜的模型。可把迁移审查写成按需加载的 skill。用 hook 在编辑后跑格式化或 lint，并挡住生成文件和敏感配置。并行方案各自放进 worktree，再把 diff 交回 Fable 比较，先不合并。子代理不要全部使用 Fable。",
+      "why_zh": "这篇把 Fable 5.2 的编码流程写到了 skills、hooks、子代理和 worktree，覆盖面比单次演示更全。",
+      "evaluation_zh": "作者写明费用表是按公开标价和假设 token 算出来的，这篇并没有实际跑 Fable。流程可参考，节省幅度不能当作实测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 effort in Claude Code: use high only for these tasks",
+      "category": "workflow",
+      "date": "2026-11-12",
+      "author": "wmedia.es",
+      "source_urls": [
+        "https://wmedia.es/en/tips/claude-code-fable-5-2-effort-level"
+      ],
+      "summary_zh": "这篇在 Claude Code v2.1.322 上实测 Fable 5.2 的 effort。Claude Code 默认 medium，而 API 默认 high。作者用三道带隐藏用例的 PHP 任务，比较 low、medium、high、xhigh。",
+      "how_zh": "先用 /effort status 看 Fable 5.2 当前档。日常保持 medium。要把一项长任务放下不管时，打开 /effort，选 high，再按 s，只改当前会话。xhigh 只在自己测出收益后再用。不要指望 Fable 5.1 存下的档位自动带到 5.2。作者的对照命令是非交互 claude -p，指定 --model fable 和 --effort，并限制可运行的工具。",
+      "why_zh": "这是发布后针对 Claude Code 里 Fable 5.2 /effort 的具体操作和对照跑数，不只是价格评论。",
+      "evaluation_zh": "作者报告 24 次运行都通过全部 88 个隐藏用例。这些任务上，档位主要改变费用和时间：high 约为 medium 的两倍费用和两倍时间，xhigh 约为 medium 的 7.4 倍费用。样本是每档每题两次，没有覆盖数小时的长任务。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 vs Opus 5.5: switching models and running Fable with an Opus subagent",
+      "category": "coding",
+      "date": "2026-11-12",
+      "author": "AI Code With",
+      "source_urls": [
+        "https://aicodewith.ai/en/blog/claude-fable-5-2-vs-opus-5-5-claude-code"
+      ],
+      "summary_zh": "这篇在 Claude Code 2.1.322 上用同一道库存模块修 bug 题，分别跑 Fable 5.2 和 Opus 5.5。随后又做了一次拆分：Fable 主会话修代码，Opus 子代理补测试。文章同时是第三方 API 接入说明，测试走了他们自己的网关。",
+      "how_zh": "先确认 claude --version 不低于 v2.1.321。会话里用 /model fable 或完整 ID 切换，只想改本会话就在选择器里按 s。自定义子代理写成带 frontmatter 的文件，model 写成 claude-opus-5-5，并限制它只补测试、不改业务代码。然后让 Fable 主会话先修实现，再调用该子代理跑测试。作者用非交互 claude -p 和 json 输出核对实际调用了哪些模型。",
+      "why_zh": "它同时给出 /model 切换步骤，以及一次可核对的 Fable 主代理加 Opus 子代理实跑。",
+      "evaluation_zh": "作者报告两边都找出并修好了三处与规格不符的地方，他自己重跑测试也都通过。小任务看不出能力差距。拆分那次约 74 秒，json 里同时出现 Fable 和 Opus，最终 9 项测试通过。样本很小，而且测试环境不是官方直连。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Locating the source of a mysterious beep with Claude",
+      "category": "coding",
+      "date": "2026-11-09",
+      "author": "Simon Willison",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/9/mysterious-beeps/"
+      ],
+      "summary_zh": "Simon 先在手机上用 Claude Code Cloud 和 Opus 5.5 起草问题说明并搭出大部分系统，随后在笔记本上改用刚发布的 Fable 5.2，边跑边改 Beep Locator。系统用多台设备听房间里的间歇蜂鸣，最后把位置收到大约 40 厘米内，找到需要换电池的一氧化碳报警器。",
+      "how_zh": "他先让 Claude Code 写出 problem.md，再继续实现：一台设备开 Python 网页，其他设备通过浏览器连上来当听筒。笔记本上的 Claude Code 启动服务，并能在运行中改代码。听筒侧已有可热替换的模块，所以部署新代码时不必让每台设备重新授权麦克风。之后他主要和 Fable 5.2 对话，逐项加功能：粗定位拖动、拍手测试、时间戳、回放、确认“这就是那声蜂鸣”、重新摆放设备，以及根据已有数据建议下一台听筒放哪里。",
+      "why_zh": "这是发布当天用 Claude Code 加 Fable 5.2 做长会话、边运行边改真实软件的完整记录。",
+      "evaluation_zh": "作者报告系统按预期工作，定位到约 40 厘米，并找到了声源。这是一次个人项目记录，没有对照其他模型的完成质量。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable orchestrator plugin for Claude Code",
+      "category": "workflow",
+      "date": "",
+      "author": "Rylaa",
+      "source_urls": [
+        "https://github.com/Rylaa/fable5.2-opus5.5-orchestrator"
+      ],
+      "summary_zh": "这个 Claude Code 插件把 Fable 5.2 固定在“主持”位置：负责计划、仲裁和按任务选择工人档位。大量工作交给 Sonnet 5.5，架构、不可逆迁移和安全审查交给 Opus 5.5。任何一档的 effort 都不超过 high。插件用 hooks、skill 和按次提醒约束主持者不要自己改代码。仓库页面没有给出明确发布日期。",
+      "how_zh": "按 README 添加插件市场并安装 orchestrator 插件，然后重启 Claude Code，因为 hooks 在 CLI 启动时加载。主持会话用 /effort medium，最难的规划再用 high。建议设置 CLAUDE_CODE_SUBAGENT_MODEL=sonnet，避免漏写 model 的派生跑到 Fable。想看工人过程时，在 tmux 里启动 claude。Fable 额度用尽后，用 claude --continue --model opus 换主持，不要用 /model，因为 hooks 看不见这次切换。插件依赖 python3 3.10+，以及 macOS 或 Linux 上的 ps 和 tmux。",
+      "why_zh": "这是把 Fable 5.2 编排、子代理分层、hooks 和 skills 收进可安装插件的具体方案。",
+      "evaluation_zh": "README 描述了守卫规则和已知限制，例如主持者若通过 Bash 写文件，按编辑次数计数的守卫不会触发，而且每道门每场只拦一次。页面没有独立的项目结果数据。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "fable52-auditor skill for Claude Code",
+      "category": "workflow",
+      "date": "2026-11-11",
+      "author": "verissimodf",
+      "source_urls": [
+        "https://github.com/verissimodf/fable52-auditor"
+      ],
+      "summary_zh": "这是按官方 Prompting Claude Fable 5.2 十点做成的 Claude Code skill。它只读检查 CLAUDE.md、记忆、skills、hooks、插件和 settings，找出为旧模型写的说明，并生成报告。审计默认离线，不需要 API key。作者注明官方页的阅读日期是 2026-11-11。",
+      "how_zh": "可用 npx skills，或在 Claude Code 里添加插件市场后安装。长任务先把 effort 调到 high。然后让会话审计当前配置，或直接运行 skill 里的审计脚本。打开 HTML 报告，只批准要改的条目，生成修正清单后再让代理应用；代理会先备份。改完再审计一次，并用自己最长的真实任务观察。只有出现对应症状时，才补贴“做完整件事”或“报告进度”这类文本。",
+      "why_zh": "它把 Fable 5.2 的提示迁移落实成 Claude Code 里的 skill 和 hooks/skills 配置检查流程。",
+      "evaluation_zh": "仓库给出安装、审计、批准、复测的步骤。检查项来自 Anthropic 文档，不是作者自己的编码基准。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "oh-my-fable Claude Code plugin",
+      "category": "workflow",
+      "date": "",
+      "author": "Junhan2",
+      "source_urls": [
+        "https://github.com/Junhan2/oh-my-fable"
+      ],
+      "summary_zh": "oh-my-fable 把 Anthropic 针对 Fable 5.2 和 Opus 5.5 的提示规则做成 Claude Code 插件。安装后，每个会话自动带上工作规则；/fable 会把一句含糊请求补成目标、上下文、范围和完成标准再执行。插件面向 Claude Code 2.1.258 或更高，支持的模型包括 Fable 5.2。仓库没有单独的文章日期。",
+      "how_zh": "按 README 添加插件市场并安装，或直接让当前 Claude Code 会话去安装该仓库。若要当场生效，先加载插件，再清空会话，因为规则是在会话开始、清空或压缩时注入的。平时照常提需求即可。请求很短时，在前面加上 /fable。可用状态命令查看当前规则、模式和 effort。无人值守或后台会话会额外注入对应段落。子代理拿到的是更短的规则版本。",
+      "why_zh": "它用 hook 和 skill 把 Fable 5.2 的官方工作规则接进 Claude Code，属于可执行的 agent 工作流。",
+      "evaluation_zh": "README 用一个登录按钮故障示例展示请求如何被补全。这是插件说明，不是第三方对照实验。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Three-model Claude Code agent team: Fable lead, Opus developer, Sonnet tester",
+      "category": "coding",
+      "date": "",
+      "author": "selmakcby",
+      "source_urls": [
+        "https://github.com/selmakcby/fable-ajan-takimi"
+      ],
+      "summary_zh": "这个仓库公开了一套三角色 Claude Code 流程：Fable 5.2 只做计划和终审，Opus 5.5 写代码，Sonnet 5.5 写测试并报告失败。作者用固定七轮、不循环的脚本跑完一个费用分摊小应用。仓库没有单独的发布日期。",
+      "how_zh": "需要已登录的 Claude Code、Python 3、Node 和 git，并且套餐能用 Fable 5.2。先用 dry-run 让三个角色都走 Haiku，确认流程能跑通。正式跑时由脚本按轮次调用 claude -p：Fable 读任务并写计划，Opus 实现，Sonnet 写并跑测试，Fable 审查后给出修改清单，再修一轮、复测，最后由 Fable 决定能否交付。换成自己的任务时，改任务文件，并按角色限制可用工具。作者提醒先在空目录试，因为代理会写文件。",
+      "why_zh": "这是公开的三模型编码流水线，并附上那次运行写出的应用和测试结果。",
+      "evaluation_zh": "README 称视频中的那次运行大约 5 分钟，按 API 价大约 2.2 美元；Sonnet 写了 30 个测试且全部通过；Fable 在审查中找出两处界面问题，Opus 都修好了。这是作者自己的一次演示。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "How to Build a Voice Agent with Claude Code and Claude Fable 5.2",
+      "category": "workflow",
+      "date": "2026-11-10",
+      "author": "Retell editorial team",
+      "source_urls": [
+        "https://www.retellai.com/blog/claude-code-voice-agent-fable-5-2"
+      ],
+      "summary_zh": "Retell 说明如何在 Claude Code 里用 Fable 5.2 通过自家 MCP 服务器创建、测试并复查电话代理。Fable 5.2 负责在终端里规划和调用工具，电话里实际接听的是 Retell 代理自己的模型。每一步会改外部状态的 API 调用都需要人工批准。",
+      "how_zh": "用最小权限的 Retell key，通过 HTTP 把 Retell MCP 加进 Claude Code。启动后用 /mcp 确认已连接，再用 /model 选 Fable 5.2，版本需 v2.1.321 或更高。先只读列出已有代理。然后描述要创建的代理，并要求先展示提示再创建。接着让 Claude Code 写模拟测试并跑失败项。确认后再把代理绑到号码、打给自己。最后让它归纳近期失败通话并提出提示修改，先不要改；同意后再复跑测试并发布。不要一次性放开全部 MCP 调用。",
+      "why_zh": "这是发布次日公开的 Claude Code + Fable 5.2 + MCP 闭环，步骤和人工审批点都写清楚了。",
+      "evaluation_zh": "这是厂商教程，用牙科诊所代理作例子。文章没有给出独立的成功率或耗时数据。作者也写明这套 MCP 并不绑定 Fable 5.2。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "HN: Fable 5.2 as head orchestrator over nested worker swarms",
+      "category": "workflow",
+      "date": "2026-11-14",
+      "author": "nickalaso",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50493545"
+      ],
+      "summary_zh": "在讨论 Claude Code Projects 的帖子里，nickalaso 描述了自己的多层编排：Claude Code 上的 Fable 5.2 当总协调，再拉起 Opus 子协调；子协调通过自定义 MCP 去启动其他编码代理。工作用 GitHub issue 分配，用 worktree 和 PR 避免互相踩踏。",
+      "how_zh": "先准备一份大规格。总协调审规格，用 git 跟踪工作，并把边界清楚、仓库独立的模块分给子协调。子协调再按模块规格往下派工人。作者称当时有十多个子协调，每个最多再带约二十个工人。他自己维护 CI/CD 和 Git，并用自定义 MCP 让这群代理互相通信、调用各家编码工具。",
+      "why_zh": "这是发布后公开的、超出单会话子代理的多层 Claude Code 编排描述，并提到自定义 MCP 和 worktree。",
+      "evaluation_zh": "这是当事人的经验帖，不是可复现实验。作者称这套做法支撑他在做商店、SaaS 和一个即将发布的 Steam 游戏，但没有给出可核对的提交记录或对照数据。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 across every effort level",
+      "category": "coding",
+      "date": "2026-11-13",
+      "author": "Morgan Linton",
+      "source_urls": [
+        "https://vulcanbench.com/benchmarks/swe-v4-fable52-v330.html"
+      ],
+      "summary_zh": "VulcanBench 在 Claude Code 2.1.321 上，用订阅账号让 Fable 5.2 按五档 effort 各跑 23 道遗留程序重写题，共 115 次。每题一次，单题上限 3 小时。隐藏测试看功能，另有两位外部评判看代码是否便于人读。",
+      "how_zh": "每道题给模型一份旧二进制、书面规格和待修代码，让它在 Claude Code 里重写。同一题在 Low 到 Max 各跑一次，一次只跑一题。用隐藏测试判定对错，再用评判模型按固定量表打代码质量分。作者还检查了是否在背公开参考答案：看补丁是否复现参考修复的独特行，以及无工具时能否默写。",
+      "why_zh": "这是发布后用 Claude Code 跑 Fable 5.2 全档 effort 的公开编码结果，能看出档位如何改变时间和代码质量，而不只是报价。",
+      "evaluation_zh": "作者报告 115 次都通过隐藏测试。综合分从 Low 的 91.92 升到 Max 的 93.85。Low 和 Medium 大约每题 1.72 美元、不到 5 分钟；Max 大约 10.88 美元、37 分钟。作者也写明评判组和部分旧列不同，跨列比较要谨慎。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 With Opus 5.5 Sub-Agents in Claude Code (Setup)",
+      "category": "workflow",
+      "date": "2026-11-14",
+      "author": "Nitin Rao",
+      "source_urls": [
+        "https://techaiinsight.com/claude-code-fable-5-2-opus-5-5-subagents-setup"
+      ],
+      "summary_zh": "这篇按 Claude Code 子代理和模型配置文档，整理了主会话用 Fable 5.2、子代理改走 Opus 5.5 的设置步骤，并说明 FORCE、Explore 和 Plan 各自怎么跟模型。作者写明依据是 2026-11-13 查阅的官方文档，自己还没有在项目上测过节省。",
+      "how_zh": "先升级到 v2.1.321 或更高。用 /model fable 或启动参数选 Fable。在用户或项目 settings 的 env 里设置子代理模型；若要覆盖自定义子代理自己的 model 字段，再打开 FORCE。改完后重开会话，用一个需要帮手的任务观察子代理实际模型，并用 /cost 或用量页对照。若有意让某个审查子代理继续用 Fable，就不要开 FORCE。",
+      "why_zh": "它把 Fable 5.2 子代理默认跟主模型走这一容易漏掉的点，写成了可执行设置。",
+      "evaluation_zh": "步骤与官方子代理文档一致，但作者明确说尚未在自己的项目上测量节省。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Fable 5.2 + Opus 5.5: How to Orchestrate a Team of AI Agents to Build Anything",
+      "reason": "打开后只能看到导语，正文在 Medium 会员墙后，无法核对具体步骤。"
+    },
+    {
+      "title": "How To Set Up Claude Fable 5.2: Maximum Quality for Minimum Cost",
+      "reason": "主体是标价、缓存和 API 配置，Claude Code 部分很短，且和已收录的设置文重复。"
+    },
+    {
+      "title": "How to Use Claude Fable 5.2 (and When Not To)",
+      "reason": "主要是通用使用建议，没有具体的 Claude Code 编码或智能体流程。"
+    },
+    {
+      "title": "Fable 5.2 Ownership Prompt: 5× More Refactors",
+      "reason": "基本是官方提示指南的转述，标题数字与官方正文也不一致；已直接收录官方指南。"
+    },
+    {
+      "title": "Projects redesigned: from folder to conversation",
+      "reason": "发布于 2026-09-17，早于 2026-11-09，且未写 Fable 5.2。"
+    },
+    {
+      "title": "From one Claude Code session to a team of agents",
+      "reason": "多智能体经历写的是 Fable 5 和 Opus 5.5，没有落到 Fable 5.2。"
+    },
+    {
+      "title": "Multiagent coding is the future",
+      "reason": "写的是内部编排器 Grimm，没有说明使用 Fable 5.2 或 Claude Code 2.1.321+。"
+    },
+    {
+      "title": "Claude Code: Opus 5.5 checking Fable 5.2",
+      "reason": "只有一句观感，没有可复述的工作流或结果。"
+    },
+    {
+      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+      "reason": "发布稿有迁移和千级子代理的结果，但不是可跟随的 Claude Code 操作流程；具体步骤已由官方指南和模型选择文覆盖。"
+    },
+    {
+      "title": "claude-fable-rea-bla",
+      "reason": "仓库把逆向与加固工具链写成现成 .claude 目录，本次不把它当作编码工作流收录。"
+    },
+    {
+      "title": "YouTube coding demos without usable transcripts",
+      "reason": "打开了若干视频页，但字幕接口没有返回可用文本，不能在未核对步骤的情况下收录。"
+    },
+    {
+      "title": "Reddit, X, Zhihu, Juejin, Xiaohongshu workflow posts",
+      "reason": "检索时遇到登录墙、机器人验证或接口拒绝，没有打开到可核对的原文。"
+    }
+  ],
+  "stopped_because": "已打开官方文档、开发者博客、可公开读取的社区长文、GitHub 仓库和 HN 讨论，覆盖 /model fable、/effort、/fast、子代理、skills、hooks、MCP、迁移和长会话编码。继续搜索时，新结果多是定价、游戏演示、会员墙或登录墙，没有再增加可核对的新工作流。"
+}

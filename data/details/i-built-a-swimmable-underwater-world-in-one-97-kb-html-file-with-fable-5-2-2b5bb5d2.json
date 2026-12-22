@@ -1,0 +1,70 @@
+{
+  "slug": "i-built-a-swimmable-underwater-world-in-one-97-kb-html-file-with-fable-5-2-2b5bb5d2",
+  "title": "Abyssal Garden：一条提示做出的可游泳九十七 KB 水下世界",
+  "dek": "Reddit 原帖写，Claude Code 里的 Fable 5.2 用一条提示做出可游泳的 Abyssal Garden。仓库把同一份提示公开为 prompt.txt，README 把成品体积写成 96 KB。",
+  "overview": "Reddit r/ClaudeAI 帖，作者 u/Any-Reputation8118，标题 “I built a swimmable underwater world in one 97 KB HTML file with Fable 5.2”，标签 Built with Claude。2026-12-21 直播页返回 403。Wayback 快照 20261115094305 恢复了帖文。帖内链接指向浏览器演示 https://noniv.github.io/abyssal-garden 和仓库 https://github.com/Noniv/abyssal-garden 。作者写作品叫 Abyssal Garden：可在浏览器里游过海带林、沉船、石雕鲸尾、蝠鲼和鱼群，并看到从水面下来的光柱。场景在加载时由代码生成，所以项目是一个 97 KB 的 HTML，没有图片、三维模型、声音文件或库。初版来自 Claude Code 里的一条提示，仓库中公开为 prompt.txt。",
+  "background": "帖文要求用 Chrome 体验，并写明 MIT 开源。同日读取的 README 把体积写成 one 96 KB HTML file，并说明需要 WebGPU，推荐桌面 Chrome 或 Edge。97 KB 与 96 KB 分别来自帖文和 README，本条两个数字都保留。媒体报道另有作者姓名和帧率复测，那些数字不改写成这条原帖的原话。",
+  "what_was_built": "按帖文和 README，这是可游泳的程序化水下世界。README 列出摇摆的海带、水面光柱和海床焦散、木制沉船、石鲸尾、岩拱、峡谷、漂浮巨石、蝠鲼、鱼群、气泡、紫色洞窟，以及加载后实时合成的声景。操作包括鼠标视角、WASD、E/Q 升降、Shift 加速、数字键 1 到 6 跳到观景点、Esc 打开菜单、M 开关声音、H 显示性能。海床、悬崖和岩拱是实体，海带、植物、珊瑚、海绵、沉船和鲸尾可以穿过。画质分 Low、Medium、High。README 还写开发构建里有一分钟飞越路径和基准测试，正式 index.html 不含这两项。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "WebGPU 与 WGSL",
+    "Web Audio API",
+    "单文件 HTML",
+    "仓库公开的 prompt.txt"
+  ],
+  "process_steps": [
+    "作者把一条提示交给 Claude Code。帖文说这条提示规定场景、约束和作者电脑上的帧时间目标，并写明核验办法。",
+    "公开的 prompt.txt 要求浏览器里的实时幻想水下场景，自由相机飞行；冲突时优先画质，然后是稳定帧节奏，然后是体积。约束包括不用 Three.js 或 Babylon.js、用 WebGPU、全部程序化、交付单个 index.html、每帧零 JS 分配。",
+    "同一提示给出目标机器：Windows 11 25H2、Chrome 157、RTX 5070 Ti、Ryzen 7800X3D、180 Hz 显示器，2560×1440，GPU 帧时间平均不超过 11 ms，脚本化 60 秒飞越中单帧不超过 16.7 ms。",
+    "提示要求另开只看渲染、不看代码的视觉批评子代理，用六个固定机位和飞越录像找缺陷，并迭代到没有高于 minor 的问题；同时用 GPU 时间戳和帧时间日志报告平均、99 分位和最大帧时间。",
+    "帖文写 Claude 写了全部代码：WGSL 着色器、在 GPU 上塑造的海床、约两百万片海带和植物，以及 Web Audio 声音。",
+    "后续提示补上开始菜单、岩石碰撞和 Low/Medium/High 三档画质。",
+    "作者写手机也能加载，弱机帧率低，但在低画质下可玩。"
+  ],
+  "prompt_or_method_notes": "prompt.txt 把完成条件写成两道核验都通过，并交付 index.html、体积、性能报告和批评子代理的终审。帖文没有写提示轮数、总耗时或费用。README 写的 180 fps 条件是 2560×1440、RTX 5070 Ti；低端手机例子是三星 Galaxy A16，Low 档约 20 fps、670×372。这些是仓库自述，不是本条独立复测。",
+  "result": "公开结果是可打开的演示、MIT 仓库和 Reddit 原帖。作者在评论里解释：皮肤通常是画师手绘贴图，这个演示用代码程序化生成材质。自动摘要机器人写讨论里有人把它比作 Subnautica，并争论 “I built” 的说法；作者回复称版规要求使用这种措辞。这些评论是讨论摘要，不是制作步骤。",
+  "limitations": "直播 Reddit 本次不可用，正文来自 Wayback。帖文 97 KB 与 README 96 KB 不一致。提示没有写后续改了几轮。没有公开费用。触屏操作在 README 里标为实验性。Firefox 问题出现在讨论摘要里，不是作者正文的主结论。",
+  "how_to_try": "用支持 WebGPU 的 Chrome 或 Edge 打开 https://noniv.github.io/abyssal-garden ，或按 README 下载 index.html 后本地打开。源码和 prompt.txt 在 https://github.com/Noniv/abyssal-garden 。",
+  "who_its_for": "想核对这条 Reddit 原帖到底写了什么，并对照公开提示和仓库说明的读者。",
+  "source_notes": "依据 2026-12-21 读取的 Wayback 帖文、帖内链接到的 GitHub README 与 prompt.txt。高清截图拍的是 Wayback 快照上的原帖。媒体报道里的复测帧率不写入本条原帖结果。",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://web.archive.org/web/20261115094305/https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
+      "role": "archive",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/Noniv/abyssal-garden",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Noniv/abyssal-garden/main/prompt.txt",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://noniv.github.io/abyssal-garden",
+      "role": "demo",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50498988",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "实际提示轮数、总耗时和费用。",
+    "视觉批评子代理最终报告原文是否公开。",
+    "成品体积应以 96 KB 还是 97 KB 计；帖文和 README 写法不同。",
+    "作者是否对生成代码做过手工修改。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "3-行-prompt-做出-战争机器-claude-fable-5-2-的-1-5-万美元游戏实验-e238f0cf",
+  "title": "中文评述：Matthew Berman 的虚幻射击实验，以及一次提示做出的 Saltline",
+  "dek": "为什么叫QQ 发布约 11 分钟视频，讨论 3 行 Prompt 能否做出接近《战争机器》的三维游戏。简介转述了约 44 小时、约 86 亿 token、约 14,710 美元，以及 Saltline 约 8 小时且期间没有人工反馈。",
+  "overview": "视频发布于 2026-11-12，时长 678 秒，查阅时播放约 1389。页面没有章节。简介写：Matthew Berman 用 Fable 5.2 做了一款 Unreal Engine 5 第三人称射击，包含掩体、武器、敌人 AI 和友军协作。另一项更接近 one-shot 的实验是 Saltline：开发者只给一次提示，AI 自主工作约 8 小时，做出可运行的 FPS。",
+  "background": "这是二手评述，不是作者自己做的游戏。简介把讨论范围扩到程序化三维资产、操作虚幻和 Blender，以及多个代理协作制作 SNES 游戏，并追问这是否等于已经能做 3A。",
+  "what_was_built": "一条分析视频。被讨论的作品属于其他开发者。",
+  "tools_and_models": "Claude Fable 5.2、Unreal Engine 5、Blender。Saltline 的原作者按其他公开来源是 Felix Rieseberg，但这支视频简介没有点名。",
+  "process_steps": [
+    "提出三行提示能否做出接近《战争机器》的游戏。",
+    "转述 Berman 的虚幻第三人称射击实验及其时长、token 和估算费用。",
+    "转述一次提示、约 8 小时、无人工反馈的 Saltline。",
+    "把讨论扩展到程序化资产、引擎操作和多代理协作。",
+    "从案例、工程实现、token 成本、自动化测试和游戏体验讨论能力边界。"
+  ],
+  "prompt_or_method_notes": "标题里的三行提示没有出现在简介中。费用是按 API 定价估算，简介自己也这样写。",
+  "result": "公开页给出评述框架。本次没有回到 Berman 原帖逐项核对 86 亿 token 和 14,710 美元。",
+  "limitations": "二手转述。没有章节可核对结构。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=IE6TXR86WjQ 。Saltline 的原发布帖是 https://x.com/felixrieseberg/status/2119925633564463609 。",
+  "who_its_for": "想看中文作者如何讨论长周期自主做游戏及其成本的人。",
+  "source_notes": "依据 YouTube 标题和简介。没有章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=IE6TXR86WjQ",
+    "https://x.com/felixrieseberg/status/2119925633564463609"
+  ],
+  "unknowns": [
+    "Berman 原帖链接和原始数字",
+    "三行提示的原文",
+    "视频对两个案例的最终判断"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "best-seat-in-the-house-21903880",
+  "title": "Best Seat in the House：买票前先坐进座位看舞台",
+  "dek": "RyanSael 发帖说，这是用 Fable 5.2 做的可交互座位图：每个座位都能先看到舞台实景。sael.net 上的页面把它写成大型演出订票的设计研究。",
+  "overview": "页面标题 Best Seat in the House。设定是 The Arena，周六 12 月 12 日晚上 8 点。场馆约两万人：舞台前站坑、其后地面座、下层碗、包厢圈和上层碗。空座按票价上色，已售座位上有人。指向一个座位，旁边卡片会实时显示从那里看到的舞台；点一下可连同邻座一起暂留，再 Sit here 坐进去环顾。",
+  "background": "页面写明建筑是虚构的，但按大型场馆尺寸来做。票价和已售情况是编的，每次相同。什么都不会被真正订出。",
+  "what_was_built": "三维场馆、平面图和座位视角。Seat details 里有到舞台的直线距离、眼睛离地高度，并估算歌手在一臂距离看起来有多高、视线越过前排头顶多少。这里每排比前排高 9 cm。被调音台、音箱或屏幕挡住的座位标成视野受限并更便宜。声音大约每米 3 毫秒，远处会先看到鼓、后听到。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者发布可交互演示和试玩链接。",
+    "页面说明如何选座、入座、换座，以及 Best 2 together 如何在仍打开的价位里找最好的连座。",
+    "提供键盘和手柄式操作：数字键切换视图，Esc 离开座位，方向键或 WASD 在座位间移动。"
+  ],
+  "prompt_or_method_notes": "推文和页面都没有贴制作提示。页面自己写这是设计研究，不是售票系统。",
+  "result": "一个可打开的座位视角原型。",
+  "limitations": "没有制作过程、用时或费用。场次日期是演示设定。",
+  "how_to_try": "https://sael.net/seat-arena/ 。原帖：https://x.com/RyanSael/status/2120544205558915329 。",
+  "who_its_for": "做票务、场馆可视化或三维产品演示的人。",
+  "source_notes": "依据 2026-12-21 打开的演示页和推文。高清截图拍的是演示页。",
+  "sources": [
+    {
+      "url": "https://sael.net/seat-arena/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://x.com/RyanSael/status/2120544205558915329",
+      "role": "announcement",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "制作提示和轮次。",
+    "是否使用了外部三维资产。"
+  ],
+  "detail_level": "medium"
+}

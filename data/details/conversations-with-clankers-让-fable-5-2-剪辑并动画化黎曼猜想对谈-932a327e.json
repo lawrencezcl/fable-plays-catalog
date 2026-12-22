@@ -1,0 +1,54 @@
+{
+  "slug": "conversations-with-clankers-让-fable-5-2-剪辑并动画化黎曼猜想对谈-932a327e",
+  "title": "Conversations with Clankers：Fable 5.2 把黎曼猜想对谈剪成动画播客",
+  "dek": "节目页写作者先用语音模式和 Claude 对谈，再用 Audio Hijack 和 QuickTime 得到三份文件。之后他把文件夹交给 Claude Fable 5.2，给它一个 Render 沙盒，要求拼接音频并加上动画，不用视频剪辑软件。",
+  "overview": "Clankers 节目第 1 集页面标题是《Why Does the Riemann Hypothesis Matter?》，日期 2026-11-22。页面“How it was made”写了完整制作说明。YouTube 上的同集简介主要是节目内容提纲，不重复后期制作方法。HN 上也有这条节目的提交记录。",
+  "background": "作者写自己平时用 Final Cut 和 Logic Pro，许多后期问题他本可以手工修。这一集是在 Anthropic 数学家 Levent Alpöge 发布一份与 Claude 一起完成的黎曼猜想证明、共 1700 万行 Lean 代码之后的第二天录的。对谈从黎曼本人讲到素数、欧拉证明、高斯估计、zeta 函数零点和临界线，再谈到这份证明目前已知的情况。",
+  "what_was_built": "一集约二十多分钟的动画播客。页面章节从 00:00 的黎曼介绍，排到 20:27 的下一步。后期上，Fable 5.2 拼接作者的声音、Claude 的声音和摄像机画面，并加上动画。",
+  "tools_and_models": [
+    "Claude 语音模式，用于录制对谈",
+    "Audio Hijack",
+    "QuickTime",
+    "Claude Fable 5.2",
+    "Render 沙盒"
+  ],
+  "process_steps": [
+    "用语音模式与 Claude 对谈，并用 Audio Hijack 分开两路声音，用 QuickTime 录画面。",
+    "得到三份文件：作者人声、Claude 的声音、摄像机视频。",
+    "把文件夹交给 Fable 5.2，提供 Render 沙盒，要求拼接音频并加动画。",
+    "模型发现摄像机声音比麦克风晚 40 毫秒，并移动混音让口型对上。",
+    "作者录音过响导致削波，模型自己写了修复工具，根据周围音频推测被削平的峰值。",
+    "Claude 的声音漏进作者麦克风，模型用自己的干净录音把这部分减掉，再去掉房间回声并匹配音量。",
+    "作者不喜欢其中一些陈词滥调的句子，模型用 Claude 实际说过的词重新组句。"
+  ],
+  "prompt_or_method_notes": "页面没有贴出交给 Fable 的完整提示，只写了任务：拼接音频并加动画。作者还写到录到一半时告诉 Claude，黎曼猜想的证明是在其训练截止日期之后才公布的；Claude 去查了，并表现出惊讶。",
+  "result": "节目可在页面、YouTube 等渠道观看。作者认为模型解决了许多他本可手修、但很烦的后期问题。本次没有观看完整成片核对口型和动画。",
+  "limitations": "YouTube 简介不包含制作方法，制作细节以节目页为准。没有公开工程文件或费用。证明本身是否成立，不是这条节目页要论证的范围；页面只把它当作对谈背景。",
+  "how_to_try": "打开 https://clankers.fm/riemann 。视频也可看 https://www.youtube.com/watch?v=LGwXzYCNqXA 。讨论见 https://news.ycombinator.com/item?id=50606445 。",
+  "who_its_for": "想看模型如何处理多轨录音、口型延迟、削波和串音的读者。",
+  "source_notes": "依据打开的节目页制作说明和章节，以及 YouTube 节目标题与内容简介。高清截图拍的是节目页。",
+  "sources": [
+    {
+      "url": "https://clankers.fm/riemann",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LGwXzYCNqXA",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50606445",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "交给 Fable 的完整提示。",
+    "动画具体怎么做、用了哪些画面。",
+    "后期耗时和费用。",
+    "作者是否又手工改过成片。"
+  ],
+  "detail_level": "high"
+}

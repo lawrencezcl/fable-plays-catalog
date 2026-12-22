@@ -1,0 +1,31 @@
+{
+  "slug": "matt-shumer-称-fable-5-2-一次完成一条视频-7b9283e7",
+  "title": "Matt Shumer：称 Fable 5.2 一次做完第二部分视频，自己只给了意见",
+  "dek": "YouTube 简介写：这是 Something Big Is Happening 的第二部分，由 Fable 5.2 做成。作者称模型研究了每个故事、写了脚本、找了素材、做了每一帧和音乐，自己只给了意见，其中有的意见是这些都不好、太慢、太闷。X 帖只把视频标成一次完成，并指向同一支视频。",
+  "overview": "视频标题是 Fable 5.2 ONE-SHOTTED This Video | Something Big Is Happening, Part II。章节最后一段是 How this video was made。",
+  "background": "简介说作者二月写过一篇同名文章，这期接着讲之后发生的事。章节列出的主题包括就业、安全测试、数学问题和人工智能参与下一代系统。这些是作者视频的题目，本文不把它们展开成已经独立核实的事实。",
+  "what_was_built": "能确认的是一支讲解视频，以及作者对制作方式的说明。作者还写 Fable 做视频有自己的风格，默认比 Opus 更职业，但可以先定风格再让它整段生成。",
+  "tools_and_models": "点名 Fable 5.2。简介没有写剪辑软件。",
+  "process_steps": [
+    "作者称 Fable 5.2 研究了视频里的各个故事。",
+    "作者称模型写了脚本并找到素材。",
+    "作者称模型做了每一帧和音乐。",
+    "作者称自己只给意见，并建议先把风格定下来。"
+  ],
+  "prompt_or_method_notes": "简介没有贴制作提示。作者给出更长的评测入口 somethingbig.ai/fable-5-2-review，本次没有打开那篇评测。",
+  "result": "公开结果是一支视频和作者的制作说明。X 帖称它让 Opus 看起来像玩具，这是作者评价。",
+  "limitations": "没有观看视频。视频里的各项新闻主张本次没有逐条核对。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=jeJdENEbXdo ，并查看 https://x.com/mattshumer_/status/2119884041331892403 。",
+  "who_its_for": "适合想分清这支视频讲了什么、以及作者如何描述制作过程的人。",
+  "source_notes": "事实来自 YouTube 简介和 X 帖。没有把章节标题写成已经核实的外部事实。",
+  "sources": [
+    "https://www.youtube.com/watch?v=jeJdENEbXdo",
+    "https://x.com/mattshumer_/status/2119884041331892403"
+  ],
+  "unknowns": [
+    "制作提示词、耗时和费用没有写。",
+    "作者说的一次完成，是否包含他后来给出的修改意见，简介没有拆开。",
+    "本次没有观看视频，也没有打开完整评测。"
+  ],
+  "detail_level": "source-read"
+}

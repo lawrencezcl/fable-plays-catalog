@@ -1,0 +1,38 @@
+{
+  "slug": "fable-5-2-built-gta-from-code-no-three-js-3d-models-354fdfd4",
+  "title": "Code Bear 让 Fable 5.2 代理团队给纯代码驾驶游戏 VICE '86 加玩法",
+  "dek": "简介写 Perplexity 的 Teammate 先用 Fable 5.2 做出浏览器里的 1986 迈阿密驾驶游戏；作者再把同一款游戏交给自己的代理团队升级。",
+  "overview": "Code Bear 的视频标题强调从代码做 GTA，不用 three.js 和三维模型。简介把原作归给 Perplexity 的 agent Teammate，在 Fable 5.2 上做出 VICE '86：霓虹 1986 迈阿密开放世界驾驶，跑在浏览器里，没有游戏引擎、没有 Three.js、没有外部资产。作者认为画面好看，但没什么可做，于是把同一款游戏交给自己的代理团队。",
+  "background": "升级团队同样跑 Fable 5.2，由 Claude Opus 5.5 当负责人。原作试玩地址是 https://heat.pplx.app/ 。",
+  "what_was_built": "作者写大约凌晨 1 点到 4 点，11 个代理完成工作：57 次提交，三百多项自动测试。游戏随后有 0 到 5 星通缉的警察、街头赛、测速摄像头、漂移区和特技跳台；汽车电台有四个由代码现场作曲的台和 20 段 DJ 片段；三辆新车由数字建成；碰撞损伤做在着色器里；城市更热闹，并有带导航的全城地图。作者把引擎功劳全部归给原作，升级都跑在 Teammate 已有的基础上。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5（调度）",
+    "原作 VICE '86 / Teammate",
+    "ElevenLabs（局内 DJ 声音）"
+  ],
+  "process_steps": [
+    "先展示原作：纯代码做成的驾驶游戏。",
+    "作者组代理团队，先加警察。",
+    "再加街头赛和没有音乐文件的电台。",
+    "第二轮补到六辆车，并做碰撞损伤。",
+    "再补树、城市、地图和导航。",
+    "最后对照原作和升级版，并说明没有游戏引擎时如何运行。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出给代理的完整指令。能核对的分工是：原作引擎来自 Teammate，后续玩法由 Fable 代理完成，Opus 负责调度。",
+  "result": "作者公开了升级说明和原作地址。本次没有游玩原作或升级版。",
+  "limitations": "升级版是否另有公开地址，简介没有给出。没有观看完整成片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=DTrBOY6rvf4 。原作见 https://heat.pplx.app/ 。",
+  "who_its_for": "想看纯代码驾驶游戏先被做出来、再被代理团队补上玩法的人。",
+  "source_notes": "依据 YouTube 简介和章节。未游玩。",
+  "sources": [
+    "https://www.youtube.com/watch?v=DTrBOY6rvf4",
+    "https://heat.pplx.app/"
+  ],
+  "unknowns": [
+    "给代理的完整任务说明。",
+    "升级版公开地址。",
+    "费用。"
+  ],
+  "detail_level": "high"
+}

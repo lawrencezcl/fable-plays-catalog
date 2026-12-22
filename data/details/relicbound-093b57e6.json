@@ -1,0 +1,29 @@
+{
+  "slug": "relicbound-093b57e6",
+  "title": "RELICBOUND：itch 页本次被限流，未能重读正文",
+  "dek": "目录把 RELICBOUND 记为 Untoggle 放在 itch.io 上的作品。本次重新打开 https://untoggle.itch.io/relicbound-fable 时返回 429，没有读到页面说明。",
+  "overview": "目录来源只有这一条 itch 地址。抓取和重试都遇到 429 Too Many Requests。本次没有改去用旧目录摘要充当原文。",
+  "background": "与同切片里另一条 itch 页一样，这是限流导致的读取失败。",
+  "what_was_built": "未能重新打开页面，因此不描述玩法、类型或完成度。",
+  "tools_and_models": "本次没有从公开页重新读到工具和模型说明。",
+  "process_steps": [
+    "按目录打开 itch.io 公开页。",
+    "服务器返回 429。",
+    "不根据未重新核对的摘要编写制作步骤。"
+  ],
+  "prompt_or_method_notes": "没有读到提示词。",
+  "result": "本次没有得到可核对的作品结果。",
+  "limitations": "公开页本次不可读。",
+  "how_to_try": "稍后打开 https://untoggle.itch.io/relicbound-fable 。",
+  "who_its_for": "想自己打开原页核对作品的人。",
+  "source_notes": "2026-12-21 抓取返回 HTTP 429。",
+  "sources": [
+    "https://untoggle.itch.io/relicbound-fable"
+  ],
+  "unknowns": [
+    "页面正文",
+    "是否写明使用 Fable 5.2",
+    "玩法和下载方式"
+  ],
+  "detail_level": "thin-source"
+}

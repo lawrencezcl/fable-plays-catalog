@@ -1,0 +1,38 @@
+{
+  "slug": "how-to-build-a-voice-agent-with-claude-code-and-claude-fable-5-2-aeef7b44",
+  "title": "Retell 指南：用 Claude Code 和 Fable 5.2 搭建可测试的电话语音代理",
+  "dek": "文章把 Fable 5.2 写成负责搭建、测试和复盘的模型，而不是接电话的模型。截至 2026-11-10，Retell 的通话模型列表里没有 Fable 5.2。",
+  "overview": "Retell 编辑团队在 2026-11-10 发布指南，说明如何在终端里用 Claude Code 连接 Retell 的 MCP 服务器，用平常语言描述代理，再由 Claude Code 创建代理、写测试用例，并通过 Retell API 复盘通话。指南以 Claude Fable 5.2 为例，并写明哪些操作要人工批准。",
+  "background": "Retell 自己声明：这篇指南和所用 MCP 服务器都是 Retell 的。文章还比较了三种做法：Claude Code 加 MCP、Claude 里的 Retell 连接器，以及 Retell 后台。",
+  "what_was_built": "这不是一个已经上线的成品代理展示，而是一套可跟做的流程。示例代理是牙科诊所 Northside Dental：回答营业时间和保险问题，预约洁牙，把账单问题转到前台，并在每次通话开始时说明自己是 AI 助手。示例里要求先给人看提示词，再创建。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2（用于搭建，不是通话模型）",
+    "Retell MCP 服务器 https://mcp.retellai.com",
+    "Retell 工作区里的代理、号码、测试和通话记录",
+    "示例中指定的通话模型 Claude 5.5 Sonnet"
+  ],
+  "process_steps": [
+    "准备 Retell 账号、权限尽量小的 API 密钥，以及 Claude Code。文章写 Fable 5.2 需要 Claude Code v2.1.321 或更新版本。",
+    "用 claude mcp add 连接 mcp.retellai.com，再用 /mcp 确认，并用 /model 选择 Fable 5.2。密钥不能贴进对话。",
+    "先只读列出已有代理，再描述要做的代理，并要求先展示提示词。",
+    "让 Claude Code 写模拟测试用例并运行。示例要求八个用例，覆盖预约、打断改期、必须转接的账单问题、询问是否真人，以及必须拒绝的医疗建议。",
+    "模拟通过后，再把代理放到号码上，打给自己的手机。外呼需要账号完成 KYC，替换已有代理会改变该号码的接听方。",
+    "通话后让模型按原因归类失败通话，先提出修改，不要立刻改。同意后再改提示、重跑模拟并发布。"
+  ],
+  "prompt_or_method_notes": "文章给出了若干示例请求，包括列出代理、创建诊所代理、写八个模拟测试、分配号码并呼叫自己，以及复盘最近 20 通通话。这些是教学示例，不是某次真实客户项目的完整记录。作者还写：不必非用 Fable 5.2；单个短提示代理用 Opus 5.5 就够。",
+  "result": "指南公开了从连接到复盘的闭环，以及每一步是否需要批准。它没有公布某次真实运行的费用或通话结果。",
+  "limitations": "这是厂商自己的教程。模拟测试不拨打电话。通话记录可能含个人数据。文章把「何时值得用 Fable」写成自己的判断，不是基准结果。",
+  "how_to_try": "阅读 https://www.retellai.com/blog/claude-code-voice-agent-fable-5-2 。按文中步骤需要 Retell 账号和 Claude Code。",
+  "who_its_for": "想用终端代理搭建、测试并复盘电话语音代理的开发者。",
+  "source_notes": "依据 Retell 博客正文。未粘贴完整示例提示。",
+  "sources": [
+    "https://www.retellai.com/blog/claude-code-voice-agent-fable-5-2"
+  ],
+  "unknowns": [
+    "按这篇指南实际跑通一次的费用。",
+    "示例诊所代理是否真的被创建并打过电话。",
+    "Fable 5.2 相对 Opus 5.5 在这套流程上的实测差异。"
+  ],
+  "detail_level": "high"
+}

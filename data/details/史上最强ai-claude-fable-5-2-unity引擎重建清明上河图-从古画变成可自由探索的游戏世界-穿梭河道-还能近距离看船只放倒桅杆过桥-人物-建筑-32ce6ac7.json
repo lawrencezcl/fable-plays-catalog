@@ -1,0 +1,42 @@
+{
+  "slug": "史上最强ai-claude-fable-5-2-unity引擎重建清明上河图-从古画变成可自由探索的游戏世界-穿梭河道-还能近距离看船只放倒桅杆过桥-人物-建筑-32ce6ac7",
+  "title": "清明上河图虹桥：作者称一句提示、Unity、High，自评还原约七到八成",
+  "dek": "AI超元域 写自己用 Claude Code 调用 Fable 5.2、开 High，只用一句简单 Prompt，让 AI 用 Unity 重建《清明上河图》虹桥一段。作者自评接近原画七到八成。",
+  "overview": "YouTube 视频 hA2FGW2HQww，作者 AI超元域，目录日期 2026-11-13。简介写：从一幅古画到可探索的三维世界；Claude Code 调用 Fable 5.2、开启 High，仅凭一句 Prompt 重建虹桥；还原度约 70%–80%。正文说明这次让 AI 使用 Unity 3D 重建虹桥部分。可近看的内容包括桥梁结构、漕运船只、船员放倒桅杆过桥、桥上人物表情、街边店铺、房屋瓦片、树和酒旗摆动，以及鸟叫、流水和驴叫。过程还展示 Claude Code 如何分析原画、截取建筑结构、标记人物并辅助还原。最后另挑战科幻小说《Xeelee Ring》的宇宙之环建造动画。",
+  "background": "章节写到从 Three.js 转向 Unity 3D，以及对照原画与复刻目标。作者给出自己的开源项目入口 github.com/win4r/ 。",
+  "what_was_built": "可自由探索的虹桥三维场景，以及片尾的宇宙之环建造动画。没有单独试玩链接。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2",
+    "High",
+    "Unity 3D"
+  ],
+  "process_steps": [
+    "作者先用或对照 Three.js，再转向 Unity 3D。",
+    "用一句简单 Prompt，并开启 High。",
+    "Claude Code 分析原画、截取建筑、标记人物。",
+    "生成可鸟瞰、也可下到桥下探索的场景。",
+    "作者自评还原度并讨论视觉能力边界。",
+    "最后再做宇宙之环动画。"
+  ],
+  "prompt_or_method_notes": "简介称只有一句简单 Prompt，但没有贴出那句话。",
+  "result": "作者自评整体接近原画 70%–80%，并写后续仍有精细打磨空间。这是作者自评。",
+  "limitations": "提示原文、耗时、是否人工改 Unity 工程，简介都没写。还原百分比没有给出评分方法。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=hA2FGW2HQww 。",
+  "who_its_for": "想看古画被做成可探索 Unity 场景的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=hA2FGW2HQww",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "那一句提示原文。",
+    "还原度如何打分。",
+    "耗时和人工修改。",
+    "场景是否可下载。"
+  ],
+  "detail_level": "medium"
+}

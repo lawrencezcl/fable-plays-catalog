@@ -1,0 +1,46 @@
+{
+  "slug": "tinydaw-提交署名为-claude-fable-5-2-的小型时间线音序器-0759d3d1",
+  "title": "tinydaw：仓库写明由三个模型参与的 C 语言时间线音序器",
+  "dek": "WaywardSkylark 的仓库描述写这是 C 语言小型时间线音序器，made with Claude Fable 5.2、Opus 5.5 和 Deepseek v4.1 Flash。程序可生成鼓、合成器声音与和弦，在时间线上编曲、混音并导出。",
+  "overview": "GitHub 仓库 WaywardSkylark/tinydaw 在 2026-12-21 打开时，描述为小型时间线音序器，并写明三个模型名称。README 称这是给 Windows 和 Linux 的小型音乐制作工具：做鼓、合成器声音与和弦，在时间线上排列，混音，导出成品歌曲。Windows 从最新 release 下载 zip 后运行 tinydaw.exe。Linux 需安装列出的依赖后执行 make。文档包括第一分钟教程、完整手册、开发者说明，以及单独的随机歌曲生成器 tdaw-random；tinydaw 的 Create > Random song 会用到它。许可为 MIT。仓库创建于 2026-11-26，抓取时历史约 372 次提交。近期提交的 Co-Authored-By 并不只出现 Fable 5.2：例如 0.14.0 署名为 Claude Fable 5.2，而 12 月 15 日一条笔记提交署名是 Claude Opus 5.5。",
+  "background": "目录标题强调提交署名为 Claude Fable 5.2，但仓库描述自己写了三个模型。因此不能把整个项目说成只由 Fable 完成。作者在提交里显示为 ap 或 WaywardSkylark。",
+  "what_was_built": "可运行的桌面音乐工具。README 截图说明展示正在播放 House 示例曲。功能按描述包括生成、编曲、导出，以及用键盘、控制器和 MIDI 现场演奏打击垫。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Deepseek v4.1 Flash",
+    "C 语言",
+    "SDL2 等 Linux 依赖，Windows 提供 exe",
+    "MIT 许可"
+  ],
+  "process_steps": [
+    "仓库没有单独的制作日志。能核对的是描述中的三模型声明，以及带模型署名的提交。",
+    "用户按 README 在 Windows 下载运行，或在 Linux 安装依赖后编译。",
+    "学习路径按 README 指向手册和开发者文档。"
+  ],
+  "prompt_or_method_notes": "没有提示词。三个模型各自负责哪些模块，描述没有拆分。提交署名显示至少 Fable 与 Opus 都出现在后期维护中。",
+  "result": "公开结果是持续更新的开源音序器和发行包。",
+  "limitations": "372 次提交说明这不是一次生成的快照。没有费用和工时。本次没有编译运行。",
+  "how_to_try": "打开 https://github.com/WaywardSkylark/tinydaw ，按 README 获取 Windows 发行包或在 Linux 编译。",
+  "who_its_for": "想用开源小工具做鼓、合成器和时间线编曲的人，以及想核对多模型署名的读者。",
+  "source_notes": "依据 2026-12-21 打开的仓库页、README 和近期提交列表。高清截图拍的是仓库页。",
+  "sources": [
+    {
+      "url": "https://github.com/WaywardSkylark/tinydaw",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/WaywardSkylark/tinydaw/commits",
+      "role": "commit-history",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三个模型各自承担的工作。",
+    "提示词。",
+    "Deepseek 出现在哪些提交。",
+    "费用与开发周期。"
+  ],
+  "detail_level": "high"
+}

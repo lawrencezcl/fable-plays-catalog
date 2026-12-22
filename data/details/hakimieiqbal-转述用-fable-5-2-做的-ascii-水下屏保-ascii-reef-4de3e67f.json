@@ -1,0 +1,40 @@
+{
+  "slug": "hakimieiqbal-转述用-fable-5-2-做的-ascii-水下屏保-ascii-reef-4de3e67f",
+  "title": "hakimieiqbal 转述用 Fable 5.2 做的 ASCII 水下屏保 ASCII Reef",
+  "dek": "转述帖称这是免费的 macOS 屏保：鱼不会游同一条路线，海葵会动，环境音乐也由代码生成。技术栈写成 Swift、Metal、程序化模拟和程序生成的环境音乐。",
+  "overview": "X 用户 @hakimieiqbal 在 2026 年 12 月 4 日发帖，转述 Claude Fable 5.2 做出一个完全由 ASCII 字符构成的活的水下世界。作品名 ASCII Reef，是免费的 macOS 屏保，一切都实时模拟和渲染。帖文说鱼从不游同一条路径，海葵会动态摆动，环境音乐也通过代码生成；没有预渲染动画，没有视频文件。工作流被写成五步：向 Fable 5.2 描述场景，把一帧渲染成 PNG，查看结果，告诉 AI 要改进什么，然后重复。帖文还称应用签名、公证和 Homebrew 分发也通过 AI 辅助开发完成。结果被描述为可运行的 macOS 屏保，免费，以 MIT 许可开源。本次打开的是这条转述帖，没有打开原作者仓库。",
+  "background": "目录标题已标明这是转述。帖文没有写出原作者账号或仓库地址。因此签名、公证、Homebrew 和 MIT 这些说法目前只能记为转述者的陈述。",
+  "what_was_built": "按转述，成品是 macOS 屏保 ASCII Reef：ASCII 水下场景、实时模拟的鱼和海葵、代码生成的环境音乐。帖文附视频。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Swift",
+    "Metal，用于实时 ASCII 渲染",
+    "程序化水下生命模拟",
+    "程序生成的环境音乐"
+  ],
+  "process_steps": [
+    "转述的循环是：描述场景，渲染 PNG 帧，查看，指出要改之处，再重复。",
+    "转述称签名、公证和 Homebrew 分发也借助 AI 完成。",
+    "转述称作品以 MIT 开源并免费提供。"
+  ],
+  "prompt_or_method_notes": "帖文把工作流写得很短，没有提示原文，也没有迭代次数。这是转述，不是原作者的制作日志。",
+  "result": "公开结果是这条转述帖和附带视频。原项目页面本次没有打开。",
+  "limitations": "原作者、仓库、安装方法和许可文本都还没有在本条主来源之外核对。浏览量较低。",
+  "how_to_try": "打开 https://x.com/hakimieiqbal/status/2128823418686497172 看转述和视频。安装包和源码地址需要另找原作者发布页，本帖没有给出。",
+  "who_its_for": "想看 ASCII 实时渲染屏保、以及“看图再改”循环的读者。",
+  "source_notes": "依据 2026-12-21 打开的转述帖。没有把未打开的原仓库内容补进来。高清截图拍的是该帖页面。",
+  "sources": [
+    {
+      "url": "https://x.com/hakimieiqbal/status/2128823418686497172",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "原作者是谁，仓库和下载地址在哪里。",
+    "提示词和迭代次数。",
+    "MIT 许可和 Homebrew 配方是否确实存在。",
+    "费用与制作时长。"
+  ],
+  "detail_level": "medium"
+}

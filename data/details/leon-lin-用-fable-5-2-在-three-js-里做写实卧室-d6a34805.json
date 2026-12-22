@@ -1,0 +1,35 @@
+{
+  "slug": "leon-lin-用-fable-5-2-在-three-js-里做写实卧室-d6a34805",
+  "title": "Room at Dawn：Leon Lin 用 Fable 5.2 在 Three.js 里做纯代码写实卧室",
+  "dek": "作者在 X 上写：自己用 Fable 5.2 在 three.js 里做了一个写实卧室，所见全部是代码，没有使用现成三维素材和贴图。仓库把同一场景做成可走房间和 45 秒短片。",
+  "overview": "帖子发布于 2026-11-12，查阅时约 5.4 万次观看、851 个赞。帖文很短，只有制作声明。仓库 README 把作品命名为 6:51 — a room at dawn：黎明时分的写实卧室，完全由代码在 three.js 和浏览器中建成。没有三维模型文件、图像贴图或 HDRI，每个网格、贴图和光照数值都是生成的。",
+  "background": "帖子没有链接仓库。把 Room at Dawn 和这条帖子连在一起，依据是 Forn AI 拆解视频简介里列出的作者链接。仓库 README 本身没有再次写出 Fable 5.2。",
+  "what_was_built": "可本地运行的房间，以及从同一场景渲染的 45 秒短片。短片为 3840×2160、HDR10，配安静钢琴和录制的黎明鸟鸣，并提供 SDR 4K 和 1080p 版本。",
+  "tools_and_models": "帖子写 Fable 5.2 和 three.js。仓库还写到 three-mesh-bvh、CPU 路径追踪、ffmpeg，以及 three.js。",
+  "process_steps": [
+    "用带种子随机的程序化方法生成家具、布料、植物和窗外的树。",
+    "在加载时用噪声和 Canvas2D 合成墙纸、木地板、亚麻、针织、叶子图集和明信片。",
+    "不用实时灯，而用小型 CPU 路径追踪器计算窗外天空光，并把辐照度和主方向存到每个顶点。",
+    "在顶点着色器里让树随风摆动，使离线帧可以按快门取样。",
+    "用 HDR 管线做接触环境光遮蔽、泛光和胶片调色。",
+    "短片渲染时对每帧平均抖动子帧，以得到抗锯齿、薄透镜景深和 180 度快门，再通过 ffmpeg 写出母版。"
+  ],
+  "prompt_or_method_notes": "帖子和 README 都没有公开提示词。README 写分辨率会自适应以保持帧率，并且是在集成显卡 Radeon 780M 上调过的。",
+  "result": "仓库可打开。重新烘焙光照在 CPU 上大约 20 到 30 分钟，这是 README 里的数字。声音是录音：Kevin MacLeod 的钢琴，以及黎明鸟鸣和树叶摩擦，并按隔着关窗听到的方式滤波。",
+  "limitations": "帖子本身很薄。模型署名来自作者帖，技术细节来自仓库。本次没有重新烘焙或渲染短片。",
+  "how_to_try": "作者帖 https://x.com/LexnLin/status/2120910879361548565 。仓库 https://github.com/Leonxlnx/room-at-dawn 。本地运行后打开 http://127.0.0.1:5319 。",
+  "who_its_for": "想看纯代码写实室内，以及烘焙光照如何服务实时房间和短片的人。",
+  "source_notes": "依据作者帖和 Room at Dawn 仓库 README。帖子未直接给出仓库链接。",
+  "sources": [
+    "https://x.com/LexnLin/status/2120910879361548565",
+    "https://github.com/Leonxlnx/room-at-dawn",
+    "https://www.youtube.com/watch?v=r6Jtftdauy4"
+  ],
+  "unknowns": [
+    "提示词",
+    "制作时长和费用",
+    "是否一次完成",
+    "人工修改幅度"
+  ],
+  "detail_level": "source-read"
+}

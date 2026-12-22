@@ -1,0 +1,44 @@
+{
+  "slug": "claude-fable-5-2-built-my-website-here-s-how-to-actually-put-it-online-bf08b0e1",
+  "title": "理发店网站：Fable 5.2 做站，再把 Claude Code 装到 VPS 上线",
+  "dek": "视频简介写 Claude Fable 5.2 为作者做了一个理发店网站，随后他把站点部署到 Hostinger VPS，并在服务器上安装 Claude Code，之后可用手机改营业时间、价格和设计。店名 T.O.B. Barber 是虚构演示。",
+  "overview": "YouTube 视频《Claude FABLE 5.2 Built My Website. (Here's How to Actually Put It Online).》由赞助商 Hostinger 支持。简介把流程分成建站、买主机和域名、在服务器上安装 Claude、部署上线、用手机管理生意。作者写他使用 KVM 2 和 Ubuntu，域名 tobbarber.com 也通过 Hostinger 购买。",
+  "background": "作者解释为什么用 VPS 而不是普通虚拟主机：普通主机能放网站文件，但不能安装自己的软件。这套做法需要在服务器上安装 Claude，并让预约系统全天运行。需要准备的东西是付费 Claude 计划、Hostinger VPS 和域名。",
+  "what_was_built": "一个虚构理发店的网站，外加一套把 Claude Code 放到服务器上、再用手机远程改站点的部署方法。简介列出了从建文件夹、安装 Claude Code、登录订阅、安装 Hostinger 插件，到打开 Remote Control 的命令顺序。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Hostinger VPS，KVM 2，Ubuntu",
+    "Hostinger 插件",
+    "claude remote-control"
+  ],
+  "process_steps": [
+    "用 Fable 5.2 做出理发店网站。",
+    "购买 Hostinger VPS 和域名。",
+    "在服务器上创建文件夹并安装 Claude Code。",
+    "用 Claude 订阅登录，而不是 API 选项。",
+    "在 Claude 里安装 Hostinger 插件。",
+    "打开名为 Barbershop 的 Remote Control，权限模式为 acceptEdits。",
+    "把上线用的提示贴进服务器上的 Claude。"
+  ],
+  "prompt_or_method_notes": "简介说它会给出视频中用过的准确命令和提示，并提醒读者先理解每条命令再执行。当前保存的简介摘录列出了安装命令，但上线提示的正文在摘录里被截断，本文不补写那段提示。作者声明店员、电话和预约都不是真实的。",
+  "result": "作者称网站已经上线，并且之后能从手机改营业时间、价格和设计。本次没有按这些命令部署，也没有打开演示站核对。",
+  "limitations": "没有字幕。上线提示全文未完整保存在摘录中。这是带主机赞助的教程。虚构店铺不能当成真实客户案例。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=usOWZyFSxsA 。简介给出的演示域名是 tobbarber.com。命令涉及服务器安装，应按作者提醒先弄清每条命令的作用。",
+  "who_its_for": "已经会用 Claude Code、想把模型做的小企业网站放到 VPS 上并用手机继续改的读者。",
+  "source_notes": "依据公开视频标题、简介、章节和简介中列出的命令。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=usOWZyFSxsA",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "建站时的完整提示。",
+    "上线提示的全文。",
+    "网站是否仍可访问。",
+    "从建站到上线总共花了多久、多少钱。"
+  ],
+  "detail_level": "medium"
+}

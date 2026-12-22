@@ -1,0 +1,42 @@
+{
+  "slug": "tom-s-hardware-评测-fable-5-2-生成的可游泳水下世界-cc4d1bde",
+  "title": "Tom's Hardware：九十六 KB 水下演示被放回 demoscene 里看",
+  "dek": "Bruno Ferreira 报道前端开发者 Maksymilian Dendura 让 Fable 做出浏览器水下世界 Abyssal Garden。标题写约四十行提示、九十六 KB 和一百八十帧，正文也把它和更早的体积演示对照。",
+  "overview": "Tom's Hardware 于 2026 年 11 月 16 日发文，作者 Bruno Ferreira。标题写：Fable 5.2 在浏览器里用仅 96 KB 做出水下世界，约四十行提示做出的演示跑到 180 FPS。正文说，前端开发者 Maksymilian Dendura 受 demoscene 启发，让 Fable 做出他自己的虚拟水下世界 Abyssal Garden，体积仅 96 KB 的 JavaScript/HTML。三维空间和纹理全部程序化生成，加载时用数学式算出，而不是预做网格和贴图。视觉效果甚至部分纹理靠着色器完成。作品纯浏览器运行，依赖 WebGPU 和 WebGL。作者称提示只有大约四十行（按自动换行计），并认为这能看出当代代理在具体但很开放的任务上有多自主；报道同时假定作者做过几轮调整，也有很好的艺术判断。",
+  "background": "报道把这件事放进 demoscene：为视听演示而做的体积优化，可追溯到十六位机时代。它也提醒，演示的内容量只是完整游戏的极小一部分，交互、逻辑和物理都很少。文章开头把当时对 Fable 5.2 的评价写成接近更贵的 Opus 5.5，这是报道自己的背景句，不是这篇的测试结论。",
+  "what_was_built": "报道对象是可打开的浏览器水下演示 Abyssal Garden，不是 Tom's Hardware 自己开发的作品。报道给出体验入口，但本次摘录没有把该入口的完整网址从正文里单独抄出。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "JavaScript / HTML",
+    "WebGPU 与 WebGL",
+    "程序化几何与着色器"
+  ],
+  "process_steps": [
+    "按报道，开发者让 Fable 做出水下世界。",
+    "空间和纹理用程序化方法，在加载时计算。",
+    "效果和部分纹理用着色器。",
+    "报道作者查看了演示，并讨论提示长度、体积和帧率说法。",
+    "报道没有逐步写出 Dendura 的提示、迭代次数或开发环境。"
+  ],
+  "prompt_or_method_notes": "报道说提示大约四十行，但没有贴出提示全文。一百八十帧是作者说法：在 RTX 5070 Ti 上、1440p 达到 180 FPS。体积上，标题写 96 KB，正文后段又写 97 KB，并说即使用这个数字，对这类演示也偏大；另有一位 X 用户把它进一步优化到 52 KB。",
+  "result": "报道认为结果令人印象深刻，尤其因为它纯浏览器运行。同时它把体积成就放回历史对照：2009 年 Elevated 不到 4 KB 且含音乐，另有 4,777 字节的浏览器版；2012 年 Hartverdrahtet 在 4 KB 里做出复杂三维空间；2004 年 .kkrieger 把带网格、纹理、音乐和音效的 FPS 原型塞进 96 KB。报道的判断是，真正的成就在于 Fable 几乎独自做成这件事，而不是“人类以前做不到这么小”。",
+  "limitations": "这是媒体报道，不是独立基准。帧率来自作者，不是 Tom's Hardware 自己的实验室测试。正文没有给出四十行提示，也没有展开“可游泳”的操作细节。本次没有打开演示本身做核验。",
+  "how_to_try": "先读报道：https://www.tomshardware.com/tech-industry/artificial-intelligence/fable-5-2-creates-an-underwater-world-in-a-browser-in-only-96-kb-40-line-prompt-creates-impressive-demo-that-runs-at-180-fps 。演示入口以报道和原作者页面为准。",
+  "who_its_for": "想看媒体如何报道体积受限的浏览器演示，以及如何把 AI 生成结果和 demoscene 传统对照的读者。",
+  "source_notes": "依据 2026-12-21 打开的 Tom's Hardware 报道正文。目录摘要里关于核显笔记本和手机帧率的说法，没有出现在本次读到的这篇正文中，因此不写入。高清截图拍的是该报道页。",
+  "sources": [
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/fable-5-2-creates-an-underwater-world-in-a-browser-in-only-96-kb-40-line-prompt-creates-impressive-demo-that-runs-at-180-fps",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "四十行提示原文。",
+    "演示的稳定网址和作者原帖。",
+    "96 KB 与 97 KB 两个数字各自对应哪一版。",
+    "Tom's Hardware 是否亲自测过帧率。",
+    "Dendura 实际迭代了多少轮。"
+  ],
+  "detail_level": "high"
+}

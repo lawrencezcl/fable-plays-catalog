@@ -1,0 +1,36 @@
+{
+  "slug": "fable-5-2-is-insane-for-3d-camera-movement-112d26f2",
+  "title": "Chris Ajtony 用 Fable 5.2、Blender 预演和 Seedance 2.5 做三维运镜",
+  "dek": "视频简介把方法写成：先在 Blender 里规划镜头和角色走位，再把这段动画当作视频生成的视觉参考。作者声明这是 Higgsfield 付费合作。",
+  "overview": "Chris Ajtony 的视频标题是 Fable 5.2 is INSANE for 3D Camera Movement。简介写他演示如何用 Claude 做视频：连接 Higgsfield MCP 和 Blender，搭建三维场景，制作一致的图像素材，再用 Seedance 2.5 生成视频。",
+  "background": "作者把思路说得很直白：让模型对想要的运动、构图和动作有一个更清楚的起点。章节覆盖从注册 Higgsfield、接入 MCP，到最后出片。",
+  "what_was_built": "简介没有给出成片故事或场景名。能核对的是一条制作教程：Blender 里做场景和镜头预演，再导出参考视频，生成 1080p 镜头。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender",
+    "Higgsfield MCP",
+    "Seedance 2.5"
+  ],
+  "process_steps": [
+    "注册 Higgsfield，并把 Higgsfield MCP 接到 Claude。",
+    "连接 Blender。",
+    "在 Blender 里搭场景并做镜头和角色走位。",
+    "制作图像素材和跨角度保持一致的角色。",
+    "用 Seedance 2.5 生成视频。"
+  ],
+  "prompt_or_method_notes": "简介还列出：把简单想法变成剧本和 JSON 提示；把 Blender 动画导出为参考视频；用视觉参考确定地点、灯光和风格；做角色设定图；先用较低分辨率草稿，再生成最终 1080p 镜头。没有贴出完整提示原文。",
+  "result": "作者把这条流程作为公开教程发布。简介同时写这是付费 Higgsfield 创作者活动的一部分。",
+  "limitations": "没有观看完整成片。没有费用和耗时。推广链接不能当成独立评测。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=hbw_MakRh2w 。Higgsfield MCP 地址在简介中写为 https://higgsfield.ai/mcp 。",
+  "who_its_for": "想先在三维里把镜头走位定下来，再交给视频模型的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=hbw_MakRh2w"
+  ],
+  "unknowns": [
+    "具体场景和成片内容。",
+    "提示词原文。",
+    "生成费用。"
+  ],
+  "detail_level": "medium"
+}

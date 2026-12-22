@@ -1,0 +1,34 @@
+{
+  "slug": "shaolin-kick-少林踢-63fd804d",
+  "title": "Shaolin Kick / 少林踢",
+  "dek": "itch.io 页面写明，这款武僧踢球破墙的游戏由 Claude Fable 5.2 在 Unity 6 中制作，用于频道节目里与 Opus 5.5 的引擎对决，之后再不受限制地打磨较好的那一版。",
+  "overview": "作品页标题为「Шаолиньский удар — Claude Fable 5.2」，英文说明写作 Shaolin Kick。作者页署名 tvorcheskiy_dopusk。页面介绍玩法：武僧踢球，球飞过竹林里的石墙；玩家要在两条摆动的量表上先锁定高度、再锁定力量。页面同时提供浏览器运行和 Windows 下载。本次通过抓取读到了 itch 页上的俄文说明和英文摘要；后来再用浏览器打开时遇到请求过多，因此详稿以已经读到的页面文字为准。",
+  "background": "作者把这款游戏写成 YouTube 频道「Творческий допуск」节目《Шаолиньский удар》的一部分。节目内容被说明为：Fable 5.2 与 Opus 5.5 分别在 Unity 和 Unreal 上对决，然后对较好的那一款做不设限的打磨。页面写发布于抓取时的约 20 天前，状态为已发布，平台含 HTML5，制作工具为 Unity，标签包括 AI Assisted、Arcade、Kung Fu、Physics、Soccer 等。AI 披露写明代码和图像有 AI 参与。",
+  "what_was_built": "这是一款单人街机游戏。说明写道：命中位置越低，球打掉的砖越多，同时减速也越明显；目标是看能打穿 100 面墙中的多少面。奖励和模式包括按纪录授予腰带、气功一击、终点的锣，以及名为「通往铜锣之路」的模式。操作方面，空格、回车或鼠标左键用于锁定高度再锁定力量；G 进入铜锣之路模式，R 重开，F1 打开球和墙的设置，F11 切换全屏，Esc 退出。Windows 版需要解压后运行 Game.exe，面向 Windows 10/11 64 位；若系统拦截，说明解释这是因为游戏没有付费代码签名。资源来源被逐项列出：模型来自 Hunyuan3D，动画来自 Mixamo，纹理为生成所得，声音来自 Freesound 与 Kenney 且为 CC0，字体为 SIL OFL。",
+  "tools_and_models": "页面明确写出游戏由神经网络 Claude Fable 5.2 在 Unity 6 中制作。对照方被写成 Opus 5.5。作者还写明代码、规则、着色器和界面由 AI 写成。外部资源则来自 Hunyuan3D、Mixamo、Freesound、Kenney 和 SIL 字体许可，而不是全部由模型从零生成。",
+  "process_steps": [
+    "频道先做一场 Fable 5.2 与 Opus 5.5 的对决，环境涉及 Unity 和 Unreal。",
+    "页面写明，这款少林踢是 Fable 5.2 在 Unity 6 中做出的版本。",
+    "对决之后，作者对较好的那一版继续打磨，并且写明这一阶段不再设限。",
+    "代码、规则、着色器和界面被作者归到 AI 写作。",
+    "模型、动画、纹理、声音和字体则另外标明外部来源。",
+    "完成后发布到 itch.io，提供浏览器运行和 Windows 下载。"
+  ],
+  "prompt_or_method_notes": "页面没有贴出提示词，也没有写对决时给两个模型的具体任务句。能确认的方法是：先在指定引擎里做对决，再对胜出或较好的版本继续打磨。页面把节目视频写成“链接见某处”，抓取到的文字里视频地址仍是占位。",
+  "result": "公开结果是可在浏览器运行、也可下载 Windows 版的 itch 作品，并且标题和说明都点名 Claude Fable 5.2。玩法目标、操作和资源来源都写在同一页。本次没有实际打完一百面墙，也没有安装 Windows 版。",
+  "limitations": "对决过程和打磨过程没有逐步日志。视频链接在抓到的文字里仍是占位。第二次打开页面时遇到 429，因此没有核对页面后来是否改过。作者说较好的版本被继续打磨，但没有写打磨了多久、改了哪些规则。",
+  "how_to_try": "打开 https://tvorcheskiy-dopusk.itch.io/shaolin-kick-fable ，可在浏览器中运行，或下载 Windows 版。浏览器操作按页面说明：先锁定高度，再锁定力量。若下载版被 Windows 拦截，页面让用户选择仍要运行。频道 Telegram 在页面上写为 https://t.me/tvorcheskiy_dopusk 。",
+  "who_its_for": "适合想看模型在 Unity 里做短篇街机、并且页面把引擎、资源和 AI 分工写清楚的玩家。它不是一份公开了完整提示词的制作教程。",
+  "source_notes": "主来源是 itch.io 作品页。俄文说明和英文摘要都已读到，正文用中文转述玩法、操作、制作归属和资源来源。没有实际游玩记录。",
+  "sources": [
+    "https://tvorcheskiy-dopusk.itch.io/shaolin-kick-fable"
+  ],
+  "unknowns": [
+    "对决时给 Fable 5.2 和 Opus 5.5 的提示词没有公开在作品页上。",
+    "哪一款被判定为较好、打磨持续了多久，页面没有写。",
+    "节目视频的完整地址在抓到的文字里仍是占位。",
+    "本次没有实际游玩或下载 Windows 版。",
+    "页面第二次打开时遇到请求过多，未能复核是否有更新。"
+  ],
+  "detail_level": "source-read"
+}

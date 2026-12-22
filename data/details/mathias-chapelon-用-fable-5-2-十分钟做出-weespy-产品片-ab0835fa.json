@@ -1,0 +1,31 @@
+{
+  "slug": "mathias-chapelon-用-fable-5-2-十分钟做出-weespy-产品片-ab0835fa",
+  "title": "Mathias Chapelon 称 Fable 5.2 用十分钟做出这段产品片",
+  "dek": "原帖只写 Fable 5.2 十分钟做出这段片子。作者随后回复，片子对应的工具是 weespy.now。",
+  "overview": "Mathias Chapelon 在 2026-11-09 发帖：Fable 5.2 十分钟做出这段内容。帖子附带视频。页面上能看到视频帧里的山丘画面和一行字，作者自己的回复写 The tool in question，并链到 weespy.now。",
+  "background": "目录把这条记为发布当天的产品片。原帖没有写使用了 Remotion、HyperFrames 或其他框架。",
+  "what_was_built": "能核对的是一段公开视频，以及作者事后点名的产品 weespy.now。视频完整内容和制作步骤，帖子没有写。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "作者回复中点名的 weespy.now"
+  ],
+  "process_steps": [
+    "作者称成片用了十分钟。",
+    "他把视频发到 X，并在回复里说明对应的工具。"
+  ],
+  "prompt_or_method_notes": "没有提示词、框架名或费用。",
+  "result": "帖子和视频已公开。本次看到帖页和当前视频帧，没有看完整段片子。",
+  "limitations": "来源很薄。十分钟是作者自己的说法。不能从帖子推断片子是代码动画还是其他流程。",
+  "how_to_try": "阅读 https://x.com/mathiaschpl/status/2119878412181676283 。",
+  "who_its_for": "想核对这条十分钟产品片说法的人。",
+  "source_notes": "依据原帖文字、作者回复和帖页可见画面。",
+  "sources": [
+    "https://x.com/mathiaschpl/status/2119878412181676283"
+  ],
+  "unknowns": [
+    "提示词和所用工具链。",
+    "十分钟是否包含准备时间。",
+    "成片是否还有更完整的制作说明。"
+  ],
+  "detail_level": "low"
+}

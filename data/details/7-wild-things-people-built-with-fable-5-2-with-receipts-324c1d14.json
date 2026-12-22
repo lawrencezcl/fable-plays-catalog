@@ -1,0 +1,37 @@
+{
+  "slug": "7-wild-things-people-built-with-fable-5-2-with-receipts-324c1d14",
+  "title": "Fable 5.2 发布后十天里的七个作品，并尽量核对出处",
+  "dek": "HakurosGames 盘点模型发布后前十天里别人做出的七件事，每件都问做了什么、怎么做、实际花了多少；凡是只有作者自述的数字，简介会标明没有复跑。",
+  "overview": "视频标题是《7 Wild Things People Built With Fable 5.2 (With Receipts)》。简介说，这七件事都发生在 Claude Fable 5.2 发布后的前十天，每件都要回答三个问题。其中一件由频道自己跑过。抓取时片长 565 秒，约 1350 次观看，发布日期为 2026-11-20。简介还交代了本片制作方式：主持人是频道自己的实时三维角色，配音是合成的，文稿在 Fable 5.2 协助下研究和撰写。本次读了简介、章节和来源清单，没有观看完整视频。",
+  "background": "频道 HakurosGames 把这期做成带出处的盘点。简介列出七个原始来源，包括 X 帖、GitHub 仓库和可玩页面。作者写明，所有片段都属于原作者，并标明用于评论。因为本片文稿也借助了被讨论的同一个模型，简介强调每条主张都附来源。",
+  "what_was_built": "七个被盘点的作品是：Daniel Zambrini 用 Python 脚本做的影片；apek 的 AnyMachine，一个能建模、绑骨并给机器做动画的代理；Blendi 一款看起来像油画的游戏；Silicon Jungle 的像素风高斯泼溅；Noniv 一个 97 KB 的水下世界；ViktorKav 一次请求、三个模型的对照，章节写明 Fable 没有赢；以及 Felix Rieseberg 的 Saltline，一条提示、8 小时、大约 550 美元。",
+  "tools_and_models": "被盘点的作品各自使用不同工具。频道自己的复测针对 Noniv 的 Abyssal Garden。本片制作方面，简介点名 ElevenLabs 合成配音，以及协助写稿的 Claude Fable 5.2。",
+  "process_steps": [
+    "开场用“没人拍到的松鼠”引入这期盘点。",
+    "说明三个问题和披露事项。",
+    "盘点用 Python 脚本做的影片，并注明时间和费用是作者自述、频道没有复跑。",
+    "介绍 AnyMachine，并给出 MIT 许可的代码和流水线说明。",
+    "介绍油画风格游戏；作者称开源，但频道自己没有找到代码链接。",
+    "介绍像素风高斯泼溅；原作者没有说明做法，频道写明不猜测。",
+    "介绍 97 KB 的水下世界，并公布频道自己的运行测试。",
+    "介绍一次请求、三个模型的对照，章节写 Fable 没有赢。",
+    "介绍 Saltline，并注明数字是作者自己的估计。",
+    "归纳七件事的共同点，并询问下一期拆哪一个。"
+  ],
+  "prompt_or_method_notes": "这期的方法是把主张和出处绑在一起。简介对每件作品都写了来源日期和能否核验。对 Silicon Jungle 那件，因为原作者没说做法，简介明确不猜测。对 Saltline，简介写数字来自作者估计，并提到 2026-11-10 的媒体报道。",
+  "result": "频道自己复测的是 Abyssal Garden：2026-11-20，在 RTX 2060 SUPER、1920x1080、高画质下，按演示自带计数器，30 秒平均大约 135 帧。作者自称在 RTX 5070 Ti、2560x1440 上大约 180 帧，频道写明没有核对。ViktorKav 那一项，简介写画面上的表是频道根据其 README 做的。其余时间和费用，凡属作者自述的，简介都标明没有复跑。",
+  "limitations": "本次没有观看完整视频，因此不能核对每段解说是否与简介完全一致。Blendi 的代码链接频道当时没有找到。Saltline 和 Zambrini 的成本数字没有被这期复跑。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=LM3Oxz4cRYs 观看盘点。简介列出的可玩或开源入口包括 https://github.com/apekshik/anymachine 、https://github.com/Noniv/abyssal-garden 、https://noniv.github.io/abyssal-garden/ 和 https://github.com/viktorkav/uno-com-escada 。",
+  "who_its_for": "适合想快速看到 Fable 5.2 早期公开作品、并区分作者自述与第三方复测的读者。它是带出处的盘点，不是七个项目的完整制作教程。",
+  "source_notes": "主来源是 YouTube 观看页。详稿依据简介里的章节、来源清单、频道自己的测试记录和制作披露转述，没有把整段解说写成逐字稿。",
+  "sources": [
+    "https://www.youtube.com/watch?v=LM3Oxz4cRYs"
+  ],
+  "unknowns": [
+    "各段解说里是否还有简介未列出的数字，需要看完整视频。",
+    "Blendi 油画游戏的代码链接，频道当时没有找到。",
+    "Zambrini 与 Saltline 的时间和费用没有被这期复跑。",
+    "本次没有复做其中任何一个项目。"
+  ],
+  "detail_level": "source-read"
+}

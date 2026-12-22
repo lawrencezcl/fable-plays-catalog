@@ -1,0 +1,38 @@
+{
+  "slug": "claude-fable-5-2-roblox-studio-is-absurd-e9ddee3b",
+  "title": "Cole：用 Fable 5.2 做 Roblox 游戏并投放广告",
+  "dek": "作者挑战 Fable 5.2 做一款可能走红的 Roblox 游戏。他写经过 12 小时做出 Throw Food For Brainrots，配上预告、缩略图和小组，再投入 1000 美元 Robux 广告。",
+  "overview": "视频于 2026-11-12 发布，时长约 490 秒。简介给出 Roblox 试玩地址，以及 ForgeGUI。",
+  "background": "章节覆盖计划、寻找走红游戏、提示、测试第一版、12 小时调试、最终玩法、预告、购买 Robux、设置广告、上线前修手机端，以及开始投放。",
+  "what_was_built": "可在 Roblox 打开的游戏 Throw Food For Brainrots，以及配套预告、缩略图和小组。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Roblox Studio",
+    "ForgeGUI"
+  ],
+  "process_steps": [
+    "先研究什么游戏容易走红。",
+    "写下提示。",
+    "测试第一版。",
+    "连续调试约 12 小时。",
+    "做预告和缩略图。",
+    "购买 Robux，设置约 1000 美元广告。",
+    "上线前修手机端，然后开始投放。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。作者把 12 小时写成自己的 lock-in。",
+  "result": "游戏页可打开。广告是否真的带来走红，文字页没有给出结果数字。",
+  "limitations": "没有字幕。没有广告回报、游玩人数或费用明细。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=uWhxZttAeU0 ，游戏 https://www.roblox.com/games/83991572052492/Throw-Food-For-Brainrots 。",
+  "who_its_for": "想看模型产物被拿去真实平台投放的人。",
+  "source_notes": "依据 YouTube 简介和章节。未游玩游戏，未核验广告结果。",
+  "sources": [
+    "https://www.youtube.com/watch?v=uWhxZttAeU0",
+    "https://www.roblox.com/games/83991572052492/Throw-Food-For-Brainrots"
+  ],
+  "unknowns": [
+    "提示词全文。",
+    "广告投放后的数据。",
+    "ForgeGUI 在这次制作里做了什么。"
+  ],
+  "detail_level": "medium"
+}

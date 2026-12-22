@@ -1,0 +1,43 @@
+{
+  "slug": "flight-of-the-fenghuang-be699814",
+  "title": "Flight of the Fenghuang：浏览器里的凤凰飞行游戏",
+  "dek": "GitHub 仓库描述写这是用 Claude Fable 5.2 做的浏览器三维凤凰飞行游戏。可玩页有 31 个火环，操作包括冲刺、翻滚、筋斗、着陆和自动驾驶。",
+  "overview": "可玩页标题为 Flight of the Fenghuang。开场文字邀请玩家驾驶凤凰飞过悬空岛屿和流动雾气，点燃烽火，再冲过风暴海上的天门。页面显示 Ring 1 of 31，并有速度、高度和气。GitHub 仓库 yc-e/flight-of-the-fenghuang 的描述是：浏览器中的三维凤凰飞行游戏，made with Claude Fable 5.2；主页指向该试玩地址；语言为 HTML；创建于 2026-11-28。提交记录只有两条：加入游戏的单文件构建，以及初始 README。本次打开了试玩页和仓库页。README 原文在一次原始文件抓取中没有成功取回，因此制作过程不以未读到的 README 句子为准。",
+  "background": "游戏把中国凤凰意象放进飞行收集玩法：火环、烽火、天灯、隐藏景点换玉。内置曲目被页面称为属于大家的老歌，玩家也可以选自己电脑上的音乐文件，页面写这些音乐只在本地播放。",
+  "what_was_built": "可在浏览器玩的三维飞行游戏。操作说明包括：A/D 或左右方向倾斜转向，W/S 或上下爬升俯冲，空格消耗气来冲刺，Shift 慢滑翔，Q/E 滚转，R 筋斗，X 折返，F 倒飞，Z 收翅超速俯冲，B 滑向附近山顶或海滩着陆，G 召唤另一只凤凰伴舞，T 自动驾驶。还支持鼠标拖动转向、滚轮缩放、地图上拖动红箭头传送。目标包括跟随火环、点燃烽火、接住天灯、擦过岩石和寻找隐藏景点来获得玉。隐藏景点名称在页面上出现凤凰、丹凤朝阳、天门。",
+  "tools_and_models": [
+    "Claude Fable 5.2（仓库描述）",
+    "HTML 单文件构建（提交说明）",
+    "浏览器试玩页"
+  ],
+  "process_steps": [
+    "仓库在 2026-11-28 连续提交游戏单文件和 README。",
+    "公开试玩页可直接打开，无需在说明里看到安装步骤。",
+    "仓库描述把制作归于 Claude Fable 5.2，但页面本身没有提示词。"
+  ],
+  "prompt_or_method_notes": "试玩页没有写模型。制作声明目前主要来自 GitHub 描述。是否使用外部模型、贴图或音频文件，试玩页没有说明；内置音乐被称作公共领域老歌。",
+  "result": "公开结果是可打开的试玩页和带两次提交的仓库。",
+  "limitations": "没有提示词、耗时和费用。README 全文这次没有重新取回。没有独立评测。",
+  "how_to_try": "打开 https://yc-e.github.io/flight-of-the-fenghuang/ 。源码见 https://github.com/yc-e/flight-of-the-fenghuang 。",
+  "who_its_for": "想直接玩一款浏览器凤凰飞行游戏，并核对仓库制作声明的人。",
+  "source_notes": "依据 2026-12-21 打开的试玩页和 GitHub 仓库页。高清截图拍的是试玩页。",
+  "sources": [
+    {
+      "url": "https://yc-e.github.io/flight-of-the-fenghuang/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/yc-e/flight-of-the-fenghuang",
+      "role": "repository",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示词和制作时长。",
+    "README 全文。",
+    "场景、凤凰模型和声音有多少是代码生成。",
+    "费用。"
+  ],
+  "detail_level": "high"
+}

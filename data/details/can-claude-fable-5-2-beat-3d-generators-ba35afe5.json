@@ -1,0 +1,31 @@
+{
+  "slug": "can-claude-fable-5-2-beat-3d-generators-ba35afe5",
+  "title": "Can It Code：三个编程模型用 Blender 脚本做模型，对照三个三维生成器",
+  "dek": "视频简介写：把 Fable 5.2、Opus 5.5、GPT-6 Astra，以及 Tripo、Meshy、Hunyuan3D，交给同一张参考图，跑五轮：台灯风扇、自行车、越野车、狗，最后让狗跑起来。编程模型只在 Blender 里写脚本。生成器由 Claude Code 通过 Higgsfield 接口调用。视频由 Higgsfield 赞助。",
+  "overview": "视频标题是 Can Claude Fable 5.2 Beat 3D Generators?，作者 Can It Code?。简介写规则是同一张图、三角面数量相差不超过 2%、编程模型有美元预算、生成器只试一次，并用同一脚本测量每个文件。",
+  "background": "简介解释生成器的下单方式：Claude 读说明，把同一张图发给三个生成器，等模型落到文件夹。编程模型没有窗口，只写 Python、渲染、查看再修改。",
+  "what_was_built": "五轮分别是桌面风扇、带可转动链条的自行车、越野车、狗，以及狗的跑步动画。简介写第一轮三个编程模型都正好做到 40000 三角面。第三轮生成出来的车看起来更真实。",
+  "tools_and_models": "编程一侧是 Fable 5.2、Opus 5.5、GPT-6 Astra 加 Blender。生成一侧是 Tripo、Meshy、Hunyuan3D，经 Higgsfield MCP。第五轮还对照了作者自己的工具 video2rig。",
+  "process_steps": [
+    "六个系统拿到同一张参考图。",
+    "编程模型用无窗口 Blender 脚本建模、渲染和修改。",
+    "生成器各用一次提示，由 Claude Code 经 Higgsfield 下单。",
+    "五轮依次是风扇、自行车、越野车、狗和狗的跑步。",
+    "作者用同一脚本测量文件，并公布费用。"
+  ],
+  "prompt_or_method_notes": "简介给出费用：五轮合计 Fable 5.2 为 52 美元，Opus 5.5 为 41 美元，GPT-6 Astra 为 20 美元；生成器每个模型 1 到 2 美元，各花 3 到 10 分钟。这些是作者说法。",
+  "result": "简介没有用一句话宣布总冠军。它写第三轮生成的车更像真的，并在结尾章节问谁赢了。完整结论要看视频。",
+  "limitations": "视频有赞助。没有观看视频。谁在每一轮视觉上胜出，简介只写了风扇三角面和越野车观感。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=UTffozEcD4U 。第五轮提到的工具在 https://github.com/canitcode/video2rig 。",
+  "who_its_for": "适合想核对这次对比的规则、轮次和作者公布费用的人。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=UTffozEcD4U"
+  ],
+  "unknowns": [
+    "每一轮的具体胜负，简介没有完整写出。",
+    "参考图和测量脚本本次没有打开。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-read"
+}

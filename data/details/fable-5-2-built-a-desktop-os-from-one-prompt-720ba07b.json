@@ -1,0 +1,33 @@
+{
+  "slug": "fable-5-2-built-a-desktop-os-from-one-prompt-720ba07b",
+  "title": "The Render Guy 让 Fable 5.2 用一条提示做出可启动的桌面系统",
+  "dek": "作者写自己给了 Fable 5.2 一条提示和一个空文件夹，6 小时后它启动了自己的操作系统。简介称没有使用 Linux、引导程序或图形库，并展示开始菜单、时钟、计算器和后续改版。",
+  "overview": "视频《Fable 5.2 Built a Desktop OS From One Prompt》由 The Render Guy 发布。简介说，他给了 Fable 5.2 一条提示和一个空文件夹，6 小时后它启动了自己的操作系统。作者强调没有 Linux、没有 bootloader、没有图形库，全部从零做。他还问要不要继续做 OtterOS。抓取时片长 266 秒，约 8600 次观看，发布日期为 2026-11-13。",
+  "background": "章节从从零做系统、提示、Fable 5.2 与 Fable 5.1 的基准对照、模型写下的计划、在 Claude Code 里运行，讲到 6 小时后第一次启动、开始菜单和应用、时钟计算器与除零、终端画图和重启，再到第二版重做、锁屏和新桌面、同时五个窗口，以及最后感想。",
+  "what_was_built": "公开结果是一个能启动的桌面系统，作者后来称为 OtterOS。简介点名的界面和程序包括开始菜单、应用、时钟、计算器、除零、终端、画图和重启。第二版有锁屏、新桌面，并能同时开五个窗口。",
+  "tools_and_models": "简介写：Fable 5.2 写了整个系统，Opus 5.5 写了提示，Claude Code 作为编码代理，运行环境是 Apple Silicon Mac 上的 UTM，底层是 QEMU 和 ARM64 虚拟机。",
+  "process_steps": [
+    "用 Opus 5.5 写出提示。",
+    "把提示和空文件夹交给 Fable 5.2，并在 Claude Code 中运行。",
+    "约 6 小时后看到第一次启动。",
+    "检查开始菜单、时钟、计算器、终端和画图。",
+    "再做第二版：重做界面、锁屏、新桌面和多窗口。"
+  ],
+  "prompt_or_method_notes": "简介有「The prompt」章节，但公开文字没有贴出提示原文。作者还安排了与 Fable 5.1 的基准对照章节，对照数字没有写在简介里。",
+  "result": "作者给出的关键结果是 6 小时后系统能够启动，并且做出了两版桌面。简介没有公布代码行数、镜像下载或基准分数。",
+  "limitations": "字幕抓取为 0 字。没有观看视频，就不能核对系统实际能运行到什么程度。提示词和基准数字都还在视频里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=p8KHaqvpWoE 。公开简介没有提供系统镜像或仓库地址。",
+  "who_its_for": "适合想看一条提示加长时间代理运行，能否做出可启动桌面环境的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿转述简介中的工具分工、六小时和界面清单。",
+  "sources": [
+    "https://www.youtube.com/watch?v=p8KHaqvpWoE"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "与 Fable 5.1 对照的具体分数。",
+    "系统镜像或源码是否公开。",
+    "6 小时内的费用或 token 数。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

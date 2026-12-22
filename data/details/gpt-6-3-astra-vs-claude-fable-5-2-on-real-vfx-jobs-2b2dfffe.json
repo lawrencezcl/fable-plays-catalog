@@ -1,0 +1,54 @@
+{
+  "slug": "gpt-6-3-astra-vs-claude-fable-5-2-on-real-vfx-jobs-2b2dfffe",
+  "title": "同一套 VFX 任务：GPT-6.3 Astra 对 Claude Fable 5.2",
+  "dek": "Lines To Designs 把四个后期任务交给两个模型，提示、工具和“无人插手”条件相同，并在简介里承诺比较耗时和费用。",
+  "overview": "YouTube 频道 Lines To Designs 发布公开视频《GPT-6.3 Astra vs Claude Fable 5.2 on Real VFX Jobs》。观看页简介写明：作者把完全相同的四项工作交给 GPT-6.3 Astra 和 Claude Fable 5.2，分别是品牌片头、香港上空的飞船视效镜头（Blender + After Effects）、一段 30 秒讲解，以及互相吐槽的政治广告风格对攻片。条件是同样的提示、同样的工具、没有人工帮忙。作者说会展示谁赢、各花多久、花了多少钱。视频时长约 406 秒。简介列出工具：After Effects、Blender、Remotion、ElevenLabs；旁白使用作者自己的 ElevenLabs 声音克隆；参赛成片则写明完全由模型完成。作者还提供免费测试包页面，称其中包含全部提示、完整时间和费用拆解、两边源文件、渲染结果和 After Effects 工程。本次打开观看页时读到了简介、章节和页面文字，但没有成功取到字幕全文，也没有下载该测试包逐项核对数字。",
+  "background": "这是一条后期制作向的对照测试，不是单模型一次出片的作品帖。频道同时在简介里链到 After Effects、Blender MCP、Premiere Pro 相关课程和笔记服务，属于作者既有业务。目录把它归到视频类，因为交付物是视效和动态图形对照，而不是可玩构建。",
+  "what_was_built": "两边模型各自完成四段成片任务。第一段是品牌 sting。第二段是飞船飞过香港的视效镜头，简介点名 Blender 与 After Effects。第三段是 30 秒 YouTube 压缩原理讲解。第四段是互相 roast 的对攻广告。视频本身还包含规则说明、时间与费用段、免费下载包说明和最终结论段。观看页关键词还出现 Remotion、Claude MCP、After Effects AI、Blender MCP。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "GPT-6.3 Astra",
+    "Blender",
+    "After Effects",
+    "Remotion",
+    "ElevenLabs",
+    "Blender MCP / Claude MCP（出现在页面关键词，简介未逐步写安装）"
+  ],
+  "process_steps": [
+    "按简介，作者先定下四项相同任务和对照规则：同样提示、同样工具、无人协助。",
+    "第一轮做品牌 sting。",
+    "第二轮做飞船视效，制作链路写到 Blender 加 After Effects。",
+    "第三轮做 30 秒讲解片，章节标题写作 YouTube compression explainer。",
+    "第四轮做互相吐槽的对攻片。",
+    "随后汇总时间与费用，并给出可下载的测试包入口。",
+    "最后给出作者自己的胜负判断。具体谁赢、各花多少时间与金钱，要以视频和测试包为准；观看页简介没有写出这些数字。"
+  ],
+  "prompt_or_method_notes": "简介声称四项任务使用相同提示，但没有在观看页贴出提示全文。作者说免费包里有 every prompt。本次没有打开并逐条核对那些提示，因此这里不复述未见到的提示原文。页面也没有写两个模型分别跑在哪个客户端、用了哪一档 effort。",
+  "result": "公开结果是一条约 6 分 46 秒的对照视频，外加作者承诺的提示、费用和工程文件包。观看页在本次查阅时显示播放量一万三千余次，该数字会变化。作者在简介里把成片归给模型独立完成，旁白则单独说明用了声音克隆。",
+  "limitations": "本次没有看完整成片，也没有下载测试包核验耗时和费用，因此不能转述作者口头结论里的具体胜负和报价。简介中的“no human help”是作者自述。自动字幕列表存在，但本次抓取没有得到可用字幕正文。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=xMqqdLP3_4Q 查看对照视频。若要核对提示和费用，再打开简介给出的 https://linestodesigns.com/astra-vs-fable ；该页本次被站点导到课程页，未能直接看到测试包正文，需要读者自行确认当前链接是否仍指向下载内容。",
+  "who_its_for": "关心 AI 能否独立完成后后期视效、动态图形和短讲解片，并希望看到同题对照而不是单次成功演示的剪辑和视效从业者。",
+  "source_notes": "事实来自 2026-12-21 打开的 YouTube 观看页标题、简介、章节、关键词和时长。没有把视频口播或字幕全文写入本条。高清截图来自该观看页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=xMqqdLP3_4Q",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://linestodesigns.com/astra-vs-fable",
+      "role": "author-promised-test-pack",
+      "accessed": "2026-12-21",
+      "note": "简介给出的测试包地址。本次请求落到课程相关页面，没有读到提示和费用表正文。"
+    }
+  ],
+  "unknowns": [
+    "四项任务的提示全文。",
+    "每个模型每项任务的实际耗时和 API 费用。",
+    "作者最终判定谁赢，以及依据是画面、节奏还是费用。",
+    "两个模型分别通过什么客户端或 MCP 接入 Blender 与 After Effects。",
+    "effort 档位、是否多轮返工。",
+    "测试包当前是否仍可公开下载。"
+  ],
+  "detail_level": "medium"
+}

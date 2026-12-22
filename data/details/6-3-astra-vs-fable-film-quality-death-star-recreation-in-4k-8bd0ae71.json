@@ -1,0 +1,45 @@
+{
+  "slug": "6-3-astra-vs-fable-film-quality-death-star-recreation-in-4k-8bd0ae71",
+  "title": "各给 20 小时和一块高价显卡，重做两分钟 4K 死星短片",
+  "dek": "Intelligence Bench 让 GPT-6.3 Astra 与 Claude Fable 5.2 都从零用 C++ 做死星影片，不用 Blender 或游戏引擎，并要求自配乐和音效。",
+  "overview": "Intelligence Bench 的公开视频《6.3 Astra vs Fable: Film-Quality Death Star Recreation in 4K》时长约 617 秒。简介写明：作者给 GPT-6.3 Astra 和 Claude Fable 5.2 各 20 小时，以及一块标价 15000 美元的显卡，去创作一段两分钟、4K 的死星影片。两边都必须用 C++ 从零搭建整个场景，不能用 Blender 或游戏引擎，并且要自己做配乐和音效。作者说会完整播放两部片子，比较渲染技法与 API 费用，并回顾过去一年 AI 三维能力的变化。简介开头还放置了租用 RTX PRO 6000 的 Runpod 推荐链接，并写这就是作者所用 GPU。章节依次为：死星挑战、GPU/声音与设置、反馈与过去尝试、6.3 Astra 的死星影片、对 Astra 的反应、Fable 5.2 的死星影片、Astra 对 Fable、费用与收获。目录旧摘要曾写制作环境包括 Blender，但本次读到的简介明确要求不用 Blender；应以观看页简介为准。",
+  "background": "这是同题限时对照，不是单次成功演示。作者把任务设成电影感 4K 短片，而不是可交互游戏；目录把它放在 game 类，但公开简介描述的是 film。标题里的 6.3 Astra 对应简介中的 GPT-6.3 Astra。本次查阅时观看页显示播放量很高，该数字会变化，不能当作质量证据。",
+  "what_was_built": "按简介，两边各自交出一部两分钟 4K 死星影片，场景、渲染、配乐和音效应由模型在给定约束下完成。视频还包含作者对两边成片的反应，以及费用和结论段。公开简介没有列出场景清单、镜头表或源码地址。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "GPT-6.3 Astra",
+    "C++（简介要求从零建场景）",
+    "RTX PRO 6000（简介称为作者所用 GPU）",
+    "作者声明未使用 Blender 或游戏引擎"
+  ],
+  "process_steps": [
+    "作者设定共同约束：各 20 小时、同一级别高价显卡、两分钟 4K 死星影片。",
+    "规定必须用 C++ 从零搭建场景，不用 Blender 或游戏引擎。",
+    "规定模型自己创作 soundtrack 和 sound effects。",
+    "视频先说明挑战、GPU 与声音设置，并回顾反馈和过去尝试。",
+    "先完整展示 Astra 的成片并给出反应，再展示 Fable 5.2 的成片。",
+    "最后比较两边，并讨论费用与收获。具体谁更好、花了多少 API 费用，简介没有写出数字。"
+  ],
+  "prompt_or_method_notes": "观看页没有贴出给两个模型的提示全文，也没有写运行客户端、effort、是否多轮、是否允许人工改代码。20 小时和 15000 美元显卡都是作者页面上的说法，本次没有独立核验计时和硬件账单。",
+  "result": "公开交付是一条对照视频：两部模型完成的死星短片，加上作者比较。简介承诺比较渲染技法和 API 费用，但这些细节在文字简介里没有展开。",
+  "limitations": "本次没有观看完整成片，因此不能转述画面优劣或口播结论。没有公开仓库可核对 C++ 实现。Death Star 属于既有影视形象，使用和再创作需读者自行考虑权利问题。自动字幕本次未取到正文。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=eugYyyPykKk 观看对照。若要复现，需要按简介约束自行准备 C++ 渲染与音频条件；视频页没有给出一键工程或提示文件。",
+  "who_its_for": "想看前沿模型能否在无引擎条件下做出电影感三维短片，并接受同题限时对照的观众和研究者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、简介、章节和时长。纠正旧目录摘要里“页面点名 Blender”的说法：本次简介写的是 without Blender。高清截图来自该观看页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=eugYyyPykKk",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "给两个模型的完整提示和是否允许中途追加指令。",
+    "20 小时如何计时，是否包含渲染等待。",
+    "两边 API 费用的具体数字。",
+    "作者对两部片子的最终评价细节。",
+    "源码、中间帧或工程是否另行公开。",
+    "配乐是程序合成、调用外部音频模型，还是其他方式；简介只要求模型自己做声音。"
+  ],
+  "detail_level": "medium"
+}

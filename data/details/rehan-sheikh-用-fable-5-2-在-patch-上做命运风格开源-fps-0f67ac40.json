@@ -1,0 +1,32 @@
+{
+  "slug": "rehan-sheikh-用-fable-5-2-在-patch-上做命运风格开源-fps-0f67ac40",
+  "title": "Ringfall：Rehan Sheikh 用 Fable 5.2 在 patch 上做可 remix 的命运风格射击",
+  "dek": "作者发帖称，自己小时候沉迷 Destiny，于是用 Fable 5.2 在 patch 上做了一款受它启发的 FPS。游戏开源，别人可以拿走射击手感、跳跃、敌人等再做成新游戏。",
+  "overview": "帖子发布于 2026-11-10，查阅时约 7240 次观看。试玩页写：在带环行星下的拆船场，三座能量柱正在把机器召进场内；先摧毁它们，再进入残骸杀死工头。一次出击大约七分钟。页面列出四把枪、三种能力和完整键位。",
+  "background": "作者引用了 patch 的发布说明：一个 CLI 和 MCP 里集合游戏开发工具，有大量开源资产，可以 remix 站上的游戏，并把作品以开源方式发布。",
+  "what_was_built": "名为 ringfall 的浏览器第一人称射击。武器包括不会耗尽的点射步枪 kestrel、越热射得越快且满热后会弹射到第二个目标的 lightloom、五发后把第六发变成穿透直线的 hand cannon debt collector，以及火箭会裂成六枚追踪弹的 sundog。能力是剥盾的等离子手雷、近战等离子掌，以及由击杀充能的 surge。",
+  "tools_and_models": "帖子写 using Fable 5.2，并在 patch 上制作。",
+  "process_steps": [
+    "作者以 Destiny 为启发，提出做一款 FPS。",
+    "在 patch 上用 Fable 5.2 制作。",
+    "把游戏以开源方式放到 patch，允许他人 remix。",
+    "试玩页公开武器、能力、操作和大约七分钟的出击时长。"
+  ],
+  "prompt_or_method_notes": "帖子没有贴提示词，也没有写是否一次完成。",
+  "result": "试玩页可打开，并显示有 remix。本次没有打完一局。",
+  "limitations": "制作时长和费用没有公开。页面没有写模型如何接入 patch。",
+  "how_to_try": "玩 https://patch.gg/games/rehan/ringfall 。作者帖 https://x.com/rehan_shei/status/2119994607291584962 。",
+  "who_its_for": "想找一款可打开、可 remix 的浏览器射击，并核对其 Fable 5.2 署名的人。",
+  "source_notes": "依据作者帖和 patch 试玩页。",
+  "sources": [
+    "https://x.com/rehan_shei/status/2119994607291584962",
+    "https://patch.gg/games/rehan/ringfall"
+  ],
+  "unknowns": [
+    "提示词",
+    "制作时长和费用",
+    "人工修改幅度",
+    "源码仓库的独立地址"
+  ],
+  "detail_level": "source-read"
+}

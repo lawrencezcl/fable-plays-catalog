@@ -1,0 +1,32 @@
+{
+  "slug": "three-model-claude-code-agent-team-fable-lead-opus-developer-sonnet-tester-d1a77304",
+  "title": "三人代理小队：Fable 5.2 当负责人，Opus 写代码，Sonnet 做测试",
+  "dek": "仓库 README 用土耳其语写：不要把最贵的模型开在每件工作上，而是让它当队长。Fable 5.2 写计划、看代码和测试报告，并做最后决定，但不写代码。Opus 5.5 实现计划并修错误。Sonnet 5.5 写测试、运行并报告问题。视频里的那次运行大约 5 分钟，按接口价格大约 2.2 美元。",
+  "overview": "仓库是 selmakcby/fable-ajan-takimi。示例应用是视频那次运行写出的费用分摊页面。流程固定 7 轮，没有无限循环。",
+  "background": "README 说这套装置来自作者关于 Fable 5.2 和 Opus 5.5 的视频。真正运行前，可以先用 --kuru 让三个角色都改用 Haiku 做系统试跑。",
+  "what_was_built": "示例应用包含页面、分摊逻辑和测试。README 写 Sonnet 写了 30 个测试并且全部通过。Fable 在复查时找到两个真实的界面错误，Opus 把两个都修好了。",
+  "tools_and_models": "点名 Fable 5.2、Opus 5.5、Sonnet 5.5，以及试跑用的 Haiku。需要 Claude Code、Python 3.9 以上、Node.js 和 git。",
+  "process_steps": [
+    "负责人阅读任务，写出计划和分工。",
+    "开发者按计划实现。",
+    "测试者写测试、运行并报告问题。",
+    "负责人检查代码和报告，给出修改清单。",
+    "开发者修改，测试者重跑。",
+    "负责人决定是否可以交付。"
+  ],
+  "prompt_or_method_notes": "任务写在 GOREV.md。README 写各角色的工具被限制，负责人只能读取并运行 node。美元数字被写成如果走接口会花多少，不一定等于订阅账单。",
+  "result": "公开结果是可本地运行的编排脚本和示例应用。README 要求示例测试 30 个全部通过。",
+  "limitations": "这是一次视频演示的公开记录。每轮都会产生一次调用费用。本次没有实际跑通编排。",
+  "how_to_try": "阅读 https://github.com/selmakcby/fable-ajan-takimi 。README 写先在 kurulum 目录运行试跑，再运行真实小队；示例应用用 node test.js 检查。",
+  "who_its_for": "适合想看一种把贵模型留在评审位置、把写代码和测试分出去的公开装置的人。",
+  "source_notes": "事实来自重新打开的 README。流程按 README 的七轮说明转述。",
+  "sources": [
+    "https://github.com/selmakcby/fable-ajan-takimi"
+  ],
+  "unknowns": [
+    "对应视频的地址没有写在 README 里。",
+    "本次没有实际运行 orkestra.py。",
+    "2.2 美元是否包含全部重试，README 只写了大约这个数。"
+  ],
+  "detail_level": "source-read"
+}

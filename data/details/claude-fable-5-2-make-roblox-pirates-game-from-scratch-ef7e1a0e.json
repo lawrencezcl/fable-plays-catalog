@@ -1,0 +1,40 @@
+{
+  "slug": "claude-fable-5-2-make-roblox-pirates-game-from-scratch-ef7e1a0e",
+  "title": "xarsess 让 Fable 5.2 从零做 Roblox 海盗游戏",
+  "dek": "视频标题写从零制作。说明称结果出乎意料地好。章节显示先设置 Claude Code，两小时后出现海盗镇，随后有走私海峡任务、升级船只和一对二战斗。",
+  "overview": "xarsess 在 2026 年 12 月 16 日发布约 10 分 29 秒的视频。说明只有几句：Claude Fable 5.2 做出一款在 Roblox 上走红的海盗游戏，结果好得出乎意料；并请观众点赞。章节给出可核对的过程骨架：0:24 设置 Claude Code，0:53 标注两小时之后，1:08 第一次看海盗镇，1:48 第一个任务 Smuggler's Strait，5:06 升级船只，5:26 一对二战斗，7:56 再试一次，10:09 最终感想。说明没有写提示词、是否人工改代码、游戏是否已公开游玩。本次没有看完试玩画面，因此不描述战斗胜负。",
+  "background": "这是一条制作加试玩视频，而不是带仓库的开源发布。标题使用 From Scratch，但说明没有解释从零具体排除了哪些现成资源。作者把结果称为 unexpectedly good，这是作者评价。",
+  "what_was_built": "按章节，成品是一款 Roblox 海盗游戏，至少包含海盗镇、名为 Smuggler's Strait 的第一个任务、可升级的船，以及一对二的战斗。说明没有给出体验链接或 Place 编号。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code（章节写 Setting Up Claude Code）",
+    "Roblox（说明写游戏在 Roblox）"
+  ],
+  "process_steps": [
+    "章节显示先设置 Claude Code。说明没有列出安装步骤。",
+    "0:53 的章节标题是“两小时之后”，可理解为作者把这一节点当作阶段结果，但说明没有写这两小时是否连续、是否含等待。",
+    "随后作者进入海盗镇，做第一个任务，升级船只，再打一对二，并“再试一次”。",
+    "最后一章是 Final Thoughts。说明没有写出感想原文。"
+  ],
+  "prompt_or_method_notes": "说明没有提示词，也没有说用了哪些 Roblox 技能、插件或现成模型。两小时这个数字只出现在章节标题。",
+  "result": "公开结果是这段制作与试玩视频。作者称结果出乎意料地好。游戏是否仍可在 Roblox 打开，文字说明没有给出地址。",
+  "limitations": "没有仓库、提示词、费用或公开体验链接。本次没有把未看完的试玩过程写成玩法评测。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=ybD4pAD8TGY 观看制作和试玩。说明没有提供游戏直达链接。",
+  "who_its_for": "想看 Fable 5.2 加 Claude Code 做 Roblox 游戏能走到哪一步的观众。",
+  "source_notes": "依据 2026-12-21 打开的视频说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=ybD4pAD8TGY",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示词和是否多轮修改。",
+    "两小时是否等于全部制作时间。",
+    "游戏是否公开发布，以及体验地址。",
+    "人工在 Roblox Studio 里改了多少。",
+    "费用。"
+  ],
+  "detail_level": "medium"
+}

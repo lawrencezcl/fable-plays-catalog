@@ -1,0 +1,50 @@
+{
+  "slug": "fable-5-2-make-3d-animations-with-claude-and-blender-238d8a20",
+  "title": "Rourke：真人短片中间那段 3D，交给 Fable 5.2 和 Blender 接上",
+  "dek": "视频简介把开头的机器人短片写成用 Fable 5.2 和 Blender 做成。作者只拍了开头和结尾的真人片段，中间由 Claude 建模、动画并渲染。",
+  "overview": "YouTube 视频 DU9vZGXkD0Y，作者 Rourke，目录日期 2026-11-18。简介说，片头机器人电影用 Claude Fable 5.2 和 Blender 制作。作者在开头和结尾各拍了一小段真实镜头，中间的三维场景由 Claude 建造、动画并渲染，整段看起来像一个连续镜头。简介称不需要三维经验：Claude 写场景并替你运行 Blender。作者把流程拆成十步框架，并说完整提示在免费指南里。",
+  "background": "章节覆盖：机器人短片、用 Fable 5.2 制作、它擅长与不擅长什么、用 Higgsfield 让素材更电影、安装 FFmpeg、十步流程、写实路线的亚马逊广告，以及花费。工具列表包括 Claude Code 与 Fable 5.2、Blender、FFmpeg、Higgsfield（Seedance 2.5、Nano Banana）和 ShotDeck。",
+  "what_was_built": "按简介，主作品是一段把真人镜头和 CG 接成连续镜头的机器人短片。结尾另有一条 30 秒亚马逊规格广告：Blender 负责镜头和布局，再交给 AI 做写实外观。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2",
+    "Blender",
+    "FFmpeg",
+    "Higgsfield Seedance 2.5 / Nano Banana",
+    "ShotDeck"
+  ],
+  "process_steps": [
+    "先写 brief。",
+    "建造世界和角色。",
+    "做故事板。",
+    "做低分辨率 animatic，并进入意见循环。",
+    "做全质量渲染和 max pass。",
+    "按真实素材调色，再剪辑和做声音。",
+    "另演示写实路线广告。"
+  ],
+  "prompt_or_method_notes": "简介说可用 FFmpeg 让 Claude 检查自己的作品。十步提示全文在外部指南，本次没有下载指南，因此不补写提示句子。花费数字简介只说视频末尾会讲，文字没有给出金额。",
+  "result": "简介把成片说成可直接观看的连续镜头，并另给一条品牌广告流程。具体花费和“不擅长什么”要以视频为准。",
+  "limitations": "没有转写口播，也没有读取免费指南。费用、耗时和失败镜头未知。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=DU9vZGXkD0Y 。指南链接：https://rourkeideas.com/downloads/claude-fable-cgi 。",
+  "who_its_for": "想把真人短镜头和 Blender 三维接成一支片子的创作者。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=DU9vZGXkD0Y",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://rourkeideas.com/downloads/claude-fable-cgi",
+      "role": "companion",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "十步提示原文。",
+    "实际花费。",
+    "Fable 不擅长的具体点。",
+    "渲染在作者机器上用了多久。"
+  ],
+  "detail_level": "medium"
+}

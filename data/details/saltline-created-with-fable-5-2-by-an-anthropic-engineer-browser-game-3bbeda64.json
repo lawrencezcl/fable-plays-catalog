@@ -1,0 +1,32 @@
+{
+  "slug": "saltline-created-with-fable-5-2-by-an-anthropic-engineer-browser-game-3bbeda64",
+  "title": "Being George：转述 Anthropic 工程师做的浏览器射击演示 Saltline",
+  "dek": "短视频说明只有两句：这位 Anthropic 工程师做了这个第一人称射击游戏，而且能在浏览器里玩。说明给出试玩地址。",
+  "overview": "频道 Being George 在 2026 年 11 月 9 日发布 137 秒视频。标题是 Saltline - Created with Fable 5.2 by an Anthropic engineer Browser Game。说明写：这位 Anthropic 工程师做了这个射击游戏；而且能在浏览器里玩；试玩地址是 https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp 。没有制作步骤、原作者姓名或费用。本次没有字幕。",
+  "background": "同一作品在本切片另有评测、中文短视频和溯源视频。那些条目补充了原作者、时长和费用说法。本条只记录这支短视频自己写下的内容。",
+  "what_was_built": "一支展示短视频。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "公开说明没有步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示。",
+  "result": "公开结果是短视频和试玩链接。",
+  "limitations": "来源薄。",
+  "how_to_try": "https://www.youtube.com/watch?v=XqSjhYjaReA 。试玩：https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp 。",
+  "who_its_for": "想快速看到该演示入口的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题和说明。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=XqSjhYjaReA",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "视频里有没有补充原作者信息。",
+    "工程师姓名，本条说明没有写出。"
+  ],
+  "detail_level": "thin"
+}

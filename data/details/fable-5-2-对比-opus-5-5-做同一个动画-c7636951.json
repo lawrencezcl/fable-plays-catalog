@@ -1,0 +1,30 @@
+{
+  "slug": "fable-5-2-对比-opus-5-5-做同一个动画-c7636951",
+  "title": "Typedef-kai：Fable 5.2 与 Opus 5.5 做同一个动画",
+  "dek": "标题写两个模型做同一个动画，并称 Fable 5.2 仍然更强。简介是一条横线，没有过程说明。",
+  "overview": "视频于 2026-11-10 发布，时长 32 秒，作者 Typedef-kai。页面标记含 AI 生成内容。分集标题写成“被 Fable 5.2 吓哭了”。",
+  "background": "作者频道还有多条其他模型做动画的视频。这条本身没有给出对照方法。",
+  "what_was_built": "一段对照动画。公开文字没有写出动画题材、是否代码生成，或两边各用了什么提示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5"
+  ],
+  "process_steps": [
+    "作者发布对照短视频。"
+  ],
+  "prompt_or_method_notes": "没有提示词、耗时、费用或评分标准。",
+  "result": "视频页可打开。标题里的强弱判断是作者自己的，文字页没有给出依据。",
+  "limitations": "简介为空。32 秒成片本身无法从文字页还原制作过程。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1D3WK6aERF 。",
+  "who_its_for": "想先看作者结论、再自己看片判断的人。",
+  "source_notes": "依据哔哩哔哩接口返回的标题、空简介和时长。未观看完整视频。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1D3WK6aERF"
+  ],
+  "unknowns": [
+    "动画内容是什么。",
+    "是否同一提示、同一工具链。",
+    "作者为何认为 Fable 更强。"
+  ],
+  "detail_level": "low"
+}

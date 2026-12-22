@@ -1,0 +1,29 @@
+{
+  "slug": "fable-5-2-is-the-best-ai-web-designer-ever-full-workflow-7af711f1",
+  "title": "Viktor Oddy：称要用 Fable 5.2 从零讲网站和应用程序流程，公开简介没有步骤",
+  "dek": "视频简介只有几句：这是用 Claude Fable 5.2 做网站和应用的完整流程，从头到尾，每条提示、每一步。设计和提示放在 motionsites.ai。简介没有列出具体步骤、案例或费用。",
+  "overview": "视频标题是 Fable 5.2 Is the Best AI Web Designer Ever (Full Workflow)，作者 Viktor Oddy。",
+  "background": "作者同时推广用人工智能改设计的 studio.motionsites.ai。",
+  "what_was_built": "简介声称有一套做网站和应用的流程。做了哪些页面、是否可打开，公开文字没有写。",
+  "tools_and_models": "简介点名 Claude Fable 5.2。",
+  "process_steps": [
+    "作者称会展示从开始到结束的完整流程。",
+    "作者称会给出每条提示和每一步。",
+    "作者把设计和提示放在外部页面。"
+  ],
+  "prompt_or_method_notes": "提示词不在公开简介里。本次没有打开 motionsites.ai 核对具体提示。",
+  "result": "公开结果是一条教程视频和两个外部入口。",
+  "limitations": "公开简介很短。没有观看视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=60owO8Zb_vc 。简介给出的设计和提示页是 https://motionsites.ai 。",
+  "who_its_for": "适合想确认这期视频公开写了什么、以及步骤并不在简介里的人。",
+  "source_notes": "事实来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=60owO8Zb_vc"
+  ],
+  "unknowns": [
+    "具体步骤、提示词和案例没有写在简介里。",
+    "本次没有观看视频，也没有打开提示页。",
+    "标题里的最佳网页设计师是作者判断，简介没有给出对照方法。"
+  ],
+  "detail_level": "source-thin"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "roundtablespace-转述并给出-abyssal-garden-试玩-97kb-水下世界-eb52db52",
+  "title": "Abyssal Garden：无引擎、无素材的 WebGPU 水下世界，仓库公开了第一条提示",
+  "dek": "RoundtableSpace 转述 Claude Fable 5.2 用一个约 97 KB 的 HTML 做出可游泳的水下世界。可玩页和仓库说明写的是 96 KB；仓库里的 prompt.txt 给出了完整任务和验收条件。",
+  "overview": "转述帖发布于 2026-11-14，查阅时约 5.6 万次观看。帖子写：没有图像、三维模型、声音文件或库；海带林、沉船、蝠鲼和水面光柱都在加载时由代码生成；使用 WebGPU，海床在 GPU 上成形，约有两百万片海带叶和植物；免费且为 MIT 许可，第一条提示公开在仓库里。",
+  "background": "可玩页标题是 Abyssal Garden。仓库 README 把它写成可在浏览器里游泳的梦幻水下世界，并建议用 Chrome 或 Edge。README 本身没有再次写出模型名，模型署名来自转述帖。",
+  "what_was_built": "一个单文件可玩场景。里面有摇曳的海带、水面光柱和焦散、沉船、石鲸尾、岩拱、峡谷、漂浮巨石、蝠鲼、鱼群、气泡，以及带洋红地面覆盖、珊瑚和桶状海绵的紫色洞穴。声音在收听时现场合成。",
+  "tools_and_models": "转述帖写 Claude Fable 5.2。实现要求是 WebGPU，不用 Three.js、Babylon.js 或其他引擎。声音用 Web Audio API。改源码重建需要 Node.js 18 或更新。",
+  "process_steps": [
+    "第一条提示要求做一个只需好看、并能自由飞行相机的实时奇幻水下场景。",
+    "冲突时的优先级依次是画面质量、按目标配置保持稳定帧节奏、尽量小的体积。",
+    "约束包括：不用常见三维引擎、用 WebGPU、全部程序化、交付单个 index.html、每帧零 JS 分配。",
+    "目标机器写成 Windows 11 25H2、Chrome 157、RTX 5070 Ti、Ryzen 7800X3D、180 Hz 显示器，要求 2560×1440 下 GPU 帧时平均不超过 11 ms，脚本化 60 秒飞行中没有超过 16.7 ms 的帧。",
+    "场景清单包括海带、深度雾、光柱、焦散、岩洞、紫色植物、生物，以及沉船和石鲸尾；世界有边界，但从起点看不见边界。",
+    "验收分两道门：一个只看渲染结果的视觉评审子代理，以及 GPU 时间戳和帧时日志。两道都通过才算完成。",
+    "成品放到 GitHub Pages。页面提供低、中、高三档细节，并按设备内存选择起始档。"
+  ],
+  "prompt_or_method_notes": "仓库公开了 prompt.txt。本文只概述任务、约束和验收，不整段粘贴。提示要求控制为 WASD 移动、鼠标视角、Q/E 升降、Shift 加速。完成时要交付 index.html、体积、性能报告和评审的最终意见。",
+  "result": "README 写作者自己的测量：在 RTX 5070 Ti、2560×1440 上大约 180 fps；较慢硬件会先降分辨率再降绘制距离，目标大约 60 fps；低端手机三星 Galaxy A16 在 Low 档、670×372 大约 20 fps。这些是仓库数字，本次没有复测。",
+  "limitations": "需要 WebGPU。触控支持被标为实验性。README 写 96 KB，转述帖写 97 KB。仓库没有写制作时长和费用。本次打开了可玩页，没有完成性能测试。",
+  "how_to_try": "打开 https://noniv.github.io/abyssal-garden/ ，或下载仓库中的 index.html 后用支持 WebGPU 的桌面浏览器打开。仓库 https://github.com/Noniv/abyssal-garden 。转述帖 https://x.com/RoundtableSpace/status/2121736181729677352 。",
+  "who_its_for": "想看无引擎 WebGPU 场景，并且能核对公开提示和验收条件的人。",
+  "source_notes": "依据转述帖、可玩页、仓库 README 和 prompt.txt。README 未写模型名。",
+  "sources": [
+    "https://x.com/RoundtableSpace/status/2121736181729677352",
+    "https://noniv.github.io/abyssal-garden/",
+    "https://github.com/Noniv/abyssal-garden",
+    "https://raw.githubusercontent.com/Noniv/abyssal-garden/HEAD/prompt.txt"
+  ],
+  "unknowns": [
+    "实际制作时长和费用",
+    "视觉评审迭代了多少轮",
+    "最终性能报告数字",
+    "作者自己的发布帖是否另有说明"
+  ],
+  "detail_level": "source-read"
+}

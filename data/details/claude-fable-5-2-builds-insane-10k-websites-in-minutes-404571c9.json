@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-builds-insane-10k-websites-in-minutes-404571c9",
+  "title": "在 Tendo 里从零做三维网站：教程覆盖提示、构建和结果，也谈到定价与对照",
+  "dek": "Anthony Shoosh 发布约 9 分钟视频，称在 Tendo 中测试 Claude Fable 5.2，从零搭建一个可滚动的电影感三维网站，并且不写代码。",
+  "overview": "视频发布于 2026-11-09，时长 556 秒，查阅时播放约 1.9 万。简介写会按步骤展示提示、构建和最终结果，并覆盖 Fable 5.2 基准、与 Opus 5.5 和 GPT-6 Astra 的比较、定价、速度和新变化。作者把受众写成想用 AI 建站、把网站卖给本地商家，或在 2026 年开始 AI 业务的人。标题里的 10K 和 Minutes 没有在简介中给出计算过程。",
+  "background": "简介列出的工具是 Tendo AI 和 Claude Code，并链接到 Fable 5.2 文档。页面没有章节。",
+  "what_was_built": "一次三维可滚动网站的制作演示。没有给出成品的公开地址。",
+  "tools_and_models": "Claude Fable 5.2、Tendo AI、Claude Code。",
+  "process_steps": [
+    "介绍模型和对照背景。",
+    "给出提示。",
+    "在 Tendo 中构建。",
+    "查看最终网站。"
+  ],
+  "prompt_or_method_notes": "简介说会展示提示，但提示正文不在页面上。",
+  "result": "公开页确认作者做了一个三维网站。10,000 美元和几分钟都只出现在标题，简介没有证实。",
+  "limitations": "没有章节。没有成品链接。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=0wJ8h68DG4U 。",
+  "who_its_for": "想看作者如何在 Tendo 里用 Fable 5.2 做三维网站教程的人。",
+  "source_notes": "依据 YouTube 标题、简介和时长。没有章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=0wJ8h68DG4U"
+  ],
+  "unknowns": [
+    "提示词原文",
+    "实际制作时长",
+    "10K 指售价还是别的数字",
+    "成品地址",
+    "对照结论"
+  ],
+  "detail_level": "source-read"
+}

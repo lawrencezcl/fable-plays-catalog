@@ -1,0 +1,34 @@
+{
+  "slug": "i-tested-claude-fable-5-2-for-7-days-so-you-don-t-have-to-699385e6",
+  "title": "Parker Prompts：用 Claude Code 连续测试 Fable 5.2 的五项任务",
+  "dek": "作者称连续测试 7 天，实际简介列出五项具体任务：写实水面、作品集网站、自生长城市、原生 Mac 截图应用，以及纯代码动画短片，并提到科研用途。",
+  "overview": "Parker Prompts 在 2026-11-22 发布约 10 分 35 秒的视频。简介写他用 Claude Code 让 Fable 5.2 做五件较难的事：先是写实的水面模拟，以及根据网上资料做的作品集网站；然后是自生长城市、带额外功能的原生 Mac 截图应用，以及完全用代码生成的动画短片；最后提到 Fable 在科学研究中的用法。",
+  "background": "标题强调 7 天测试。简介没有按天拆开每天做了什么，也没有给出费用。公开页没有章节列表。",
+  "what_was_built": "按简介，测试覆盖模拟、网站、程序化城市、桌面应用和代码动画。每项做到什么完成度，文字页没有展开。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code"
+  ],
+  "process_steps": [
+    "作者用 Claude Code 调用 Fable 5.2。",
+    "先做写实水面模拟，以及基于在线研究的作品集网站。",
+    "再做自生长城市、原生 Mac 截图应用，以及纯代码动画短片。",
+    "简介还提到会看它在科学研究中的用法。"
+  ],
+  "prompt_or_method_notes": "简介没有给出各项提示词。",
+  "result": "作者把这五件事当作一周测试的主要内容。公开文字没有给出胜负、费用或失败清单。",
+  "limitations": "没有字幕和章节。7 天这个说法来自标题，简介没有逐日记录。本次没有观看完整视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=sjvrzBWLjbg 。",
+  "who_its_for": "想看一位作者如何用同一模型连续做模拟、网站、城市、桌面应用和短片的观众。",
+  "source_notes": "依据 YouTube 标题和简介。未获取字幕。",
+  "sources": [
+    "https://www.youtube.com/watch?v=sjvrzBWLjbg"
+  ],
+  "unknowns": [
+    "每天具体做了什么。",
+    "提示词、耗时和费用。",
+    "五项任务的成品地址。",
+    "科研段落引用了哪些公开研究。"
+  ],
+  "detail_level": "low"
+}

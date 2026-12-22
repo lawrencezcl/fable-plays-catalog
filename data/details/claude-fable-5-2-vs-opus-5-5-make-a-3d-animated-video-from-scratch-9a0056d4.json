@@ -1,0 +1,35 @@
+{
+  "slug": "claude-fable-5-2-vs-opus-5-5-make-a-3d-animated-video-from-scratch-9a0056d4",
+  "title": "Jad M.H 用猫短片和 1907 年纪录片对照 Fable 5.2 与 Opus 5.5",
+  "dek": "简介写他跳过火柴人视频，改测两件 Opus 不太能做好的事：在 Blender 里做 Zack D. Films 风格短片，以及两边用同一故事做三维纪录片。",
+  "overview": "Jad M.H 的视频问 Fable 5.2 对无脸内容是否值得，还是 Opus 5.5 就够。第一项里，Opus 5.5 负责安装 Blender、逐帧研究三条参考视频、测试三维身体如何弯曲并写出计划；Fable 5.2 以 Medium 档负责搭建。成片 27 秒、15 个镜头：一只毛茸茸的猫走上键盘，被放到床上，又回来蹭键，并在笔记本上插旗。",
+  "background": "作者写所有三维模型都是免费的，配音在本机生成，渲染也在他的 Mac 上，因此在 Claude 套餐之外是 0 美元。毛发第一次每帧 23 秒，模型试了三分之一的毛发，看起来差不多，于是快了 4 倍。",
+  "what_was_built": "第二项是同一部三维纪录片：1907 年恐慌，70 岁的 J.P. Morgan 把纽约银行家锁在自己的图书馆里，直到他们救下这座城。简介写 Opus 5.5 用了 23 分钟、大约 40 credits、12 个场景，按 API 价约 10 美元。Fable 5.2 用 Max 档、更大预算并被要求全力以赴，用了 3 小时 33 分、245 credits，按 API 价约 380 美元。Fable 这边还写了 6 个同时工作的助手、43 份公有领域资料、自写渲染引擎、14 个场景，以及图书馆里约 25 名银行家和大约 13000 本书。第一次渲染有 20 秒黑屏，模型自己找到原因、修好并重渲。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Blender",
+    "作者的 Final Phase Reverse Engineer 技能流程"
+  ],
+  "process_steps": [
+    "Opus 先做猫短片的准备和计划，Fable 再搭建。",
+    "两边用同一故事各做一部三维纪录片。",
+    "作者再汇总网上其他人的制作和自己找到的费用对照。",
+    "最后给出无脸频道该不该用 Fable 的判断。"
+  ],
+  "prompt_or_method_notes": "作者更正：视频 3:13 处说猫片用了五小时。全程大约 5.5 小时，但大部分是 Mac 渲染，大约 3 小时 15 分；Opus 准备约 1 小时，Fable 实际搭建约 1 小时 10 分。美元数字是按会话 token 和 API 标价估算，作者自己在套餐上，并没有按这个金额付款。",
+  "result": "作者的结论是：火柴人、简单讲解和日常产量不必用 Fable；三维、Blender 和真正的纪录片才值得。从零做无脸频道，他认为现在还不值得。他建议 Opus 负责规划，Fable 只做重活，并在提示里写上预算。",
+  "limitations": "费用是估算。简介里其他人的案例是转述，不是这次视频的主测试。技能和社群链接带有推广。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=b6Va2Rmh1SQ 。",
+  "who_its_for": "想看 Fable 与 Opus 在三维短片和纪录片上的时间与费用差距的人。",
+  "source_notes": "依据 YouTube 简介、更正和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=b6Va2Rmh1SQ"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "作者是否公开了成片文件。",
+    "纪录片每一场的具体画面质量。"
+  ],
+  "detail_level": "high"
+}

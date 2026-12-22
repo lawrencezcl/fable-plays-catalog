@@ -1,0 +1,38 @@
+{
+  "slug": "claude-fable-5-2硬核实测-高难3d工程与真实开销大起底-ed349b22",
+  "title": "阿陈的二次评测：从芝诺悖论动画到城堡同题对照，并核过一款公开试玩",
+  "dek": "进化中的阿陈发布约 8 分钟视频，把多位作者的公开作品放在一起看 Fable 5.2 的能力和开销。简介写官方 API 基础单价贵出 Opus 5.5 一倍。",
+  "overview": "视频发布于 2026-11-13，时长 500 秒，查阅时播放约 8724。简介点名的材料包括：约 2305 万浏览的芝诺悖论纯代码动画、456 个穿门三维世界、估算约 1.3 万美元的多人闯关原型，以及 Blender 同题城堡对比。作者还写自己对 Kevin Ngo 的作品做了独立试玩复核，地址是 https://evensong-phi.vercel.app 。",
+  "background": "这是一条汇编评测。简介列出素材来源，包括 An Xuan、Theo、Riley Brown、Justine Moore、Blendi、Ethan Mollick、Kevin Ngo、Matthew Berman 和 Stefan 3D AI 的帖子。片头有 Edimakor 推广。",
+  "what_was_built": "一条把多个公开案例串起来的评测视频。章节包括芝诺悖论动画、官方 API 定价、水下游戏成本、Blender 短片、黄昏湖景与原声、手绘森林和山谷、传送门三维世界、教堂首领战、糖豆人原型、城堡同题对照。",
+  "tools_and_models": "Claude Fable 5.2。对照提到 Opus 5.5。具体每个案例用了哪些引擎，要以被引用的原帖为准。",
+  "process_steps": [
+    "先展示芝诺悖论动画。",
+    "说明官方 API 定价。",
+    "查看水下游戏成本。",
+    "看 Blender 短片。",
+    "看黄昏湖景与原声。",
+    "看手绘森林和山谷。",
+    "看传送门三维世界。",
+    "看教堂首领战。",
+    "看糖豆人原型。",
+    "做城堡同题对照。"
+  ],
+  "prompt_or_method_notes": "简介没有给出作者自己的统一测试提示。这是对他人作品的评测，不是作者从零做的单一项目。",
+  "result": "公开页列出章节和素材链接。1.3 万美元和 2305 万浏览是简介中的说法，本次没有逐条回到原帖复核每一笔数字。",
+  "limitations": "二手评测。部分链接可能有返利。本文没有看完正片，因此不转述作者对每个案例的打分。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=7vgixm39FbU 。作者点名的独立试玩复核地址是 https://evensong-phi.vercel.app 。",
+  "who_its_for": "想看中文作者如何把多个 Fable 5.2 三维案例和开销放在一起讨论的人。",
+  "source_notes": "依据 YouTube 标题、简介、章节和素材链接。",
+  "sources": [
+    "https://www.youtube.com/watch?v=7vgixm39FbU",
+    "https://evensong-phi.vercel.app",
+    "https://x.com/kevin_t_ngo/status/2120238844754923874"
+  ],
+  "unknowns": [
+    "各案例费用是否经原作者确认",
+    "城堡同题对照的具体规则",
+    "作者独立试玩复核的结论"
+  ],
+  "detail_level": "source-read"
+}

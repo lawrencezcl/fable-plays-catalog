@@ -1,0 +1,34 @@
+{
+  "slug": "let-fable-5-2-ultracode-run-for-2-days-and-ended-up-with-a-fully-destructible-fp-cf2b1291",
+  "title": "作者让 Fable 5.2 UltraCode 跑两天，做出可整栋摧毁的浏览器 FPS",
+  "dek": "Reddit 帖写作者用 Voxelize 打底，让 Claude 迭代玩法、摧毁、AI 和任务，最后得到一整座可摧毁体素城市的浏览器射击游戏。",
+  "overview": "公开帖标题是让 Fable 5.2 UltraCode 跑两天，结果得到完全可摧毁的 FPS。正文写作者想看相对复杂的游戏能被推到哪一步。成品是浏览器射击游戏：整座可摧毁体素城市、会塌的建筑、可驾驶坦克和直升机、AI 敌人、六次劫案、多人，以及多种模式。试玩地址写成 https://eastbank.fly.dev/ 。",
+  "background": "作者写自己用 Voxelize 引擎做基础，再让 Claude 实现并迭代玩法、摧毁系统、AI 和任务。帖子后来被标记为 automod 过滤；本次打开 Reddit 直播页受阻，正文来自公开归档接口。",
+  "what_was_built": "作者点名的内容包括：可整栋推倒的建筑，而不只是装饰物被打碎；摧毁会影响怎么玩。游戏免费，直接在浏览器运行。试玩页能看到敌人数、淘汰数、火箭、高度、油门，以及护甲板、医疗包、炸弹、地雷、燃烧瓶等槽位，但这些界面文字只说明当前公开试玩页上有这些元素，不代替作者对玩法的完整说明。",
+  "tools_and_models": [
+    "Claude Fable 5.2 UltraCode",
+    "Voxelize",
+    "浏览器试玩页 eastbank.fly.dev"
+  ],
+  "process_steps": [
+    "作者以 Voxelize 为底座。",
+    "让 Fable 5.2 UltraCode 连续运行约两天，迭代玩法、摧毁、AI 和任务。",
+    "把可玩版本放到浏览器地址，并在帖子里征求别人用 UltraCode 长跑做出了什么。"
+  ],
+  "prompt_or_method_notes": "帖子没有公开完整提示词，也没有写费用、代理数量或具体迭代轮次。能核对的只有作者自己的结果描述。",
+  "result": "作者把游戏称为可摧毁体素城市 FPS，并强调摧毁会改变玩法。帖子当时有数百条评论，但评论区大量是旁支争论，不构成制作步骤。",
+  "limitations": "Reddit 直播页本次无法稳定打开。帖子没有给出提示词、成本或作者如何验收。试玩页文字不能代替作者说明。",
+  "how_to_try": "阅读公开帖对应内容，并打开 https://eastbank.fly.dev/ 。原帖地址是 https://www.reddit.com/r/ClaudeAI/comments/1yk4kty/let_fable_52_ultracode_run_for_2_days_and_ended/ 。",
+  "who_its_for": "想看长时程代理做出可摧毁浏览器射击游戏的人。",
+  "source_notes": "依据归档的 Reddit 正文和试玩页公开界面文字。未粘贴评论长文。",
+  "sources": [
+    "https://www.reddit.com/r/ClaudeAI/comments/1yk4kty/let_fable_52_ultracode_run_for_2_days_and_ended/",
+    "https://eastbank.fly.dev/"
+  ],
+  "unknowns": [
+    "完整提示词和 UltraCode 具体设置。",
+    "费用、token 和两天里的人工介入。",
+    "六次劫案和多种模式的具体内容。"
+  ],
+  "detail_level": "medium"
+}

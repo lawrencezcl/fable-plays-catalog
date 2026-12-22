@@ -1,0 +1,40 @@
+{
+  "slug": "promodenstudio-让-fable-5-2-做格斗游戏-courtyard-kings-再接入音效-6ab5b91a",
+  "title": "Courtyard Kings：先让 Fable 做格斗游戏，再接 ElevenLabs 音效",
+  "dek": "作者先让 Fable 5.2 做格斗游戏，再给它 ElevenLabs MCP。同一场战斗可以现场切换声音：只有 Fable 时是蜂鸣，接上 MCP 后出现解说、音乐和每一拳的声音。作者回复里还写了起点、单文件成品和后来用来平衡阵容的对局次数。",
+  "overview": "PromoDen 在 2026 年 11 月 10 日发帖，附演示视频。正文写：他让 Fable 5.2 做格斗游戏，然后给它 ElevenLabs MCP；同一场战斗，声音现场切换；只有 Fable 时是蜂鸣加 ElevenLabs MCP，之后出现播报、音乐和每一拳。游戏名 Courtyard Kings。正文还写 Game + how I built it，并标注 ElevenLabs Ambassador 和 mcp 标签，提到 @ElevenCreative。抓取时约 292 次浏览、4 个赞。视频画面上有像素风楼房、路灯和目标靶，字幕写 FABLE 5.2 BUILT THIS GAME。同一帖下作者自己回复：起点是 one prompt + 4 character sheets；Fable 5.2 把整个游戏写成单个 HTML 文件；画面是像素风、后苏联式庭院，四名斗士，有 specials、CPU AI 和双人模式；随后他让游戏自己打了 380 场 CPU 对 CPU，用来平衡阵容。回复配图是四张角色设定图，并露出提示卡片的一角。",
+  "background": "这是音效前后对照，而且作者有推广身份。主帖没有可玩链接。制作说明主要出现在作者自己的跟帖里，仍然很短。",
+  "what_was_built": "一个可切换声音的格斗演示，名字是 Courtyard Kings。作者跟帖把它描述成单文件 HTML 游戏，四名斗士，像素风庭院场景，支持电脑对手和双人。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "ElevenLabs MCP",
+    "4 character sheets，作者跟帖如此写"
+  ],
+  "process_steps": [
+    "作者以一条提示和四张角色设定图为起点。",
+    "Fable 5.2 把整个游戏写成单个 HTML 文件。",
+    "成品被描述为像素风后苏联式庭院、四名斗士、specials、CPU AI 和双人模式。",
+    "作者随后跑了 380 场 CPU 对 CPU，用来平衡阵容。",
+    "主帖展示的是先有格斗游戏、再接入 ElevenLabs MCP 的声音对照：同一场战斗里，从蜂鸣切到解说、音乐和每一拳的声音。"
+  ],
+  "prompt_or_method_notes": "跟帖配图只露出提示卡片的局部，完整提示没有在可见文字里展开。正文里的 how I built it 主要指向这条跟帖，而不是逐步日志。",
+  "result": "公开结果是对照视频、作者跟帖里的制作要点，以及角色设定图。没有单独的可玩网址。",
+  "limitations": "没有可玩链接、用时或费用。推广身份需要读者自己计入。跟帖没有写音效是全部自动生成，还是后来手工接入。",
+  "how_to_try": "https://x.com/promodenstudio/status/2120085977079107788",
+  "who_its_for": "想看游戏原型后补语音和音效的人，以及想知道作者自己怎么概括这次生成的人。",
+  "source_notes": "依据 2026-12-21 打开的 X 帖及其作者跟帖。高清截图拍的是该帖，画面里同时能看到主帖视频和作者回复。",
+  "sources": [
+    {
+      "url": "https://x.com/promodenstudio/status/2120085977079107788",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "游戏是否可公开游玩。",
+    "完整提示原文。",
+    "音效是否全部自动生成。",
+    "380 场平衡之后阵容具体改了什么。"
+  ],
+  "detail_level": "medium"
+}

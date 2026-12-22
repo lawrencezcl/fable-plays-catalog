@@ -1,0 +1,40 @@
+{
+  "slug": "claude-fable-5-2-vs-opus-5-5-switching-models-and-running-fable-with-an-opus-sub-cf97d43d",
+  "title": "AICodeWith：同一修 bug 任务上 Fable 更快，也可让 Fable 主代理搭配 Opus 子代理",
+  "dek": "这篇指南先对比官方规格和价格，再写如何在 Claude Code 里切换模型。2026-11-12 他们用同一库存模块修复任务实测，Fable 大约 17 到 19 秒，Opus 大约 154 到 328 秒，两边都做对。",
+  "overview": "文章日期 2026-11-12。它转述 Anthropic 的建议：多数工作从 Opus 5.5 开始，困难推理、长程代理任务，或 Opus 提高努力仍不够时再上 Fable 5.2。Fable 的 API 价正好是 Opus 的两倍。测试在北京时间 16:18–16:30，Claude Code 2.1.322，使用 AICodeWith API 密钥。",
+  "background": "两边上下文都是 1M，最大输出 128K。官方默认努力：Fable 高，Opus 中。文章还汇总了网上关于排行、混用和订阅额度的说法，并写明样本小，要以自己的项目为准。",
+  "what_was_built": "测试项目是约 40 行的 Python 库存模块。README 有 3 条规则，代码三处都不符合：重复 SKU 会覆盖而不是累加，数量降到 0 不会删除，低库存判断用了 < 而不是 <=。原有 3 个测试全部通过，却抓不到这些问题。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Claude Code 2.1.322",
+    "AICodeWith API"
+  ],
+  "process_steps": [
+    "同一中文提示要求按 README 找出并修正所有不符，为每处加一个测试，再跑 unittest。",
+    "Fable 两轮分别约 17.1 秒和 18.9 秒，各 3 轮，6 个测试通过。",
+    "Opus 三轮约 154.5 秒、327.7 秒、153.6 秒，4 到 8 轮，同样通过。作者事后自己重跑 unittest，全部 OK。",
+    "两边都找全三处，修法相同。Opus 的总结更长，会解释原行为何错。",
+    "最小「回复 OK」请求里 Opus 约 1.2 秒、Fable 约 2.9 秒，所以这次慢主要出现在 Claude Code 的多轮长上下文，而不是模型完全不能响应。",
+    "混用实验：Fable 主会话自己修 bug，再叫 Opus 子代理写测试。总计约 74.0 秒，主会话 5 轮。JSON 里的 modelUsage 同时出现两个模型。Fable 修好 3 处，Opus 子代理加了 6 个测试，9 个测试通过。"
+  ],
+  "prompt_or_method_notes": "文章给出 /model、--model、settings.json 和子代理 model 字段的用法。子代理文件可放在用户或项目的 agents 目录。没写 model 的子代理会跟随主会话。模型 ID 要用连字符，写成 5.2 会 400。低于 v2.1.321 的 Claude Code 不认识 Fable 5.2。文章明确说没有按任务难度自动选模型的开关。",
+  "result": "在这个小任务上两边都能一次做对，差距主要是耗时。混用可以跑通。作者提醒小任务看不出能力差距。",
+  "limitations": "样本很小，而且发生在特定时间窗和特定路由。bypassPermissions 只用于一次性测试目录。文中部分开发者传闻来自 X 摘要，不是官方数据。",
+  "how_to_try": "https://aicodewith.ai/en/blog/claude-fable-5-2-vs-opus-5-5-claude-code 。测试提示和命令见原文。",
+  "who_its_for": "要在 Claude Code 里切换 Fable 与 Opus，或配置子代理模型的人。",
+  "source_notes": "依据 2026-12-21 打开的文章。高清截图拍的是该博文。",
+  "sources": [
+    {
+      "url": "https://aicodewith.ai/en/blog/claude-fable-5-2-vs-opus-5-5-claude-code",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者是否在其他日期重复了计时。",
+    "测试目录是否公开。"
+  ],
+  "detail_level": "high"
+}

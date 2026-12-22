@@ -1,0 +1,32 @@
+{
+  "slug": "can-fable-5-2-build-a-game-good-enough-for-steam-c6dfcb5a",
+  "title": "同一条提示做两次：Fable 5.2 单独做游戏，和接上开发工具后再做",
+  "dek": "WASD Engine 在约 5 分钟的视频里，把同一条提示交给 Fable 5.2 两次：一次让它自己做，一次接上 Godot、Blender、Poly Haven、ElevenLabs、Nano Banana 和 GIMP。",
+  "overview": "视频《Can Fable 5.2 Build a Game Good Enough for Steam?》发布于 2026-11-24，时长 295 秒。简介写作者按角色、动画、环境、UI 和音频给两版打分，再比较制作时间和费用。所有工具被收进开源游戏支架 WASD Engine，地址 https://wasdengine.com/ 。",
+  "background": "作者要回答的是：Fable 5.2 单独是否够用，以及外接工具带来的差别是否值得。标题把标准提到 Steam，但简介没有给出上架结果。",
+  "what_was_built": "两版游戏对照，而不是一个已上架 Steam 的成品。页面没有给出可玩链接。",
+  "tools_and_models": "Fable 5.2、Godot、Blender、Poly Haven、ElevenLabs、Nano Banana、GIMP，以及 WASD Engine。",
+  "process_steps": [
+    "给出同一条提示。",
+    "第一版让 Fable 5.2 自己做游戏。",
+    "第二版把 Fable 接到上述游戏开发工具。",
+    "按角色、动画、环境、UI、音频分别比较。",
+    "最后比较总分、制作时间和费用，并讨论哪些工具最有用。"
+  ],
+  "prompt_or_method_notes": "简介说两次使用 exact same prompt，但页面没有贴出提示全文。评分细节在正片里，本次没有把 5 分钟视频逐段看完。",
+  "result": "公开页面确认做了两版对照。具体分数、耗时和金额写在成片后段，简介没有列出数字。查阅时播放约 3746。",
+  "limitations": "标题问能否做到 Steam 水准，简介没有给出上架或玩家测试。没有公开工程。本文不补写视频里才出现的分数。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=eoORzbfSe9w 。工具支架见 https://wasdengine.com/ 。",
+  "who_its_for": "想知道给编码模型外接游戏工具是否明显改变结果的人。",
+  "source_notes": "依据 YouTube 标题、简介、时长和章节。没有观看完整成片，也没有复测两版游戏。",
+  "sources": [
+    "https://www.youtube.com/watch?v=eoORzbfSe9w"
+  ],
+  "unknowns": [
+    "提示词全文",
+    "两版的具体分数、时间和费用",
+    "游戏是否可玩、是否开源",
+    "是否接近可上架 Steam 的完成度"
+  ],
+  "detail_level": "source-read"
+}

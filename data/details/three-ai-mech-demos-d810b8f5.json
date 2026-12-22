@@ -1,0 +1,31 @@
+{
+  "slug": "three-ai-mech-demos-d810b8f5",
+  "title": "Three AI Mech Demos：itch 页本次被限流，未能重读正文",
+  "dek": "目录把这条记成 feiloQ 在 itch.io 上的三份 Three.js 机甲小游戏对照。本次重新打开公开页时，服务器返回 429，没有读到页面正文。",
+  "overview": "目录来源只有 https://feiloq.itch.io/three-ai-mech-demos 。第一次抓取和随后重试都得到 429 Too Many Requests。Internet Archive 也没有该地址的存档。因此本文不能把目录摘要里的分钟数和模型名写成已经重新核对过的事实。",
+  "background": "这是一次来源读取失败，不是作品不存在。页面可能仍对普通浏览器开放，只是本次抓取被限流。",
+  "what_was_built": "未能在本次重新打开页面，所以不描述三个演示的具体玩法。",
+  "tools_and_models": "本次没有从公开页重新读到模型名单。",
+  "process_steps": [
+    "按目录打开 itch.io 公开页。",
+    "服务器返回 429，正文不可读。",
+    "改查 Internet Archive，提示该 URL 未被存档。",
+    "如实把本条记为来源暂不可读，不补写页面没有重新看到的步骤。"
+  ],
+  "prompt_or_method_notes": "没有读到提示词或制作说明。",
+  "result": "本次没有得到可核对的作品说明。需要等限流解除后再读原页。",
+  "limitations": "最大限制就是公开页本次不可读。任何关于 157 分钟、模型分工的说法，都还没有在这次重做里重新看到。",
+  "how_to_try": "稍后直接打开 https://feiloq.itch.io/three-ai-mech-demos 。若仍失败，换网络或稍后再试。",
+  "who_its_for": "想自己打开 itch 页、核对三个机甲演示的人。",
+  "source_notes": "2026-12-21 抓取 itch 页得到 HTTP 429。未使用目录摘要代替原文。",
+  "sources": [
+    "https://feiloq.itch.io/three-ai-mech-demos"
+  ],
+  "unknowns": [
+    "页面标题和作者说明全文",
+    "三个演示分别用了哪些模型",
+    "制作时长",
+    "是否仍可运行"
+  ],
+  "detail_level": "thin-source"
+}

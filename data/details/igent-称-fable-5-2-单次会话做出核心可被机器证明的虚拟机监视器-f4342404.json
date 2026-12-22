@@ -1,0 +1,32 @@
+{
+  "slug": "igent-称-fable-5-2-单次会话做出核心可被机器证明的虚拟机监视器-f4342404",
+  "title": "iGent：称 Fable 5.2 单次会话做出核心可被机器检查的虚拟机监视器",
+  "dek": "Anthropic 产品页引用 iGent 联合创始人兼 CEO Sean Ward：在一次会话里，Fable 5.2 做出 hypervisor，其核心被数学证明能把共享一台机器的虚拟计算机隔开。",
+  "overview": "引语还写，超过 3500 条机器检查过的证明覆盖每一种情况，而不只是抽测到的情况。Ward 称这是他见过的第一个能把这么大的问题拆成可证明小块、再拼回去的模型。",
+  "background": "同一段话也出现在 2026 年 11 月 9 日的 Fable 5.2 发布页客户评价里。两边都没有给出仓库、提示词或会话记录。",
+  "what_was_built": "公开信息只到“单次会话做出 hypervisor，核心隔离性质被证明”。没有可打开的源码或证明文件链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "机器检查证明（引语所述，具体证明器未点名）"
+  ],
+  "process_steps": [
+    "iGent 让 Fable 5.2 在一次会话中做 hypervisor。",
+    "Ward 随后在 Anthropic 页面上描述隔离核心已被证明，并给出证明数量。"
+  ],
+  "prompt_or_method_notes": "页面没有提示词、所用证明语言或人工审查步骤。这里只记录公开引语，不补写实现细节。",
+  "result": "这是客户评价，不是可下载产物。3500 条证明和单次会话都是 Ward 的说法。",
+  "limitations": "没有代码、证明脚本或第三方复核。发布页没有展开会话如何组织。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude/fable 与 https://www.anthropic.com/claude-fable-and-mythos-5-2 上的 iGent 引语。",
+  "who_its_for": "想核对厂商页面到底公开了哪些 iGent 说法的人。",
+  "source_notes": "依据 Anthropic 产品页和发布页上的署名引语。没有找到同页仓库链接。",
+  "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "https://www.anthropic.com/claude/fable"
+  ],
+  "unknowns": [
+    "hypervisor 的源码和证明在哪里。",
+    "单次会话是否包含人工中途纠正。",
+    "使用了哪一种证明工具。"
+  ],
+  "detail_level": "medium"
+}

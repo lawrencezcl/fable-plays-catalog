@@ -1,0 +1,30 @@
+{
+  "slug": "claude-dev-演示-同一项目里由-fable-5-2-负责把网店从-javascript-迁到-typescript-f7ba07d6",
+  "title": "claude.dev：选型文章里的演示，由 Fable 5.2 把网店从 JavaScript 迁到 TypeScript",
+  "dek": "Addy Osmani 在 2026 年 11 月 9 日的选型文章里写：同一项目可以由四个模型分工。演示里，Claude Fable 5.2 把网店从 JavaScript 迁到 TypeScript，Opus 5.5 做月度订阅，Sonnet 5.5 写商品页，Haiku 5.5 分类客户消息。Opus 要等 Fable 的新代码进去后再开始自己的功能。演示作者是 Dan Fein。",
+  "overview": "文章标题是 Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku。目录条目关心的是其中的网店迁移演示，来源页本身是一篇更长的选型说明。",
+  "background": "文章建议多数工作从 Opus 5.5 的 medium 开始。Fable 5.2 被放在最难的技术项目、重大迁移，以及 Opus 在 high 仍不够的时候。",
+  "what_was_built": "能确认的演示是同一网店项目里的四段工作。文章用一张图说明分工，没有在这段说明里给出仓库地址、耗时或 diff。",
+  "tools_and_models": "演示点名 Fable 5.2、Opus 5.5、Sonnet 5.5 和 Haiku 5.5。文章还写了顾问工具：Fable 5.2 作为执行者时，只接受 Fable 5.2 或 Mythos 5.2 当顾问。",
+  "process_steps": [
+    "文章用一张图展示四个模型在同一项目里各做一类工作。",
+    "Fable 5.2 负责把网店从 JavaScript 迁到 TypeScript。",
+    "Opus 5.5 在新代码进入后开始做订阅功能。",
+    "Sonnet 5.5 写商品页，Haiku 5.5 分类客户消息。"
+  ],
+  "prompt_or_method_notes": "文章建议在自然停顿处换模型，因为提示缓存属于写出它的那个模型。从 Fable 5.2 换到其他通用模型时，它的推理记录会被丢掉。这是选型说明，不是这次迁移的逐步记录。",
+  "result": "公开结果是文章里的演示说明。迁移是否一次成功、花了多久，这段没有写。",
+  "limitations": "演示细节很短。文章中的价格和基准是选型材料，本次没有逐项回到系统卡核对。",
+  "how_to_try": "阅读 https://claude.dev/blog/which-claude-model-should-you-build-with/ 。",
+  "who_its_for": "适合想看官方选型文章如何把网店迁移分给 Fable 5.2 的人。",
+  "source_notes": "事实来自重新打开的 claude.dev 文章。目录标题对应的是文中的演示，不是整篇文章的全部结论。",
+  "sources": [
+    "https://claude.dev/blog/which-claude-model-should-you-build-with/"
+  ],
+  "unknowns": [
+    "演示的代码仓库、提示词和耗时没有写在这段说明里。",
+    "迁移前后的文件规模没有写。",
+    "本次没有观看演示视频本身。"
+  ],
+  "detail_level": "source-read"
+}

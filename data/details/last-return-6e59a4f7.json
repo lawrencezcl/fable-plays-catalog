@@ -1,0 +1,35 @@
+{
+  "slug": "last-return-6e59a4f7",
+  "title": "Last Return：激光雷达是唯一视野的第一人称恐怖",
+  "dek": "GitHub 简介写这是 Claude Fable 5.2 测试，从很短的提示开始。公开玩法是地下泵站没有灯光，玩家只能靠手持激光雷达看见点云。",
+  "overview": "可玩页和 README 把地点写成 Kessel-9：地下 212 米的泵站附属设施，1987 年封闭。玩家要找回三卷测量带。怪物本身不绘制，只有扫描瞬间留在它身上的回波。",
+  "background": "仓库 About 写：Claude Fable 5.2 test, started with minimal prompt; 'make me a 3d LiDAR horror game'。README 详述玩法与构建，正文不再写模型名。许可证 MIT。抓取时可见约 180 次提交。",
+  "what_was_built": "可在浏览器玩的第一人称恐怖。单人页可做成自包含 index.html。标题屏提供 Survey only、Standard、Nightmare 和自定义威胁，以及固定的 Kessel-9 和每次重建的 Uncharted annex。另有实验性多人下潜。游戏需要 WebGL 2。",
+  "tools_and_models": [
+    "Claude Fable 5.2（仅 GitHub About 写明）",
+    "WebGL 2",
+    "Node.js 构建"
+  ],
+  "process_steps": [
+    "作者用很短的提示开始这次测试。",
+    "做出可玩页面并公开仓库。",
+    "README 写清单人构建、本地多人服务器和 Docker 启动方式。",
+    "后续版本加入实验性多人：大厅代码、共享站点、声音和语音。"
+  ],
+  "prompt_or_method_notes": "公开的起始提示只有 About 里那一句。README 要求戴耳机，因为声音用来判断威胁位置。",
+  "result": "last-return.sknol.com 可打开标题屏。本次没有完整通关。多人功能作者自己标为实验性。",
+  "limitations": "README 没有模型名，署名只在仓库简介。没有耗时和费用。恐怖玩法细节以公开标题屏和 README 高层说明为准，这里不展开内部实现。",
+  "how_to_try": "打开 https://last-return.sknol.com/ ，仓库 https://github.com/StefanKnol/Last-Return 。",
+  "who_its_for": "想看短提示能否长成可玩恐怖游戏，以及后续是否继续迭代的人。",
+  "source_notes": "依据可玩页标题屏、GitHub About 和 README 的玩法说明。未完整游玩。",
+  "sources": [
+    "https://last-return.sknol.com/",
+    "https://github.com/StefanKnol/Last-Return"
+  ],
+  "unknowns": [
+    "从第一句提示到当前版本，中间有多少人工修改。",
+    "耗时和费用。",
+    "起始会话是否一次完成现在的全部系统。"
+  ],
+  "detail_level": "high"
+}

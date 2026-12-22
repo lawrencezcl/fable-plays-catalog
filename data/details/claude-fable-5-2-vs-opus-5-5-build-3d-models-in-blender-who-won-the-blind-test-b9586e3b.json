@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-vs-opus-5-5-build-3d-models-in-blender-who-won-the-blind-test-b9586e3b",
+  "title": "Fable 5.2 与 Opus 5.5 在 Blender 里做八轮盲测",
+  "dek": "两个模型拿到同样的八条提示，只能在 Blender 里写 Python，每轮可自检渲染三次。两名 AI 评审在不知道名字的情况下打分。简介写了评分规则，但把最终结果留给视频。",
+  "overview": "视频《Claude Fable 5.2 vs Opus 5.5 Build 3D Models in Blender. Who Won the Blind Test?》由 The GameDev Atelier 发布。简介说，新的 Fable 5.2 和 Claude Opus 5.5 进行八轮盲测，看谁在 Blender 里做得更好。所有模型都由 Blender 内的纯 Python 建成，不下载素材，也不用网格生成器。两边拿到完全相同的八条提示，从木椅到能行驶、瞄准和开火的坦克。每轮只能写 Blender Python，不能导入资产，每轮可自检渲染三次。抓取时片长 624 秒，约 3413 次观看，发布日期为 2026-11-10。",
+  "background": "评分使用固定 10 分量表：题目符合度 3 分、技术 2 分、工艺 3 分、品味 2 分。评审是两个 AI 批评代理，分别是 Claude Opus 5.5 和 Claude Sonnet 5.5。它们只看到标成 A/B 的渲染和测量检查，看不到模型名字。每个批评者评两次，并交换 A/B 顺序，正式分数是四次平均。作者解释，因为 Opus 5.5 自己也是参赛者，所以要有第二名批评者和顺序对调。",
+  "what_was_built": "八轮题目依次是木椅、咖啡杯、会动的台灯、故事书小屋、玩具火箭、跑车、战斗坦克，以及行驶、瞄准和开火。简介说有的结果符合预期，有的出乎意料，但没有在文字里公布总分或胜者。",
+  "tools_and_models": "简介点名 Fable 5.2、Opus 5.5、Blender 和 Python。评审模型是 Opus 5.5 和 Sonnet 5.5。",
+  "process_steps": [
+    "给两个模型同一条提示。",
+    "限制它们只能在 Blender 里写 Python，每轮最多三次自检渲染。",
+    "按八个题目依次完成。",
+    "由两名不知名的 AI 批评者按固定量表盲评，并交换标签顺序。",
+    "再比较质量与时间、成本，并给出记分板和结论。"
+  ],
+  "prompt_or_method_notes": "八条提示的全文没有出现在简介里。作者把公平条件写成相同提示、相同约束和盲评。",
+  "result": "公开结果是一套可按章节观看的盲测。简介明确说要看到最后才知道最终结果，因此不能根据标题判断谁赢。",
+  "limitations": "字幕抓取为 0 字。没有观看视频，就不能写出总分、用时和费用。AI 评审本身也是模型判断，作者已经说明其中一名评审与参赛模型同名。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=f1rBBymPxos ，按章节看八轮和记分板。公开简介没有提供模型文件。",
+  "who_its_for": "适合想看带盲评规则的 Blender 代码建模对照的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿转述了题目、约束和评分方法，没有补写简介未公布的胜负。",
+  "sources": [
+    "https://www.youtube.com/watch?v=f1rBBymPxos"
+  ],
+  "unknowns": [
+    "八条提示的全文。",
+    "最终总分和胜者。",
+    "各轮用时和费用。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

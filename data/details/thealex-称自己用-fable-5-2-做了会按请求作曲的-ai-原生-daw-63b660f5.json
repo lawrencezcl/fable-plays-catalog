@@ -1,0 +1,32 @@
+{
+  "slug": "thealex-称自己用-fable-5-2-做了会按请求作曲的-ai-原生-daw-63b660f5",
+  "title": "TheAlex：称 Fable 5.2 做出会按请求作曲的 AI 原生 DAW",
+  "dek": "作者称 Fable 5.2 做出的最夸张作品是一个 AI 原生数字音频工作站。之后他让 Claude 做任何音乐时，它会打开这个 DAW 把曲子做出来。",
+  "overview": "帖子日期显示 2026 年 11 月 10 日。作者还写，自己一度忘了做过这个工具；有一天让 Opus 做歌，Opus 调出这个 DAW，他才重新注意到。",
+  "background": "作者随后回复已经开源，并给出 PULP 仓库预览：一个用原生方式做的 Windows 数字音频工作站。",
+  "what_was_built": "一个可被后续对话调用的作曲工作站。主帖没有写出界面功能清单或支持的音轨类型。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "后来调用它的 Opus"
+  ],
+  "process_steps": [
+    "作者用 Fable 5.2 做出 DAW。",
+    "之后在别的对话里让模型做音乐，模型打开这个 DAW。",
+    "作者发帖，并回复已经开源。"
+  ],
+  "prompt_or_method_notes": "主帖没有提示词、耗时或费用。",
+  "result": "帖子公开。作者称已开源。本次没有安装或打开该 DAW。",
+  "limitations": "没有制作过程。开源仓库不是目录条目的主链接，本次也没有逐文件核对它是否就是帖子里的作品。",
+  "how_to_try": "阅读 https://x.com/The_Alex/status/2119917226769985785 。",
+  "who_its_for": "想看模型产物如何变成后续对话可调用工具的人。",
+  "source_notes": "依据原帖和作者的开源回复。未运行软件。",
+  "sources": [
+    "https://x.com/The_Alex/status/2119917226769985785"
+  ],
+  "unknowns": [
+    "DAW 的完整功能。",
+    "Fable 当时的提示和耗时。",
+    "开源仓库与帖子演示是否完全同一版本。"
+  ],
+  "detail_level": "medium"
+}

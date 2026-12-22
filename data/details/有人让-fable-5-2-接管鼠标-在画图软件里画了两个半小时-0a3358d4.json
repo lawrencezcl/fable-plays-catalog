@@ -1,0 +1,31 @@
+{
+  "slug": "有人让-fable-5-2-接管鼠标-在画图软件里画了两个半小时-0a3358d4",
+  "title": "有人花约 45 美元，让 Fable 5.2 用鼠标在画图里画了两个半小时",
+  "dek": "XDA 文章写：Reddit 用户 wollymonjac 看到有人让新的 GPT Astra 在 MS Paint 里画画，于是让 Fable 5.2 做同样的事。模型控制鼠标，按提示画原创图，大约 2.5 小时，API 费用大约 45 美元。",
+  "overview": "文章标题是 Someone paid $45 for Claude Fable 5.2 to make an MS Paint image, and the results aren’t bad，作者 Simon Batt，发布于 2026 年 11 月 13 日。文章总结写：Fable 5.2 通过控制鼠标画了一幅原创 MS Paint 图，全程按提示工作。",
+  "background": "作者写，用户在 ClaudeAI 子版块发了这次尝试。起因是看到另一帖里新的 GPT Astra 在 MS Paint 里画画。",
+  "what_was_built": "公开文字确认的是一幅由模型用鼠标画出的 MS Paint 图，不是图像模型直接出图。文章说这不是临摹已有作品，而是按提示描述来画。画面要看文章里的视频。",
+  "tools_and_models": "点名 Claude Fable 5.2、Claude 应用的鼠标控制和 MS Paint。",
+  "process_steps": [
+    "用户看到 Reddit 上 GPT Astra 在 MS Paint 里画画的帖子。",
+    "用户让 Fable 5.2 做同样的事。",
+    "用户把 Claude 应用的鼠标控制交给模型。",
+    "模型按提示用鼠标画了大约 2.5 小时。",
+    "文章写 API 调用大约花了 45 美元。"
+  ],
+  "prompt_or_method_notes": "文章转述用户原话：画完全程大约 2.5 小时。提示全文没有贴出。",
+  "result": "XDA 认为结果不算差，也认为费用不便宜。这是媒体对一次公开尝试的报道。",
+  "limitations": "没有原始 Reddit 帖全文。费用和时长来自用户说法和文章概括。本次没有观看视频。",
+  "how_to_try": "阅读 https://www.xda-developers.com/someone-paid-45-for-claude-fable-52-to-make-an-ms-paint-image-and-the-results-arent-too-bad/ 。",
+  "who_its_for": "适合想了解这次“让模型控制鼠标画画”公开报道写了什么、花了多少钱的人。",
+  "source_notes": "事实来自重新打开的 XDA 文章正文和摘要。",
+  "sources": [
+    "https://www.xda-developers.com/someone-paid-45-for-claude-fable-52-to-make-an-ms-paint-image-and-the-results-arent-too-bad/"
+  ],
+  "unknowns": [
+    "原始提示词没有出现在文章里。",
+    "45 美元是否包含全部会话，文章只写大约这个数。",
+    "本次没有观看画作视频。"
+  ],
+  "detail_level": "source-read"
+}

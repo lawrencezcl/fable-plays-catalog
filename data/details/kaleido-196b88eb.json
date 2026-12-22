@@ -1,0 +1,46 @@
+{
+  "slug": "kaleido-196b88eb",
+  "title": "Kaleido：终端音乐播放器，仓库描述写 Made with Fable 5.2，README 不写制作过程",
+  "dek": "GitHub 仓库描述写这是终端本地音乐播放器，Made with Fable 5.2。master 分支 README 是完整使用手册，正文没有出现 Fable。",
+  "overview": "仓库 benjamint08/kaleido 的页面标题和描述是：An open source local music player based in the terminal. Made with Fable 5.2。README 介绍它播放本地文件，画出封面，从封面取色并给整个界面换主题，底下有实时频谱。构建命令是 go build -o kaleido .，再 ./kaleido ~/Music。",
+  "background": "模型署名目前只稳定出现在仓库描述里。README 把产品写成可构建、可测试的 Go 程序：需要 Go 1.26 或更新、C 编译器、ALSA 头文件；ffmpeg 和 D-Bus 可选。README 写只在 Linux 上构建和运行过，macOS 与 Windows 未测，媒体键只支持 Linux。",
+  "what_was_built": "功能包括原生播放 MP3、FLAC、WAV、Ogg Vorbis，其他格式在安装 ffmpeg 后可播；终端里显示封面，没有封面时生成一张；按封面配色并在切歌时交叉淡化；三种频谱；后台测每首歌速度，按 BPM 分组，也可把播放维持在某一速度附近；可容忍大小写、重音、错字和缩写的搜索；.lrc 同步歌词；队列、随机、循环、鼠标和桌面媒体键。",
+  "tools_and_models": [
+    "仓库描述中的 Fable 5.2",
+    "Go",
+    "Bubble Tea / Lip Gloss",
+    "beep",
+    "ALSA",
+    "可选 ffmpeg"
+  ],
+  "process_steps": [
+    "仓库描述声称用 Fable 5.2 做成。",
+    "README 没有写出提示、会话或迭代。",
+    "使用者按 README 安装依赖并 go build。",
+    "开发说明描述音频拉取样、Bubble Tea 界面、后台分析和约 30 fps 的界面时钟。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从 README 的功能清单反推模型一步步做了什么。",
+  "result": "公开结果是可构建的终端播放器和完整手册。README 写在写作机器上，220×60 的一次完整重绘约 0.6 ms。",
+  "limitations": "制作过程几乎空白。非 Linux 未测。本次没有在本机编译运行。",
+  "how_to_try": "打开 https://github.com/benjamint08/kaleido ，按 README 构建。",
+  "who_its_for": "想用这个终端播放器，或想核对“仓库描述有模型署名、手册没有制作日志”的读者。",
+  "source_notes": "依据 2026-12-21 读取的 GitHub 页面标题/描述和 master README。",
+  "sources": [
+    {
+      "url": "https://github.com/benjamint08/kaleido",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benjamint08/kaleido/master/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 具体写了哪些部分。",
+    "提示和耗时。",
+    "首次提交是否整仓一次生成。"
+  ],
+  "detail_level": "medium"
+}

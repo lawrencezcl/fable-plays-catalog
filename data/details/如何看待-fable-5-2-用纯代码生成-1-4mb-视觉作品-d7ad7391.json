@@ -1,0 +1,34 @@
+{
+  "slug": "如何看待-fable-5-2-用纯代码生成-1-4mb-视觉作品-d7ad7391",
+  "title": "ENCI 讲解 Saltline：1.42MB 单文件里的程序化画面和声音",
+  "dek": "掘金文章先纠正：Fable 5.2 是模型，不是前端框架。作者用 Saltline 说明约束驱动和程序化生成，并提醒一次性演示不等于生产级产品。",
+  "overview": "ENCI 在 2026-11-11 的掘金文里，讨论 Anthropic 工程师 Felix Rieseberg 用 Claude Fable 5.2 一次性生成的浏览器第一人称射击 Saltline。作者写单个 index.html 约 1.42MB，没有图片、三维模型或音视频文件，纹理和模型都是函数，动画和音效由代码实时计算。",
+  "background": "文章把关键约束写成禁用 Three.js 等外部库，迫使模型用 HTML、CSS、JavaScript 和 WebGL2 实现光线追踪、流体变形、水面倒影、火光和实时物理。作者给出的技术栈表还写 CSS 约 31KB。",
+  "what_was_built": "这篇文章本身不是新游戏，而是对 Saltline 的讲解。作者把画面拆成光追、水面、倒影和火光，把声音写成 Web Audio 的振荡器、噪声、滤波和包络。文末还附了一段作者自己写的 Canvas 示例，用来演示天空渐变、逐行水面和闪烁火光；这段示例不是 Saltline 的源码。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "HTML、CSS、JavaScript、WebGL2（文章对 Saltline 的描述）",
+    "作者自己的 Canvas 2D 示例"
+  ],
+  "process_steps": [
+    "文章先说明模型身份和 Saltline 的公开参数。",
+    "再解释用函数代替贴图、模型和音频文件。",
+    "然后分别讲噪声、着色器和四种视觉效果，以及 Web Audio 合成。",
+    "最后写约束驱动的价值、演示与生产的距离，并给出对照表。"
+  ],
+  "prompt_or_method_notes": "文章没有贴出 Felix 的原始提示词。作者自己的判断是：约束越狠，实现越深；但审美、约束设计和验收标准仍要人来定。",
+  "result": "作者的收尾判断是：想做高质量、轻量、视觉冲击强的前端作品时，值得学着色器、噪声和 Web Audio；常规业务系统和低端设备场景不要为了光追牺牲工程性。",
+  "limitations": "文中的 1.42MB、零素材和禁用外部库，是作者根据公开信息归纳的参数，本次没有打开 Saltline 源文件复核。文章示例代码是讲解用的，不能当成原作实现。",
+  "how_to_try": "阅读 https://juejin.cn/post/7706740769264566322 。",
+  "who_its_for": "想理解纯代码视觉作品为什么能压到约 1.4MB，同时不想把演示当成成品的人。",
+  "source_notes": "依据掘金正文。未粘贴文中的完整示例代码。",
+  "sources": [
+    "https://juejin.cn/post/7706740769264566322"
+  ],
+  "unknowns": [
+    "作者是否亲自运行或反编译了 Saltline。",
+    "1.42MB 与其他转述中的体积差异。",
+    "Felix 原始提示词。"
+  ],
+  "detail_level": "high"
+}

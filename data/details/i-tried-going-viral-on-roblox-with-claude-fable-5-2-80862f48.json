@@ -1,0 +1,33 @@
+{
+  "slug": "i-tried-going-viral-on-roblox-with-claude-fable-5-2-80862f48",
+  "title": "Ropilot 用 Fable 5.2 做 Roblox 游戏并尝试冲榜",
+  "dek": "作者研究当时榜上热门玩法，把加速和墙体追逐拼在一起，让 Fable 5.2 加 Ropilot 做出整款游戏，再做缩略图、投广告并发布。简介把结果留给观众看完再判断。",
+  "overview": "视频《I Tried Going Viral on Roblox With Claude Fable 5.2...》由 Ropilot AI 发布。简介说，作者用 Claude Fable 5.2 加 Ropilot 从零做了一款以走红为目标的 Roblox 游戏。他研究当时排行榜上正在爆的内容，把 +1 Speed 和加速墙追逐混在一起，并让 AI 做出全部内容：装甲腿、连锁跳跃训练、墙体追逐和视觉特效。之后他做了缩略图，设置 Roblox 广告并发布，然后问这到底有没有成功。简介给出游玩地址。抓取时片长 397 秒，约 5.5 万次观看，发布日期为 2026-11-14。",
+  "background": "工具栏写明：用 Ropilot 和 Claude Fable 5.2 做游戏，用 Obsidian 当笔记用的第二大脑。频道本身与 Ropilot 产品相关，简介带有产品链接。",
+  "what_was_built": "游戏在 Roblox 上的名称按链接是「+1 Chased By Wall」。公开描述包括加速成长、墙体追逐、装甲腿、连锁跳跃训练和特效。简介没有写出最终访问量、收入或是否进入热门榜。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Ropilot、Roblox 和 Obsidian。",
+  "process_steps": [
+    "研究当前排行榜上走红的玩法。",
+    "把加速玩法和墙体追逐组合起来。",
+    "让 Fable 5.2 与 Ropilot 做出装甲腿、训练、追逐和特效。",
+    "制作缩略图，设置 Roblox 广告并发布。",
+    "根据后续数据判断是否走红，简介把答案留在视频结尾。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出提示词。作者把创意步骤写成自己先研究榜单再组合玩法，实现步骤交给 AI。",
+  "result": "公开结果是一款已发布、可打开的 Roblox 游戏，以及一条记录发布过程的视频。是否走红，简介没有在文字里给出数据。",
+  "limitations": "字幕抓取为 0 字。本次没有进入游戏或查看当前在线数据。产品频道的演示不能直接当成独立评测。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Wu932veLXgg ，或打开 https://www.roblox.com/games/110279303543889/1-Chased-By-Wall 。",
+  "who_its_for": "适合想看从榜单研究到发布投放的 Roblox 小游戏流程的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿没有把「是否走红」写成已经公布的结果。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Wu932veLXgg",
+    "https://www.roblox.com/games/110279303543889/1-Chased-By-Wall"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "发布后的访问、留存或广告数据。",
+    "作者对是否走红的最终结论，简介没有写在文字里。",
+    "本次没有游玩游戏。"
+  ],
+  "detail_level": "source-read"
+}

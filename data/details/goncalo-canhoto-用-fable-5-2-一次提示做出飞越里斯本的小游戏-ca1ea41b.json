@@ -1,0 +1,44 @@
+{
+  "slug": "goncalo-canhoto-用-fable-5-2-一次提示做出飞越里斯本的小游戏-ca1ea41b",
+  "title": "飞越里斯本：作者称这是第一次测 Fable，xHigh、一次提示，随后又让它做介绍视频",
+  "dek": "Goncalo Canhoto 称这是自己第一次测试 Fable 5.2（xHigh）、一次提示：做一款小飞机飞越里斯本的温馨游戏，然后又提示它做介绍视频。",
+  "overview": "X 帖 https://x.com/goncalo_canhoto/status/2119932946346094690 ，接口时间 2026-11-09。正文写：My first Fable 5.2 test! LisbonEval back at it! Fable 5.2 (xHigh) - one-prompt。作品是一款小飞机飞越里斯本的温馨游戏。随后作者又提示它做一支关于这款游戏的视频。附言说显然还需要一个管音频的 frontend-design skill。试玩地址是 https://cozylisbon.vercel.app 。",
+  "background": "试玩页标题是 Cozy Lisbon: a cozy flying game over Lisbon。页面描述写：免费浏览器游戏，驾驶小黄飞机飞越水墨风里斯本，从 4 月 25 日大桥到辛特拉佩纳宫；没有计时，也不会坠毁；可在机场降落、调收音机、收集明信片和葡式蛋挞。这些是试玩页自己的介绍，不是原帖正文。",
+  "what_was_built": "可打开的 Cozy Lisbon 飞行游戏，以及作者后来让模型做的介绍视频。原帖没有给出视频地址。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "xHigh",
+    "cozylisbon.vercel.app"
+  ],
+  "process_steps": [
+    "作者做第一次 Fable 5.2 测试，使用 xHigh。",
+    "用一次提示做飞越里斯本的温馨游戏。",
+    "再提示模型做介绍视频。",
+    "作者给出试玩地址，并提到音频 skill 仍缺。"
+  ],
+  "prompt_or_method_notes": "原帖没有贴出那一次提示的原文。",
+  "result": "公开结果是可打开的游戏页。作者没有在帖里评价完成度，只补了一句音频还需要专门 skill。",
+  "limitations": "提示、耗时和是否人工改代码未知。试玩页描述不能反推生成过程。",
+  "how_to_try": "读原帖，并打开 https://cozylisbon.vercel.app 。",
+  "who_its_for": "想试玩这款里斯本飞行小品，并核对其一次提示说法的读者。",
+  "source_notes": "依据 2026-12-21 读取的原帖和试玩页标题与描述。",
+  "sources": [
+    {
+      "url": "https://x.com/goncalo_canhoto/status/2119932946346094690",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://cozylisbon.vercel.app",
+      "role": "demo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "耗时。",
+    "介绍视频地址。",
+    "音频后来是否补上。"
+  ],
+  "detail_level": "medium"
+}

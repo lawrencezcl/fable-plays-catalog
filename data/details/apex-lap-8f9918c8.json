@@ -1,0 +1,49 @@
+{
+  "slug": "apex-lap-8f9918c8",
+  "title": "Apex Lap：Fable 5.2 在一次 ololo 会话里做出的三维赛车",
+  "dek": "README 写这是 Claude Fable 5.2 在 Apex Lap 项目的一次 ololo 会话中做成的三维赛车。会话分三轮计时：开完一圈、与对手比赛、让它感觉够快，并由评审团打分。会话编号 HFJX5U，得分 455。",
+  "overview": "试玩页是 https://ololo-dev.github.io/apex-lap-fable-5-2/ 。仓库 ololo-dev/apex-lap-fable-5-2 的描述重复了“一次 ololo 会话”这一来源。README 写代码保持代理在会话结束时留下的样子，之后只补了这份 README、.gitignore 和 Pages 工作流。本地运行和测试方法指向 AGENTS.md。",
+  "background": "GitHub 主题包括 apex-lap、coding-agents、game、ololo-session、threejs。页面把游戏归到 Three.js。README 没有解释 ololo 平台的完整规则，只说明这是该项目下的一次会话。",
+  "what_was_built": "一款可在浏览器打开的三维赛车游戏。公开说明只给出三轮任务名称和试玩地址，没有写赛道数量、车辆或操作键。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "ololo 会话",
+    "Three.js，见仓库主题"
+  ],
+  "process_steps": [
+    "在 ololo 的 Apex Lap 项目中进行一次会话。",
+    "三轮计时任务分别是开完一圈、与对手比赛、让驾驶感觉够快。",
+    "评审团打分，结果是 455 分。",
+    "会话结束后公开代码，并额外部署到 GitHub Pages。"
+  ],
+  "prompt_or_method_notes": "没有公开三轮提示全文。README 强调代码未被事后改写。",
+  "result": "公开结果是可试玩页面、会话编号和 455 分。本次没有打开试玩页实际驾驶。",
+  "limitations": "制作过程非常短。不知道 455 分的满分是多少，也不知道评审标准。本次没有读 AGENTS.md。",
+  "how_to_try": "打开 https://ololo-dev.github.io/apex-lap-fable-5-2/ 试玩，或阅读 https://github.com/ololo-dev/apex-lap-fable-5-2 。",
+  "who_its_for": "想看一次限时编码代理竞赛能留下怎样的赛车成品的读者。",
+  "source_notes": "依据试玩页标题、GitHub 仓库页和 README。高清截图拍的是试玩页或仓库页中的主来源画面；本文以 README 文字为准。",
+  "sources": [
+    {
+      "url": "https://github.com/ololo-dev/apex-lap-fable-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://ololo-dev.github.io/apex-lap-fable-5-2/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ololo-dev/apex-lap-fable-5-2/main/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三轮提示原文。",
+    "455 分如何计算。",
+    "会话时长。",
+    "游戏操作和赛道细节。"
+  ],
+  "detail_level": "medium"
+}

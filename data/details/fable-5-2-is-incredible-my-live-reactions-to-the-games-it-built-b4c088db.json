@@ -1,0 +1,30 @@
+{
+  "slug": "fable-5-2-is-incredible-my-live-reactions-to-the-games-it-built-b4c088db",
+  "title": "Fun AI Builds With Mark 现场试玩 Fable 5.2 做出的三款游戏",
+  "dek": "简介写有一座可破坏的体素城市、一座受 Hogwarts 启发的城堡，以及一款地牢游戏。这是作者第一次用 Fable 5.2 做游戏开发的现场印象。",
+  "overview": "Fun AI Builds With Mark 在 2026-11-09 发布视频。简介写他进入这些游戏，测试模型做成了什么，并谈哪些地方打动他、哪些地方仍然不够。",
+  "background": "这是现场反应视频，不是逐步教程。简介同时给出作者的技能、提示和免费游戏入口。",
+  "what_was_built": "公开简介能确认三件作品：大规模可破坏体素城市、受 Hogwarts 启发的城堡，以及地牢爬行游戏。视频页当前画面能看到玻璃楼被炸开、碎块飞散。具体规则、关卡数量和操作，简介没有写。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "公开简介没有写出制作步骤。",
+    "视频内容是作者进入游戏试玩并给出即时评价。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。完整提示如果存在，要以作者自己的资源页为准，本次没有打开那些页面核对。",
+  "result": "视频已公开。本次没有看完整段现场试玩。",
+  "limitations": "没有费用、耗时和提示词。简介带有作者自己的资源推广。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=RnE_Rla6GTo 。",
+  "who_its_for": "想看作者现场试玩这三款游戏的人。",
+  "source_notes": "依据 YouTube 简介和视频页当前画面。",
+  "sources": [
+    "https://www.youtube.com/watch?v=RnE_Rla6GTo"
+  ],
+  "unknowns": [
+    "三款游戏的提示词和制作时长。",
+    "作者最终认为哪里不够。",
+    "游戏是否可公开游玩。"
+  ],
+  "detail_level": "low"
+}

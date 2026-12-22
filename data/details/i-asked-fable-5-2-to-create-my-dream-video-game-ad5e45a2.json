@@ -1,0 +1,39 @@
+{
+  "slug": "i-asked-fable-5-2-to-create-my-dream-video-game-ad5e45a2",
+  "title": "Elementbound：作者给 Fable 5.2 一天，做出可玩的 2D 和 3D 两款元素动作游戏",
+  "dek": "Connor Davis 发布约 12 分钟视频，称给 Claude Fable 5.2 24 小时做梦想中的游戏，素材由 Higgsfield MCP 生成。仓库说明代码、设计和自动试玩由 Claude 完成。",
+  "overview": "视频发布于 2026-11-15，时长 720 秒。简介写做出两款可在浏览器免费玩的游戏：一款 2D，一款 3D。分工是 Fable 5.2 规划，Opus 5.5 在 Claude Code 里建造，Higgsfield MCP 生成其余内容，包括 GPT Image 2.6 的美术和精灵图、Meshy 的三维模型，以及 ElevenLabs 的音乐和音效。随后 Claude 通宵自己玩游戏，看录屏并修复发现的问题。",
+  "background": "仓库把作品写成原创元素操控动作游戏。2D 版是手绘银河恶魔城，探索五个区域，学习气、水、土、火并打首领。3D 版是第一章 Kite Hill，第三人称，有较重的法杖战斗和气系操控。视频带 Higgsfield 赞助标记。",
+  "what_was_built": "可玩地址 https://daviscon.github.io/elementbound-game/ ，代码在 https://github.com/daviscon/elementbound-game 。两款游戏都支持手柄、键鼠和触控。3D 版使用 three.js。",
+  "tools_and_models": "Claude Fable 5.2、Claude Opus 5.5、Claude Code、Higgsfield MCP、GPT Image 2.6、Meshy、ElevenLabs、three.js。",
+  "process_steps": [
+    "作者提出挑战，并接上三种工具。",
+    "确定两种游戏风格，并配置 Claude MCP。",
+    "由 Fable 5.2 规划整款游戏。",
+    "先试玩两个概念验证。",
+    "制作背景、道具、角色和特效。",
+    "加入三维模型、音乐，并让 Claude 通宵试玩自己的游戏。",
+    "展示 2D 游戏和 2D 首领战。",
+    "展示 3D 游戏和 3D 首领战。",
+    "放出片发布预告。",
+    "给出结论、费用，并说明如何自己玩。"
+  ],
+  "prompt_or_method_notes": "简介写 Fable 负责规划，Opus 5.5 负责建造。具体提示词没有贴在视频页或仓库首页。仓库写 there is an automated playtest loop。",
+  "result": "试玩页和仓库可打开。费用数字出现在最后一章标题里，简介没有写出金额。本次没有完整通关。",
+  "limitations": "视频有赞助。24 小时是作者设定。本文没有看完正片，因此不转述费用结论。当前仓库说明没有再写模型分工，分工以视频简介为准。",
+  "how_to_try": "玩 https://daviscon.github.io/elementbound-game/ 。代码 https://github.com/daviscon/elementbound-game 。视频 https://www.youtube.com/watch?v=DV4zMbL910w 。",
+  "who_its_for": "想看规划模型、建造模型和素材生成如何拆开做两款浏览器游戏的人。",
+  "source_notes": "依据 YouTube 简介、章节，以及仓库 README 和可玩页。",
+  "sources": [
+    "https://www.youtube.com/watch?v=DV4zMbL910w",
+    "https://daviscon.github.io/elementbound-game/",
+    "https://github.com/daviscon/elementbound-game"
+  ],
+  "unknowns": [
+    "具体提示词",
+    "视频中给出的费用",
+    "通宵试玩修了哪些问题",
+    "24 小时里人工介入多少"
+  ],
+  "detail_level": "source-read"
+}

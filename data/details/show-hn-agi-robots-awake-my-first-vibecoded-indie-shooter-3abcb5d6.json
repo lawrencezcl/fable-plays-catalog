@@ -1,0 +1,33 @@
+{
+  "slug": "show-hn-agi-robots-awake-my-first-vibecoded-indie-shooter-3abcb5d6",
+  "title": "Show HN：用 Fable 5.2 协作完成的第一款独立射击游戏 AGI – Robots Awake",
+  "dek": "作者 mvbrasil 在 Hacker News 写明这是自己的第一款独立游戏，用 Claude Fable 5.2 做成。玩法是射击加迷宫跑动：每关打倒机器人载体、拿卡片、找到出口。",
+  "overview": "2026-11-26 前后，作者在 Show HN 发布 AGI – Robots Awake，并链到 itch.io 页面。帖子把游戏描述成射击与迷宫式无尽奔跑的混合。每关要击倒机器人载体，拾取卡片，再前往出口。不同枪械算作强化道具；拿着最后一把枪时再受伤就会死亡。",
+  "background": "作者自称这是第一款独立游戏，并使用 vibecoded 一词，同时点名 Claude Fable 5.2。帖子发布时约 2 分，评论很少。",
+  "what_was_built": "一款可在 itch.io 打开的射击游戏。公开文字给出核心循环、枪械作为强化、以及最后一把枪时的死亡规则。没有写出引擎、关卡数量或源码仓库。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "itch.io 发布页"
+  ],
+  "process_steps": [
+    "作者用 Claude Fable 5.2 协作完成游戏。公开帖没有展开提示词或迭代轮次。",
+    "把可玩版本发布到 itch.io。",
+    "在 Show HN 说明玩法并征求试玩。"
+  ],
+  "prompt_or_method_notes": "帖子只说明用该模型做成整款游戏，没有给出提示词、耗时或是否手写部分代码。",
+  "result": "有玩家试玩后觉得像早年的坦克游戏。作者回复说自己也受这类老游戏影响，并认为这些影响在成品里能看出来。",
+  "limitations": "制作过程几乎没有公开。本次重写依据 HN 帖文字，没有完整通关，也没有核对 itch 页上的引擎说明。",
+  "how_to_try": "阅读 https://news.ycombinator.com/item?id=50657373 ，并打开 https://marcvscouto.itch.io/agi-robots-awake 。",
+  "who_its_for": "想看个人作者如何用 Fable 5.2 做出第一款可玩射击游戏的人。",
+  "source_notes": "依据 Hacker News 原帖、作者回复和目录中的 itch 地址。未独立复测玩法。",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50657373",
+    "https://marcvscouto.itch.io/agi-robots-awake"
+  ],
+  "unknowns": [
+    "使用的引擎或框架。",
+    "提示词、耗时和费用。",
+    "作者是否手写了部分代码或美术。"
+  ],
+  "detail_level": "medium"
+}

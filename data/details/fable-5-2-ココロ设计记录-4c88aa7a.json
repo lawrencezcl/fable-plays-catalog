@@ -1,0 +1,36 @@
+{
+  "slug": "fable-5-2-ココロ设计记录-4c88aa7a",
+  "title": "《ココロ》同人 PV：Fable 5.2 任导演，画面全部由代码合成",
+  "dek": "压抑同盟发布镜音铃歌曲《ココロ》的同人 PV。简介写全片是一本“心”设计记录，歌词写在记录上，唱到哪个字才出现。仓库公开了代码、制作文档、提示词和人物图。",
+  "overview": "哔哩哔哩视频 BV1f3sn6QEc5 时长 281 秒。简介概括故事：孤独的科学者造出机器人，却始终没能给她“心”；几百年后她读懂了共同度过的日子。制作栏写明分工：压抑同盟负责方向、看片、挑问题和逐张过目人物图，全片改到第 12 版；导演是 Claude Fable 5.2（Claude Code）；页面与画图调度是 Claude Opus 5.5 子代理；最后一版由 Claude Opus 5.5 完成。",
+  "background": "原曲是トラボルタ 2008 年作品，演唱镜音铃。作者声明这是非商业同人，音源和歌词版权归原作者，并按 Piapro Character License 使用角色。仓库不包含原曲音频、歌词和成片。",
+  "what_was_built": "一支 4 分 40 秒、1920×1080、24 fps 的代码动画 PV。仓库写画面是 11 个设计过的 canvas 页面，需要纵深的段落用 three.js r170 把卡片立在三维空间里。片中加载 244 张人物卡片。",
+  "tools_and_models": "Claude Fable 5.2、Claude Code、Claude Opus 5.5、Codex、gpt-image 路线生成人物图、gpt-6-astra 审图、Canvas 2D、three.js r170、Python 3.12。简介强调没有使用视频生成模型。",
+  "process_steps": [
+    "先做人物、凳子、桌子、报告等设定图。",
+    "Codex 按设定图整张生成人物卡，同组图共用母版，每次只改一处。",
+    "每张图交给 gpt-6-astra 看原图验收。",
+    "把卡片抠底、统一裁切，并记录脚的位置等数据。",
+    "按歌曲拍点设计 11 个页面，换张、切镜和出字都落在拍或半拍上。",
+    "走路和奔跑用八帧循环，风吹头发用八个相位，结尾的泪是十张逐帧重画。",
+    "用无头 Chrome 按 24 fps 截帧，再审计换张是否停满两拍、是否出现 A→B→A。",
+    "用 ffmpeg 合成；Opus 子代理和 gpt-6-astra 分头审片，结论再对着画面核实。",
+    "作者自己听着副歌里重复四遍的「アリガトウ」打下出字时间，并说明可能不准。"
+  ],
+  "prompt_or_method_notes": "仓库说提示词已公开。制作手记强调设定图比越来越长的提示词更重要，一张图要一次画完，验收看像不像而不是只看测量值。工程绑在这一首歌上，换歌要重新量拍、对词、设计页面。",
+  "result": "成片和开源仓库都可访问。查阅时哔哩哔哩播放约 3118、点赞 599。代码许可 MIT，美术和文档 CC BY-NC 4.0。",
+  "limitations": "原曲和歌词需自备。重跑渲染需要 Windows、Python 3.12、Node.js 22 以上、Chrome、FFmpeg，生成或审图还需要 Codex CLI。本次没有重新渲染全片。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1f3sn6QEc5 。仓库 https://github.com/RepressedAlliance/Fable5.2-Kokoro 。只研究方法可以直接读文档和代码。",
+  "who_its_for": "想看多模型分工、按拍点做代码 MV，并且需要可核对制作文档的人。",
+  "source_notes": "依据哔哩哔哩简介和 GitHub README。没有把仓库里的长文档全部读完。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1f3sn6QEc5",
+    "https://github.com/RepressedAlliance/Fable5.2-Kokoro"
+  ],
+  "unknowns": [
+    "总制作天数和费用",
+    "12 版里每一版改了什么",
+    "Fable 5.2 与 Opus 5.5 的具体交接记录"
+  ],
+  "detail_level": "source-read"
+}

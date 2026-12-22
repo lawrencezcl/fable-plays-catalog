@@ -1,0 +1,36 @@
+{
+  "slug": "claude-fable-5-2-is-getting-ridiculous-i-tested-it-b22a33b5",
+  "title": "Ferdy 用五道越来越难的题测试 Fable 5.2，从浏览器游戏做到生意方案",
+  "dek": "规则是每题先给一条提示，并展示第一次结果，即使失败。作者写 City Tripper 需要第二条提示。实体项目只是设计和计划，手机支架演示用的是生成画面，没有真的打印。",
+  "overview": "Ferdy Korpershoek 的视频和配套页问：普通人能不能用 Fable 5.2 做出真东西。五题依次是可玩的三维浏览器游戏、把纸上草图做成应用、设计可三维打印的手机支架、规划实体 YouTube 订阅计数器，以及在他去喝咖啡时做出完整生意方案。",
+  "background": "配套页公开了五条提示。作者写自己没有做游戏或电子的经验。视频页还写做完五样东西后，只用了每周额度的 8%。",
+  "what_was_built": "第一题做出 Canyon Run：低多边形飞船穿过峡谷，有声音、最高分和开始画面，一条提示完成。第二题 City Tripper 按草图上传照片、选城市并生成人在该城的画面；第一版理解了草图但不完美，作者加了一条提示后，用自己和朋友在法国的照片试过。第三题约 20 分钟做出带 FERDY 字样的支架和可旋转预览；作者没有三维打印机，改用 Higgsfield 做手持效果视频。第四题给出预览、采购清单、接线图、固件和搭建说明，视频里采购大约 32 美元；作者还让模型做了一段从零组装的三维动画。第五题做出 Dead Easy：面向总是养死植物的人的荷兰起步订阅，包含调研、品牌、落地页、邮件序列、30 天计划和利润表；落地页仍需要真实图片。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "浏览器单文件游戏和应用",
+    "Higgsfield（用于手机支架的效果视频，不是模型本身做出的打印件）"
+  ],
+  "process_steps": [
+    "每题先用一条公开提示。",
+    "先展示第一次结果。",
+    "City Tripper 在第一次不完美后补了一条提示。",
+    "第五题要求模型自己决定、不提问，并在结束时自查。",
+    "最后回顾结果和用量。"
+  ],
+  "prompt_or_method_notes": "配套页写出每条提示的要求。游戏提示要求自己先试玩、不要占位。生意提示要求联网调研、做落地页、利润表、五封启动邮件和 30 天计划。这里只概括要求，不整段粘贴。",
+  "result": "作者认为只要说清楚要什么，再反复改，普通人也能做出这些东西。Canyon Run 在视频简介里仍写 Coming Soon，配套页可以看演示。",
+  "limitations": "订阅计数器和手机支架没有做成并测试过的实物。8% 是作者自己的套餐用量。页面带有课程和主机推广。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Hcu2-7zXKic 。提示见 https://ferdy.com/youtube-tutorials/what-can-you-build-with-fable-5-2/ 。",
+  "who_its_for": "想看非程序员用一条提示能做到哪一步，以及哪里必须再改一轮的人。",
+  "source_notes": "依据 YouTube 简介、章节和 Ferdy 配套页。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Hcu2-7zXKic",
+    "https://ferdy.com/youtube-tutorials/what-can-you-build-with-fable-5-2/"
+  ],
+  "unknowns": [
+    "Canyon Run 是否已经可公开游玩。",
+    "City Tripper 第二次提示的原文。",
+    "32 美元清单的逐项价格。"
+  ],
+  "detail_level": "high"
+}

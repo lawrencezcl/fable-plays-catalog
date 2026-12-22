@@ -1,0 +1,33 @@
+{
+  "slug": "fable-5-2-너의-3d-능력을-보여줘-한-줄-치고-8분-동안-벌어진-일-1b98d7d0",
+  "title": "AZTechnology：只打一行“展示你的三维能力”，看接下来八分钟",
+  "dek": "作者称只向新发布的 Fable 5.2 输入一行：“Fable 5.2 너의 3D 능력을 보여줘”。视频里的三维全部由模型用代码做成。",
+  "overview": "视频于 2026-11-10 发布，时长 8 分钟。简介写物体 5650 个、代码 7550 行，没有使用外部三维素材。",
+  "background": "作者特别说明：画面上的聊天界面是重做的，制作过程不是实时录屏，而是按时间压缩后的重建。",
+  "what_was_built": "一连串三维演示。章节包括乐高圣家堂、乐高海盗船、Blender 汽车建模、three.js 的 F-35 起飞、低多边形角色绑定和动画，以及小游戏和过场。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender Python",
+    "three.js"
+  ],
+  "process_steps": [
+    "作者只输入一行提示。",
+    "模型用代码做多段三维内容。",
+    "作者把过程重组成八分钟视频并公布数量。"
+  ],
+  "prompt_or_method_notes": "公开提示就是那一行。没有仓库或费用。",
+  "result": "视频已公开。5650 和 7550 是作者给出的统计，本次没有清点源码。",
+  "limitations": "没有字幕。聊天界面和过程画面都经过重建，不能当成原始会话记录。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=OzCaEIW5HXE 。",
+  "who_its_for": "想看极短提示能否引出多段三维演示的人。",
+  "source_notes": "依据 YouTube 简介和章节。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=OzCaEIW5HXE"
+  ],
+  "unknowns": [
+    "真实制作耗时和费用。",
+    "一行提示之后是否还有系统侧追加。",
+    "源码是否公开。"
+  ],
+  "detail_level": "medium"
+}

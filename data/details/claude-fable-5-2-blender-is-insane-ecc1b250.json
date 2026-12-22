@@ -1,0 +1,36 @@
+{
+  "slug": "claude-fable-5-2-blender-is-insane-ecc1b250",
+  "title": "Julian Goldie 演示 Fable 5.2 从一条消息在 Blender 里做护肤产品和后续物料",
+  "dek": "视频简介写模型从一条消息做出三维护肤产品，自己检查渲染六次，再做成转盘、十条竖版广告、三维产品页和太空铸造厂世界。",
+  "overview": "Julian Goldie SEO 的视频标题是 Claude Fable 5.2 + Blender is INSANE。简介写 Claude Fable 5.2 从一条消息在 Blender 里做出真正的三维护肤产品，自己核对渲染直到看起来像真的，然后做成 360 度转盘、十条竖版广告、三维产品页，以及整个太空铸造厂世界。",
+  "background": "简介把技能包和提示放到付费社区，公开页没有给出完整消息原文。视频里有明确章节。",
+  "what_was_built": "按章节：先在 Blender 里建产品，再自己检查渲染，然后出主视觉、特写和平铺；第二条消息做拍摄和十条广告，并给广告排序；第三条消息做三维产品页，并从 Blender 转到 Three.js；第四条消息做 Product Forge 世界。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender",
+    "Three.js"
+  ],
+  "process_steps": [
+    "第一条消息：在 Blender 里建产品。",
+    "模型自己检查渲染，简介写检查了六次。",
+    "输出主视觉、特写和平铺。",
+    "第二条消息：拍摄和十条广告，模型给广告排序。",
+    "第三条消息：三维产品页，并从 Blender 转到 Three.js。",
+    "第四条消息：Product Forge 世界。"
+  ],
+  "prompt_or_method_notes": "简介说会给出 exact messages，但公开文字没有贴出这些消息。完整提示在作者社区页。",
+  "result": "作者把这条产品向流程做成公开视频。本次没有观看成片，也没有进入付费页核对提示原文。",
+  "limitations": "没有完整提示。没有费用数字。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Hc8_GlJ1-SM 。",
+  "who_its_for": "想看用连续几条消息把三维产品推到广告和产品页的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Hc8_GlJ1-SM"
+  ],
+  "unknowns": [
+    "四条消息原文。",
+    "耗时和费用。",
+    "产品页是否公开可打开。"
+  ],
+  "detail_level": "medium"
+}

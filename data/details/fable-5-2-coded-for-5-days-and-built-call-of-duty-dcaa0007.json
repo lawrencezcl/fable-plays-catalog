@@ -1,0 +1,40 @@
+{
+  "slug": "fable-5-2-coded-for-5-days-and-built-call-of-duty-dcaa0007",
+  "title": "五天做出使命召唤风格 FPS：视频简介和公开任务书能对上的部分",
+  "dek": "James Layne 称 Fable 5.2 连续写了五天，在 Unreal Engine 5 里做出使命召唤风格射击游戏，武器和地图资产在 Blender 里从零建模。作者公开了给 Claude Code 的长任务书。",
+  "overview": "YouTube 视频发布于 2026-11-22，时长 1469 秒。简介写：Fable 帮自己写了给 Claude Code 的 10 个里程碑提示，然后在作者的 Mac Studio 上按阶段推进。阶段包括灰盒地图、美术出现前就让机器人跑图、完整武器库、材质、两队 MetaHuman、爆炸和弹孔，以及用 computer use 自己做的最终试玩。",
+  "background": "这是一条长制作记录，不是一次提示出成品。作者列出设备：Mac Studio M4 Max 128GB 负责整段构建；成片在 RTX 5090 上以 4K 和光线追踪运行。模型设置为 Fable 5.2、High effort、Claude Code、$200/月套餐。Windows 版本在用量耗尽后由 Opus 转换。",
+  "what_was_built": "一款离线、带机器人的多人风格 FPS。简介点名的武器包括冲锋枪、霰弹枪、狙击步枪、轻机枪和火箭筒。公开任务书把目标写成：现代军事、白天、第一张图是紧凑的海岸工业区；默认 6 对 6 团队死斗，先到 75 杀或 10 分钟；模式先做团队死斗，再做个人死斗和占领；两张地图。引擎要求 Unreal Engine 5.8 正式版，不要用 5.9 Preview。",
+  "tools_and_models": "Fable 5.2、Claude Code、Blender MCP、Unreal Engine 5.8.3、MetaHumans、computer use。Windows 交接用了 Opus。任务书还允许 Epic 的引擎系统、MetaHuman 身体和模板基础动画，以及仅在 Windows 最终采集时使用 NVIDIA DLAA。",
+  "process_steps": [
+    "先让 Fable 参与写出 10 个里程碑的任务书。",
+    "M1：用无贴图灰盒做出核心循环。",
+    "M2：打磨枪感。",
+    "M3：做机器人 AI 和比赛规则，并在没有美术前先跑图。",
+    "M4：做武器美术。",
+    "M5：做第一张地图的环境美术。",
+    "M6：做角色。",
+    "M7：统一画面观感。",
+    "M8：做声音和界面。",
+    "M9：第二张地图、平衡、打磨和完整 QA；视频简介写这一阶段大约只完成三分之一。",
+    "M10：Windows 交接；视频简介写尚未开始。",
+    "最后用 computer use 做试玩，并展示 4K 光线追踪画面。"
+  ],
+  "prompt_or_method_notes": "作者把完整提示放到 Google 文档。任务书要求零美元预算、 provenance 账本，禁止下载模型和商城资源，也禁止使用 AI 网格或图像生成器。它还要求质量优先于堆量，并规定 Mac 上以能稳住 1440p 60 fps 的画质预设为准。本文不转贴这份长任务书全文。",
+  "result": "视频展示了可玩推进和 4K 画面。按作者自己的里程碑表，第二张地图和 Windows 交接并没有全部完成。这与标题里“建成 CALL OF DUTY”的说法需要分开看：任务书追求的是接近当代使命召唤的白天多人观感，不是官方作品。",
+  "limitations": "M9 只完成约三分之一，M10 未开始。没有公开完整工程下载。任务书要求不得声称已经达到使命召唤，除非并排截图能支持。本文依据简介、章节和公开任务书，没有把 24 分钟成片逐段看完。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=YozExxoCUp4 。任务书：https://docs.google.com/document/d/1IfhMYPqvjAcYUFEeZz88rhlQ4Bj7W56JljYqbX2vm2Q/edit 。页面没有给出公开可玩包。",
+  "who_its_for": "想看长周期、多里程碑、带资产来源约束的 AI 游戏制作，而不是只看标题的人。",
+  "source_notes": "依据 YouTube 简介、章节，以及作者公开的 Google 文档任务书开头和约束部分。",
+  "sources": [
+    "https://www.youtube.com/watch?v=YozExxoCUp4",
+    "https://docs.google.com/document/d/1IfhMYPqvjAcYUFEeZz88rhlQ4Bj7W56JljYqbX2vm2Q/edit"
+  ],
+  "unknowns": [
+    "五天里的实际会话次数和费用",
+    "最终游戏标题",
+    "工程是否会公开",
+    "Windows 版后来是否完成"
+  ],
+  "detail_level": "source-read"
+}

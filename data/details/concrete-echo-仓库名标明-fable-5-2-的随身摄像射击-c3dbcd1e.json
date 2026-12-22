@@ -1,0 +1,36 @@
+{
+  "slug": "concrete-echo-仓库名标明-fable-5-2-的随身摄像射击-c3dbcd1e",
+  "title": "Concrete Echo：仓库名标明 Fable 5.2 的随身摄像风格射击",
+  "dek": "仓库名是 Game-Fable-5.2。README 把当前版本写成浏览器里的随身摄像风格射击，但正文没有写模型署名。",
+  "overview": "玩法是清掉两层废弃建筑里的 11 名武装人员。画面带鱼眼、硬对比、传感器颗粒、压缩色彩和手持晃动。最新提交说明是用 Concrete Echo 替换先前的 Fog City。",
+  "background": "署名主要来自仓库名和目录入口，而不是 README 作者段。素材来自公开库，不是纯代码生成。",
+  "what_was_built": "可本地运行的射击游戏。65 个照片扫描道具是 Rapier 刚体。武器有步枪、手枪、逐发装填的泵动霰弹枪，以及会把人和家具掀开的发射器 Thumper。Echo pulse 能短暂透视墙后敌人，但也会让近处敌人知道你的位置。",
+  "tools_and_models": [
+    "仓库名中的 Fable 5.2",
+    "three.js r160",
+    "Rapier 0.14",
+    "Poly Haven 的 CC0 纹理和道具",
+    "Mixamo 士兵模型"
+  ],
+  "process_steps": [
+    "仓库先有 Fog City。",
+    "随后整仓替换为 Concrete Echo。",
+    "README 写明运行、操作、玩法规则和测试用网址参数。"
+  ],
+  "prompt_or_method_notes": "README 没有提示词、耗时或费用。作者写关卡、武器、声音和代码是本项目原创。",
+  "result": "仓库可打开。需要 Node.js，npm start 后打开本地端口。本次没有运行游戏。",
+  "limitations": "README 不写 Fable 做了什么。不能仅凭仓库名断定全部代码都由该模型一次写成。",
+  "how_to_try": "打开 https://github.com/Rikinshah787/Game-Fable-5.2 。按 README 执行 npm start。",
+  "who_its_for": "想看仓库如何用名称关联模型、同时在正文写清玩法和素材来源的人。",
+  "source_notes": "依据仓库页面和 README。未本地运行。",
+  "sources": [
+    "https://github.com/Rikinshah787/Game-Fable-5.2",
+    "https://github.com/Rikinshah787/Game-Fable-5.2/commits"
+  ],
+  "unknowns": [
+    "Fable 5.2 实际参与了哪些提交。",
+    "Fog City 与当前版本的关系。",
+    "提示词和制作时间。"
+  ],
+  "detail_level": "medium"
+}

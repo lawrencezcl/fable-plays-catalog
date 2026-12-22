@@ -1,0 +1,46 @@
+{
+  "slug": "把个人网站做成九十年代-sgi-工作站三维场景-141067e0",
+  "title": "把个人网站做成 1993 年 SGI Indy 三维桌面",
+  "dek": "Gregory Wieber 在 HN 标题里写，他请 Claude Fable 5.2 把网站变成九十年代 Silicon Graphics 工作站。页面是可进入的三维书桌，上面有能用的 IRIX 桌面。",
+  "overview": "gregorywieber.com 首页有入口：坐到我的 1993 SGI Indy 前，一张小三维书桌，带可工作的 IRIX 桌面，可以四处点。/indy/ 页在启动时显示 System Maintenance 和 Starting up the system。若浏览器起不了 WebGL，会提示这是三维场景。作者个人介绍写他是设计师、创意工程师和独立开发者，做过 Polychord，在 Google 做过八年，现在做 Vision Pro 空间应用。",
+  "background": "HN 帖标题直接点名 Fable 5.2。评论里有人说这是 UNIX，并提到缺 Electropaint。作者回复他原先不知道这个演示，看过视频后觉得应该加上。另有人开玩笑要卖他显示器，作者说自己更在意 CRT 时代的 SGI。",
+  "what_was_built": "一个可逛的九十年代工作站场景，用来进入作者网站内容。作者在回复里说，模型把他的站点仔细过了一遍，做了很多有意的决定，细节很多。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "WebGL"
+  ],
+  "process_steps": [
+    "作者请 Fable 5.2 把网站改成九十年代 SGI 工作站。",
+    "结果发布在个人站点，并从首页链入。",
+    "作者在 HN 上根据反馈考虑补 Electropaint 这类细节。"
+  ],
+  "prompt_or_method_notes": "公开帖没有贴提示，也没有写用时。作者强调模型自己做了很多针对他网站内容的选择。",
+  "result": "可打开的三维个人站入口。HN 当时 6 分。",
+  "limitations": "抓取 /indy/ 时主要看到启动画面，完整桌面内容要在支持 WebGL 的浏览器里进入。没有源码仓库链接出现在这些页面上。",
+  "how_to_try": "https://gregorywieber.com/indy/ 。讨论：https://news.ycombinator.com/item?id=50476597 。",
+  "who_its_for": "做个人站、复古计算界面或空间网页的人。",
+  "source_notes": "依据 2026-12-21 打开的作品页、个人首页和 HN。高清截图拍的是 Indy 页。",
+  "sources": [
+    {
+      "url": "https://gregorywieber.com/indy/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://gregorywieber.com/",
+      "role": "related",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50476597",
+      "role": "discussion",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "原提示。",
+    "是否用了外部三维模型。",
+    "制作时长。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "anthropic-發布了有史以來最強的ai模型-claude-fable-5-2-1082de33",
+  "title": "李厂长：用公开资料讲解 Fable 5.2，并展示自己做的墨尔本三维宣传片",
+  "dek": "视频简介写：Anthropic 发布被称作史上最强的 Claude Fable 5.2。作者说这次进步让他意外，并列出要讲的内容：Fable 和 Mythos 的差别、和 GPT-6 Astra、Opus 5.5 的跑分、操作系统和硬件案例、他自己用 Fable 5.2 做的墨尔本三维旅游宣传片，以及价格是否值得。",
+  "overview": "视频标题是 Anthropic 發布了有史以來最強的AI模型: Claude Fable 5.2！，作者李厂长来了。简介用繁体列出看点，并写免责声明：内容基于互联网公开资料，供娱乐和教育，请读者自行研究。",
+  "background": "章节包括开场、Fable 5.2 和 Mythos 5.2 的不同、基准测试、调用方式、官方演示、三维宣传视频、其他案例，以及适合的任务。",
+  "what_was_built": "简介确认作者自己用 Fable 5.2 做了一支墨尔本三维旅游宣传片。片子的时长、工具和提示词没有写。其余是对官方案例的讲解，不是作者自己做的实验记录。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Mythos 5.2、GPT-6 Astra 和 Opus 5.5。标签里还出现 Claude Code、Gemini 4 Carbon。",
+  "process_steps": [
+    "作者说明要区分 Fable 5.2 和 Mythos 5.2。",
+    "作者称会展示和 GPT-6 Astra、Opus 5.5 的跑分对照。",
+    "作者称会讲自主开发操作系统和设计电子设备的案例。",
+    "作者称自己用 Fable 5.2 做了墨尔本三维旅游宣传片。",
+    "作者称会讨论价格，以及普通人值不值得用。"
+  ],
+  "prompt_or_method_notes": "简介没有贴宣传片提示词，也没有写出具体跑分数字。数字在视频里。",
+  "result": "公开结果是一条讲解视频。作者自己的作品目前只能确认到墨尔本三维宣传片这一句。",
+  "limitations": "没有观看视频。跑分和价格结论没有出现在简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=QTawe_f0FV4 。",
+  "who_its_for": "适合想知道这期节目公开承诺讲哪些内容的人。具体测评要看视频。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。没有把视频里可能出现的数字补写进来。",
+  "sources": [
+    "https://www.youtube.com/watch?v=QTawe_f0FV4"
+  ],
+  "unknowns": [
+    "墨尔本宣传片的提示词、时长和制作步骤没有写。",
+    "视频里的具体跑分没有出现在简介里。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

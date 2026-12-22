@@ -1,0 +1,29 @@
+{
+  "slug": "kevin-ngo-发布纯代码画面的横版-rpg-demo-868b97a5",
+  "title": "Kevin Ngo：Fable 5.2 做出纯代码画面的横版 RPG 演示",
+  "dek": "Kevin Ngo 的帖文写：Claude Fable 5.2 做了这个可在浏览器玩的游戏演示。它是横版 RPG，画面全部用代码画，没有用图像模型或现成美术素材。帖文很短，没有提示词、仓库或费用。",
+  "overview": "原帖作者是 Kevin Ngo（@kevin_t_ngo），发布时间 2026 年 11 月 14 日。帖文附一段约 105 秒、1920×1080 的视频。",
+  "background": "作者此前也发布过其他 Fable 游戏演示。这条只说明类型和画面来源。",
+  "what_was_built": "能确认的是一个浏览器可玩的横版 RPG 演示，画面由代码绘制。关卡、操作和是否开源，帖文没有写。",
+  "tools_and_models": "帖文点名 Claude Fable 5.2。没有点名引擎。",
+  "process_steps": [
+    "作者称 Claude Fable 5.2 做出这个可在浏览器玩的游戏演示。",
+    "作者称它是横版 RPG。",
+    "作者称全部画面用代码绘制，没有使用图像模型或现成美术素材。"
+  ],
+  "prompt_or_method_notes": "没有提示词，也没有制作步骤。",
+  "result": "公开结果是一条短帖和演示视频。完成度要看视频。",
+  "limitations": "来源很薄。没有仓库和试玩地址。",
+  "how_to_try": "查看 https://x.com/kevin_t_ngo/status/2121701020598415465 。帖文没有给出可打开的游戏地址。",
+  "who_its_for": "适合想核对这条公开帖如何描述这个横版演示的人。",
+  "source_notes": "正文来自 fxtwitter 返回的帖文。",
+  "sources": [
+    "https://x.com/kevin_t_ngo/status/2121701020598415465"
+  ],
+  "unknowns": [
+    "试玩地址、源码、提示词和费用都没有写。",
+    "引擎和制作时长没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

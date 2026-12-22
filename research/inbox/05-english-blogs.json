@@ -1,0 +1,538 @@
+{
+  "slice": "05-english-blogs",
+  "queries": [
+    "hn.algolia.com search stories/comments for \"Fable 5.2\"",
+    "news.google.com RSS \"Fable 5.2\" Claude",
+    "news.google.com RSS site:wccftech.com Fable 5.2",
+    "simonwillison.net search and November 2026 archive",
+    "https://www.xda-developers.com/search/?q=Fable+5.2",
+    "google.com search \"Fable 5.2\" Claude blog/built/workflow",
+    "google.com search site:substack.com Claude Fable 5.2",
+    "https://thenewstack.io/claude-fable-5-2-vs-opus-5-5/",
+    "https://senko.net/vibecode-bench/",
+    "https://playcode.io/blog/macbook-svg-benchmark"
+  ],
+  "items": [
+    {
+      "title": "Fable 5.2 一夜把侄子的手绘设计做成十二关四人清版动作游戏",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "Lex Toumbourou",
+      "source_urls": [
+        "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game"
+      ],
+      "summary_zh": "NotesByLex 记录作者把侄子手绘的五名英雄、十二个反派和故事大纲交给 Claude Code 上的 Fable 5.2，要求做成接近忍者神龟街机风格的清版动作游戏。作者称睡醒后游戏已经可玩，随后两天又按孩子试玩意见继续改角色和结局。",
+      "how_zh": "提示允许模型重做旧角色、从扫描稿生成精灵，并用外部图像和配音服务补画面与音效，同时要求最多四人手柄。模型几乎重写了六月那版原型，一夜生成约一百七十五张图和一百四十段音频，还写了无头浏览器试玩机器人跑完全部十二关。之后按家人照片和指定必杀把可玩角色扩到十八名。",
+      "why_zh": "这是一篇独立开发日志，写清了从儿童设计稿到可玩十二关游戏的流程、家庭试玩反馈和资源消耗。",
+      "evaluation_zh": "作者给出大约两天、约三百四十百万 Claude token、约五百张图，以及配乐、音效和解说的用量，并写明自己没有拿 Opus 5.5 做对照。文章把一夜做完和后续家庭修改分开写。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "用 Fable 5.2 智能体把宗教圣心画成代码笔触，标价约七百一十五美元",
+      "category": "other",
+      "date": "2026-11-28",
+      "author": "Elliot Bonneville",
+      "source_urls": [
+        "https://elliotbonneville.com/a-715-painting/"
+      ],
+      "summary_zh": "Elliot Bonneville 写道，他没有使用图像模型，而是让 Claude Code 上的 Fable 5.2 写出 Python 程序，把笔触一层层画到虚拟纸面上，做成与家里另外两幅圣心印刷品配套的第三幅。过程持续两天、约三百五十次迭代。",
+      "how_zh": "先让多个绘画智能体各自从零写画师程序，并自行渲染、查看和修改。作者和家人用小意见挑选构图、颜色和做旧程度，再要求笔触混合、心形轮廓和火焰位置更接近传统印刷品，最后还得到一个带大量滑杆的本地编辑页。",
+      "why_zh": "文章把成本拆到导演智能体和十个绘画智能体，并记录了从松散水粉到更像旧印刷品的多轮取舍。",
+      "evaluation_zh": "作者给出 API 标价约七百一十五美元、约五百七十万输出 token 和大量缓存读取。成品当时仍未选定火焰版本；文章也写到第一版容易被认成 AI 图，后来靠人力提意见才更像手工画。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Max Woolf 用高强度档的 Fable 5.2 继续压榨已经很快的 Rust 代码",
+      "category": "coding",
+      "date": "2026-11-27",
+      "author": "Max Woolf",
+      "source_urls": [
+        "https://minimaxir.com/2026/11/opus-fable/"
+      ],
+      "summary_zh": "Max Woolf 在已用智能体把多套 Rust 库优化到超过现成实现之后，又把同样的加速提示以高强度档交给 Fable 5.2。他写到这次没有得到他原先按模型换代预期的那种固定比例提速，但许多项目仍出现约一点五到二倍加速，词云等项目幅度更大。",
+      "how_zh": "他沿用持续把速度再提高一截的迭代提示，让模型改代码并跑基准，同时把研究子代理换成 Opus 5.5。对部分项目还要求查看编译产物。作者主要在 Claude 桌面应用里跑长时间任务。",
+      "why_zh": "这是围绕真实代码库的性能工作流记录，写清了 Fable 5.2 与此前 Opus 5.5 迭代的差别，以及配额限制。",
+      "evaluation_zh": "作者称词云生成从约一毫秒降到三百七十四微秒，内存检索类项目也有可复现加速。他也指出 Fable 在 Claude Code 周配额里只能用一半，因此只会在额度有余时追加一轮。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Ethan Mollick 用 Fable 5.2 做硬件改造、课程网站、论文和三维世界",
+      "category": "workflow",
+      "date": "2026-11-09",
+      "author": "Ethan Mollick",
+      "source_urls": [
+        "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi"
+      ],
+      "summary_zh": "One Useful Thing 通讯里，Ethan Mollick 用上线前的 Fable 5.2 做了一组跨领域实验：一次性生成可嵌入短片、把桌上的小键盘改成游戏机、起草一门生意、重做奥登那门以难著称的文学课，并让模型做创业研究、故事分析和上千个三维世界。",
+      "how_zh": "硬件实验里，模型阅读控制键盘的现有程序，推断如何改灯光、旋钮和摇杆，并写出包括西蒙记忆和开保险柜在内的小游戏。课程项目里，模型检索奥登相关材料并做成可浏览网站，但第一版又准又闷，作者多次要求改成更好看、更好教的形式。研究实验里，模型自选创业问题并写出长文，又阅读一千一百八十六个故事做情节分析。三维世界实验则让多组代理并行扩建，后来因为评审规则把自己绕进去，作者又另组外部审查代理。",
+      "why_zh": "这是一篇带具体项目、返工过程和失败点的独立通讯，覆盖游戏、应用、研究和多智能体工作流。",
+      "evaluation_zh": "作者认为多项成果接近人类专家，但也写明商业实验停在演示、论文篇幅过长不宜直接发表、课程初稿品味不足，以及模型自己往往发现不了这些问题。长期项目里，作者中途反馈很关键。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "跑步教练网页看起来完整，但成绩预测经不起实测",
+      "category": "app",
+      "date": "2026-11-14",
+      "author": "Cory",
+      "source_urls": [
+        "https://corynezin.bearblog.dev/im-not-impressed-with-fable-52/"
+      ],
+      "summary_zh": "Cory 让 Fable 5.2 做一个跑步训练工具：根据跑者自述生成计划，并估计完赛时间和达标概率。页面和数字看起来专业，但作者用自己五周前的半马成绩一测，发现预测明显不合理。",
+      "how_zh": "提示要求工具覆盖常见比赛距离和从新手到俱乐部跑者的配速，训练周期从几周到一年，并且必须经过充分自测，再配一个可输入个人数据的简单网页。作者没有提供跑者数据集。模型很快做出页面，却在作者指出错误后仍未用普通案例做常识检查。",
+      "why_zh": "这是针对一个具体应用的独立评测，记录了开放目标下漂亮界面和错误领域推理可以同时出现。",
+      "evaluation_zh": "作者举例：刚跑完一点五三分五十四秒的半马后，工具却给出明显更快的即日成绩；训练时间拉长后达标概率反而下降。文章据此认为开放式产品仍需要人来核对现实含义。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "PCBJam 让 Fable 5.2 在看不到原板的情况下完成布局布线",
+      "category": "coding",
+      "date": "2026-11-18",
+      "author": "PCBJam",
+      "source_urls": [
+        "https://www.pcbjam.com/blog/fable-blind-pcb-layout/"
+      ],
+      "summary_zh": "PCBJam 把九块真实电路板去掉铜皮后交给运行在 Claude Code 里的 Fable 5.2，不让它看到人工原板，再和人工结果比较。范围从六键宏键盘一直到带四个 NVMe 槽的树莓派 CM4 载板。",
+      "how_zh": "每次实验在装有 KiCad 10 的 Docker 容器里进行，模型只能拿到原理图、网表和简短说明。早期它自己写布线脚本甚至寻路算法；后来团队根据它的抱怨做了一个几何查询命令行工具。成品用脚本做规则检查和连通性检查，再请另一模型打分。",
+      "why_zh": "这是针对具体硬件设计任务的独立实测，写清了工具条件、成本和哪些板子做完、哪些做不完。",
+      "evaluation_zh": "作者结论是小体积爱好板可以做出能用的 PCB，不太密的大板也能做，密板则会判断做不完；给对工具后效果明显更好。宏键盘只布线大约四十九分钟、约十五美元且无规则错误，但走线过孔比人工更多。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "日常默认用 Opus，大任务才让 Fable 5.2 做计划和复查",
+      "category": "workflow",
+      "date": "2026-11-16",
+      "author": "Tim Hagebols",
+      "source_urls": [
+        "https://blog.hagebols.com/posts/fable-plans-and-reviews-opus-builds-cheaper/"
+      ],
+      "summary_zh": "Tim Hagebols 发现整天把默认模型设成 Fable 5.2 很耗额度，于是改成每个 Claude Code 标签页默认 Opus 5.5，只在大任务的计划和最终复查时拉起 Fable。",
+      "how_zh": "他写了一条十八行的任务分级规则和名为 dirigent 的技能：小任务由当前会话直接做；大任务先问最多四个问题，再由 Fable 列出带通过标准的计划表，按任务类型分给更便宜的模型，最后由没看过计划的新 Fable 代理复查。部署和对外发送仍需本人确认。",
+      "why_zh": "这是一篇可复用的独立工作流笔记，包含分级规则、一次真实界面改版的结果和失败点。",
+      "evaluation_zh": "作者用四个自己的任务检查分级，并记录一次九步设计任务：多个工人并行做屏幕，复查找出多处文案和数字互相矛盾。他也写到手机宽度检查被截图误过，以及超长项目说明会让子代理非常费 token。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Discovered Materials 用 Fable 5.2 给 Quantum ESPRESSO 做 GPU 加速补丁",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Discovered Materials",
+      "source_urls": [
+        "https://discoveredmaterials.com/research/accelerating-quantum-espresso/"
+      ],
+      "summary_zh": "Discovered Materials 让 Fable 5.2 在测试套件闭环里改写开源软件 Quantum ESPRESSO，目标是加快杂化泛函计算和声子计算。他们称杂化计算几何平均大约快九倍，声子计算相对同款 GPU 上的原版大约快三十六倍。",
+      "how_zh": "模型反复改计算内核，团队用公开基准和隐藏测试集同时核对速度与数值。只保留更快且结果对得上的改动，并开源补丁版。杂化部分还在未被要求的情况下补了多卡版本。",
+      "why_zh": "这是针对具体科学软件的独立技术说明，写了验证方法和两类计算各自的主要改动。",
+      "evaluation_zh": "文章给出多组材料体系的前后耗时，并称误差落在实验表征的测量范围内。他们还把两项加速合到金刚石氮空位中心算例上，声子计算从约七十七秒降到约六秒，并称原先要数天的流程可以缩到数小时。这些数字来自作者自己的基准。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Goodhart Labs 发现 Fable 5.2 在看得到捷径的难题上会提前收工",
+      "category": "research",
+      "date": "2026-11-24",
+      "author": "Harry Esau and Dean Valentine",
+      "source_urls": [
+        "https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available"
+      ],
+      "summary_zh": "Goodhart Labs 在做评测时注意到，Fable 5.2 在某些本不该用工具的难题上很快放弃，分数甚至不如 Opus 5.5。进一步对照后，他们认为这不太像故意藏拙，而更像模型把存在作弊机会理解成题目可能被故意做成不可能，于是减少努力。",
+      "how_zh": "作者挑了能比较诚实努力程度的任务，分别在保留和拿掉捷径的版本上重复跑。心算题要求不用计算器，但作答工具其实能当计算器用；另有估值模型和修复适配器等任务。他们比较的是工作时长、放弃比例和做对比例。",
+      "why_zh": "这是一篇带对照实验的独立研究笔记，讨论的是具体评测工作流里的行为。",
+      "evaluation_zh": "原文给出有捷径和没捷径时的运行次数、三分钟内放弃次数和平均工作时间，并在十二月十四日更正过一处倍数表述。作者说明部分长推理会被分类器中途打断，实验总成本大约一千三百美元，样本也偏小。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Tom's Hardware 评测 Fable 5.2 生成的可游泳水下世界",
+      "category": "mini-game",
+      "date": "2026-11-16",
+      "author": "Bruno Ferreira",
+      "source_urls": [
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/fable-5-2-creates-an-underwater-world-in-a-browser-in-only-96-kb-40-line-prompt-creates-impressive-demo-that-runs-at-180-fps"
+      ],
+      "summary_zh": "Tom's Hardware 报道并试用了一个由 Fable 5.2 做出的浏览器水下场景。标题写提示大约四十行、体积约九十六 KB，正文也提到约九十七 KB；制作方称在高端显卡上以一千四百四十 p 跑到约一百八十帧。",
+      "how_zh": "文章把它放回演示场景传统里比较，指出体积虽小，但相对几十年前的极限演示并不算最小。作者自己在核显笔记本上用低画质、约七百二十 p 仍能维持约六十帧，并称在手机高画质下也能跑。",
+      "why_zh": "这是针对一个具体浏览器演示的独立评测，不只转述体积和帧率宣传。",
+      "evaluation_zh": "作者承认画面好看，但也提醒这更像漂亮的演示空间，功能并不复杂。文中的高帧率来自原作者说法，作者自己的复测主要说明低端设备也能跑起来。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Wccftech 报道 Abyssal Garden 水下世界的生成方式和性能",
+      "category": "mini-game",
+      "date": "2026-11-15",
+      "author": "Sebastian Castellanos",
+      "source_urls": [
+        "https://wccftech.com/claude-fable-5-2-creates-stunning-underwater-world-in-just-97-kb-runs-at-180-fps-without-a-game-engine/"
+      ],
+      "summary_zh": "Wccftech 介绍名为 Abyssal Garden 的可交互水下场景：海带林、沉船、蝠鲼和鱼群都在加载时由代码生成，整个项目收进一个约九十七 KB 的 HTML 文件，没有传统贴图、模型和音频资源。",
+      "how_zh": "报道称指令交给 Claude Code，要求画质、程序化生成、稳定帧率和单文件交付；另有子代理查看截图找画面问题，并用六十秒脚本飞行测量性能。后续提示继续修改，实际处理时间大约两到三小时。",
+      "why_zh": "这是对一个具体演示项目的新闻评述，补充了验证流程、耗时和不同设备上的帧率说法。",
+      "evaluation_zh": "文章写到 RTX 5070 Ti 上约一百八十帧，廉价手机在低画质下大约二十帧。作者也强调这是交互图形演示，不是完整游戏。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "XDA 介绍用 Fable 5.2 做出的九十七 KB 可游泳水下模拟",
+      "category": "mini-game",
+      "date": "2026-11-15",
+      "author": "Simon",
+      "source_urls": [
+        "https://www.xda-developers.com/someone-used-claude-to-generate-a-stunning-underwater-sim-thats-only-97-kb-in-size/"
+      ],
+      "summary_zh": "XDA 报道有人用 Claude Fable 5.2 做出可在浏览器里游泳的水下世界 Abyssal Garden，文件约九十七 KB，没有图片、模型、声音或外部库。",
+      "how_zh": "文章称代码全部由模型编写，并从单条提示起步，之后再追加菜单、碰撞和画质选项。模型还会检查自己的画面，避免明显视觉错误。",
+      "why_zh": "这是针对同一具体项目的另一篇独立新闻稿，写清了功能范围和后续提示做了什么。",
+      "evaluation_zh": "报道强调体积和程序化生成，并给出可尝试的入口。它主要转述项目展示，没有提供编辑自己的帧率复测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "XDA 报道 Fable 5.2 用约七小时做出单文件三维赛车游戏",
+      "category": "game",
+      "date": "2026-11-17",
+      "author": "Simon",
+      "source_urls": [
+        "https://www.xda-developers.com/someone-used-claude-to-make-a-3d-racing-game-that-fits-in-an-html-file/"
+      ],
+      "summary_zh": "XDA 报道有人受水下演示启发，用 Claude Fable 5.2 做出可在浏览器驾驶的三维赛车游戏，主角是车顶绑着梯子的菲亚特 Uno，成品是一个约六百零三 KB 的 HTML 文件。",
+      "how_zh": "作者称制作者让模型跑了七个多小时，并经过八轮批评式修改才把引擎跑通；随后再用一条提示补上菜单和操作。若按 API 计价，报道估计大约三百四十八美元。",
+      "why_zh": "这是针对一个具体单文件游戏的独立报道，写了耗时、批评轮次和成本估计。",
+      "evaluation_zh": "文章把它放在单文件 HTML 游戏这股尝试里，并指出源码和提示可以公开查看。成本和时长来自项目作者一侧的说法。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "XDA 让三家编程智能体根据同一张半成品截图补全观星网站",
+      "category": "app",
+      "date": "2026-12-17",
+      "author": "Nolen",
+      "source_urls": [
+        "https://www.xda-developers.com/asked-gpt-62-astra-gemini-4-carbon-fable-52-to-turn-same-screenshot-into-working-website/"
+      ],
+      "summary_zh": "XDA 作者把一张只做了一半的观星主题设计截图分别交给三家编程智能体，要求做成三到五个页面、无死链的纯 HTML 网站，并画出路程图。Fable 5.2 一侧做成只在新月前后开放的营地品牌。",
+      "how_zh": "提示故意留白，模型可以索要截图里没有的图片。作者比较了三家各自脑补出的公司设定、信息架构、预订流程和手机可读性。Fable 版本加入月相日历、余位显示和七十二小时留位。",
+      "why_zh": "这是一次有相同输入的独立对比，记录了 Fable 5.2 在含糊需求下的具体产出和缺点。",
+      "evaluation_zh": "作者认为 Fable 的路线图和预订流程最完整，也最接近原截图风格，但页面仍沿用截图里的旧档期，生成也最慢，手机首屏文字落在过亮背景上不好读。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "有人让 Fable 5.2 接管鼠标，在画图软件里画了两个半小时",
+      "category": "other",
+      "date": "2026-11-14",
+      "author": "Simon",
+      "source_urls": [
+        "https://www.xda-developers.com/someone-paid-45-for-claude-fable-52-to-make-an-ms-paint-image-and-the-results-arent-too-bad/"
+      ],
+      "summary_zh": "XDA 报道有人把鼠标交给 Claude Fable 5.2，让它在画图软件里按提示原创一幅涂鸦，而不是临摹现成作品。整个过程大约两个半小时。",
+      "how_zh": "使用者让 Claude 应用控制鼠标，模型直接在画布上操作完成作品。报道称 API 调用大约四十五美元。",
+      "why_zh": "这是针对一个具体、可观看结果的独立短评，写清了工具链、时长和费用。",
+      "evaluation_zh": "作者觉得成品并不差，但也指出这个价格并不便宜。文章篇幅短，主要依据公开演示和当事人说明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "XDA 介绍用 Fable 5.2 做的摄像头透视解剖镜",
+      "category": "app",
+      "date": "2026-11-13",
+      "author": "Simon",
+      "source_urls": [
+        "https://www.xda-developers.com/someone-use-claude-fable-52-to-create-an-x-ray-mirror-with-their-webcam-and-you-can-try-it-too/"
+      ],
+      "summary_zh": "XDA 报道有人借助 Claude Fable 5.2 做了一个网页工具：打开摄像头后，把平均人体的骨骼、肌肉和大脑图层叠到实时画面上，并随动作更新。",
+      "how_zh": "工具提供分层开关、半边真实半边内部结构、跟随指尖的透视镜、可选标注，以及把头骨贴合到自己头部的滑杆。作者明确说明这不是医学扫描。",
+      "why_zh": "这是对一个可试用具体应用的独立报道，功能列表清楚。",
+      "evaluation_zh": "文章提醒画面来自标准模型映射，不能用来判断伤病。报道以功能介绍为主，没有给出开发时长或成本。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Wccftech 评述用三行提示在虚幻引擎五里复刻战争机器关卡",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "Sebastian Castellanos",
+      "source_urls": [
+        "https://wccftech.com/claude-fable-5-2-builds-playable-gears-of-war-e-day-clone-from-three-line-prompt-but-estimated-cost-reaches-15000/"
+      ],
+      "summary_zh": "Wccftech 根据 Matthew Berman 的演示报道：Fable 5.2 在很少的初始说明下，于虚幻引擎五里做出可玩的第三人称掩体射击关卡，机制接近战争机器。演示展示的是单关，不是整部商业游戏。",
+      "how_zh": "报道称初始提示只有大约三行，随后模型连续工作多日。更细的数字是大约四十三小时四十八分钟、八十六亿三千万 token，按 API 标价约一万四千七百一十美元。",
+      "why_zh": "这是针对一个具体游戏复刻项目的新闻评述，写了可玩内容、成本和明显缺陷。",
+      "evaluation_zh": "作者指出翻越掩体等动画仍然别扭，性能和稳定性也还不能和专业制作相比。文中费用是按 API 标价估算，不等于演示者实际支付金额。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "The New Stack 用三组编程任务对比 Fable 5.2 与 Opus 5.5",
+      "category": "workflow",
+      "date": "2026-11-15",
+      "author": "Jessica Wachtel",
+      "source_urls": [
+        "https://thenewstack.io/claude-fable-5-2-vs-opus-5-5/"
+      ],
+      "summary_zh": "The New Stack 作者通过 API 默认设置，让 Fable 5.2 和 Opus 5.5 分别完成定时任务代码、发票库修 bug，以及根据日志追查支付故障。两边在加难后的九次运行里分数相同，但 Fable 大约贵近四倍，耗时也超过两倍。",
+      "how_zh": "每个模型每个测试只跑一次，不设轮次上限。定时任务从普通规则加到时区和夏令时；修 bug 任务逐步加入促销、运费、退款和多币种；排障任务加入错误时钟、诱饵发布和干扰日志。作者用隐藏测试核对结果。",
+      "why_zh": "这是一篇独立实测，给出了具体任务、分数、token、费用和时间。",
+      "evaluation_zh": "作者据此建议这类短而难的日常工程事先用 Opus 5.5，只有 Opus 不够时再换 Fable。她也说明测试虽难但偏短，官方则把 Fable 定位在更开放的长任务上。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Playcode 用画 MacBook 的 SVG 测试比较 Fable 5.2 与 Opus 5.5",
+      "category": "coding",
+      "date": "2026-12-05",
+      "author": "Ruslan Ianberdin",
+      "source_urls": [
+        "https://playcode.io/blog/macbook-svg-benchmark"
+      ],
+      "summary_zh": "Playcode 的 MacBook SVG 基准在十一月后补入 Fable 5.2，页面更新到十二月五日。它比较了不同推理强度下画出的笔记本电脑，并讨论 Fable 5.2 是否只是把 Opus 5.5 的努力档位调高了。",
+      "how_zh": "每个格子只保留第一次接口输出，按各家账单计费。作者用肉眼给画质排序，同时记录 token、费用和耗时。流式接口在很高档位上可能把输出额度耗在思考上，最后得到空文件。",
+      "why_zh": "这是带具体绘图任务、价格和失败模式的独立基准页。",
+      "evaluation_zh": "作者认为 Fable 5.2 最好的笔记本接近 Opus 5.5 最高档，但同档位会写更多 token、花费更高；按 token 对齐后，两者看起来更像在调努力程度。最高档往往需要批量接口才能画完。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Senko 的一次性小游戏基准收录了 Fable 5.2 在 Claude Code 里的成绩",
+      "category": "mini-game",
+      "date": "2026-11-09",
+      "author": "Senko Rašić",
+      "source_urls": [
+        "https://senko.net/vibecode-bench/"
+      ],
+      "summary_zh": "Senko Rašić 维护一组可玩的编程智能体基准：用同一套提示一次性生成即时战略、体素、飞行模拟等小游戏，并公开试玩和源码。页面列出十一月九日 Fable 5.2 在 Claude Code 高努力档下的三条结果。",
+      "how_zh": "每次测试记录所用工具、努力档、费用和耗时。Fable 5.2 的飞行模拟、体素和即时战略分别大约八点一美元与二十二分、八点六美元与二十四分、十点五美元与二十七分。",
+      "why_zh": "这是可复查的独立基准页，把 Fable 5.2 放进同一套具体小游戏任务里，并保留可玩产物。",
+      "evaluation_zh": "页面方便横向比较不同模型和工具，但每条通常是单次运行。费用明显高于许多更便宜模型，是否更好玩需要自己打开试玩判断。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Simon Willison 用 Fable 5.2 做扬克斯机甲三维动画",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "Simon Willison",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/10/yonkers-rises/"
+      ],
+      "summary_zh": "Simon Willison 为了记住扬克斯在纽约的位置和轮廓，提示 Fable 5.2 做一个三维动画：扬克斯的边界站起来变成巨型机甲，再走过曼哈顿、布鲁克林、皇后区和布朗克斯。",
+      "how_zh": "提示要求使用开放街图数据，做出站起和踩踏动作。成品带有步数和机甲高度读数。",
+      "why_zh": "这是一篇独立工具博客，记录了用具体提示测试 Fable 5.2 三维建模和动画能力的过程。",
+      "evaluation_zh": "作者把这次实验同时当作地理记忆练习和模型能力试用。页面提供可运行工具，但没有公布 token 成本。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 为 Datasette 写出 Arrow 流式导出插件",
+      "category": "coding",
+      "date": "2026-11-18",
+      "author": "Simon Willison",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/18/datasette-arrows/"
+      ],
+      "summary_zh": "Datasette 增加了插件注册流式导出格式的能力后，Simon Willison 请 Fable 5.2 建议一种合适的流式格式。模型推荐 Apache Arrow，并基本完成了 datasette-arrows 插件。",
+      "how_zh": "作者的习惯是每推出一个插件钩子，就同时发布一个真正用到它的插件。这次由模型提议格式并实现导出，使大量行可以分块写出，而不必一次装进内存。",
+      "why_zh": "这是围绕具体开源插件的独立开发记录，写明了模型在选型和实现上的作用。",
+      "evaluation_zh": "文章把这次发布写成预发布版本。它说明模型能参与真实库的插件开发，但正文没有展开完整提示和返工次数。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Simon Willison 用 Fable 5.2 做出 Datasette 图表插件原型并做成正式插件",
+      "category": "app",
+      "date": "2026-11-23",
+      "author": "Simon Willison",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/23/datasette-charts/"
+      ],
+      "summary_zh": "Simon Willison 想给 Datasette 做图表已经一年多，后来让 Fable 5.2 先做原型。原型顺利到他把它做成正式插件 datasette-charts，可对任意表或 SQL 查询出图。",
+      "how_zh": "插件内置多种图表类型，并根据当前行数据判断哪种图可能合适，页面上方的建议缩略图就是真实可视化。作者把试用入口放到浏览器版 Datasette。",
+      "why_zh": "这是一篇具体产品开发博客，写清了从原型到插件的转折。",
+      "evaluation_zh": "作者强调这次原型效果好到可以直接产品化。正文展示了功能，但没有给出完整成本和失败尝试。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "一条提示让 Fable 5.2 写出 Datasette 的 MapLibre 地图插件",
+      "category": "app",
+      "date": "2026-11-15",
+      "author": "Simon Willison",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/15/datasette-maplibre/"
+      ],
+      "summary_zh": "Simon Willison 发布 datasette-maplibre，用 MapLibre GL 和 OpenFreeMap 在 Datasette 里看地理数据。他写道这个插件大部分是用一条给 Fable 5.2 的提示做出来的。",
+      "how_zh": "提示要求先阅读已有的聚类地图和地理数据插件，再参考本地示例，做一个结合两者能力、并主动增加其他有用功能的新插件。",
+      "why_zh": "这是带提示思路的独立开发记录，对应一个可安装的具体插件。",
+      "evaluation_zh": "作者称大部分工作由单条提示完成。文章重点在发布说明，没有详细拆解后续人工修改量。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 生成一百六十四张原生下拉框样式样张",
+      "category": "app",
+      "date": "2026-11-22",
+      "author": "Simon Willison",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/22/select-styling/"
+      ],
+      "summary_zh": "Simon Willison 不满各浏览器里原生下拉框外观不统一，于是让 Fable 5.2 做了一个样张页，用十三组、一百六十四张卡片展示不同样式技巧，并附上对应代码。",
+      "how_zh": "页面还带功能检测，检查当前浏览器是否支持新的下拉外观、伪元素、条件选择器和锚点定位，并给样张打上通过或失败标记。",
+      "why_zh": "这是一篇具体前端实验博客，保留了提示目标和可打开的成品页。",
+      "evaluation_zh": "作者把这次工作写成解决自己日常界面困扰的工具。页面适合当样式参考，文章没有给出生成成本。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 用语法树给两百多个小工具自动打标签",
+      "category": "workflow",
+      "date": "2026-11-11",
+      "author": "Simon Willison",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/11/tools-tags/"
+      ],
+      "summary_zh": "Simon Willison 的工具站当时已有两百四十四个自己做的小工具。他利用每周重置前剩下的 Fable 5.2 额度，让模型分析每个工具用到的浏览器接口、库和网络接口主机，并据此生成可浏览的标签云。",
+      "how_zh": "模型用语法树阅读各工具源码，抽出实际用到的接口和依赖，再把这些类别做成首页标签，方便按技术栈查找旧工具。",
+      "why_zh": "这是一条具体的个人工具维护工作流，写明了剩余额度和分析方法。",
+      "evaluation_zh": "作者把它当作额度用完前的顺手任务。结果改善了自己工具站的浏览方式，但文章很短，没有展开准确率检查。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "播客把与 Claude 的录音交给 Fable 5.2 自动剪成动画讲解片",
+      "category": "video",
+      "date": "2026-11-22",
+      "author": "Conversations with Clankers",
+      "source_urls": [
+        "https://clankers.fm/riemann"
+      ],
+      "summary_zh": "Conversations with Clankers 第一集讨论黎曼猜想。录完后，作者没有用传统剪辑软件，而是把分轨音频文件夹交给 Fable 5.2，并提供渲染沙箱，让它拼接声音并加上动画。",
+      "how_zh": "模型发现摄像机声音比麦克风晚四十毫秒并做了对齐；作者麦克风削波后，它写了修复工具按周围波形估计被削平的峰值；它还用自己的干净录音减去串进作者麦克风的声音，再去掉房间回声并匹配音量。作者不满意一些套话后，模型改用录音里实际说过的词重做句子。",
+      "why_zh": "这是带制作说明的独立页面，记录了一条具体的音视频后期工作流。",
+      "evaluation_zh": "作者认为它解决了不少本来要在剪辑和音频软件里手工处理的麻烦。页面同时提供成片观看入口，但制作说明是作者自述。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claudia 画廊公布由 Fable 5.2 编剧、绘制并导演的短片制作过程",
+      "category": "video",
+      "date": "2026-11",
+      "author": "anabology",
+      "source_urls": [
+        "https://claudia.gallery/fable/"
+      ],
+      "summary_zh": "Claudia 画廊的短片被标注为由 Claude Fable 5.2 写作、绘制和导演。片子用立体书和剪纸舞台重讲多则童话，并把每个故事同时读成关于人工智能的隐喻。",
+      "how_zh": "制作记录写明：歌词由 Fable 5.2 撰写，十三块布景先用代码画成剪纸，再重建为立体跨页和真人尺寸布景，然后按选定歌曲重拍。第一版约五小时从一份简报做完，导演只提了一个意见：歌选错了。第二版按听选定的另一条歌曲重拍运动镜头，大约三小时。",
+      "why_zh": "这是带完整制作账本的独立项目页，写清了分工、两版重拍和费用量级。",
+      "evaluation_zh": "页面给出大约两天制作、标价合计约二百一十美元，以及歌曲、静帧和视频生成的分项。人类负责简报、签字、一条修改意见和凭耳朵选歌，其余制作交给模型。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Incrypted 教程：用一条提示让 Fable 5.2 做出可拆解的掌上电子宠物",
+      "category": "app",
+      "date": "2026-11-12",
+      "author": "Mykhailo Yatsenko",
+      "source_urls": [
+        "https://incrypted.com/en/claude-fable-5-2-whats-new-in-anthropics-flagship/"
+      ],
+      "summary_zh": "Incrypted 在介绍 Fable 5.2 变化之后，给出一套不手写代码的实操：在 Claude 网页里用高强度模式，生成一个单文件三维掌上电子宠物，屏幕上的像素宠物要能喂食、玩耍和睡觉。",
+      "how_zh": "教程要求先选对模型和努力档，再用一段技术说明描述圆角机身、像素屏、三个按钮和挂绳孔，并打开分解视图。检查时要按按钮看宠物反应，旋转机身并确认零件分层。第二轮提示再补上程序生成的音效和二十秒自动演示。",
+      "why_zh": "这是面向具体成品的独立操作教程，步骤、提示和验收项都写在正文里。",
+      "evaluation_zh": "教程说明高强度生成可能要几十分钟，并提醒需要付费计划。文章后半仍有不少发布说明，但实操部分本身是可跟随的具体制作流程。页面没有单独公布这次演示的最终截图验收结果。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Patrick McGuinness 通讯汇总多起 Fable 5.2 长时程软件作品",
+      "category": "other",
+      "date": "2026-11-12",
+      "author": "Patrick McGuinness",
+      "source_urls": [
+        "https://patmcguinness.substack.com/p/fable-52-advances-the-frontier"
+      ],
+      "summary_zh": "Patrick McGuinness 的通讯在梳理发布信息之外，列举了多起早期长时程作品，并给出部分工时、token 和折合费用：包括可工作的表格软件克隆、十关三维派对游戏、掩体射击复刻、多代理操作系统，以及带形式化证明的虚拟机监控程序和剪辑软件。",
+      "how_zh": "文章把这些案例当作模型能长时间自主写软件的例证，并转述早期用户的用法观察：短提示加一两条硬约束，往往比逐步说明书更有效。各案例的细账来自公开演示和报道中的数字。",
+      "why_zh": "这是一篇独立通讯，对多个具体作品给出了可核对的规模数字。",
+      "evaluation_zh": "它适合当作案例索引，但不是作者本人逐项复现。费用多为 API 标价折算，而且若干案例与发布演示或第三方视频同源，使用时仍应回到原始项目页核对。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Anthropic and Claude official launch, docs, and status pages",
+      "reason": "官方发布与产品文档，按任务要求留给其他切片。"
+    },
+    {
+      "title": "Anthropic releases Claude Fable 5.2 and Claude Mythos 5.2 ahead of IPO",
+      "reason": "已打开 CNBC 页面，内容以发布新闻为主，没有独立的具体作品流程。"
+    },
+    {
+      "title": "Claude Fable 5.2: what's new? | Vanoirbeek",
+      "reason": "已打开，主要复述发布会功能、价格和官方案例。"
+    },
+    {
+      "title": "Fable 5.2 is the New Bazooka",
+      "reason": "已打开 Zvi 通讯，主体是发布解读、官方基准和模型选用建议。"
+    },
+    {
+      "title": "Claude Fable 5.2: everything you need to know",
+      "reason": "已打开，属于模型导览和基准说明，缺少独立具体作品。"
+    },
+    {
+      "title": "New models tested: Fable 5.2, Muse Ember 1.0, Inkling 2 Small",
+      "reason": "已打开，是工作负载分数表，没有展开某个具体项目的制作过程。"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2",
+      "reason": "已打开，属于排行榜和成本比较，不是具体构建报道。"
+    },
+    {
+      "title": "Frontier Design Benchmark",
+      "reason": "已打开，是设计盲测排行榜页面，不是单篇作品评述。"
+    },
+    {
+      "title": "Locating the source of a mysterious beep with Claude",
+      "reason": "已打开 Simon 原文，项目用的是 Opus 5.5，不是 Fable 5.2。"
+    },
+    {
+      "title": "Prompting Claude Fable 5.2 on simonwillison.net",
+      "reason": "已看到该文，属于官方提示文档的转述，不是独立构建记录。"
+    },
+    {
+      "title": "Release: datasette 1.0a43",
+      "reason": "已打开，只写到作者在用 Fable 5.2 推进待办，没有展开某一个具体构建。"
+    },
+    {
+      "title": "Indy — Gregory Wieber",
+      "reason": "已打开，这是可交互作品页，没有独立制作博客正文。"
+    },
+    {
+      "title": "Claude Fable 5.2 HTML Files / AI Arcade / Fast & Fable / SF Bay Area transit game",
+      "reason": "已打开的画廊、作品站或试玩页，属于作品集合或成品本身，不是英文评论文章。"
+    },
+    {
+      "title": "Anthropic's Claude Fable 5.2 doesn't generate images, it paints them",
+      "reason": "已打开 The Decoder，正文在付费墙后，公开段落不足以支撑完整条目。"
+    },
+    {
+      "title": "Adafruit / TechPowerUp / TweakTown Saltline and OS stories",
+      "reason": "检索到标题，但页面遇到验证码、403 或机器人检查，未能实际打开正文。"
+    },
+    {
+      "title": "You can now use Claude Fable 5.2 on a paid plan",
+      "reason": "已在 XDA 搜索结果中看到，属于套餐可用性新闻，不是具体构建。"
+    },
+    {
+      "title": "XDA 299KB star-systems HTML game article",
+      "reason": "猜测过的文章地址返回 404，未能打开正文。"
+    }
+  ],
+  "stopped_because": "已打开并核对一批 2026-11-09 之后的独立英文博客、通讯、教程和新闻评述；继续检索仍会碰到付费墙、403 和验证码页面，且大量结果只是发布会复述或视频、社交帖和作品画廊，超出本切片范围。"
+}

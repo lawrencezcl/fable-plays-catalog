@@ -1,0 +1,37 @@
+{
+  "slug": "fable-5-2-beats-every-frontier-model-in-blender-c173920f",
+  "title": "Code Bear 用同一套 Blender 测试看 Fable 5.2 的中档与满档",
+  "dek": "视频简介写一条随意提示、三个场景，先用中档一次做完，再用满档让三个代理各做一景。仓库公开了六份 .blend、脚本、渲染和对照页。",
+  "overview": "Code Bear 的视频把 Fable 5.2 放进该频道对各个前沿模型用过的同一套 Blender 测试。三个场景从简单到很复杂，都由 Python 脚本在 Blender 里建成。作者会打开每份文件，看书、杯子、气球吊篮和人物手臂有没有变好。",
+  "background": "仓库说明写：同一模型做两次，没有下载模型和图像贴图。v1 是一次提示、一次会话、中档、三个场景一起做。v2 是满档，三个代理各做一景，并被告知 v1 哪里不对。",
+  "what_was_built": "三个场景是台灯静物、低多边形浮空岛，以及雨夜霓虹街道。对照页可以滑动比较渲染、在三维里旋转两版、阅读提示和费用，并下载 .blend。文件要用 Blender 5.2 或更新版本打开，并用 Cycles 渲染。仓库还说明浏览器里的 three.js 查看器只是预览：程序化材质被烘焙成贴图图集，雾和蒸汽体积被去掉。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender 与 Python 脚本",
+    "Cycles 渲染",
+    "对照页上的 three.js 查看器"
+  ],
+  "process_steps": [
+    "先说明中档和满档的设置。",
+    "展示 Fable 做成的对照站点。",
+    "依次看静物、浮空岛和霓虹城在中档与满档下的结果。",
+    "最后看账单，并请观众自己判断。"
+  ],
+  "prompt_or_method_notes": "简介称提示很随意。完整提示和费用写在对照页，本次没有把页面上的具体金额抄录下来。",
+  "result": "仓库列出六份场景的文件体积和三角面数。例如霓虹城从 v1 的 94,350 三角面升到 v2 的 795,310。视频标题说 Fable 5.2 胜过其他前沿模型，具体对照要以视频和作者频道的既有测试为准。",
+  "limitations": "本次没有打开对照页上的费用数字，也没有看完整视频。浏览器预览和 Blender 渲染并不相同。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Pzni9r49_hY 。源码和场景见 https://github.com/realcodebear/blender-fable-5.2 ，对照页是 https://realcodebear.github.io/blender-fable-5.2/ 。",
+  "who_its_for": "想看同一模型在中档和满档下做出的 Blender 场景，并自己下载文件核对的人。",
+  "source_notes": "依据 YouTube 简介、章节和 GitHub README。费用数字未从对照页抄录。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Pzni9r49_hY",
+    "https://github.com/realcodebear/blender-fable-5.2",
+    "https://realcodebear.github.io/blender-fable-5.2/"
+  ],
+  "unknowns": [
+    "对照页上的具体费用。",
+    "与其他前沿模型的逐项分数。",
+    "提示词原文。"
+  ],
+  "detail_level": "high"
+}

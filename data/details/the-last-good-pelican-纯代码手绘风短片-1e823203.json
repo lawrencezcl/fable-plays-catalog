@@ -1,0 +1,35 @@
+{
+  "slug": "the-last-good-pelican-纯代码手绘风短片-1e823203",
+  "title": "The Last Good Pelican：一页 brief 做出的 60 秒纯代码手绘短片",
+  "dek": "仓库写这是全部用代码写成的手绘风短片。每次新模型发布，海边小镇会再画进一只骑自行车的鹈鹕；这部片子讲其中画对了、却已经厌倦的那一只。",
+  "overview": "ChetasLua 的仓库把作品说成 60 秒手绘风动画短片。故事设定是：新模型一发布，镇上的钟就响，一只骑自行车的鹈鹕被当作测试画进世界，几乎都画坏了。片子跟随那只画对了、却厌倦此事的鹈鹕过一天。鞍袋上的缝标写着 fable 5.2。整部片子就是 pelican.html，下载后用桌面浏览器打开，点标题卡即可，可离线运行。",
+  "background": "仓库许可证是 MIT。作者把制作写成一次 Claude Code 会话，从一页 brief 开始。",
+  "what_was_built": "只用 Canvas 2D，不用 WebGL、三维或库。没有 CDN、字体、图片、SVG、音频、视频或网络请求，也没有 base64 或 data URI。字母是源码里的笔画字母表，用和其余画面同一支铅笔画出。声音全部用 Web Audio 现场合成。片子是时间的纯函数，任意时刻都能精确重画。线条是带压力收尖、抖动和出锋的色带；角色平涂加一层阴影，按二格动画，镜头仍按 60 帧走。背景在加载时用分层水粉画一次。剪辑和故事节拍共用一张时间表，刹车声不会和刹车错开。",
+  "tools_and_models": [
+    "Claude Code 会话（仓库如此写）",
+    "Canvas 2D",
+    "Web Audio API",
+    "Node 构建与无头 Chrome 审片工具"
+  ],
+  "process_steps": [
+    "主导代理先写绘图工具、第一版骨架、场面调度和制作契约。",
+    "八个构建代理随后各负责一个文件。",
+    "每轮构建后，只能看到截帧条和音频测量的评论代理打分，先修最低分。",
+    "源文件按文件名顺序拼成 pelican.html。"
+  ],
+  "prompt_or_method_notes": "仓库写操作是点击或空格播放暂停，左右键逐帧，F 全屏，R 重来。也可以用时间或帧号参数直接停在某一刻。仓库没有贴出那一页 brief 全文。",
+  "result": "源码、构建方式和审片工具都已公开。作者把成片定义为可离线打开的单个 HTML。",
+  "limitations": "本次没有完整观看成片。仓库标题和目录名带有 fable-5.2，但 README 的制作段写的是 Claude Code 会话，没有在该段重复模型全名。",
+  "how_to_try": "打开 https://github.com/ChetasLua/the-last-good-pelican-fable-5.2 ，下载 pelican.html 后在桌面浏览器播放。",
+  "who_its_for": "想看纯代码手绘短片如何用多代理分工和打分返工做出来的人。",
+  "source_notes": "依据 GitHub README。未观看完整成片。",
+  "sources": [
+    "https://github.com/ChetasLua/the-last-good-pelican-fable-5.2"
+  ],
+  "unknowns": [
+    "一页 brief 全文。",
+    "整次会话耗时和费用。",
+    "评论代理的具体评分标准。"
+  ],
+  "detail_level": "high"
+}

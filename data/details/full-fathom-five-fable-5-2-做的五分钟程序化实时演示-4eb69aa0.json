@@ -1,0 +1,33 @@
+{
+  "slug": "full-fathom-five-fable-5-2-做的五分钟程序化实时演示-4eb69aa0",
+  "title": "FULL FATHOM FIVE：无素材的五分钟 Windows 实时演示",
+  "dek": "KayStorto74 的仓库写明，这部五分钟演示由 Claude Fable 5.2 做成。一盏灯顺着绳子沉入五噚深的海，配乐在启动时合成，画面全是像素着色器。",
+  "overview": "仓库描述：这是给 Windows 的五分钟程序化实时演示，每幅画都是像素着色器，字体是笔画列表，配乐在启动时合成，Created by Claude Fable 5.2。提交说明带有 Co-Authored-By: Claude Fable 5.2。作品借用《暴风雨》里 Ariel 的歌，但 README 没有附带原曲音频文件。",
+  "background": "演示传统强调小体积和零外部素材。作者把成品做成大约半兆字节的可执行文件，4400 行 C++20、1900 行 HLSL，无第三方代码、无数据文件。运行依赖 Direct3D 11、Win32 和 waveOut。",
+  "what_was_built": "一个无边框全屏程序。启动时约 8 秒预计算，编译着色器并渲染音乐，然后播放 5 分 04 秒后退出。五段各对应一噚：海面、肋骨与鲸、珍珠原、海变珊瑚、清晨出水。画面比例 2.35:1。",
+  "tools_and_models": "Claude Fable 5.2。实现是 C++ 和 HLSL。作者在 README 用第一人称写检查过程，并提到自己不能观看动态画面、也不能听声音。",
+  "process_steps": [
+    "用像素着色器分别写海面、骨骼、珍珠和珊瑚四类场景，外加粒子和后期。",
+    "启动时生成噪声纹理和焦散图，README 写焦散图用 240 万光子穿过波浪表面统计得到。",
+    "用自绘笔画字体制作标题和字幕覆盖层。",
+    "用自写合成器在启动时渲染十一条音轨，并与画面共用同步轨。",
+    "用时间轴函数描述十七个镜头，使任意时刻都能单独出帧。",
+    "作者用演示自己的截帧和接触印样检查每一镜，并做了每秒一张、共 300 张静帧的扫描。",
+    "在 RTX 5090 上以 3840×2160 完整播放过一次，记录帧率和音画时钟偏差。"
+  ],
+  "prompt_or_method_notes": "仓库没有公开提示词。README 的制作说明把画面、字体、声音和导演都写成可核对的技术选择。声音部分作者写明自己不能听，混音靠响度、频段和频谱测量，后来有一个人完整听过并认为合适。",
+  "result": "作者记录：完整播放平均 59.7 fps，约 18240 帧里掉了 76 帧，最严重卡顿 50 ms，平均渲染比例 1.44。骨骼场景离屏约每帧 10 ms GPU，海面不到 1 ms。这些是作者在自己硬件上的数字。",
+  "limitations": "只支持 Windows 10/11 x64 和 Direct3D 11。作者不能亲自听看成片动态。许可证字段未明确标出。本次没有在 Windows 上运行。",
+  "how_to_try": "打开 https://github.com/KayStorto74/FullFathomFive ，按 README 运行 bin\\FullFathomFive.exe，或用 Visual Studio 2022/2026 构建。Esc 退出，空格暂停，左右方向键跳 10 秒。",
+  "who_its_for": "关心程序化实时演示、零素材约束和可测量检查方法的人。",
+  "source_notes": "依据仓库 README、元数据和提交说明。没有运行可执行文件。",
+  "sources": [
+    "https://github.com/KayStorto74/FullFathomFive"
+  ],
+  "unknowns": [
+    "提示词和制作时长",
+    "人工修改幅度",
+    "其他显卡上的帧率"
+  ],
+  "detail_level": "source-read"
+}

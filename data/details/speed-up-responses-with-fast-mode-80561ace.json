@@ -1,0 +1,45 @@
+{
+  "slug": "speed-up-responses-with-fast-mode-80561ace",
+  "title": "Claude Code 文档：用 /fast 给 Fable 5.2 打开 fast mode",
+  "dek": "官方文档说明 fast mode 是同一模型的高速配置，最多约快 2.5 倍，按更高单价计费。Fable 5.2 上这项功能要求 Claude Code v2.1.321 或更高，并且仅在设置里写 fastMode 还不够。",
+  "overview": "Claude Code 文档页《Speed up responses with fast mode》把 fast mode 写成支持模型的高速配置：同一模型、不同 API 配置，优先速度而不是成本，文档写质量和能力保持不变。页面写 Fable 5.2 与 Opus 5.5 的 fast mode 已可用，Opus 5 的 fast mode 仍是 research preview。交互会话用 /fast 开关；打开后提示符旁出现 ↯。文档给出 Anthropic API 上的 fast mode 单价：Fable 5.2 每百万 token 输入/输出 16/80 美元，Opus 5.5 为 8/40，Opus 5 为 10/50。",
+  "background": "文档把 fast mode 定位成交互工作，例如快速改代码、现场调试。标准速度更适合长时间自治任务、批处理和更在意成本的负载。fast mode 与 effort 不是同一件事：fast mode 保持同一模型质量但延迟更低、费用更高；降低 effort 会减少思考时间，复杂任务上质量可能下降。两者可以叠用。Opus 4.8 的 fast mode 已于 2026-10-30 弃用、2026-11-30 移除；若仍停在 Opus 4.8 且 fast mode 开着，API 会拒绝请求。",
+  "what_was_built": "这不是某个作品，而是 Claude Code 里的开关说明。文档覆盖：CLI 里运行 /fast，按空格切换再回车确认；VS Code 扩展在模型支持时提供 Toggle fast mode；Anthropic API 上该开关会保存到 fastMode。在支持的模型上，交互会话打开的 fast mode 默认跨会话保留。Fable 5.2 的例外写得很具体：fast mode 只有在使用 Fable 5.2 时打开才会保留；从别的模型切到 Fable 5.2 时，fast mode 会关掉，除非你是在 Fable 5.2 上打开的。在 Fable 5.2 上只把用户设置写成 fastMode true，在运行 /fast 之前没有效果。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Claude Opus 5（research preview）",
+    "命令 /fast",
+    "设置 fastMode 与 fastModePerSessionOptIn"
+  ],
+  "process_steps": [
+    "确认 Claude Code 版本：Fable 5.2 的 fast mode 需要 v2.1.321 或更高。",
+    "确认当前模型支持 fast mode。Anthropic API 上支持 Fable 5.2、Opus 5.5 和 Opus 5。",
+    "交互会话运行 /fast，用空格切换并回车确认。打开后会出现确认句 Fast mode ON，以及提示符旁的 ↯。",
+    "若当前模型不支持 fast mode 且不是 Opus 4.8，Anthropic API 上 Claude Code 会切到 Opus。v2.1.280 及以后，fast mode 默认落到 Opus 5.5。",
+    "工作进行中也可以运行 /fast，速度变化从下一轮开始。关闭 fast mode 后仍停在当前模型；换模型用 /model。",
+    "非交互 -p 模式里，/fast 只在启动时把 fastMode 写进 --settings 的会话中生效，例如 claude -p --settings '{\"fastMode\": true}'；这种形式需要 v2.1.205 或更高，且只作用于该会话。",
+    "云端会话需要环境里的 Claude Code v2.1.271 或更高。会话里输入 /fast on，只对这一场有效，不存成默认。claude.ai/code 也可从输入框的模型菜单切换。",
+    "订阅计划上，fast mode 走 usage credits，不计入套餐额度。Team 与 Enterprise 默认关闭，需要 Owner 先打开。"
+  ],
+  "prompt_or_method_notes": "文档建议要成本效率时，在会话开始就打开 fast mode，而不是聊到一半再切。原因是第一次在一段对话里打开时，此前内容会按 fast mode 价格做一次 cache write；之后每次在 fast mode 与标准速度之间切换，都可能因为两边缓存分开而再次计费。组织可用 managed settings 关掉 fast mode，或设置 fastModePerSessionOptIn，让每场都要重新打开。文档写：在非交互模式里，可同时传入 --model claude-fable-5-2 与 --settings '{\"fastMode\": true}'。",
+  "result": "文档给出的结果是开关条件、持久化规则和价格，没有给出某次编码任务在 fast mode 下的实测耗时或质量对比。订阅用户的花费出现在 claude.ai 的 Usage credits；Console 组织可在 Usage/Cost 页按 Speed 分组。",
+  "limitations": "Bedrock、Microsoft Foundry 和 AWS 上的 Claude Platform 不支持，/fast 会报告该提供商不可用。Console 免费 Evaluation 计划会提示需先购买额度。Fable 5.2 或 Opus 5.5 的 fast mode 还取决于组织 usage tier。Google Cloud 上 /fast 与 fastMode 的行为和 Anthropic API 不同，要看对应章节。文档没有提供 Fable 5.2 在具体项目里打开 fast mode 后的前后对比。",
+  "how_to_try": "打开 https://code.claude.com/docs/en/fast-mode 。在 Claude Code 里把模型切到 Fable 5.2，确认版本不低于 v2.1.321，并已打开 usage credits，然后运行 /fast。再运行一次 /fast 可查看当前是开还是关。",
+  "who_its_for": "已经在用 Claude Code、想在 Fable 5.2 上换延迟和单价的开发者，以及需要核对组织开关条件的管理员。",
+  "source_notes": "依据 2026-12-21 读取的 Claude Code 文档页及其 markdown 摘录。页面写明回复由 AI 生成、可能有误，但这是官方文档站。高清截图拍的是该文档页。",
+  "sources": [
+    {
+      "url": "https://code.claude.com/docs/en/fast-mode",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "某一具体编码任务打开 fast mode 后实际快了多少。",
+    "Fable 5.2 fast mode 在各 usage tier 上的具体速率限制数字，本次摘录没有展开。",
+    "Google Cloud 各章节里 Fable 5.2 的完整价目，本次没有逐节核对。"
+  ],
+  "detail_level": "high"
+}

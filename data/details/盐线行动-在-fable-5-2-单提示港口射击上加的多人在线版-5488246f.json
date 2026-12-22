@@ -1,0 +1,32 @@
+{
+  "slug": "盐线行动-在-fable-5-2-单提示港口射击上加的多人在线版-5488246f",
+  "title": "盐线行动：在 Fable 5.2 单提示港口射击上加的多人在线版",
+  "dek": "维护者写明原作是 Felix Rieseberg 用 Fable 5.2 单次提示生成的 Claude Artifact。这个仓库整理原作并加上联机，声明不是官方仓库。",
+  "overview": "README 把游戏写成浏览器里的多人三维港口枪战。进入战场的玩家互为敌人，倒下后等 5 秒可再加入。项目基于 Node.js、Express、WebSocket 和 Three.js，不用数据库，排行榜放在本地 data 目录。",
+  "background": "原作目标是切断三个上行中继，同时躲开无人机和机器狗。在线版后来继续加地图、画质、回放、工作时段限制等功能。这些后加内容不应算作 Fable 当初一次生成的结果。",
+  "what_was_built": "可在线游玩的多人版本，以及 Android 客户端。README 写支持 WebGL 的现代浏览器即可进入。Android 包约 5.83 MiB，首次启动需联网并加载当前在线版，支持应用内连麦。",
+  "tools_and_models": [
+    "原始作品：Claude Fable 5.2（README 转述 Felix 的实验）",
+    "Node.js、Express、WebSocket、Three.js"
+  ],
+  "process_steps": [
+    "Felix 公开 Fable 5.2 单次提示做出的可玩作品。",
+    "维护者整理代码并加上联机、5 秒复活和排行。",
+    "后续版本继续加入地图、回放、画质和运营规则。",
+    "提供网页入口和 Android 下载。"
+  ],
+  "prompt_or_method_notes": "本仓库没有原提示词。README 明确区分原作与维护者新增内容：MIT 许可只覆盖维护者有权授权的新增和整理。",
+  "result": "在线入口和仓库都公开。抓取时可见约 47 次提交。本次没有进入对局。",
+  "limitations": "联机系统和后续地图不是原提示一次完成的。工作日部分时段禁玩是后来版本加上的运营规则。",
+  "how_to_try": "打开 https://github.com/wenzhengshi/fable5-2-salt-online 。README 给出的在线地址是 https://web-jjuuxm.tulingai.com/ 。",
+  "who_its_for": "想看社区如何把一次模型产物改成可持续运营的在线玩法的人。",
+  "source_notes": "依据仓库 README 的来源声明和玩法概述。未完整游玩。",
+  "sources": [
+    "https://github.com/wenzhengshi/fable5-2-salt-online"
+  ],
+  "unknowns": [
+    "维护者改动占原作代码的比例。",
+    "当前在线版与最早联机版的差异细节。"
+  ],
+  "detail_level": "high"
+}

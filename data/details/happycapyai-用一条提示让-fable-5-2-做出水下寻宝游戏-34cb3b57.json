@@ -1,0 +1,29 @@
+{
+  "slug": "happycapyai-用一条提示让-fable-5-2-做出水下寻宝游戏-34cb3b57",
+  "title": "Happycapy：一条提示做成可玩的三维水下寻宝，再改水面效果",
+  "dek": "帖文写：给 Fable 5.2 一条简单提示，得到可玩的三维水下寻宝，包含打捞、运输和鉴定。随后做了视觉改版：three.js、自定义 GLSL 水面着色器、散射阳光、动画焦散和 HDR 色调映射。帖文没有贴出提示词原文。",
+  "overview": "原帖作者是 Happycapy（@happycapyai），发布时间 2026 年 11 月 12 日。帖文附一段演示视频。",
+  "background": "作者最后请读者说出值得用一条提示去试的游戏概念。互动很少。",
+  "what_was_built": "能确认的是一个可玩的三维水下寻宝游戏，玩法包括 recovery、transport 和 appraisal，也就是打捞、运输和鉴定。视觉改版点名了水面和光照。",
+  "tools_and_models": "点名 Fable 5.2、three.js 和 GLSL。没有写是否用了图像模型。",
+  "process_steps": [
+    "作者称用一条简单提示让 Fable 5.2 做出可玩的三维水下寻宝。",
+    "作者称游戏包含打捞、运输和鉴定。",
+    "作者称随后做了视觉改版，加入自定义水面着色器、散射阳光、动画焦散和 HDR 色调映射。"
+  ],
+  "prompt_or_method_notes": "提示词原文没有贴出。视觉改版是不是同一条提示完成，帖文写成先有游戏、再改视觉。",
+  "result": "公开结果是一条短帖和演示视频。没有给出可打开的游戏地址。",
+  "limitations": "来源薄。没有仓库、费用和提示词。",
+  "how_to_try": "查看 https://x.com/happycapyai/status/2120848983300169825 。帖文没有给出试玩地址。",
+  "who_its_for": "适合想核对这条帖如何描述水下寻宝演示的人。",
+  "source_notes": "正文来自重新打开的 fxtwitter 帖文。",
+  "sources": [
+    "https://x.com/happycapyai/status/2120848983300169825"
+  ],
+  "unknowns": [
+    "提示词原文、试玩地址和费用没有写。",
+    "视觉改版用了几轮对话，帖文没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

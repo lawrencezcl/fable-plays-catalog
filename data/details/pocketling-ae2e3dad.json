@@ -1,0 +1,39 @@
+{
+  "slug": "pocketling-ae2e3dad",
+  "title": "Pocketling：Fable 5.2 做出的浏览器钥匙扣电子宠物",
+  "dek": "仓库说明把 Pocketling 写成挂在浏览器里的钥匙扣玩具。蛋要敲三下才孵化，三枚按键分别喂食、玩耍和关灯，全程没有文字菜单。",
+  "overview": "GitHub 说明写 Pocketling 是住在浏览器里的小钥匙扣玩具，画面做成一张实物塑料玩具挂在蜜桃色纸前的照片：高光青绿外壳、奶油色边框、三枚橡胶键和钢珠链。小屏幕上住着叫 Tumblenub 的圆红怪物，有两只芥末色小角，用三维赛璐璐方式绘制。它会按真实时间饿、无聊和累。整页没有文字和菜单，信息都由玩具和生物本身表达。",
+  "background": "Neon Gamewall 写 Kevin Ngo 在 2026-12-08 公开这款游戏，并称他用 Fable 5.2 和 three.js 做成。仓库本身把 brief 放在 PROMPT.md，许可证是 MIT。",
+  "what_was_built": "第一次打开时屏幕上是一枚蛋。点屏幕或按键算敲蛋，第三下裂开，或者大约十二秒后自己孵化。左键掉下一颗浆果，生物走过去咬三口，吃饱了会摇头；中键扔出球，它会追着顶，太累就不玩；右键是灯，关掉就睡，打开就伸懒腰醒来。摸屏幕等于摸它：眼睛跟着手指，按住会走过来，点一下会轻轻应一声，揉它会挤扁、脸红、高兴地闭上眼。拖其他地方可以把玩具转到背面。食物大约五小时从满到空，快乐大约六小时，精力大约六个半小时；关灯睡觉能恢复精力。状态存在浏览器里，离开的时间最多按两天计算。",
+  "tools_and_models": [
+    "Claude Fable 5.2（作者与展示页如此记述）",
+    "three.js",
+    "TypeScript 与 Vite",
+    "meshoptimizer",
+    "Node 20.19 或更新"
+  ],
+  "process_steps": [
+    "公开 brief 要求做一只超写实手持电子宠物，外形是原创钥匙扣，不要做成普通三维渲染或插画。",
+    "玩具零件用有符号距离函数描述，构建时网格化并烘焙环境光遮蔽。",
+    "浏览器里用 three.js 按产品摄影方式打光和上材质。",
+    "屏幕里的生物用片元着色器光线步进并做赛璐璐上色。",
+    "作者把可玩页面放到 GitHub Pages，代码以 MIT 公开。"
+  ],
+  "prompt_or_method_notes": "PROMPT.md 写得很具体：尺寸、外壳、三枚按键、屏幕、生物外形、照料规则、声音和性能要求都写进 brief，并列出一批不允许出现的装饰物。仓库说明写日常声音只有橡胶键的轻响，生物本身是安静的。这里只概括 brief 的作用，不复述全文。",
+  "result": "可玩页面和开源仓库都在。展示页记录他们在电脑上用鼠标孵蛋、喂食、玩球、关灯再唤醒，并转过玩具；没有挂机数小时去验证饥饿，也没有试手机。",
+  "limitations": "本次没有在真机上长时间照料。Fable 5.2 的署名来自作者在展示页和相关公开说明，仓库 README 本身更侧重玩法和实现。",
+  "how_to_try": "打开 https://kevintngo.github.io/pocketling/ 。源码在 https://github.com/kevintngo/pocketling 。",
+  "who_its_for": "想看浏览器里超写实小玩具和电子宠物怎么被做成可玩成品的人。",
+  "source_notes": "依据 GitHub README、PROMPT.md 和 Neon Gamewall 页面。未粘贴完整 brief。",
+  "sources": [
+    "https://kevintngo.github.io/pocketling/",
+    "https://github.com/kevintngo/pocketling",
+    "https://neongamewall.com/game/pocketling"
+  ],
+  "unknowns": [
+    "作者实际对话轮次和费用。",
+    "手机上的真实手感，展示页没有测。",
+    "长时间离开后的状态是否与说明完全一致，本次没有挂机验证。"
+  ],
+  "detail_level": "high"
+}

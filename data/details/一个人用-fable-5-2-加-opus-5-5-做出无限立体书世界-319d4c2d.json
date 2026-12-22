@@ -1,0 +1,35 @@
+{
+  "slug": "一个人用-fable-5-2-加-opus-5-5-做出无限立体书世界-319d4c2d",
+  "title": "转载视频介绍 Fable 5.2 加 Opus 5.5 做成的无限立体书世界 Papertrails",
+  "dek": "B 站简介给出试玩地址，并概述纸片人往前走、景物从书页立起来的流程。上传者注明来源是 X 上的 BeyondTheBoxCN。",
+  "overview": "eddieliugd 转载的视频标题写：一个人用 Fable 5.2 加 Opus 5.5 做出无限立体书世界，还给 AI 配了美术总监，并附试玩地址。简介把试玩页写成 https://xikhar.github.io/papertrails 。纸片人往前走时，树木、房子、山丘一层层从书页立起来，沙漠、雪地、花林和昼夜都在同一本童话书里。",
+  "background": "上传者写来源是 X 账号 BeyondTheBoxCN，并说明若有侵权可联系删除。也就是说，这条 B 站视频是转述，不是原作者主页。",
+  "what_was_built": "可玩页能看到的操作是：WASD 或点击行走，Shift 跑，Ctrl 慢走，Tab 地图，N 夜晚，M 音乐，V 视角。简介把值钱的部分写成流程：需求里把纸张纤维、剪纸边缘、暖色主光配冷色补光、带景深的俯视镜头都写死；先出概念图，再拿真实立体书照片当参考，把纸张、道路、河流、灯光拆成独立色板，改稿可以具体到纸边不够明显。场景不靠建模，素材集中生成在图集里再裁成纸片，贴上铰链转轴，走到哪翻到哪。",
+  "tools_and_models": [
+    "Claude Fable 5.2（标题如此写）",
+    "Claude Opus 5.5（标题如此写）",
+    "浏览器试玩页 Papertrails"
+  ],
+  "process_steps": [
+    "按简介，先把视觉要求写进需求。",
+    "先出概念图，再用真实立体书照片做参考。",
+    "把颜色拆成独立色板后改稿。",
+    "把生成素材裁成纸片并加上铰链，做成可走的立体书。"
+  ],
+  "prompt_or_method_notes": "标题说附有 prompt，但 B 站简介没有贴出提示词全文。本次也没有打开原 X 帖全文。",
+  "result": "试玩页可打开。制作流程目前主要来自转载简介，原作者完整说明尚未独立打开。",
+  "limitations": "这是转载页。本次没有完整观看 55 秒视频，也没有长时间试玩。",
+  "how_to_try": "打开 https://xikhar.github.io/papertrails 。视频页是 https://www.bilibili.com/video/BV1iLsa6UECF 。",
+  "who_its_for": "想看立体书风格无限场景如何被介绍和试玩的人。",
+  "source_notes": "依据 B 站简介和试玩页操作提示。未打开原 X 长文。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1iLsa6UECF",
+    "https://xikhar.github.io/papertrails"
+  ],
+  "unknowns": [
+    "原作者提示词全文。",
+    "Fable 与 Opus 各自负责哪一段。",
+    "制作耗时。"
+  ],
+  "detail_level": "medium"
+}

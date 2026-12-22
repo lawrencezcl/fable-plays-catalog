@@ -1,0 +1,47 @@
+{
+  "slug": "歸藏个人站-893626e1",
+  "title": "歸藏重做个人站：推文点名 Fable 5.2，首页本身不写制作模型",
+  "dek": "歸藏在 X 上写自己重新做了 guizang.ai，主要模型是 Fable 5.2、Google Neon 和 Opus 5.5，素材用了即梦 CLI 和 Tripo CLI，信息和数据来自个人 Agent 记忆项目。打开后的首页是作品、文章和数据展示，页面正文没有出现这些模型名。",
+  "overview": "目录条目的两个公开来源是 https://www.guizang.ai/ 和歸藏的推文。推文写：“终于找时间重新做了一下自己的个人网站”，并列出上述模型和工具。首页标题是“歸藏 Guizang · 产品设计师、AI 内容创作者、开源作者”。页面介绍他做 CodePilot、歸藏 PPT Skill、Claude-to-IM Skill，每周一发 AIGC Weekly，并和朋友录播客 Next Token。页脚数据快照日期写 2026-12-05。",
+  "background": "推文发布时间在抓取记录里是 2026-12-06。首页展示开源项目数、GitHub star 和关注者等动态数字，并有精选作品、文章和碎碎念。碎碎念里能看到 2026 年 10 月的日常记录，但这些记录不是这次重做网站的制作日志。",
+  "what_was_built": "公开可见的结果是个人站本身：导航有作品、文章、碎碎念、在用、友链、关于。精选作品包括 CodePilot、即览 Glimpse、浮生一隅、歸藏 PPT Skill、社交图文 Skill、营造。站点还提供 llms.txt、Docs、MCP、API。推文把这次重做归到多模型协作和素材工具，但没有说明哪一块由哪个模型完成。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "Google Neon",
+    "Opus 5.5",
+    "即梦 CLI",
+    "Tripo CLI",
+    "歸藏的个人 Agent 记忆项目"
+  ],
+  "process_steps": [
+    "歸藏发推说明重做了个人网站。",
+    "他列出主要模型和素材工具，以及数据来源。",
+    "推文没有写出提示、分工顺序或耗时。",
+    "打开首页可以核对成品栏目和作品列表，但首页不复述制作过程。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。首页字体写 Geist 与 Geist Mono，这是成品信息，不是制作步骤。不能从栏目结构反推三个模型各自负责什么。",
+  "result": "站点可公开访问。推文获得的互动数字会随时间变化，本文不把抓取时的点赞数当作制作结果。",
+  "limitations": "制作过程只存在于一条短推文。Google Neon 在推文里的具体产品形态没有展开。本次没有审查站点源码，也没有核对记忆项目如何把数据送进页面。",
+  "how_to_try": "打开 https://www.guizang.ai/ 浏览。制作说明见推文 https://x.com/op7418/status/2129473465493471252 。",
+  "who_its_for": "想看歸藏新个人站，或想核对他公开点名的模型与工具的读者。",
+  "source_notes": "依据 2026-12-21 打开的个人站首页，以及通过公开接口取得的推文文本。高清截图拍的是个人站。",
+  "sources": [
+    {
+      "url": "https://www.guizang.ai/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://x.com/op7418/status/2129473465493471252",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三个模型各自负责的页面或代码。",
+    "即梦 CLI 和 Tripo CLI 具体生成了哪些素材。",
+    "重做耗时和是否有人工改稿。",
+    "个人 Agent 记忆项目如何导出到站点。"
+  ],
+  "detail_level": "medium"
+}

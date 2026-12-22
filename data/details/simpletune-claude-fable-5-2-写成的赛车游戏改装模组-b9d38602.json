@@ -1,0 +1,46 @@
+{
+  "slug": "simpletune-claude-fable-5-2-写成的赛车游戏改装模组-b9d38602",
+  "title": "SimpleTune：README 写明由 Fable 5.2 整仓写成的 BeamNG 调校模组",
+  "dek": "Johkuuu 的 BeamNG.drive 模组在游戏内用 F4 打开一个窗口，做换发动机和简单调校。README 写全部代码、注释和文字，包括 README 自己，都由 Claude Fable 5.2 在 Claude Code 中写成。",
+  "overview": "仓库 Johkuuu/SimpleTune 的描述是：BeamNG.drive 模组，在一个游戏内窗口里做换发动机和简单调校，并用 Claude Fable 5.2 vibe coded。README 标题下写版本 1.0.0，在 BeamNG.drive 0.41.0.0、Windows 上构建和测试。模组不附带模型、声音或车辆文件，它读取游戏自己的车辆文件来找发动机和零件。",
+  "background": "README 开头用“先读这个”说明制作方式：人类作者 @Johkuuu 只用白话指挥要做什么、改什么、哪里手感不对；作者没有写代码，也没有逐行审阅。没有人工代码审查，也没有自动化测试。测试分两路：同一模型在运行中的游戏里点窗口、回读数值、看日志；作者则边开边玩，把不对的地方告诉模型。这是非正式试玩，不是测试计划。制作日期写为 2026 年 12 月 17 日和 18 日，只在一台电脑、一个游戏版本、没有其他模组的条件下测过。",
+  "what_was_built": "窗口分六类。Engine 下有 Engine Swap、Parts & Boost、Quick Tune；Handling 下有轮胎、悬挂刹车、转向、重量与空气动力；Drivetrain、Live Data、Presets、Settings 各一页。换发动机可把游戏里的内燃机装进任意内燃机车辆，0.41 上扫描到 155 台发动机并缓存。零件页提供涡轮、机械增压、进气、ECU、内部件、排气、散热器、油底壳、氮气，并额外做了直通排气、可接任意涡轮的自制歧管、可接任意机械增压的皮带套件，两者可同时装。Live Data 用圆形仪表显示转速、功率、扭矩、增压等，游戏不模拟空燃比所以没有这项；点仪表可钉在屏幕上。代码布局写约 10,500 行 Lua，按小文件拆开。",
+  "tools_and_models": [
+    "Claude Fable 5.2（claude-fable-5-2）",
+    "Claude Code",
+    "BeamNG.drive 0.41.0.0",
+    "Lua 与 Dear ImGui 窗口",
+    "MIT 许可证"
+  ],
+  "process_steps": [
+    "作者用白话指挥，Fable 5.2 在 Claude Code 中写出全部代码和文字。",
+    "模型在运行中的游戏里点击窗口、回读数值并查看日志。",
+    "作者边玩边反馈手感，没有测试计划。",
+    "两天内完成，只在作者机器、单一游戏版本、无其他模组条件下验证。",
+    "使用者下载仓库，放到 BeamNG 用户目录的 mods/unpacked/，使路径成为 mods/unpacked/simple_tune/lua/...，进地图后按 F4。"
+  ],
+  "prompt_or_method_notes": "README 没有公布具体提示原文。它要求读者把项目当成“在作者机器上能跑的实验”。若干效果被标明是模型按一般知识估的，不是查过的数据：直通排气大约把原排气损失扭矩的 60% 补回，且不超过 10%；直通排气配涡轮时涡轮驱动多 12%、啸叫响 35%；自制歧管和皮带套件在游戏里原本不存在，外观和重量不变，也不参与碰撞损伤。",
+  "result": "公开结果是可安装的模组和一份把简化项写清楚的 README。安装后按 F4 打开窗口。预设、设置和零件缓存会写到用户目录下的 settings/simpleTune 与 temp/simpleTune。许可证选 MIT，并声明与 BeamNG GmbH、Anthropic 无关联。",
+  "limitations": "只在 0.41.0.0 上测过，依赖可能随更新变化的内部函数，少数地方还用 Lua debug 库读内部变量。未测其他模组、BeamMP、生涯模式或改装车。内燃机不能换进电动车，反过来也不行。多数功能只在少数车上试过。作者承认没有逐行审查。游戏会记录模组车辆代码加载偏慢的警告。本次没有加载模组试玩。",
+  "how_to_try": "打开 https://github.com/Johkuuu/SimpleTune ，按 README 把文件夹放进 BeamNG 用户目录后进游戏按 F4。移除时删掉该文件夹，并自行清理它写在用户目录里的三个文件。",
+  "who_its_for": "想在 BeamNG 里快速换发动机和调校的玩家，以及想看“模型整仓写模组、作者承认未审查”这种公开说明的人。",
+  "source_notes": "依据 2026-12-21 读取的 GitHub 页面标题/描述和仓库 README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/Johkuuu/SimpleTune",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Johkuuu/SimpleTune/HEAD/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者给模型的原始提示和迭代轮次。",
+    "两天里各功能的先后顺序。",
+    "在非 Windows 或其他游戏版本上的实际表现。"
+  ],
+  "detail_level": "high"
+}

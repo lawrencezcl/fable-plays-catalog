@@ -1,0 +1,39 @@
+{
+  "slug": "i-built-a-full-fps-in-one-html-file-with-claude-fable-5-2-016a8e76",
+  "title": "一个 HTML 里的完整射击：高 effort、约七十分钟、无模型无贴图",
+  "dek": "Fazley Rabbi 的简介写，这款第一人称射击完全由 Claude Fable 5.2 以 high effort 在约 70 分钟做成。单文件 1,656 行，浏览器里跑 three.js。",
+  "overview": "YouTube 视频 f9Fzmff5PNw，作者 Fazley Rabbi，目录日期 2026-11-10。简介说这是完全由 Claude Fable 5.2（high）在约 70 分钟做成的第一人称射击。一个 HTML 文件，1,656 行，浏览器里用 three.js。没有模型，没有贴图。步枪、戴手套的手和换弹动画，用 IK 腿走路、扑击并还击的蜘蛛机器人，地形、前哨、山、天空和草，后坐、红点瞄准、曳光、弹壳和爆炸，以及带完整 HUD 的波次战斗，都由代码生成。音频是真实的开源 CC0 录音，直接嵌进文件。",
+  "background": "作者列出的数字是：处理约 2700 万 token，其中 97% 为缓存读取；输出约 35 万 token；成品 1 个 HTML，474 KB。操作是 WASD、鼠标瞄准、左键开火、右键瞄准镜、Shift 冲刺、空格跳、C 蹲、R 换弹。",
+  "what_was_built": "可按简介操作游玩的浏览器 FPS。简介没有给出独立试玩或下载链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2 high",
+    "three.js",
+    "单文件 HTML",
+    "CC0 音效（OpenGameArt）"
+  ],
+  "process_steps": [
+    "作者让 Fable 5.2 以 high effort 做这款游戏。",
+    "约 70 分钟后得到单 HTML 文件。",
+    "画面资源由代码生成，声音使用列出的 CC0 录音。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示。它把过程概括为完全由模型做成，没有写是否人工改过。",
+  "result": "作者给出时间和 token 数字。这些数字来自作者页面，本次没有独立核验。",
+  "limitations": "提示、是否一次完成、作者是否改代码，都没写。音频来源有署名，画面则声称全是代码。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=f9Fzmff5PNw 。",
+  "who_its_for": "想看单文件、代码生成画面的浏览器射击，并核对其 token 说法的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=f9Fzmff5PNw",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "游戏文件下载地址。",
+    "是否人工修改。",
+    "费用。"
+  ],
+  "detail_level": "medium"
+}

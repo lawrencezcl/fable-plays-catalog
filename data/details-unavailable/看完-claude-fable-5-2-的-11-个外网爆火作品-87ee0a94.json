@@ -1,0 +1,34 @@
+{
+  "slug": "看完-claude-fable-5-2-的-11-个外网爆火作品-87ee0a94",
+  "title": "看完 11 个外网作品：CSDN 正文被安全验证挡住",
+  "dek": "顾北AI 的 CSDN 文章标题写看完 Claude Fable 5.2 的 11 个外网爆火作品。2026-12-21 打开时页面要求安全验证，正文没有读到。",
+  "overview": "目录主来源是 CSDN 文章 https://blog.csdn.net/m0_74837192/article/details/170651300 ，作者顾北AI，日期 2026-11-12。标题是“看完 Claude Fable 5.2 的 11 个外网爆火作品”。2026-12-21 打开时，页面先后返回安全验证、HTTP 521 和 HTTP 403 WAF，没有得到文章正文、11 个作品名单或作者评论。Wayback 也没有这篇的存档。",
+  "background": "目录摘要里曾列出一批作品和数字。那些句子不能在正文不可读时当作已核对事实。本条只记录标题、作者、日期和访问失败。",
+  "what_was_built": "就当前可读来源而言，只能确认有一篇以此为题的中文盘点文。盘点了哪 11 个作品、作者如何评价，目前未知。",
+  "tools_and_models": [
+    "标题点名的 Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者发布了这篇盘点文。",
+    "本次访问被站点安全验证拦住，正文步骤无法重建。"
+  ],
+  "prompt_or_method_notes": "没有可读提示或方法说明。",
+  "result": "本次没有获得可核对的盘点结果。",
+  "limitations": "CSDN 的安全验证和 WAF 使正文不可用。Wayback 没有存档。高清截图因此没有拍摄，也没有用占位图代替。",
+  "how_to_try": "在能通过站点验证的浏览器里打开原文章。",
+  "who_its_for": "需要知道这篇盘点目前读不到、不能靠标题补写内容的读者。",
+  "source_notes": "依据 2026-12-21 对 CSDN 原页和 Wayback 的访问失败记录。没有把目录摘要改写成已核实正文。",
+  "sources": [
+    {
+      "url": "https://blog.csdn.net/m0_74837192/article/details/170651300",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "11 个作品的名单。",
+    "作者对每件作品的判断。",
+    "文中数字的原始出处。"
+  ],
+  "detail_level": "thin"
+}

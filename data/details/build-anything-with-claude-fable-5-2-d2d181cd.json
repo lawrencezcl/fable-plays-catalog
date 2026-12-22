@@ -1,0 +1,34 @@
+{
+  "slug": "build-anything-with-claude-fable-5-2-d2d181cd",
+  "title": "Julian Goldie 用一段提示分别做出 AI 仪表盘和可玩的三维国际象棋",
+  "dek": "视频简介写作者测试一段话能建成什么：一个完整的 AI 仪表盘，和一个可玩的三维国际象棋，各自来自单条提示。",
+  "overview": "Julian Goldie SEO 的视频标题是 Build Anything with Claude Fable 5.2。简介先放社区和课程链接，再写作者测试一段话能建成什么。后半还讲他如何概括新版本：更快的输出、快速模式、编程能力提升，以及更少的误拦。",
+  "background": "章节显示视频前半是版本介绍，后半才是两个构建。简介注明时间戳里拿掉了中间的推广段，并修正了自动字幕里的模型名和费马证明。",
+  "what_was_built": "公开文字能确认两个构建：一条提示做出的 AI 仪表盘，以及一条提示做出的可玩三维国际象棋。仪表盘和棋局的具体界面，简介没有展开。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "对照提及 Opus 5.5 与 Mythos 5.2"
+  ],
+  "process_steps": [
+    "先介绍从 Fable 5 到 5.2，以及何时用 Opus、何时用 Fable。",
+    "再讲作者概括的速度、快速模式、编程基准和误拦变化。",
+    "第一个构建：一条提示做出 AI 仪表盘。",
+    "第二个构建：一条提示做出可玩的三维国际象棋。",
+    "最后给出提示建议：日常工作用 Opus，大型构建用 Fable。"
+  ],
+  "prompt_or_method_notes": "简介说会讲如何提示出能工作的完整项目，但公开文字没有贴出两条提示原文。笔记链接指向作者社区。",
+  "result": "作者把两个单提示构建作为公开视频发布。本次没有观看成片，也没有打开社区页核对提示。",
+  "limitations": "简介里的速度和基准数字是作者转述，本次没有回到官方页逐条复核。没有费用。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=zpduQ309Mqk 。",
+  "who_its_for": "想看单条提示做出仪表盘和三维棋类原型的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=zpduQ309Mqk"
+  ],
+  "unknowns": [
+    "两条提示原文。",
+    "两个成品是否公开可打开。",
+    "耗时和费用。"
+  ],
+  "detail_level": "medium"
+}

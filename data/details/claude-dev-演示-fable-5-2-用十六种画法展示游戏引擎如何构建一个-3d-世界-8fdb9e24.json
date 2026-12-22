@@ -1,0 +1,37 @@
+{
+  "slug": "claude-dev-演示-fable-5-2-用十六种画法展示游戏引擎如何构建一个-3d-世界-8fdb9e24",
+  "title": "同一湖边三维场景的十六种画法：模型选择手册里的 FIG C",
+  "dek": "claude.dev 文章《该用哪款 Claude 来做》里，FIG C 写明 Fable 5.2 展示游戏引擎如何构建世界：同一 3D 场景画出十六种样子，从线框、像素画到光线追踪，并标注每种技法。演示作者是 Dan Fein。",
+  "overview": "目录主来源是 claude.dev 博文 https://claude.dev/blog/which-claude-model-should-you-build-with/ 。这是一篇模型选择手册，作者按目录为 Addy Osmani。文章主体讲如何按任务在 Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2 之间选择。与本条直接相关的是 FIG C：视频说明写，一个 3D 湖边场景被重画成十六种渲染风格，从线框和像素画到光线追踪。图注写：Fable 5.2 shows how a game engine builds a world. It draws one 3D scene in sixteen looks, from wireframe and pixel art to ray tracing, and labels each technique. Demo by Dan Fein.",
+  "background": "同页还有其他演示：FIG A 是同一张夜巷照片由四款模型写成绘图程序；FIG B 是四款模型各做同一作品集网站；FIG D 是四款模型同时做一家网店的不同部分，其中 Fable 5.2 负责把 JavaScript 迁到 TypeScript。文章写 Fable 5.2 适合最有野心、最开放的技术工作，也适合 Opus 5.5 在 high 仍不够，或长时间无人值守运行。价格表写 Fable 每百万输入/输出 8/40 美元。文章还写，在 FrontierCode 2.0 上，Fable 5.2 在 high 大约与 Opus 5.5 在 max 打平（45.3% 对 45.5%），而每任务成本大约一半。",
+  "what_was_built": "FIG C 是一段演示视频，不是单独开源仓库。十六种画法的完整名单，图注只举例线框、像素画和光线追踪。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "演示作者 Dan Fein"
+  ],
+  "process_steps": [
+    "文章先给出按任务选模型的手册。",
+    "FIG C 用同一湖边三维场景展示十六种渲染样子。",
+    "每种技法被标注。",
+    "演示由 Dan Fein 完成。"
+  ],
+  "prompt_or_method_notes": "文章没有贴出生成这十六种画法的提示。",
+  "result": "公开可引用的结果是图注本身：同一场景、十六种样子、标注技法。",
+  "limitations": "本次没有逐帧看完视频，因此不列出十六个技法全名。手册里的基准和价格是文章自己的表，不是这场演示的测量。",
+  "how_to_try": "打开 https://claude.dev/blog/which-claude-model-should-you-build-with/ ，查看 FIG C。",
+  "who_its_for": "想看官方如何用十六种渲染演示 Fable 的图形表达，同时需要把它放回模型选择手册语境的读者。",
+  "source_notes": "依据 2026-12-21 读取的 claude.dev 文章图注和相关段落。",
+  "sources": [
+    {
+      "url": "https://claude.dev/blog/which-claude-model-should-you-build-with/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "十六种技法的完整名单。",
+    "演示用的提示和耗时。",
+    "场景是否可单独下载。"
+  ],
+  "detail_level": "medium"
+}

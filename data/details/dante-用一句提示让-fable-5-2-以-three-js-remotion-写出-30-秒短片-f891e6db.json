@@ -1,0 +1,30 @@
+{
+  "slug": "dante-用一句提示让-fable-5-2-以-three-js-remotion-写出-30-秒短片-f891e6db",
+  "title": "Dante：一句提示，Fable 5.2 用 Three.js 和 Remotion 写出 30 秒短片",
+  "dek": "帖文写：作者用一句话测试 Claude Fable 5.2，要求做一段 30 秒视频，内容是不明飞行物拜访 51 区并向人类致意，画面要很细、灯光要有电影感。作者称模型用 three.js 和 Remotion 写完整支片子，没有导入模型、贴图或库存音频，每个像素和每个声音都是代码。规格写成 4K、每秒 30 帧、5 个镜头。",
+  "overview": "原帖作者是 Dante，发布时间 2026 年 11 月 9 日。附一段约 30 秒的视频。取到的媒体最高规格是 1920×1080，帖文自己写的是 4K。",
+  "background": "帖文互动很少。作者把这次称为一次基准测试。",
+  "what_was_built": "能确认的是一支约 30 秒的短片，题材是不明飞行物与人类相遇。",
+  "tools_and_models": "点名 Claude Fable 5.2、three.js 和 Remotion。",
+  "process_steps": [
+    "作者给出一句提示。",
+    "作者称模型用 three.js 和 Remotion 写出整支片子。",
+    "作者称没有导入模型、贴图或库存音频。",
+    "作者称成片是 4K、每秒 30 帧、5 个镜头。"
+  ],
+  "prompt_or_method_notes": "提示词原文出现在帖文里。作者没有写生成用了多久。",
+  "result": "公开结果是一条帖文和短片。4K 是作者说法，这次取到的可下载版本最高是 1920×1080。",
+  "limitations": "来源是一条帖。没有仓库。",
+  "how_to_try": "查看 https://x.com/danteeonsol/status/2119887623070077213 。",
+  "who_its_for": "适合想核对这条短片帖公开写出了哪些规格的人。",
+  "source_notes": "正文来自重新打开的 fxtwitter 帖文。提示词只作短句引用。",
+  "sources": [
+    "https://x.com/danteeonsol/status/2119887623070077213"
+  ],
+  "unknowns": [
+    "生成耗时和费用没有写。",
+    "4K 原片是否另有下载地址，帖文没有给出。",
+    "本次没有逐帧核对五个镜头。"
+  ],
+  "detail_level": "source-thin"
+}

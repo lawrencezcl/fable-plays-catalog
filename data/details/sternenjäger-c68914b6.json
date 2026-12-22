@@ -1,0 +1,32 @@
+{
+  "slug": "sternenjäger-c68914b6",
+  "title": "Sternenjäger：仓库写明由 Fable 5.2 零提示努力做成的浏览器射击",
+  "dek": "GitHub 描述写这是用 Fable 5.2 和 zero effort prompt 做的浏览器游戏。作品是单人科幻射击，十二个扇区、三场首领战，整页装在一份 index.html 里。",
+  "overview": "GitHub 仓库 oldzitterhand/sternenjaeger 的描述是：browser game created with Fable 5.2 - zero effort prompt。README 说，这是浏览器里的科幻太空射击，12 个扇区、3 场首领战、单人；整个游戏在 index.html 中，不必构建，也不需要服务器。在线页 https://oldzitterhand.github.io/sternenjaeger/ 标题为 Sternenjäger – Sci-Fi-Shooter，页面写 12 SEKTOREN · 3 BOSSE，并列出操作和收集物。仓库只有 1 次提交，提交者显示为 claude，语言为 HTML。",
+  "background": "README 用德文写操作和托管方法，没有再次写出模型名。模型归因出现在仓库描述里。",
+  "what_was_built": "可玩页说明：手机或平板用手指拖动飞行，EMP 按钮放炸弹；电脑用方向键、WASD 或鼠标飞行，空格或右键放 EMP，P 暂停；手柄用摇杆飞行、A 键放 EMP。飞船自动开火。玩家收集 W 强化武器、+ 补船体、E 补 EMP。连续击坠会提高倍率。在线页上多数扇区显示为锁定，第一扇区可开始。",
+  "tools_and_models": "仓库描述点名 Fable 5.2。作品是单文件 HTML 游戏。公开页没有写使用了哪个前端库。",
+  "process_steps": [
+    "仓库把制作方式概括成 Fable 5.2 加 zero effort prompt。",
+    "生成结果是一份可直接打开的 index.html。",
+    "可用 GitHub Pages 托管，或本地打开该文件。"
+  ],
+  "prompt_or_method_notes": "作者用 zero effort prompt 描述提示强度，但没有贴出提示原文。README 也没有写生成耗时或是否经过人工修改。提交记录只有一次，且作者栏是 claude。",
+  "result": "公开结果是一个可打开的十二扇区射击游戏，以及写明模型来源的仓库。本次打开了开始页，没有打完十二个扇区。",
+  "limitations": "提示词、耗时和是否完全零修改，公开页都没有写。README 很短，没有敌人种类或首领机制说明。",
+  "how_to_try": "打开 https://oldzitterhand.github.io/sternenjaeger/ ，或克隆 https://github.com/oldzitterhand/sternenjaeger 后直接打开 index.html。",
+  "who_its_for": "适合想看一份单文件浏览器射击、并核对其仓库如何标注 Fable 5.2 的读者。",
+  "source_notes": "主来源是在线游戏页、GitHub 仓库和 README。详稿转述了操作、收集规则和仓库描述。",
+  "sources": [
+    "https://oldzitterhand.github.io/sternenjaeger/",
+    "https://github.com/oldzitterhand/sternenjaeger",
+    "https://raw.githubusercontent.com/oldzitterhand/sternenjaeger/main/README.md"
+  ],
+  "unknowns": [
+    "zero effort prompt 的原文。",
+    "生成耗时和是否有人工修改。",
+    "是否使用了外部图形库。",
+    "本次没有打完全部扇区。"
+  ],
+  "detail_level": "source-read"
+}

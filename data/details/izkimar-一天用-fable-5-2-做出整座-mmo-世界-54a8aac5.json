@@ -1,0 +1,36 @@
+{
+  "slug": "izkimar-一天用-fable-5-2-做出整座-mmo-世界-54a8aac5",
+  "title": "一天一座 MMO 世界：作者强调风格化美术，并且每个资源都由代码生成",
+  "dek": "Izkimar 称用 Fable 5.2 一天建成整座 MMO 世界。他认为模型擅长风格化美术，并说所见每个资源都从代码生成。",
+  "overview": "X 帖 https://x.com/Izkimar/status/2119931740940640542 ，接口时间 2026-11-09。正文是：Fable 5.2 is INSANE for gamedev. I built this entire MMO world in a single day. It really excels at making stylized art which I think is a much bigger test for a new model than hyperrealism. Every single asset you see was generated from code.",
+  "background": "帖文没有给游戏名、试玩链接或引擎。",
+  "what_was_built": "作者称为一天建成的 MMO 世界，资源全部代码生成。规模、是否可联机，帖文没写。",
+  "tools_and_models": [
+    "Fable 5.2"
+  ],
+  "process_steps": [
+    "作者用 Fable 5.2 做这座世界。",
+    "作者称用时一天。",
+    "作者强调资源由代码生成。"
+  ],
+  "prompt_or_method_notes": "没有提示。",
+  "result": "作者的判断是它做游戏很强，而且风格化美术比超写实更能考验新模型。",
+  "limitations": "帖文很短。没有试玩入口。",
+  "how_to_try": "打开原帖 https://x.com/Izkimar/status/2119931740940640542 。",
+  "who_its_for": "想核对这条一天 MMO 声明目前公开了什么的读者。",
+  "source_notes": "依据 2026-12-21 读取的原帖文本。",
+  "sources": [
+    {
+      "url": "https://x.com/Izkimar/status/2119931740940640542",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "游戏名称和试玩地址。",
+    "引擎。",
+    "一天是否含人工修改。",
+    "MMO 是否真能多人进入。"
+  ],
+  "detail_level": "thin"
+}

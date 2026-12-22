@@ -1,0 +1,35 @@
+{
+  "slug": "oh-my-fable-claude-code-plugin-f0b63e12",
+  "title": "oh-my-fable：把 Fable 提示规则做成 Claude Code 插件",
+  "dek": "这是一个 Claude Code 插件。安装后每个会话自动带上工作规则；/fable 会把含糊请求补成目标、上下文、范围和完成标准再执行。",
+  "overview": "README 以韩文为主，并提供英文和中文说明。插件面向 Claude Code 2.1.258 或更高版本。支持模型以 Opus 5.5、Fable 5.2 和 Fable 5.1 为基准，也可用于另外几个 Claude 型号。",
+  "background": "作者写规则来自 Anthropic 的公开提示文档，包括 Prompting Claude Fable 5.2、Fable 5.1、Opus 5.5，以及 Opus 5。实现是一个 hook 加四个 skill，措辞几乎沿用原文。许可 MIT；指南原文版权仍属 Anthropic。",
+  "what_was_built": "可安装插件。常驻规则覆盖自主推进、范围限制、按交代范围做完、局部编辑、进度报告和格式。无人值守和后台会话会换用对应段落。子代理拿到更短的规则。默认不改 CLAUDE.md，也不新建规则文件。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Claude Fable 5.1"
+  ],
+  "process_steps": [
+    "添加 marketplace 并安装插件。",
+    "新会话自动注入规则；当前会话可用 /reload-plugins 再 /clear。",
+    "平时直接提需求；请求太短就在前面加 /fable。",
+    "需要时用 /fable-status 查看状态，用 /fable-audit 对照指南，用 /fable-setup 改默认位置或模式。"
+  ],
+  "prompt_or_method_notes": "README 用登录按钮无响应作例子，说明 /fable 如何补全四段请求。若只想看补全结果，可在后面加“只看提示”。请求卡片在终端需要 Claude Code 2.1.287 或更高，桌面应用也可显示。",
+  "result": "仓库可打开。本次没有在本机安装插件。",
+  "limitations": "这是提示规则插件，不是某个具体游戏或应用。效果取决于用户自己的 Claude Code 环境。",
+  "how_to_try": "打开 https://github.com/Junhan2/oh-my-fable 。README 给出的安装命令是 claude plugin marketplace add Junhan2/oh-my-fable 和 claude plugin install oh-my-fable@oh-my-fable。",
+  "who_its_for": "想在 Claude Code 里自动带上官方 Fable 工作规则的人。",
+  "source_notes": "依据仓库 README 的安装、命令、自动行为和许可说明。未实际安装。",
+  "sources": [
+    "https://github.com/Junhan2/oh-my-fable"
+  ],
+  "unknowns": [
+    "当前安装量和实际使用反馈。",
+    "规则原文更新后插件是否已同步。",
+    "在非 Claude Code 环境能否使用。"
+  ],
+  "detail_level": "high"
+}

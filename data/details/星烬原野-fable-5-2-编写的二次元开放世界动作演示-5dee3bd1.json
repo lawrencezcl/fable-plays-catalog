@@ -1,0 +1,30 @@
+{
+  "slug": "星烬原野-fable-5-2-编写的二次元开放世界动作演示-5dee3bd1",
+  "title": "星烬原野：Fable 5.2 编写的二次元开放世界动作演示",
+  "dek": "仓库 README 写：这是浏览器里的二次元开放世界动作 demo，代码由 Claude Fable 5.2 编写。队伍是 8 位 AI 娘，模型、动作和音效全部由代码生成，没有外部素材。设定图来自 ZipZipPipe，项目声明为非商业同人。",
+  "overview": "项目是 weit0529/gamedemo_by_Fable5.2。README 把世界写成一座岛，绕路走一圈大约十来分钟。五个区域是提示词原野、数据湖、算力高地、随机森林和遗忘之门。",
+  "background": "README 用很大篇幅写玩法、八间公司小屋、敌人和操作，但没有写提示词、耗时或费用。能确认模型归属的句子是“代码由 Claude Fable 5.2 编写”。",
+  "what_was_built": "八名角色是 Claude娘、GPT娘、DeepSeek娘、GLM娘、Kimi娘、Qwen娘、Gemini娘、Grok娘，各有属性和打法。攻击会挂印记，再用另一种属性触发反应。敌人包括乱码兵、电子病毒，以及遗忘之门的大文档巨像。路上有八间公司小屋，拜访有奖励。收集品是算力晶片。操作覆盖移动、跳跃滑翔、攀爬、闪避、普通攻击和重击、元素技能与爆发、锁定、互动和小地图。",
+  "tools_and_models": "README 点名 Claude Fable 5.2。运行需要 Node.js 20.19+ 或 22.12+，以及支持 WebGL2 的浏览器。开发用 npm install 和 npm run dev。测试是四个 Playwright 用例，使用本机 Edge。界面头像从设定图裁出。",
+  "process_steps": [
+    "README 写代码由 Claude Fable 5.2 编写。",
+    "角色模型按 character/setting/ 里的设定图用代码搭建。",
+    "模型、动作和音效全部由代码生成。",
+    "作者公开运行、操作、世界和测试说明。"
+  ],
+  "prompt_or_method_notes": "仓库没有收录提示词或生成过程时间线。能看到的是成品结构和致谢。",
+  "result": "公开结果是可本地运行的开放世界动作演示，以及完整操作说明。许可证方面，代码是 MIT；设定图、头像和商标不在该许可范围内。",
+  "limitations": "README 没有写制作耗时、提示词和人工修改程度。同人设定图有单独版权。本次没有本地运行。",
+  "how_to_try": "克隆 https://github.com/weit0529/gamedemo_by_Fable5.2 ，执行 npm install 和 npm run dev，打开终端给出的本地地址。局域网另一台电脑可用 Network 地址进入，并在菜单里把画质切到精致。",
+  "who_its_for": "适合想直接运行一个代码生成的二次元动作演示，并查看其系统和角色表的人。",
+  "source_notes": "玩法、角色、运行方式和版权声明来自仓库 README。制作过程本身几乎没有公开。",
+  "sources": [
+    "https://github.com/weit0529/gamedemo_by_Fable5.2"
+  ],
+  "unknowns": [
+    "提示词、耗时、费用和是否经过人工修改，README 没有写。",
+    "本次没有本地运行或通关。",
+    "Fable 5.2 是一次生成还是多轮修改，仓库没有写。"
+  ],
+  "detail_level": "source-read"
+}

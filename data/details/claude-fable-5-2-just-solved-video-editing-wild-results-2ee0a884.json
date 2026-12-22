@@ -1,0 +1,40 @@
+{
+  "slug": "claude-fable-5-2-just-solved-video-editing-wild-results-2ee0a884",
+  "title": "Brock Mesarich：把剪辑流程交给 Claude，简介只列出章节",
+  "dek": "作者写过去一个月用 Opus 5.5 剪自己的 YouTube 视频，这条片子展示背后设置，好让观众改用 Fable 5.2 剪自己的片子。简介没有工具链细节。",
+  "overview": "YouTube 视频 1fBhLGhQQ2M，作者 Brock Mesarich，目录日期 2026-11-13。简介说 Claude Fable 5.2 很擅长视频剪辑；作者过去一个月一直用 Claude Opus 5.5 剪自己的 YouTube 视频；这条视频展示背后的设置。章节包括：Claude 现在剪他所有视频、证据、Claude 如何剪一条视频、短视频怎么剪、用 Higgsfield 换背景、长视频怎么剪、一句话出 B-roll、同一剪辑师不同风格、Opus 5.5 对 Fable 5.2、以及如何开始。",
+  "background": "简介开头推广用 Claude Code 生成视频的 Higgsfield 链接。标题说 Fable 已经解决视频剪辑，正文简介实际是一套作者自己的工作流展示。",
+  "what_was_built": "一条讲解剪辑设置的视频。成片例子和对照结论不在简介文字里。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Higgsfield",
+    "Claude Code（推广链）"
+  ],
+  "process_steps": [
+    "作者先展示 Claude 已在剪他的视频。",
+    "再分别讲长视频、短视频、换背景和 B-roll。",
+    "然后对照 Opus 5.5 与 Fable 5.2。",
+    "最后讲如何开始。"
+  ],
+  "prompt_or_method_notes": "没有提示或软件清单全文。",
+  "result": "简介没有写出对照谁更好。",
+  "limitations": "没有转写口播。剪辑软件、是否自动导出、失败案例都未知。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=1fBhLGhQQ2M 。",
+  "who_its_for": "想先知道这条剪辑演示覆盖哪些环节的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=1fBhLGhQQ2M",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "实际剪辑栈。",
+    "Fable 与 Opus 对照结论。",
+    "提示原文。",
+    "人工还要改多少。"
+  ],
+  "detail_level": "thin"
+}

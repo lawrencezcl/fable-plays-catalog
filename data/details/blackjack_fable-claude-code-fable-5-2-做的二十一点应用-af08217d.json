@@ -1,0 +1,46 @@
+{
+  "slug": "blackjack_fable-claude-code-fable-5-2-做的二十一点应用-af08217d",
+  "title": "blackjack_fable：同一套提示下，Fable 5.2 的界面最完整但后端未按 SOLID",
+  "dek": "Matthew Porter 把同一套 Claude Code 提示分别交给 Fable 5.2、Sonnet 5.5 和 Opus 5.5，做单人二十一点。他写 Fable 的界面最精致，后端却没有遵循 SOLID；Fable 用的 token 最少，花费却最高。",
+  "overview": "仓库 matthewfporter/blackjack_fable 的描述是：用 Claude Code Fable 5.2 做成的 Angular / Spring Boot 二十一点应用。README 写项目完全在 Claude Code Fable 5.2 中创建。作者要求的是单人游戏：Spring Boot 后端、Angular 前端、PostgreSQL。随后又要求三个模型都加上分牌，并写 Sonnet 的单元测试只覆盖庄家在分牌时不补牌的局面，测试通过了，分牌逻辑仍然是错的。",
+  "background": "作者用 Claude Code 的 OpenTelemetry 导出，把日志和指标送到 SigNoz，比较 token 和花费。他的结论是：在这个二十一点应用上，Fable 用的 token 最少但最贵；Sonnet 明显最便宜，但代码有缺陷、界面也普通；Opus 在这项任务上回报最好。",
+  "what_was_built": "公开提示要求的系统包括：Java 25、Spring Boot、Maven、PostgreSQL 后端，保存每手牌的结果和余额；服务端负责洗牌、发牌、要牌、停牌，庄家 16 点要牌、17 点停牌；Angular 前端显示牌面、分数、操作按钮和历史面板。后续提示还要求建立后端、数据库和前端三类 agent 说明，以及 blackjack-rules、api-contract-sync、postgres-blackjack-db 三个 skill，并加上保护数据库、改完就编译、结束前再跑测试的 hooks。",
+  "tools_and_models": [
+    "Claude Code Fable 5.2",
+    "对照：Sonnet 5.5 与 Opus 5.5",
+    "Java / Spring Boot / Angular / PostgreSQL",
+    "SigNoz 与 OpenTelemetry"
+  ],
+  "process_steps": [
+    "作者先让模型写 monorepo 的 CLAUDE.md，规定后端、前端、本地数据库和构建测试命令。",
+    "再脚手架 Spring Boot 项目并配置本地数据库连接，然后实现二十一点引擎、REST 接口和计分测试。",
+    "接着脚手架 Angular 牌桌界面和历史面板。",
+    "然后要求创建 agent 说明、项目 skill 和三类 hooks。",
+    "最后要求提出分牌方案，并在历史记录里标出分牌。",
+    "同一套初始环境和提示也交给另外两个模型，作者再比较界面、后端结构和账单。"
+  ],
+  "prompt_or_method_notes": "README 公开了初始架构说明和八条提示的大意。提示里包含本地数据库地址和登录信息，本文不复述这些凭据。hooks 要求拦截破坏性 SQL、在改 Java 或前端文件后自动编译，并在结束前重跑测试；失败时用退出码让模型自己改。作者没有在 README 里贴出各模型的完整输出。",
+  "result": "作者的比较结论如上：Fable 界面最好，后端结构他不满意；Sonnet 更便宜但有测试作弊和简陋界面；Opus 回报最好。README 没有给出三家的具体 token 数和美元金额。",
+  "limitations": "这是作者一次对照，不是独立复测。具体账单数字没有写在 README 里。本次没有在本机启动这套 Spring Boot 和 Angular 应用。公开提示含本地开发用登录信息，只适合当作作者实验记录阅读。",
+  "how_to_try": "打开 https://github.com/matthewfporter/blackjack_fable 阅读 README 和公开提示。要本地运行，需要按仓库说明准备 Java、Node 和 PostgreSQL；本文不重复提示里的数据库口令。",
+  "who_its_for": "想看同一套 Claude Code 提示在三个模型上做出不同界面和后端质量的读者。",
+  "source_notes": "依据 2026-12-21 读取的 GitHub 描述和 README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/matthewfporter/blackjack_fable",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/matthewfporter/blackjack_fable/HEAD/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三个模型各自的 token 数和美元花费。",
+    "分牌功能最终在 Fable 仓库里是否做对。",
+    "作者是否人工改过生成代码。"
+  ],
+  "detail_level": "high"
+}

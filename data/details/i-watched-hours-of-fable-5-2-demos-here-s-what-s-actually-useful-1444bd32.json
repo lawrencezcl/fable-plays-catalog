@@ -1,0 +1,43 @@
+{
+  "slug": "i-watched-hours-of-fable-5-2-demos-here-s-what-s-actually-useful-1444bd32",
+  "title": "The Next New Thing：看完大量 Fable 演示后，只留下他们认为真正有用的部分",
+  "dek": "Andrew Warner 和 Jorge Sanchez 回看一批公开演示，范围包括 4K 营销视频、Blender 三维、网站重做、实体小装置、家具组装和自由职业交付。他们也讨论先用强模型规划、再让更便宜的模型执行。",
+  "overview": "频道 The Next New Thing 在 2026 年 11 月 11 日发布约 36 分 29 秒的节目。说明写：Claude Fable 5.2 正在改变设计、动画、视频和软件开发能做什么；Andrew Warner 请 Jorge Sanchez 一起看领先创作者的真实演示，并比较 Fable 与 Opus。他们看从用 Blender 做电影感三维视频、做动画网站，到设计实体产品、解决复杂组装、完成自由职业工作。说明明确提出一种做软件的方式：用最强模型做头脑风暴和规划，把计划拆成详细任务，再让更便宜的模型执行。说明还写，他们会讨论 AI 生成设计仍不够的地方、为什么转化比画面精致更重要，以及这些能力对创作者、开发者和企业意味着什么。被点名的来源视频是：Riley Brown 用 Fable 5.2 做 4K 营销片；Alex Finn 谈规划和做软件；Peter Yang 比较 Fable 和 Opus 的网站重做；Matt Wolfe 用 AI 设计实体小装置并 3D 打印；How I AI 用 Fable 5.2 解决家具组装；Greg Isenberg 把 AI 做成产品化自由职业服务。章节非常细，从视觉智能、一条提示出 4K 片、设计和动画、吉祥物和网站动画、让 AI 可视化自己的工作流、用 Python 在 Blender 里建三维、生成音乐音效和渲染、租 GPU 渲 4K、鹈鹕基准，一直到软件规划、个人代理框架、更少代理可能更好、幕僚长代理、把计划做成 Notion 任务板、带验收标准的详细任务、网站设计和转化、物理小装置的固件/三维文件/零件清单/组装手册、家具组装中的人在回路、自由职业交付、三维营销片对照、把闲置 token 用起来。本次没有字幕，不能转述两人对每一段的最终判断。",
+  "background": "这是评论和筛选节目，不是两位主持人自己的单一作品。节目由 Zapier 呈现，说明里还有资源页、人物搜索 API 和 Loggit 推广。",
+  "what_was_built": "一支长评测，用来区分演示里好看的部分和能进工作流的部分。它本身没有新做出一款可玩产品。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "对照中出现的 Opus",
+    "被讨论演示里的 Blender、Python、3D 打印等工具",
+    "章节提到的 Notion、Impeccable、Monad"
+  ],
+  "process_steps": [
+    "先反应一批视觉演示，包括 Riley Brown 的营销片。",
+    "再看软件项目为什么要先规划，以及任务板和验收标准。",
+    "比较 Peter Yang 的网站重做，并讨论好看和转化。",
+    "看 Matt Wolfe 的实体小装置，从设计到可打印产品和组装手册。",
+    "看 How I AI 的家具组装，以及人还需要留在流程里的机会。",
+    "看 Greg Isenberg 的产品化自由职业，问 AI 能否完成真实委托。",
+    "再比较三维营销片里 Opus 与 Fable 的结果。",
+    "最后回到成本和实际用法。"
+  ],
+  "prompt_or_method_notes": "说明给出的方法主张是：最强模型负责规划和拆任务，便宜模型负责执行。各被讨论视频的原提示没有在本说明里重贴。",
+  "result": "公开结果是带完整章节的长视频，以及被引用的六支原始演示链接。",
+  "limitations": "没有字幕，不能把口头评价写成已核验结论。节目有赞助和推广链接。",
+  "how_to_try": "https://www.youtube.com/watch?v=WJv6a2R7HDg 。被点名的六支来源视频链接写在该页说明里。",
+  "who_its_for": "已经被演示淹没、想知道哪些用法更接近真实工作的创作者、开发者和小团队。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=WJv6a2R7HDg",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "两人对各演示的具体评分和保留意见。",
+    "他们自己复现了多少。",
+    "「真正有用」最终落在哪几项。"
+  ],
+  "detail_level": "medium"
+}

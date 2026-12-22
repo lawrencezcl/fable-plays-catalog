@@ -1,0 +1,36 @@
+{
+  "slug": "leon-lin-两天用-fable-5-2-做出无预制模型的-fps-bc8ce86e",
+  "title": "Leon Lin 两天用 Fable 5.2 做出无预制模型的 FPS",
+  "dek": "作者称用 Fable 5.2 花两天做出第一人称射击，没有预制三维资源，看见的东西都由代码生成，并给出试玩地址。",
+  "overview": "2026-11-15，Leon Lin 发布约 45 秒、最高 3840×2160 的演示，并写明这是过去两天用 Fable 5.2 做的 FPS。试玩页标题是 Valle Morta。",
+  "background": "作者简介是 highschool | creative ai。回复里他补充了仓库、主代理和声音来源。",
+  "what_was_built": "试玩页说明这是设定在战争废墟高山河谷的第一人称僵尸生存射击，用 three.js，所有资源由代码生成。仓库描述同样写 First-person zombie survival shooter in a war-ruined alpine valley。",
+  "tools_and_models": [
+    "Claude Fable 5.2（主代理）",
+    "Opus 5.5 与 Sonnet 子代理",
+    "three.js",
+    "Vercel 试玩页"
+  ],
+  "process_steps": [
+    "作者用约两天做出可玩 FPS。",
+    "可见画面全部由代码生成，没有预制三维资源。",
+    "发布试玩地址和演示视频。",
+    "随后给出仓库，并说明声音不是代码生成：音乐是 Kevin MacLeod 的 Five Armies，按 CC BY 4.0；音效是 CC0 录音，部分拟音来自 dklon，按 CC BY 3.0。"
+  ],
+  "prompt_or_method_notes": "主帖没有提示词。作者写 Fable 5.2 是主代理，并大量使用 Opus 5.5 和 Sonnet 子代理。",
+  "result": "试玩页可打开。本次没有完整游玩，也没有打开仓库核对每个文件。",
+  "limitations": "主帖没有费用、token 或失败次数。声音来自外部素材，不是纯代码。",
+  "how_to_try": "阅读 https://x.com/LexnLin/status/2121934071429468543 ，并打开 https://valle-morta.vercel.app/ 。作者回复中的仓库是 https://github.com/Leonxlnx/valle-morta 。",
+  "who_its_for": "想看纯代码 FPS 完成度，以及主代理加子代理分工的人。",
+  "source_notes": "依据原帖、作者回复、试玩页标题与 meta 说明。未完整试玩。",
+  "sources": [
+    "https://x.com/LexnLin/status/2121934071429468543",
+    "https://valle-morta.vercel.app/"
+  ],
+  "unknowns": [
+    "提示词和两天里的迭代轮次。",
+    "费用和 token。",
+    "子代理具体负责哪些模块。"
+  ],
+  "detail_level": "medium"
+}

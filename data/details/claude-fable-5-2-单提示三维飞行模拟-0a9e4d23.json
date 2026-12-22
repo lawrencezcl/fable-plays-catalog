@@ -1,0 +1,45 @@
+{
+  "slug": "claude-fable-5-2-单提示三维飞行模拟-0a9e4d23",
+  "title": "同一段提示下的飞行模拟：作者认为飞机粗糙，结果接近更便宜的 Opus",
+  "dek": "仓库写这是 Claude Code 用 Fable 5.2 生成的浏览器飞行模拟，提示与 Opus 5.5、Sonnet 5.5 和 Haiku 5.5 完全相同。测试规则是一个提示、之后零改代码。作者的视频结论是构建快、地球更漂亮、反应好，但飞机很不讲究，结果几乎和 Opus 5.5 一样，而这个模型按 token 贵一倍。",
+  "overview": "仓库 Para-FR/claude-fable-5.2-flight-sim 的日期是 2026-11-09，effort 使用 Claude Code 默认的 medium。完整提示在 PROMPT.md。它要求用 Three.js 做一颗可绕飞的程序化行星，飞机由简单几何体组成，使用四元数，能在离地 100 米和 400 公里高度之间连续飞行。",
+  "background": "作者把这次测试写成一次性生成，不适合用来代表 Fable 擅长的数小时或数日项目。他认为这类测试 Opus 5.5 就够了。Opus 和 Sonnet 的对照构建放在另一个仓库。",
+  "what_was_built": "一个静态网页飞行模拟：起飞按钮、HUD、小地图、三种相机，以及撞地后的坠毁画面。README 写必须用本地服务器打开，因为使用了 ES 模块和 Web Worker。Three.js r170 放在 vendor 目录里。",
+  "tools_and_models": [
+    "claude-fable-5-2",
+    "Claude Code，medium effort",
+    "Three.js r170",
+    "对照模型 Opus 5.5、Sonnet 5.5、Haiku 5.5"
+  ],
+  "process_steps": [
+    "在空文件夹里一次性贴入与其他模型相同的提示。",
+    "使用默认 medium effort。",
+    "不修改模型写出的代码，直接发布。",
+    "用本地服务器打开 fable-5.2 目录并起飞。"
+  ],
+  "prompt_or_method_notes": "提示明确要求不用外部三维文件和下载贴图，目标是普通机器上 60 FPS。启动时飞机应已在海岸上空飞行。交付物包括本地运行说明，并且第一次打开控制台不能报错。",
+  "result": "作者给出的评价是有进步也有明显不足。本次没有启动模拟器复飞。",
+  "limitations": "作者结论来自他的视频观看，不是独立基准。没有费用和耗时。",
+  "how_to_try": "阅读 https://github.com/Para-FR/claude-fable-5.2-flight-sim ，按 README 进入 fable-5.2 目录后运行本地服务器。提示全文在同仓库的 PROMPT.md。",
+  "who_its_for": "想在同一段长提示下比较几款 Claude 模型一次性能做出什么飞行模拟的读者。",
+  "source_notes": "依据仓库 README 和 PROMPT.md。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/Para-FR/claude-fable-5.2-flight-sim",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Para-FR/claude-fable-5.2-flight-sim/HEAD/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "实际生成耗时和费用。",
+    "Haiku 构建是否也已公开在对照仓库。",
+    "作者视频里的具体画面问题。",
+    "60 FPS 目标是否达到。"
+  ],
+  "detail_level": "high"
+}

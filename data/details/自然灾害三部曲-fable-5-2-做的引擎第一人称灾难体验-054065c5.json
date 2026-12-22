@@ -1,0 +1,35 @@
+{
+  "slug": "自然灾害三部曲-fable-5-2-做的引擎第一人称灾难体验-054065c5",
+  "title": "自然灾害三部曲：Fable 5.2 在 Unity 里做的三段第一人称灾难体验",
+  "dek": "仓库收录 CASCADE、MESOCYCLONE 和 ZERO 三款游戏，README 写明由 Claude Fable 5.2（Ultracode）在 Unity 中完成，每段约 11 分钟，并提供 Windows 下载和源码入口。",
+  "overview": "Cryptopiy 的双语仓库把三款第一人称体验写成来自同一段视频。CASCADE 是火山灾难：喷发、坡体崩塌、海水退去，以及穿过海湾的巨型海啸，视角在灯塔旁的村庄。MESOCYCLONE 是坐在自动驾驶皮卡里迎向超级单体：陆架云、冰雹砸裂玻璃、楔形龙卷风。ZERO 是从客机舷窗看约 26 公里级小行星坠落，以及追上飞机的冲击波。",
+  "background": "README 写这些游戏由 AI 为 YouTube 评测制作，属于非商业教学项目。引擎版本写为 Unity 6000.6.0f1。仓库还提供提示词目录、操作说明和 Blender MCP 指南。",
+  "what_was_built": "三款可下载的 Windows 构建，以及对应源码目录。代码许可为 MIT，自有资产为 CC BY 4.0。README 提醒项目与所提及品牌无关。",
+  "tools_and_models": [
+    "Claude Fable 5.2（Ultracode）",
+    "Unity 6000.6.0f1",
+    "仓库中的提示词目录",
+    "Blender MCP 指南（仓库附加材料）"
+  ],
+  "process_steps": [
+    "README 把制作归属写成 Claude Fable 5.2 Ultracode 在 Unity 中完成三款体验。",
+    "仓库把实际使用的提示放在 prompts/ 目录，本次没有逐份展开。",
+    "玩家可在 Releases 下载 zip，解压后运行其中的 exe，说明称无需安装。",
+    "若要看源码，按 HOW_TO_PLAY.md 在引擎中打开对应 games 目录。"
+  ],
+  "prompt_or_method_notes": "公开 README 点名模型和 Ultracode，并把提示词放进仓库。本条不复述提示全文。",
+  "result": "三款游戏都有 Windows 下载和源码入口。本次没有下载安装包，也没有确认三款都能完整运行。",
+  "limitations": "没有在本机运行。简介中的 11 分钟来自 README，未独立计时。仓库是教学发布，不是商店游戏。",
+  "how_to_try": "打开 https://github.com/Cryptopiy/Claude-Fable-5.2-Natural-Disasters ，按 README 下载 Windows 包或阅读操作说明。",
+  "who_its_for": "想看 Fable 5.2 进入 Unity 引擎项目、并留下可下载构建的人。",
+  "source_notes": "依据仓库 README 的中英文说明。未下载构建。",
+  "sources": [
+    "https://github.com/Cryptopiy/Claude-Fable-5.2-Natural-Disasters"
+  ],
+  "unknowns": [
+    "三段体验各自的制作耗时和费用。",
+    "Ultracode 会话里人工修改了多少。",
+    "本次未验证 Windows 包是否能在当前系统启动。"
+  ],
+  "detail_level": "high"
+}

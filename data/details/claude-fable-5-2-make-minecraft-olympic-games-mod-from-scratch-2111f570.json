@@ -1,0 +1,29 @@
+{
+  "slug": "claude-fable-5-2-make-minecraft-olympic-games-mod-from-scratch-2111f570",
+  "title": "Andrew Vikuk：让 Fable 5.2 从零做 Minecraft 奥运会模组",
+  "dek": "视频简介写：作者让新的 Claude Fable 5.2 从零做了一个 Minecraft 奥运会模组，并说最终结果让他觉得很意外。模组和提示词没有直接公开，作者说点赞到 500 再发到 Discord。",
+  "overview": "视频标题是 Claude Fable 5.2 Make Minecraft Olympic Games Mod From Scratch，作者 Andrew Vikuk。章节包括 Intro、Claude Fable 5.2、Minecraft Result、Olympic Games Mod 和 Outro。",
+  "background": "简介把这次尝试写成从零开始，没有说基于已有模组。",
+  "what_was_built": "能确认的是作者声称得到了一个奥运会模组。项目种类、能否安装、用了多久，简介没有写。",
+  "tools_and_models": "简介点名 Claude Fable 5.2 和 Minecraft。",
+  "process_steps": [
+    "作者称让 Fable 5.2 从零做奥运会模组。",
+    "作者称会先介绍模型，再展示 Minecraft 里的结果。",
+    "作者称点赞达到 500 后，把模组发到自己的 Discord。"
+  ],
+  "prompt_or_method_notes": "提示词没有出现在简介里。",
+  "result": "公开结果是一条演示视频和作者的评价。模组文件本次没有拿到。",
+  "limitations": "来源薄。没有观看视频。模组下载取决于作者之后是否公开。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=CZ08069fvKQ 。简介给出的 Discord 是 https://discord.gg/d2C4HmGGfc 。",
+  "who_its_for": "适合想确认这条视频把奥运会模组归到 Fable 5.2 的读者。它不够当安装说明。",
+  "source_notes": "事实来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=CZ08069fvKQ"
+  ],
+  "unknowns": [
+    "提示词、制作时长和费用没有写。",
+    "模组包含哪些比赛项目，简介没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

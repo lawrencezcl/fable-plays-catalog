@@ -1,0 +1,39 @@
+{
+  "slug": "how-to-make-videos-with-claude-efficiently-60-less-usage-fable-5-2-8f726c08",
+  "title": "用子代理降低 Claude 用量：Fable 5.2 做主代理，做出写实和 8-bit 两版讲解片",
+  "dek": "AI Madame 发布约 13 分钟教程，题目写 60% Less Usage。简介说明这是 Higgsfield 赞助内容，并给出多代理分工：Haiku 检索、Sonnet 写提示、Opus 做动画、Fable 5.2 做最终审看。",
+  "overview": "视频发布于 2026-11-16，时长 766 秒。简介写：Fable 5.2 作为主代理，把较容易的工作交给更便宜的 Claude 子代理。Higgsfield MCP 让 Claude 调用超过 35 个图像、视频和音频模型，一次对话可以完成脚本、画面、配音和剪辑。每条讲解片做两种风格：写实版用 Higgsfield 的视频生成模型渲染，8-bit 版由 Claude 直接写代码。",
+  "background": "标题把节省用量写成 60%。简介本身没有把这个百分比的计算过程写出来，只说子代理做常规工作时，Fable 5.2 视频项目花费会低很多。",
+  "what_was_built": "教程视频，开头展示完成的写实版和 8-bit 版讲解片，后面还有一条加餐短视频。页面没有给出成片的独立下载地址。",
+  "tools_and_models": "Claude Fable 5.2、Haiku、Sonnet、Opus、Higgsfield MCP、Seedance 2.5、Shorts Studio。作者还提供 multi-agent 和 explainer video 两个 skill 链接。",
+  "process_steps": [
+    "先看完成的写实版和 8-bit 版讲解片。",
+    "介绍 Fable 5.2 与 Higgsfield。",
+    "打开 Higgsfield MCP 页面和 Shorts Studio 模板。",
+    "把 Higgsfield MCP 接到 Claude，并选择 Fable 5.2。",
+    "设置 Claude 子代理以降低用量。",
+    "按讲解片流程制作。",
+    "比较写实管线和 8-bit 管线的积分成本。",
+    "说明哪个代理做了哪一步。",
+    "分别展示 8-bit 成片、写实成片和加餐短视频。",
+    "介绍 Higgsfield 套餐和黑色星期五折扣。"
+  ],
+  "prompt_or_method_notes": "简介给出分工，但没有贴各代理的完整提示。60% 这个数字出现在标题，简介没有给出测算表。",
+  "result": "公开页确认做出了两种风格的讲解片。查阅时播放约 2014。视频明确标注赞助。",
+  "limitations": "节省比例、积分消耗和成片质量都需要看正片或作者 skill 页核对。本文没有看完视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=c--aJ8OTrEo 。作者给出的 skill 页：https://skill-manager.ai-madame.academy/s/explainer-video-production 和 https://skill-manager.ai-madame.academy/s/multi-agent-orchestrator 。",
+  "who_its_for": "想用 Claude 子代理做讲解短视频，并关心用量分配的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=c--aJ8OTrEo",
+    "https://skill-manager.ai-madame.academy/s/explainer-video-production",
+    "https://skill-manager.ai-madame.academy/s/multi-agent-orchestrator"
+  ],
+  "unknowns": [
+    "60% 用量节省如何计算",
+    "各子代理的具体提示",
+    "积分和费用数字",
+    "成片独立地址"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "cayley-067d106f",
+  "title": "Cayley：浏览器里的飞行模拟，按手册核对九种飞机，模型署名来自第三方目录",
+  "dek": "可玩页和 GitHub README 详细写了升力线机翼、叶素螺旋桨、实时天气和全球地形，但没有写出 Fable。Fable List 把作品记为 @lionel_mora 用 Claude Fable 5.2 做成，并称是一夜一次完成。",
+  "overview": "可玩页标题是 Cayley，说明这是浏览器标签页里的飞行模拟：升力线机翼、叶素螺旋桨、实时天气、整个星球，每架飞机都按自己的手册飞过。打开时能看到 Cessna 172S、Sion LSGS 机场，以及黎明到夜晚、晴到风暴等选项。",
+  "background": "目录作者写作 Lionel Mora / lauramionel。作者原帖本次没有直接读到。Fable List 写：作品由 @lionel_mora 用 2026-11-09 发布的 Claude Fable 5.2 做成，按 X 上的赞数在游戏类中排第 51，共 152 项，收录日 2026-11-13。该站还写作者没有公布提示，页面上的提示是根据源码反推的，因此不能当作作者原文。",
+  "what_was_built": "一个静态站点飞行模拟。没有构建步骤、没有素材、没有插件。九种飞机各自按公开几何建模，并无头对照手册：223 项检查中有 213 项落在容差内，未通过的项目公布在 validation.html。",
+  "tools_and_models": "实现使用普通 JavaScript 模块、WebGL 2 和 three.js r184。声音全部合成，发动机走 AudioWorklet。Fable 5.2 的署名来自 Fable List，不来自 README。",
+  "process_steps": [
+    "飞行模型是 240 Hz 步进的六自由度刚体，由飞机定义文件自己建出来。",
+    "机翼是 40 段升力线，每段是马蹄涡，并在其他翼段的下洗中飞行。",
+    "螺旋桨按桨叶计算：每片桨叶十个站位，推力和扭矩从桨叶得出。",
+    "九种飞机分别对照手册数字；只有真正不确定的气动参数才在物理范围内调整，对不上的就记为未通过。",
+    "系统层模拟结冰、真空泵失效、磁罗盘误差、电气、燃油和可注入的故障。",
+    "地形使用真实高程和卫星影像，建筑、水面和林地来自 OpenStreetMap。",
+    "天气来自 Open-Meteo，太阳位置按日期、时间和地点计算。",
+    "无线电导航使用真实台站数据；ILS 频率是模拟器自编的，README 明确写不是真实频率。"
+  ],
+  "prompt_or_method_notes": "README 没有提示词。Fable List 的反推提示不能当作作者方法。README 写测试在 Node 20 或更新版本上运行，且不需要额外软件包。",
+  "result": "可玩页和仓库可打开。README 写明这不是训练设备，也不能用于真实导航。作者还写：飞机没有由飞行员飞过，数字只能说明性能接近手册，不能说明手感正确。本次没有实际起飞。",
+  "limitations": "模型署名是第三方目录的说法。没有 ATC、其他交通或飞行计划。默认影像是每像素 10 米。建筑高度在地图缺失时是估计值。",
+  "how_to_try": "打开 https://lauramionel.github.io/cayley-flight-simulator/ 。仓库 https://github.com/lauramionel/cayley-flight-simulator 。目录页 https://fablelist.000ooo.ooo/w/cayley-flight-simulator/ 。",
+  "who_its_for": "想看浏览器飞行模拟如何按手册核对，并且需要把模型署名和仓库原文分开的人。",
+  "source_notes": "依据可玩页、仓库 README 和 Fable List。作者原帖未读到。",
+  "sources": [
+    "https://lauramionel.github.io/cayley-flight-simulator/",
+    "https://github.com/lauramionel/cayley-flight-simulator",
+    "https://fablelist.000ooo.ooo/w/cayley-flight-simulator/"
+  ],
+  "unknowns": [
+    "作者原帖原文",
+    "是否确由 Fable 5.2 一夜完成",
+    "提示词",
+    "制作费用"
+  ],
+  "detail_level": "source-read"
+}

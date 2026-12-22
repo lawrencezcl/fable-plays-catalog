@@ -1,0 +1,35 @@
+{
+  "slug": "fundamental-research-labs-用-fable-5-2-从-10-k-填预测模型并核对加总错误-4447c9ec",
+  "title": "Fundamental Research Labs：Fable 5.2 从 10-K 填预测模型，并发现分区数字加总对不上",
+  "dek": "Jeffrey Liu 在发布页引语里写：模板没说明某项指标该用申报数还是计算数，模型从单元格格式推断作者意图，并发现分区数字加总不等于申报总额。",
+  "overview": "Anthropic 发布页转载了 Fundamental Research Labs 技术成员 Jeffrey Liu 的评价。他描述的一项任务是：把一家公司 10-K 里的财务数字填进预测模型。模板没有写清某项指标应当使用报告数字还是计算数字。",
+  "background": "这段话被放在研究和分析测试者评价里。说话人是 Member of Technical Staff Jeffrey Liu。",
+  "what_was_built": "公开文字没有给出公司名称、表格或预测模型文件。能核对的是过程描述和结果说法：模型从单元格格式推断意图，抓住分区数字加总与申报总额不一致，并且每个单元格都填对。作者把这类判断写成得分原因：他们的评测上是 91%，下一个最好的模型是 86%。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "公司 10-K 申报文件",
+    "对方的预测模型模板和内部评测"
+  ],
+  "process_steps": [
+    "任务要求从 10-K 提取财务数字并填入预测模型。",
+    "模板没有规定某项指标用申报数还是计算数。",
+    "模型根据单元格格式推断该怎么填。",
+    "它发现分区数字加总对不上申报总额。",
+    "作者称每个单元格都填对了。"
+  ],
+  "prompt_or_method_notes": "引语没有贴提示词，也没有说明评测题目数量。",
+  "result": "机构公开说法是这次任务全部单元格正确，评测分数 91%，高于下一个最好模型的 86%。",
+  "limitations": "这是发布页转载的单方评价。没有原始表格，无法独立复核加总错误或分数。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 中 Fundamental Research Labs 的引语。",
+  "who_its_for": "想核对这条财务建模评价原文的人。",
+  "source_notes": "依据 Anthropic 发布页上的 Jeffrey Liu 引语。",
+  "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "是哪一家公司的 10-K。",
+    "评测共有多少题。",
+    "下一个最好的模型是哪一个。"
+  ],
+  "detail_level": "medium"
+}

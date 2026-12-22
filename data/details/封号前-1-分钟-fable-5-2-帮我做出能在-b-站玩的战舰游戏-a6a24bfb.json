@@ -1,0 +1,42 @@
+{
+  "slug": "封号前-1-分钟-fable-5-2-帮我做出能在-b-站玩的战舰游戏-a6a24bfb",
+  "title": "封号前一分钟：B 站只给出战舰游戏试玩链接",
+  "dek": "地图饼用 54 秒视频说，账号受限前用 Fable 5.2 做出能在 B 站玩的战舰游戏。简介只有试玩地址，没有制作步骤。",
+  "overview": "B 站视频 BV1vUW66NErW，作者地图饼，时长 54 秒。标题写：在封号前 1 分钟，fable5.2 帮我做出的在 B 站就能玩的战舰游戏。简介只有一句“在这里”，并给出 https://www.bilibili.com/toy/history-museum/index.html 。",
+  "background": "标题把时间压力写成“封号前 1 分钟”，但简介没有解释账号为何受限，也没有说明游戏规则。",
+  "what_was_built": "作者称为可在 B 站小玩具页直接玩的战舰游戏。试玩页的具体玩法本次没有打开核验。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "B 站小玩具页面"
+  ],
+  "process_steps": [
+    "作者称在账号受限前用 Fable 5.2 做出游戏。",
+    "作者把可玩地址写在简介里。",
+    "公开文字没有给出提示、迭代或部署步骤。"
+  ],
+  "prompt_or_method_notes": "没有可读的提示或制作说明。",
+  "result": "公开结果是一条短视频和一个试玩链接。",
+  "limitations": "54 秒内容未转写。标题里的“战舰”与链接路径中的 history-museum 是否同一作品，简介没有解释。",
+  "how_to_try": "看 https://www.bilibili.com/video/BV1vUW66NErW ，再打开简介中的试玩页。",
+  "who_its_for": "只想找到这条中文短演示及其试玩入口的读者。",
+  "source_notes": "依据 2026-12-21 读取的 B 站标题、时长和简介。",
+  "sources": [
+    {
+      "url": "https://www.bilibili.com/video/BV1vUW66NErW",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.bilibili.com/toy/history-museum/index.html",
+      "role": "demo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "游戏规则和操作。",
+    "提示原文。",
+    "是否一次生成。",
+    "封号说法的具体经过。"
+  ],
+  "detail_level": "thin"
+}

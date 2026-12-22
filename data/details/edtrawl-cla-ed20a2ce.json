@@ -1,0 +1,41 @@
+{
+  "slug": "edtrawl-cla-ed20a2ce",
+  "title": "EdTrawl-cla：Fable 5.2 在 Claude Code 里编排的平行构建",
+  "dek": "kleinbuild 把同一份加州教师求职规格交给 Claude Code，由 Fable 5.2 编排代理做出命令行工具，用来对照自己手写的版本。",
+  "overview": "仓库说明写这是实验性平行构建：完全在 Claude Code 中完成，代理编排由 Fable 5.2 负责，用来看 AI 驱动开发和人手写出的 edtrawl 有何不同。工具本身帮助加州教师按通勤距离查找教学岗位，数据来自州政府公立学校名单和 edjoin.org 招聘启事。",
+  "background": "公开过程文档要求作者先自己做到 Phase 2，再启动平行构建，避免被模型的选择带着走。Claude Code 只拿到规格，不拿作者的数据库设计或中间代码。计划文件写隔离规则：平行构建的代理不得读取手写仓库。",
+  "what_was_built": "一个 Python 命令行工具。首次运行做四步设置：家的位置、搜索半径、离线公式或道路车程、可选的一条已知通勤。之后每天只展示新岗位，用户可保留、丢弃或跳过。还能搜索、查学校、标记已申请、生成单文件地图页。车程全部标成估计值，并加上常见高峰系数。",
+  "tools_and_models": [
+    "Claude Fable 5.2（GitHub About：agent orchestration）",
+    "Claude Code",
+    "Python 3.11 以上，构建测试用 3.12",
+    "加州教育部公立学校名单",
+    "edjoin.org",
+    "US Census geocoder",
+    "OSRM / OpenStreetMap",
+    "FHWA Urban Congestion Report，2026 年 7 月至 9 月"
+  ],
+  "process_steps": [
+    "作者先写平行构建说明：Claude Code 只拿规格，不拿手写代码。",
+    "平行构建从 Wave 0 的规格、计划和忽略规则开始，提交记录显示 11 月 16 日到 18 日共 9 次提交。",
+    "后续提交依次覆盖结构与配置、加载与通勤与招聘抓取、匹配与搜索与离线公式、引导设置与每日筛选、地图页与 README、试玩后的修补、测试没抓住的缺陷与文档。",
+    "最后一次提交补上 Windows 缺少 tzdata 时的报错和依赖说明。",
+    "README 用一次记录下来的首次运行说明设置流程：加载 2025-26 的 9,946 所学校，首次运行约 95 秒。"
+  ],
+  "prompt_or_method_notes": "过程文档贴出完整规格提示，要求 SQLite 分身份表和年度快照、幂等导入、高峰车程缓存、抓取招聘、岗位与学校模糊匹配。计划文件记录模型自己的决定：不用商业路况 API，改用 OSRM 加联邦拥堵指数，再用用户已知的一条通勤校正。README 说明离线公式不能看见海湾、山脉或高速。",
+  "result": "仓库给出可运行的命令行工具和很长的使用说明。记录的首次运行里，20 英里内有 472 所公立学校。离线公式相对道路时间的误差表写在 README 里，城镇和乡村误差更大。本次没有运行程序，也没有重做校准。",
+  "limitations": "README 写明车程不是实时路况，高峰设置只拟合了很少几条回忆出来的路程。GitHub About 把编排归到 Fable 5.2，README 正文主要讲产品用法。本次没有打开手写版 edtrawl 做对照。",
+  "how_to_try": "打开 https://github.com/kleinbuild/edtrawl-cla ，按 README 在同一文件夹运行 python edtrawl.py。",
+  "who_its_for": "想看 Fable 5.2 如何在完整规格下做实用工具，并留下平行构建过程文档的人。",
+  "source_notes": "依据仓库首页、About、README、提交列表、04_claude_code_parallel_build.md 和 PLAN.md。未运行 CLI。",
+  "sources": [
+    "https://github.com/kleinbuild/edtrawl-cla",
+    "https://github.com/kleinbuild/edtrawl-cla/commits/main"
+  ],
+  "unknowns": [
+    "平行构建实际花费的时间和费用。",
+    "作者手写版与这一版的完整对照结论。",
+    "各次提交里 Claude 与作者各自改了什么。"
+  ],
+  "detail_level": "high"
+}

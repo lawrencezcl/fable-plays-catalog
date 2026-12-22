@@ -1,0 +1,45 @@
+{
+  "slug": "i-gave-claude-and-chatgpt-2-hours-to-build-the-same-game-fcbf435c",
+  "title": "Max Blade：给 Fable 5.2 和 GPT-6.3 Astra 各两小时做同一款游戏",
+  "dek": "公开视频简介写：同一台 Mac、同一提示、同一概念图，每轮正好两小时，双方都开最高 effort，代码零人工。三轮三个类型，作者在计时结束后才第一次试玩六款成品。",
+  "overview": "YouTube 视频《I gave Claude and ChatGPT 2 hours to build the same game》由 Max Blade 发布。简介写视频由 Higgsfield 赞助。比较对象是 Claude Code 中的 Fable 5.2 和 Codex 中的 GPT-6.3 Astra。章节包括 Fable 5.2 vs GPT-6.3 Astra、三轮游戏、制作方法、赞助段、四小时之后，以及最终结论。本次没有观看完整成片，也没有拿到字幕。",
+  "background": "简介把实验写成公平对照：同一提示、同一概念图、同一台 Mac、每轮两小时。因为每周用量上限，三轮分在不同会话里完成。视频时长与播放页计数本次未单独作为事实展开；可核对的是标题、简介、章节和作者自己列出的 token 与费用。",
+  "what_was_built": "三轮分别是：Kaiju Lunch Break，Unreal Engine 5.9，一只巨大怪物有 90 秒午休去拆一个街区并吃掉甜甜圈；North Pole Position，Godot 4.7，八辆雪地摩托、一座 7.5 公里的山、没有圈数，要把别人撞下雪橇；Chime Yard，Godot 4.7，阴郁夜景地图上对机器人的第一人称射击。双方都从同一套概念图和 8K 资产表出发，图来自 Nano Banana 3，参考动作片段来自 Kling 4.0，都经 Higgsfield MCP 生成，合计 71 张图、其中 30 张为 8K。双方都写 Blender 代码把资产表做成 3D 模型，并从动作片段里取关键姿势来做游戏内动画。作者写明为了公平，没有使用 Higgsfield 的 3D 生成器。",
+  "tools_and_models": [
+    "Claude Fable 5.2（Claude Code）",
+    "GPT-6.3 Astra（Codex）",
+    "Unreal Engine 5.9",
+    "Godot 4.7",
+    "Blender",
+    "Higgsfield MCP",
+    "Nano Banana 3",
+    "Kling 4.0"
+  ],
+  "process_steps": [
+    "给两个模型同一提示、同一概念图和同一资产表。",
+    "每轮正好两小时，最高 effort，零人工代码。",
+    "时间到就停，作者在镜头前第一次试玩。",
+    "三轮分别使用 Unreal 与 Godot。",
+    "作者在简介里列出各轮 token 和按标准 API 价折算的费用。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出完整提示原文。作者强调双方跑的是订阅计划，不是按量 API；视频里的美元数字是各轮 token 按标准 API 等价价格折算。第二轮 Fable 在第 82 分钟碰到账户上限并换了账户，打断了它的声音打磨助手。第三轮计分结束后，作者让 Astra 把机器人难度调低，只为看看击杀是什么感觉，并写明这一段不计入评测。",
+  "result": "作者在简介里给出的数字是：第一轮 Fable 5.37 亿 token、折合 349 美元，Astra 4.44 亿 token、标准价 252 美元、按其实际 fast 档 504 美元；第二轮 Fable 3.64 亿、210 美元，Astra 4.13 亿、248 / 497 美元；第三轮 Fable 5.61 亿、311 美元，Astra 4.52 亿、259 / 518 美元。合计 Fable 14.6 亿 token、约 870 美元 API 等价，Astra 13.1 亿 token、约 759 美元标准价或约 1518 美元按其实际 fast 档。这些是作者页面上的数字，本次没有独立核验。简介最后问观众是否也对两边差距感到意外，但没有在文字里写出谁赢了哪一轮。",
+  "limitations": "没有字幕，胜负、手感和具体缺陷只能看视频，不能从简介补写。费用是作者按 API 等价价格估算。赞助来自 Higgsfield，而资产图也经其 MCP 生成。本次没有试玩六款游戏。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=kdPVsg9dUck 。简介还链到作者的 Katana、成绩页 slopmaxing.com 和 Discord。游戏本身是否公开发布，简介没有给出试玩地址。",
+  "who_its_for": "想看同一提示、限时两小时、跨引擎对照 Fable 5.2 与 GPT-6.3 Astra 的读者。",
+  "source_notes": "YouTube 观看页直接抓取曾遇到限制；标题、简介和章节来自随后取得的公开视频元数据。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=kdPVsg9dUck",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三轮各自的胜负和作者在视频里的具体评语。",
+    "完整提示原文。",
+    "六款游戏是否公开可玩。",
+    "作者实际支付的订阅费用，而不是简介里的 API 等价价格。"
+  ],
+  "detail_level": "medium"
+}

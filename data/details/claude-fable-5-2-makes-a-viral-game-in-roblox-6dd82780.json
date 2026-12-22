@@ -1,0 +1,30 @@
+{
+  "slug": "claude-fable-5-2-makes-a-viral-game-in-roblox-6dd82780",
+  "title": "Boxy 让 Fable 5.2 做一款可能走红的 Roblox 游戏",
+  "dek": "Boxy 的视频简介写：他挑战 Claude Fable 5.2 做一款会走红的 Roblox 游戏，并认为结果对人工智能来说还不错。试玩地址指向 Roblox 游戏 OBJECTS ARE ALIVE。简介没有写步骤。",
+  "overview": "视频标题是 Claude Fable 5.2 Makes a Viral Game in Roblox，作者 Boxy。简介只有一句挑战说明，外加试玩链接和 ForgeGUI 推广。",
+  "background": "作者请观众如果觉得游戏可能走红就留言。这是展示向视频，不是教程。",
+  "what_was_built": "能确认的是一款可在 Roblox 打开、名为 OBJECTS ARE ALIVE 的游戏，以及作者把它归到这次 Fable 5.2 挑战。玩法和完成度简介没有写。",
+  "tools_and_models": "简介点名 Claude Fable 5.2。试玩在 Roblox。",
+  "process_steps": [
+    "作者称自己挑战 Claude Fable 5.2 制作一款会走红的 Roblox 游戏。",
+    "作者称结果对人工智能来说还不错。",
+    "简介给出游戏试玩地址。"
+  ],
+  "prompt_or_method_notes": "没有提示词，没有制作步骤。",
+  "result": "公开结果是一条视频和一个 Roblox 游戏页。游戏是否已经走红，简介没有给数据。",
+  "limitations": "来源很薄。没有观看视频，也没有进入游戏。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=ESg48eRmMDU 。试玩 https://www.roblox.com/games/103742649704075/OBJECTS-ARE-ALIVE 。",
+  "who_its_for": "适合想找到这款被公开归到 Fable 5.2 的 Roblox 游戏并自己打开的人。",
+  "source_notes": "事实来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=ESg48eRmMDU",
+    "https://www.roblox.com/games/103742649704075/OBJECTS-ARE-ALIVE"
+  ],
+  "unknowns": [
+    "制作步骤、提示词、耗时和费用没有写。",
+    "游戏当前是否仍与视频版本一致，简介没有写。",
+    "本次没有进入游戏，也没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

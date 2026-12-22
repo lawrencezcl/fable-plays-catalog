@@ -1,0 +1,54 @@
+{
+  "slug": "nightshift-fable-5-2-在-claude-code-里无人手写的雨夜高速赛车-af4d0804",
+  "title": "NIGHTSHIFT：Fable 5.2 带 Opus 子代理做成的雨夜高速，作者一行代码没写",
+  "dek": "仓库说明写游戏由 Claude Code 里的 Fable 5.2 以 extra-high 完成，并拆给 Opus 5.5 子代理。作者只报 bug，工作时间约 16 小时 36 分。",
+  "overview": "GitHub 仓库 EddizEge/nightshift-fable 的 README 把 NIGHTSHIFT 写成可在浏览器运行的电影感夜驾：一辆无品牌现代跑车走在无尽雨夜高速上，穿车流、开氮气，并要熬过两段脚本场面，直到车毁。技术栈是 TypeScript、Vite、Three.js（WebGL2）、Rapier 碰撞物理、自定义 GLSL，以及运行时合成的 Web Audio。页面加载后不再发网络请求。制作段写：游戏由 Claude Fable 5.2 以 extra-high effort 在 Claude Code 里写成代理，提示与交给 Gemini 4 Carbon 做对照的那条长提示相同。没有人写过代码。Fable 规划工作，把一部分拆给 Opus 5.5 子代理，写完全部系统，自建浏览器测试架，并自己在真浏览器里检查。",
+  "background": "作者另有对照长文，日期 2026-11-11，标题 NIGHTSHIFT, built twice。长文写 11 月 10 日把同一条长提示交给两个代理：浏览器驾驶游戏，雨夜高速，three.js，含车流、碰撞物理和两段脚本场面，并且各自用 Blender 的 Python 从零建模玩家车。Gemini 大约 2 小时 8 分，Fable 大约 16 小时 36 分。作者两边都没写一行代码。长文强调这不是基准：各只跑了一次，设置也不同。",
+  "what_was_built": "README 列出的系统包括：偏街机的载具模型（120 Hz 固定步）、湿路抓地、换道辅助、手刹、氮气、完整度条；220 米一块的程序路，四车道加应急车道，城市、工业、斜拉桥、隧道和无灯乡村段；八种交通车；按距离和速度计分；碰撞后交给 Rapier 翻滚并带慢动作。两段场面分别是油罐车连环追尾，以及天桥上油罐车冲破护栏掉到玩家车道。渲染含湿路平面反射、雨、闪电、泛光等。有 LOW 到 ULTRA 四档和动态分辨率。",
+  "tools_and_models": [
+    "Claude Fable 5.2（extra-high / xhigh）",
+    "Claude Code",
+    "Claude Opus 5.5 子代理",
+    "TypeScript / Vite / Three.js",
+    "Rapier",
+    "Blender Python 车辆脚本",
+    "对照方：Gemini 4 Carbon（Antigravity CLI，High）"
+  ],
+  "process_steps": [
+    "作者把同一条长提示分别交给 Gemini 4 Carbon 和 Fable 5.2。",
+    "Fable 在 Claude Code 里规划模块如何交接，再分波派出子代理做渲染、物理、交通、天气、音频和界面。",
+    "Fable 用 Blender Python 脚本从零建模玩家车。",
+    "Fable 自建浏览器测试架并自行检查；作者只报告自己玩到的 bug，由 Fable 找根因并修复。",
+    "工作时间只计代理实际在跑的时间；中间停顿是额度用尽。",
+    "公开仓库后来另加了 GitHub Pages 工作流、LICENSE，以及这段制作说明；内部笔记和代理指令文件没有放进这份公开副本。"
+  ],
+  "prompt_or_method_notes": "README 没有贴出长提示全文。对照长文给出费用估计：Gemini 约 10 美元，所用单价来自第三方站点；Fable 日志显示 236 美元，但有两轮中断没进日志，作者估计真实数字略高于 300 美元。长文写 Fable 游戏代码 119 个文件、35,831 行，玩家车 129,824 三角面。作者提醒，代码更多不等于游戏更好。",
+  "result": "公开结果是可本地运行的 Fable 版 NIGHTSHIFT，以及作者站点上的可玩构建。README 在一台 RTX 4060 Ti、Ryzen 7 5700X、1920×1080 上给出旧玩家车时的帧率表：LOW 377、MEDIUM 226、HIGH 211、ULTRA 180。换上项目自己的车后，作者写大约比旧构建慢 5% 到 10%，HIGH 除外。对照长文里作者用另一套测量，也给出两款游戏的粗帧率范围，并说那些数字更说明测量方式。",
+  "limitations": "README 写只在 Windows 11 桌面 Chrome 测过；没有手柄和触控。性能只在一张桌面 GPU 上量过。已知缺口还包括：停下的车流不会倒车让路，玩家车没有可见驾驶员和变形，乡村无灯段细节最少。仓库写游戏尚未发布到任何地方，文中部署段只是说明。",
+  "how_to_try": "读仓库 https://github.com/EddizEge/nightshift-fable 。本地需 Node.js 22+：npm install 后 npm run dev。对照长文：https://lab.edizegemercan.com/posts/nightshift-gemini-4-carbon-vs-claude-fable-5-2/ 。",
+  "who_its_for": "想看“同一提示、两个模型、作者不写代码”的浏览器赛车对照，并核对耗时和费用估计的人。",
+  "source_notes": "依据 2026-12-21 读取的 GitHub README，以及作者对照长文。目录主来源是该仓库。帧率和费用都按作者自己的限定转述。",
+  "sources": [
+    {
+      "url": "https://github.com/EddizEge/nightshift-fable",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/EddizEge/nightshift-fable/main/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://lab.edizegemercan.com/posts/nightshift-gemini-4-carbon-vs-claude-fable-5-2/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "长提示全文。",
+    "中断两轮各自消耗多少。",
+    "其他硬件和浏览器上的表现。"
+  ],
+  "detail_level": "high"
+}

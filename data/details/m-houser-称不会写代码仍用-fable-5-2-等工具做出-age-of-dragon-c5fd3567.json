@@ -1,0 +1,39 @@
+{
+  "slug": "m-houser-称不会写代码仍用-fable-5-2-等工具做出-age-of-dragon-c5fd3567",
+  "title": "M. Houser：称不会写代码，仍用 Fable 5.2 等工具做出 Age of Dragon",
+  "dek": "作者称自己不会写代码，却用几天从零做出这款游戏，并说体量约为 Skyrim 的两倍。帖子标了付费合作。",
+  "overview": "2026-11-11 的主帖写工具包括 Fable 5.2、Opus 5.5、Tesana、Three.js、Tripo 和 Blender。所见所闻被写成代码（210 亿以上 token）和三维模型。作品名 AOD - Age of Dragon。",
+  "background": "作者在回复里写，两个月前辞职，花掉最后 1400 美元来做，现在在 Tesana 全职用 AI 做游戏。主帖写做法和统计在评论里，线程标 1/5。",
+  "what_was_built": "作者描述一座 12×12 公里的岛，约等于 Skyrim 地图的两倍；6 个区域、79 个地点、9 个地下城；步行穿越约 45 分钟，骑龙不到 4 分钟。地标先有绘画或概念图，再变成可走到的地方。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Tesana",
+    "Three.js",
+    "Tripo",
+    "Blender",
+    "ElevenLabs（经 fal）"
+  ],
+  "process_steps": [
+    "作者从零开始做开放世界角色扮演。",
+    "角色、生物、城堡和道具用 Tripo 生成；一条回复写这里有 60 个未清理的原始模型，另一条写项目里超过 400 个独特模型。",
+    "再让 Claude 在 Blender 里绑定：共用一套骨架，并按体重重定时动作库。",
+    "声音走 ElevenLabs：544 句配音、772 个音效、37 首定制音乐。",
+    "作者把评论循环称为关键，写 25 轮、19347 张截图。"
+  ],
+  "prompt_or_method_notes": "评论循环的具体提示没有以可复制全文出现在已抓取文字里。若干回复带有 Tripo 邀请链接。",
+  "result": "帖子和演示画面公开。这些规模、时间和费用都是作者自述，本次没有进入游戏核验。",
+  "limitations": "付费合作。没有公开仓库。模型分工、210 亿 token 和“两倍 Skyrim”都未独立核验。",
+  "how_to_try": "阅读 https://x.com/M__Houser/status/2120253236309569696 及其作者回复。",
+  "who_its_for": "想看非程序员如何公开描述多工具做大型游戏的人。",
+  "source_notes": "依据主帖和作者线程回复的可见文字。未玩游戏，未打开后续 11 月 18 日说明视频。",
+  "sources": [
+    "https://x.com/M__Houser/status/2120253236309569696"
+  ],
+  "unknowns": [
+    "Fable 与 Opus 各自写了哪些部分。",
+    "游戏能否公开游玩。",
+    "1400 美元里各项工具各花多少。"
+  ],
+  "detail_level": "high"
+}

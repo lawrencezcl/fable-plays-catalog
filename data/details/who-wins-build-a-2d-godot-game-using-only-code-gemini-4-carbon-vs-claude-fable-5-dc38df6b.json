@@ -1,0 +1,43 @@
+{
+  "slug": "who-wins-build-a-2d-godot-game-using-only-code-gemini-4-carbon-vs-claude-fable-5-dc38df6b",
+  "title": "同一提示做 Godot 跑酷：Gemini 更快更便宜，Fable 含追问后到约 89 美元",
+  "dek": "JC BuenaVentura 给 Gemini 4 Carbon High 和 Fable 5.2 Max 同一提示和两段参考视频，要求只用代码在 Godot 里做变形无尽跑酷。简介列出时间和 API 费用。",
+  "overview": "YouTube 视频 Wjz-9shPits，作者 JC BuenaVentura，目录日期 2026-11-12，由 Higgsfield 赞助。简介说两边拿到同一提示和同样两段参考视频，要在 Godot 里完全用代码做一款二维变形无尽跑酷，不下载任何素材。参考视频用 Higgsfield 的图生视频做成：Seedance 2.5，30 秒，16:9，480p，每段 90 credits，来自三张概念图。Gemini 在 Antigravity 上以 Turbo 运行。两款游戏分别叫 Solstice Shift（Gemini）和 Lumigami（Fable），都可在 itch 试玩。",
+  "background": "章节覆盖想法和参考图如何形成、如何用 Higgsfield 做参考视频、两边拿到的提示、Gemini 做出什么、角色起初为何对不上参考、Fable 做出什么、各用多久花多少，以及折纸或狐狸哪版更好。",
+  "what_was_built": "两款只用代码做成的 Godot 游戏。简介写 both built 100% from code in Godot。",
+  "tools_and_models": [
+    "Gemini 4 Carbon High",
+    "Claude Fable 5.2 Max",
+    "Godot",
+    "Godot MCP（标题）",
+    "Antigravity Turbo",
+    "Higgsfield Seedance 2.5"
+  ],
+  "process_steps": [
+    "先做三张概念图，再用 Higgsfield 生成两段参考视频。",
+    "给两个模型同一提示和同一参考。",
+    "Gemini 在 Antigravity Turbo 上生成 Solstice Shift。",
+    "Fable 5.2 以 Max 生成 Lumigami。",
+    "Fable 还有一轮 follow-up。",
+    "作者比较时间和费用，并问哪版更好。"
+  ],
+  "prompt_or_method_notes": "简介说免费提示和两款游戏代码在外部社区页，本次没有打开该页核对提示全文。",
+  "result": "简介数字：Gemini 首次构建 46 分 48 秒，约 800 万 token，介绍价 3.46 美元，标准价 6.91 美元。Fable 首次构建 2 小时 17 分，8990 万 token，55.40 美元。Fable 含追问后 3 小时 27 分，89.18 美元。这些是作者页面数字，本次没有独立核验。",
+  "limitations": "受赞助。谁更好要看视频，简介没有宣布。参考视频消耗的 Higgsfield credits 没有折成美元。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Wjz-9shPits 。试玩：https://the-ai-vice.itch.io/solstice-shift 与 https://the-ai-vice.itch.io/lumigami 。",
+  "who_its_for": "想看同一提示下两个模型做二维 Godot 游戏的时间和费用对照的人。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介、章节和数字表。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=Wjz-9shPits",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示全文。",
+    "作者最终更推荐哪一款。",
+    "追问具体改了什么。"
+  ],
+  "detail_level": "high"
+}

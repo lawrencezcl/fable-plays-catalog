@@ -1,0 +1,36 @@
+{
+  "slug": "enter-the-matrix-7abffa96",
+  "title": "Enter the Matrix：Fable 5.2 用聊天做成的本地摄像头代码雨",
+  "dek": "仓库写整个工具由 Claude Fable 5.2 根据聊天做成，没有人手写代码。摄像头或视频在浏览器本地变成可旋转的三维绿色字形云。",
+  "overview": "noclipepe 的项目把任意摄像头画面或视频，实时变成《黑客帝国》式下落绿字，而且是三维的。试玩页写明摄像头和视频不离开设备，没有上传、账号、Cookie 或追踪；只有模型文件从公共 CDN 下载。",
+  "background": "作者写这是给浏览器做的开源小工具，与华纳或《黑客帝国》无关。GitHub 仓库创建于 2026-12-05，许可证 MIT。",
+  "what_was_built": "可以用摄像头，也可以把视频文件拖进页面。人像从画面里抠出，补上深度，再重建成可用鼠标旋转的下落字形云。脸部字形更密、更小，并提高对比，以便认出是谁。背景用同样的代码做成较暗的一层，人移动后仍记得房间。跟踪不稳时字形会短暂滞后，而不是直接坏掉，另有 GLITCH 按钮可手动触发。页面可保存片段或 PNG。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "three.js",
+    "MediaPipe Tasks Vision",
+    "Transformers.js 与 Depth Anything"
+  ],
+  "process_steps": [
+    "作者用一条起始提示，再加几轮反馈。",
+    "仓库写模型时间大约 25 分钟，API 等价费用大约 13 美元。",
+    "同一提示也拿去和 GPT-6.2 Astra 比赛，作者写 Fable 的版本胜出，并成为现在这个工具。",
+    "成品是单个 index.html，摄像头需要 localhost 或 https。"
+  ],
+  "prompt_or_method_notes": "仓库没有贴出完整提示词。能核对的是：全部由聊天完成，人手没有写代码；以及本地运行、库和模型首次从 CDN 加载。",
+  "result": "试玩页和开源仓库都在。作者给出时间和费用，但没有公开逐轮对话。",
+  "limitations": "本次没有打开摄像头实测。费用是作者写的 API 等价数字。",
+  "how_to_try": "打开 https://noclipepe.com/matrix/ 。源码在 https://github.com/noclipepe/enter-the-matrix 。本地可用静态服务器打开。",
+  "who_its_for": "想在浏览器里把摄像头画面变成三维代码雨、且要求视频不上传的人。",
+  "source_notes": "依据试玩页和 GitHub README。未粘贴完整说明长文。",
+  "sources": [
+    "https://noclipepe.com/matrix/",
+    "https://github.com/noclipepe/enter-the-matrix"
+  ],
+  "unknowns": [
+    "完整提示词和每一轮反馈。",
+    "与 Astra 对照的具体画面差异。",
+    "不同浏览器和弱设备上的表现。"
+  ],
+  "detail_level": "high"
+}

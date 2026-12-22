@@ -1,0 +1,36 @@
+{
+  "slug": "i-tested-fable-5-2-vs-opus-5-5-on-motion-graphics-animations-c63c56f3",
+  "title": "五道动态图形题：Fable 5.2 与 Opus 5.5 各用一条提示、不做修改",
+  "dek": "Krystian Wojtarowicz 发布约 22 分钟视频，让两个模型各做五类动画项目，并排看未经修改的原始结果，再讨论 Fable 5.2 是否值得创作者付两倍价格。",
+  "overview": "视频发布于 2026-11-14，时长 1292 秒，查阅时播放约 1.23 万。五道题是：Vox 风格讲解、动画数据故事、二维动画、三维动画短片，以及舒适的 2.5D 循环。简介写每道题一条提示、没有返工。作者提供五个提示和十个项目的免费下载，链接在简介里。",
+  "background": "这是模型对照，不是单一作品发布。简介把问题收成一句：对创作者来说，Fable 5.2 是否值得两倍价格。",
+  "what_was_built": "十个对照项目的视频记录。页面没有给出十个成片的独立地址。",
+  "tools_and_models": "Claude Fable 5.2、Claude Opus 5.5。关键词还写到 Claude Code。",
+  "process_steps": [
+    "介绍对照规则。",
+    "比较 Vox 风格讲解。",
+    "插入免责声明。",
+    "比较动画数据故事。",
+    "比较二维动画。",
+    "比较三维动画短片。",
+    "比较 2.5D 舒适循环。",
+    "给出最终结论。"
+  ],
+  "prompt_or_method_notes": "规则是一条提示、不做修改。提示全文不在 YouTube 简介里，而在作者的下载页。",
+  "result": "公开页确认做了五组对照。胜负和价格结论在最后一章，简介没有写出谁赢。本次没有看完正片，也没有下载十个项目。",
+  "limitations": "简介含社群和联盟链接。没有制作时长和费用数字。结论不能从标题直接推出。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=zk71qePMzAY 。提示和项目下载页：https://www.skool.com/ai-systems-starter/classroom/8de5e4c3?md=0d48354e6aa54ba2883fc33c89289360 。",
+  "who_its_for": "想按同一条提示比较两个 Claude 模型做动态图形的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=zk71qePMzAY",
+    "https://www.skool.com/ai-systems-starter/classroom/8de5e4c3?md=0d48354e6aa54ba2883fc33c89289360"
+  ],
+  "unknowns": [
+    "五条提示的原文",
+    "最终谁更好",
+    "每次运行的费用和时长",
+    "是否使用同一客户端"
+  ],
+  "detail_level": "source-read"
+}

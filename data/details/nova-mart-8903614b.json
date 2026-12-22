@@ -1,0 +1,45 @@
+{
+  "slug": "nova-mart-8903614b",
+  "title": "NOVA MART：仓库里能核对到的 Fable 5.2 电商演示站",
+  "dek": "GitHub 仓库 onnipunnel-sudo/ecommerce-fable-5-2 的简介写明，NOVA MART 电商网站由 Fable 5.2 经 Infinall 建成。公开材料几乎只有仓库说明和三次提交。",
+  "overview": "公开仓库名为 ecommerce-fable-5-2，页面标题和 About 都写：NOVA MART e-commerce website built by Fable 5.2 via Infinall。README 只有同样的一句标题说明，没有功能列表、安装步骤或线上地址。提交记录显示 2026 年 12 月 6 日先有 Initial commit，随后同一分钟内提交 Add NOVA MART e-commerce site (Fable 5.2)，再把上传站点重命名为 index.html。仓库公开，本次查阅时星标和 fork 都是 0。目录旧记录写没有找到单独的公开店铺域名，这次打开仓库页后仍然没有看到 homepage 字段给出的店铺地址。",
+  "background": "这条记录的价值主要是“来源直接把建站归到 Fable 5.2”，而不是一份完整的产品说明。Infinall 在简介里被写成中间途径，但仓库没有解释 Infinall 是什么产品、如何调用 Fable。",
+  "what_was_built": "按仓库名称和提交说明，交付物是一个名为 NOVA MART 的电商网站静态上传。把站点文件改名为 index.html，说明作者至少做过一次可直接打开的页面整理。本次没有把仓库内页面功能写成已试用结果，因为公开 README 没有描述商品、购物车、支付或后台。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Infinall（仅出现在仓库简介，角色未解释）",
+    "GitHub 仓库托管"
+  ],
+  "process_steps": [
+    "2026-12-06 创建仓库并做初始提交。",
+    "同日加入 NOVA MART 电商站点，提交说明点名 Fable 5.2。",
+    "随后把上传站点重命名为 index.html。",
+    "公开说明停留在“由 Fable 5.2 经 Infinall 建成”，没有后续开发记录。"
+  ],
+  "prompt_or_method_notes": "没有公开提示词、对话记录、耗时或费用。无法从仓库判断是一次生成还是多轮修改。",
+  "result": "可核对的结果是一个公开仓库和其中的站点文件命名。没有独立线上店铺，也没有用户评价。",
+  "limitations": "材料很薄。没有功能说明，没有演示视频，没有模型分工。本次 GitHub API 列目录时遇到频率限制，因此没有把未列出的文件树写成已核验清单。",
+  "how_to_try": "打开 https://github.com/onnipunnel-sudo/ecommerce-fable-5-2 查看简介和提交。若仓库根目录的 index.html 可直接打开，只能说明存在静态页面，不能据此推断完整电商能力。",
+  "who_its_for": "需要核对“公开仓库是否把建站归到 Fable 5.2”的目录读者。不适合当作完整电商教程。",
+  "source_notes": "依据 2026-12-21 打开的仓库页、README 和提交记录。没有编造页面功能。高清截图拍的是该 GitHub 仓库页。",
+  "sources": [
+    {
+      "url": "https://github.com/onnipunnel-sudo/ecommerce-fable-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/onnipunnel-sudo/ecommerce-fable-5-2/commits/main",
+      "role": "commit-history",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Infinall 是什么，以及它如何调用 Fable 5.2。",
+    "站点有哪些页面和交互。",
+    "提示词、耗时、费用和人工修改。",
+    "是否存在未写入仓库的线上域名。",
+    "完整文件列表与技术栈。"
+  ],
+  "detail_level": "thin"
+}

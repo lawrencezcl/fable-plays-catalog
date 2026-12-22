@@ -1,0 +1,31 @@
+{
+  "slug": "justin-schroeder-称-fable-5-2-一次提示做出无外部资产的场景-f9e6f124",
+  "title": "Justin Schroeder 称 Fable 5.2 一次提示做出无外部资产的场景",
+  "dek": "原帖写这个场景没有用 Blender、CAD、游戏引擎、音乐文件或模型，也没有外部资产，全部来自一次提示。作者还说禅意花园题材已经饱和。",
+  "overview": "Justin Schroeder 在 2026-11-10 发帖，把成片称为真正的一次完成。帖子附带视频。页面预览里能看到日式庭院、红叶和石灯，并有「静かに」一类界面文字。",
+  "background": "这条记录的是作者对一次提示、零外部资产场景的公开说法。帖子没有展开制作过程。",
+  "what_was_built": "能从帖子确认的是一段场景视频，以及作者列出的「没有使用」清单。视频里的完整玩法或是否可交互，帖子文字没有写清。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "作者明确说没有用 Blender、CAD、游戏引擎、音乐文件、模型或外部资产"
+  ],
+  "process_steps": [
+    "作者称全部内容来自一次提示。",
+    "他把成片发到 X，并附上自己对题材饱和的判断。"
+  ],
+  "prompt_or_method_notes": "帖子没有贴提示词原文。",
+  "result": "帖子和视频已公开。本次看到帖子预览，没有看完整段视频。",
+  "limitations": "没有步骤、费用或耗时。回复里有人追问细节、性能和帧率，原帖没有回答这些。",
+  "how_to_try": "阅读 https://x.com/jpschroeder/status/2120274979614851145 。",
+  "who_its_for": "想核对「一次提示、无外部资产」这一说法的人。",
+  "source_notes": "依据 Justin Schroeder 原帖文字和帖页可见预览。",
+  "sources": [
+    "https://x.com/jpschroeder/status/2120274979614851145"
+  ],
+  "unknowns": [
+    "提示词原文。",
+    "场景是否可交互。",
+    "使用的运行环境和制作时长。"
+  ],
+  "detail_level": "low"
+}

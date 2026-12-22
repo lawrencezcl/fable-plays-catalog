@@ -1,0 +1,49 @@
+{
+  "slug": "水族箱短片-fable-5-2-做的路径追踪造景影片-76b3ad45",
+  "title": "空鱼缸灯亮之后：实拍底板加上路径追踪造景",
+  "dek": "仓库 claude-fable-aquarium 写明由 Claude Fable 5.2 制作：先用手机拍下空的 30 厘米方缸开灯，再把同一只缸做成多种路径追踪水草造景，一群霓虹灯鱼游过一条不断的路径。",
+  "overview": "GitHub 仓库 beese54/claude-fable-aquarium 创建于 2026 年 11 月 27 日，最近推送 12 月 8 日，主要语言为 Python。页面描述一度写“五种路径追踪造景”，README 正文则写十种造景，应以 README 和设计总图说明为准。README 把作品称为 Aquarium Dream：短片从真实手机 footage 开始，空的 30 厘米玻璃方缸开灯，随后同一只缸依次变成多种 aquascape，一群霓虹灯鱼以一条不断的路径游过全部场景。灯亮之后的一切，都是按实拍解算出的相机、用代码建成并在 Blender 里路径追踪的三维场景。README 写明 Built with Claude Fable 5.2。成片 aquarium_dream.mp4 为 1 分 32 秒、1080×1920、带声音；这是第二剪，按所有者意见改成每个特写都会缓缓退回全缸，而不是硬切。第一剪 1 分 55 秒、全程一个广角，保留在提交 f2170cf。v1.0 release 提供正片和四条短视频。另有 20 秒社交短片，两种措辞、两种画幅。",
+  "background": "作者把作品定位成“能想象就能建出来”的演示。README 还写了独立评审打分：短片和正片都按 10 分制、以 8 分为门槛多轮修改。第一人称短片达到 8.0；正片只靠剪辑从 6.5 做到 7.5 后停下；盲选中两位评审都更喜欢新剪。详细轮次在 review/scorecard.md。静帧真实感评审在 review/scores.md。",
+  "what_was_built": "正片、四条短视频、十套造景设计。设计顺序在 README 图注中列为 Iwagumi、Dutch garden、Mountain、Forest、Riverbed、Jungle、Blackwater、Lotus pond、Cove、Floating Islands。水面以下全部是渲染；缸体、房间和开灯前的画面来自实拍解算。生物包括一群十二尾霓虹灯鱼、一只红樱桃虾和一只 nerite 螺，网格都由代码建立和摆姿。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Python",
+    "Blender 路径追踪",
+    "实拍手机视频作为底板"
+  ],
+  "process_steps": [
+    "底板：把片段从 HDR 色调映射到 SDR，并用后段帧的中位数得到干净背景，同时校正手机尚未稳定的曝光。",
+    "相机：缸是 30 厘米立方、玻璃厚 5 毫米，画面中的缸边用来精确求解相机位置、朝向和焦距，README 写误差约 1.4 像素。",
+    "房间：从该相机向已知平面投射光线，得到地板、后方 1.5 米的墙、卡片托盘和灯。把缸和灯涂掉后的实拍帧再投影回这些几何，这样房间看起来仍像实拍，镜头移动时还有真实视差。",
+    "鱼缸：玻璃壳带真实吸收，正面清、边缘发绿；水面由从一角扩散并在玻璃上反弹的波列叠加而成；十个小 LED 对应真实灯珠位置，中间两颗承担大部分输出。",
+    "造景：十套场景各是一个 Python 模块，布置底床、扫描石、生成沉木和植物以及动物，共用工具写在 src/blender/README.md。",
+    "生命：十二尾霓虹灯鱼只模拟一次，全片各场景使用同一姿态，所以场景溶解切换时鱼仍沿原路线游。每套场景声明鱼群可用的开放水域，构建时报告任何距景物近于 11 毫米的鱼。",
+    "苏醒段落：README 还写到场景中的水位动画。已读部分在此处被截断，后续镜头细节需继续看仓库 README。"
+  ],
+  "prompt_or_method_notes": "README 说明的是成片管线，没有贴出给 Fable 5.2 的提示词，也没有写会话时长和费用。评审流程被写成独立打分、按意见返工，但没有说明评审是人还是模型。",
+  "result": "公开结果是可下载的竖屏短片、短视频版本、源码和评审记录。作者用第二剪替换第一剪，并保留历史提交以便对照。",
+  "limitations": "仓库描述与 README 在造景数量上不一致，本条以 README 的十套为准。本次没有播放成片，也没有运行 Blender 渲染。README 后半未全部展开。提示词和费用未知。",
+  "how_to_try": "打开 https://github.com/beese54/claude-fable-aquarium 阅读 README，并从 v1.0 release 下载成片。若要复现，需按仓库脚本准备实拍底板、Python 环境和 Blender；本条不代替仓库安装说明。",
+  "who_its_for": "关心实拍与程序化三维如何接合、以及模型能否完成长镜头造景短片的开发者和动态影像作者。",
+  "source_notes": "依据 2026-12-21 打开的仓库页和 README 前半与方法段。造景数量以 README 正文为准，并注明页面短描述仍写五种。高清截图拍的是该 GitHub 仓库页。",
+  "sources": [
+    {
+      "url": "https://github.com/beese54/claude-fable-aquarium",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/beese54/claude-fable-aquarium/releases/tag/v1.0",
+      "role": "release-download",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "给 Fable 5.2 的提示词和会话长度。",
+    "费用与人工修改比例。",
+    "独立评审是人工还是其他模型。",
+    "README 后半关于苏醒、溶解和声音的全部细节。",
+    "实拍素材的拍摄条件和授权。"
+  ],
+  "detail_level": "high"
+}

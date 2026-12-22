@@ -1,0 +1,32 @@
+{
+  "slug": "august-用一句提示让-fable-5-2-做出游戏-infall-7fd841ce",
+  "title": "August：一句放开做，Fable 5.2 做出 Infall",
+  "dek": "作者称只说了放开做、让他吃惊，Fable 5.2 就从想法做到代码，做出游戏 Infall，并给出试玩地址。",
+  "overview": "2026-11-13 的帖子附约 36 秒视频。试玩页标题是 INFALL: you are the black hole。作者简介写自己 15 岁。",
+  "background": "这是几乎没有设计约束的一次生成。主帖没有仓库、费用或耗时。",
+  "what_was_built": "试玩页可见模式 Classic、Elemental、Endless、Shop，以及 Time attack 和排行榜。操作提示是 Drag to move。结束画面会出现吞掉数量、峰值大小、最大被吞物体等统计。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者给出很短的要求：放开做，让他吃惊。",
+    "模型从想法做到可玩代码。",
+    "作者发布试玩地址和演示视频。"
+  ],
+  "prompt_or_method_notes": "公开提示只有作者转述的那一句。没有后续修改记录。",
+  "result": "试玩页可打开。本次只读取了页面上的模式和操作文字，没有完整游玩。",
+  "limitations": "没有仓库、提示词全文、耗时或费用。one-shot 是作者自己的说法。",
+  "how_to_try": "阅读 https://x.com/AugustCastilIo/status/2121350653037756557 ，并打开 https://infall-game.vercel.app 。",
+  "who_its_for": "想看几乎没有设计说明时，模型会交出什么样的可玩游戏。",
+  "source_notes": "依据原帖和试玩页可见文字。未完整试玩。",
+  "sources": [
+    "https://x.com/AugustCastilIo/status/2121350653037756557",
+    "https://infall-game.vercel.app"
+  ],
+  "unknowns": [
+    "是否真的只有一句提示、没有后续修改。",
+    "引擎和是否使用外部素材。",
+    "耗时和费用。"
+  ],
+  "detail_level": "medium"
+}

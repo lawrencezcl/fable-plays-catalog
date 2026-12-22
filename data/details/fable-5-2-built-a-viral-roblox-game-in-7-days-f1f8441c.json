@@ -1,0 +1,32 @@
+{
+  "slug": "fable-5-2-built-a-viral-roblox-game-in-7-days-f1f8441c",
+  "title": "Potter 称用 Fable 5.2 花 7 天做一款冲同时在线的 Roblox 游戏",
+  "dek": "视频简介写今天要用 Fable 5.2 做一款能火的 Roblox 游戏，并承认会借助 Opus 和 ChatGPT，但把冲同时在线的主力说成 Fable。",
+  "overview": "Potter 的视频标题是 Fable 5.2 Built A Viral Roblox Game In 7 Days。简介写他要用 Anthropic 当时最新的模型做 Roblox 游戏，并认为这类代理能做的工作量很大。他同时写会从 Opus 和 ChatGPT 得到一些帮助，但让这款游戏火起来、带来大量同时在线的，会是 Fable。",
+  "background": "简介几乎只有这段意图说明和 Discord 链接，没有玩法、地图或费用。",
+  "what_was_built": "公开简介没有描述游戏内容。能核对的只有标题里的 7 天，以及作者想要的同时在线结果。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Opus（简介写会帮忙）",
+    "ChatGPT（简介写会帮忙）",
+    "Roblox"
+  ],
+  "process_steps": [
+    "公开来源没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词，也没有章节。",
+  "result": "视频已公开。7 天和同时在线的具体数字不在简介里。",
+  "limitations": "简介过短。本次没有观看完整成片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=U72i4MhDiKc 。",
+  "who_its_for": "想看这条 Roblox 制作视频本身的人。",
+  "source_notes": "依据 YouTube 标题和简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=U72i4MhDiKc"
+  ],
+  "unknowns": [
+    "游戏类型和玩法。",
+    "7 天里每天做了什么。",
+    "同时在线人数和费用。"
+  ],
+  "detail_level": "low"
+}

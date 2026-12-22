@@ -1,0 +1,33 @@
+{
+  "slug": "robotics-lab-9bcf4219",
+  "title": "Robotics Lab：Fable 5.2 用代码生成八块开发板的三维教学站",
+  "dek": "作者发帖说用 Fable 5.2 做了交互教学站，八块板的三维模型都由模型用代码生成，没有现成模型或照片。打开后可以看 Arduino Uno、在模型上找零件、做测验和装配。",
+  "overview": "0xMovez 在 2026 年 11 月 10 日发帖：他用 Fable 5.2 做了一个交互站，让人不必先买昂贵入门套件才能理解 GPIO。帖文列出八块真实开发板的三维展示，包括 Arduino Uno 和 Raspberry Pi 4；可以按零件搭建并焊接，也可以接真实电路，例如闪灯、读传感器、驱动电机。作者写 Fable 5.2 用代码生成了每一个三维模型，没有使用现成三维文件或照片，并且免费、无需注册。站点地址是 https://robotics-lab-app.vercel.app/ 。",
+  "background": "打开站点后，导航有 Boards、Workbench、Lesson、Quiz、Compare 和 Lofi。第一块板是 Arduino Uno R3，页面提供四分之三、顶、底、正面视角，以及旋转、标注、找零件和装配。八块板还包括 Arduino Nano、Mega 2560、ESP32 DevKit V1、NodeMCU、Raspberry Pi Pico、STM32 Blue Pill 和 Raspberry Pi 4 Model B。",
+  "what_was_built": "教学站包含课程摘要和规格，例如 Uno 的 16 MHz、32 KB Flash、2 KB RAM 和 5 V 逻辑。测验要求在三维模型上找出被点名的零件，只有第一次且未用提示的答案计分。装配练习把板子拆成托盘零件，再放回焊盘并焊接。工作台说明可以放上开发板、传感器、电机和显示屏，按引脚连线后运行；页面同时写工作台仍在设置中，板卡、课程和测验已经可用。",
+  "tools_and_models": "原帖点名 Fable 5.2，并强调三维模型由代码生成。站点本身没有再写前端框架名称。",
+  "process_steps": [
+    "作者用 Fable 5.2 生成八块板的代码三维模型并做成教学站。",
+    "访问者先选板，旋转和标注。",
+    "再阅读该板课程。",
+    "然后做找零件测验或装配练习。",
+    "工作台用于接线，但页面写它仍在完善。"
+  ],
+  "prompt_or_method_notes": "原帖没有给出提示词或制作时长。作者把「全部三维模型由代码生成」写成模型完成的部分。",
+  "result": "公开结果是一个可打开的教学站。本次看到了 Uno 页面、课程入口、测验和装配说明，并读到工作台尚未完全就绪的提示。",
+  "limitations": "工作台在抓取时仍显示正在设置。原帖没有制作记录。本次没有做完测验或装配。",
+  "how_to_try": "打开 https://robotics-lab-app.vercel.app/ 。原帖见 https://x.com/0xMovez/status/2120239217880268919 。",
+  "who_its_for": "适合想先在浏览器里认识常见机器人开发板、再决定要不要买套件的初学者。",
+  "source_notes": "主来源是教学站和作者原帖。详稿转述了帖文中的模型生成说明，以及页面上的功能分区。",
+  "sources": [
+    "https://robotics-lab-app.vercel.app/",
+    "https://x.com/0xMovez/status/2120239217880268919"
+  ],
+  "unknowns": [
+    "完整提示词和制作过程。",
+    "工作台后来是否已经全部可用。",
+    "八块板模型的精度是否经过作者之外的核对。",
+    "本次没有完成测验或装配。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "i-asked-fable-5-2-to-mash-up-balatro-and-diablo-ii-things-got-out-of-hand-aad88015",
+  "title": "Dark Pattern：先让 Fable 5.2 访谈，再通宵做出卡牌与刷宝混合游戏",
+  "dek": "作者没有先写细提示，而是让 Fable 连续追问，然后把控制权交出去过夜。第一版看起来像软件后台，不像游戏。",
+  "overview": "Reddit 帖介绍游戏 Dark Pattern，试玩地址是 https://darkpattern.diamonddoge.org/ 。作者原本只想把自己最爱的两款游戏 Balatro 和 Diablo II，加上最不喜欢的 Path of Exile，混在一起。名字来自他提到的一段 YouTube 视频。他强调游戏里没有付款按钮。",
+  "background": "作者感谢 Anthropic 给了三次重置，并写自己一个周末就把额度烧完。帖子后来有编辑痕迹。本次 Reddit 直播页受阻，正文来自公开归档。",
+  "what_was_built": "作者希望成品看起来像 Balatro，手感像 Diablo II，并借用一些 Path of Exile 的想法。试玩页标题就是 Dark Pattern。第一夜醒来时，第一版看起来像 SaaS 后台。作者原话大意是这不是游戏。之后主要工作变成重做界面，并拿掉模型喜欢、作者讨厌的装饰。真正难的是平衡。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "OpenRouter（作者给了剩余 7 美元）",
+    "Claude Opus 5.5（最后代码审查）"
+  ],
+  "process_steps": [
+    "让 Fable 先访谈：最多 10 问，再 5 问，再 3 问，直到没有问题可问。",
+    "作者交出控制权后去睡觉。",
+    "模型拿到剩余 7 美元的 OpenRouter 额度，被要求先生成图片，再做配音；钱不够就自己用 SVG 画。",
+    "第一版被作者否定后，第二天开始改界面。",
+    "用机器人测不同牌组胜率，并请三位朋友试玩。三人说法分别是太难、太易、刚好，作者认为这轮人工试玩没有用。",
+    "再让 600 个机器人跑数万局，又经过一整天测试和调整。",
+    "Fable 额度用尽后，最后代码审查改由 Opus 5.5 做。"
+  ],
+  "prompt_or_method_notes": "作者举例的访谈只有美术风格一问：他要有点像素，又不要太像素。完整问答没有公开。",
+  "result": "作者认为后来的版本接近最初目标，并把可玩地址公开。本次打开试玩页时能看到游戏标题。",
+  "limitations": "没有完整提示或开发日志。本次没有实际游玩。朋友试玩的矛盾反馈是作者自己的记录。",
+  "how_to_try": "打开 https://darkpattern.diamonddoge.org/ 。原帖是 https://www.reddit.com/r/ClaudeAI/comments/1xwzel1/i_asked_fable_52_to_mash_up_balatro_and_diablo_ii/ 。",
+  "who_its_for": "想看先访谈、再长跑、再靠模拟对局调平衡的游戏制作记录的人。",
+  "source_notes": "依据归档 Reddit 正文和试玩页。未粘贴帖子全文。",
+  "sources": [
+    "https://www.reddit.com/r/ClaudeAI/comments/1xwzel1/i_asked_fable_52_to_mash_up_balatro_and_diablo_ii/",
+    "https://darkpattern.diamonddoge.org/"
+  ],
+  "unknowns": [
+    "完整访谈记录。",
+    "总费用和总时长。",
+    "最终平衡参数。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "wccftech-报道-abyssal-garden-水下世界的生成方式和性能-8b8074a3",
+  "title": "Wccftech：九十七 KB 水下世界 Abyssal Garden 怎么生成、怎么跑",
+  "dek": "Sebastian Castellanos 报道 Reddit 用户 Noniv 用 Claude Code 做出浏览器水下演示。页面写体积 97 KB、WebGPU、程序化场景，以及作者给出的帧率和后续改动。",
+  "overview": "Wccftech 于 2026 年 11 月 15 日发文，作者 Sebastian Castellanos。标题写：Claude Fable 5.2 做出仅 97 KB 的水下世界，在 RTX 5070 Ti 上跑到 180 FPS，且不用游戏引擎。正文说项目名 Abyssal Garden，由开发者 Noniv 发到 Reddit，使用 Claude Code；场景含海带林、沉船、蝠鲼、鱼群和气氛光。整段体验在浏览器里用 WebGPU 跑。报道嵌入的 Reddit 帖标题是 “I built a swimmable underwater world in one 97 KB HTML file with Fable 5.2”，作者账号 u/Any-Reputation8118。",
+  "background": "报道把这件事写成 Fable 5.2 编码能力的又一例：不靠传统游戏引擎、贴图、三维模型和外部资源。它也提醒，这是可交互图形演示，不是完整游戏；程序化渲染本身也不新。文末提到 Wccftech 此前报道过另一则用大量自主编码做出虚幻引擎五向射击演示的 Fable 案例。",
+  "what_was_built": "报道对象是浏览器水下环境 Abyssal Garden。按报道转述的 GitHub 说明，Claude 生成了 WGSL 着色器、GPU 塑造的海床、约两百万片海带和植物、数万块石头，以及数千个水下生物和装饰物。环境还有穿过海面的动态日光、动画焦散、看起来像体积光的光束、漂浮颗粒，以及用 Web Audio API 实时合成的气氛配乐。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "WebGPU",
+    "WGSL",
+    "Web Audio API",
+    "单文件 HTML"
+  ],
+  "process_steps": [
+    "按报道，开发者称初版来自交给 Claude Code 的一条详细提示。",
+    "提示规定画质、程序化生成、稳定帧节奏和自包含 HTML，并明确禁止 Three.js、Babylon.js 一类引擎。",
+    "提示还规定核验办法：另开一个 AI 子代理看渲染截图找视觉缺陷，并用 GPU 计时评估一段脚本化 60 秒飞越。",
+    "报道写这不是完全一次成型：后续提示补了碰撞检测、开始菜单和可调画质。",
+    "开发者估计实际 Claude 处理大约两到三小时，因订阅额度限制摊在大约三天。",
+    "报道作者打开演示，并在 RTX 4090、High 预设、1440p 下测到 248 FPS。"
+  ],
+  "prompt_or_method_notes": "报道没有贴出那条详细提示原文。180 FPS 是开发者说法：1440p、RTX 5070 Ti；报道写明这些数字尚未独立核验。画质有 Low、Medium、High。开发者还称三星 Galaxy A16 在 Low 和降低分辨率下大约 20 FPS。操作是 WASD、鼠标和上下游泳。建议用支持 WebGPU 的 Chrome 或 Edge。源码按 MIT 公开。",
+  "result": "报道认为，用很少代码做出视觉密度很高的浏览器环境，说明 AI 辅助开发又往前走了一步。Wccftech 自己写到的实测是 RTX 4090、High、1440p、248 FPS。作者 180 FPS 和手机 20 FPS 仍按开发者说法转述。",
+  "limitations": "这是媒体报道，不是实验室基准。Reddit 原帖正文本次没有独立打开成功，因此开发过程细节依赖报道转述。提示原文、GitHub 仓库当时的确切网址，以及后续每一轮提示内容，报道都没有完整给出。",
+  "how_to_try": "先读报道：https://wccftech.com/claude-fable-5-2-creates-stunning-underwater-world-in-just-97-kb-runs-at-180-fps-without-a-game-engine/ 。试玩入口以报道和作者后续公开页为准，本次摘录没有单独抄出演示网址。",
+  "who_its_for": "想核对媒体如何转述体积受限的浏览器水下演示，以及作者帧率与媒体自测之间差别的读者。",
+  "source_notes": "依据 2026-12-21 打开的 Wccftech 报道正文。Reddit 与 Wayback 当时没有给出可用帖文。高清截图拍的是该报道页。",
+  "sources": [
+    {
+      "url": "https://wccftech.com/claude-fable-5-2-creates-stunning-underwater-world-in-just-97-kb-runs-at-180-fps-without-a-game-engine/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "详细提示原文。",
+    "Abyssal Garden 当时的稳定试玩和仓库网址。",
+    "后续提示各轮具体改了什么。",
+    "作者 180 FPS 是否可在同等机器复现。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-is-dangerously-good-at-motion-graphics-e64a7d25",
+  "title": "Zinho Automates：把 Fable 5.2 动效拆成五个难度",
+  "dek": "作者用约 13 分钟视频介绍 Fable 5.2 做动态图形，章节从安装一直排到 Describe、Show、Direct、Clone、Produce。",
+  "overview": "视频于 2026-11-11 发布，时长约 776 秒。简介和置顶评论主要是 Higgsfield 优惠、免费社区和提示词入口。",
+  "background": "章节时间点是：Intro 00:00，Setup 01:09，Level 1 Describe it 02:22，Level 2 Show it 04:13，Level 3 Direct it 06:15，Level 4 Clone it 08:43，Level 5 Produce it 10:39，Outro 11:57。",
+  "what_was_built": "公开文字没有写出成片名称或具体镜头清单。能确认的是作者按五个层级演示如何让模型做动效。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Higgsfield（简介与置顶推广）"
+  ],
+  "process_steps": [
+    "先做安装。",
+    "依次演示五级要求：描述、展示参考、给出导演指示、按参考克隆节奏、再进入制作。",
+    "把提示和安装说明放到社区链接。"
+  ],
+  "prompt_or_method_notes": "公开简介没有贴各级提示词。评论里有人把第四级理解成从参考视频抽出节奏再做原创场景，这是观众转述，不是作者简介原文。",
+  "result": "视频已公开。没有字幕。文字页不足以复述每一级成片差在哪里。",
+  "limitations": "提示词、耗时和费用都没有写在简介里。视频带有产品推广。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=ywNAYepq-kQ 。",
+  "who_its_for": "想看作者如何把动效提示从一句话加码到参考克隆的人。",
+  "source_notes": "依据 YouTube 标题、简介章节和置顶评论。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=ywNAYepq-kQ"
+  ],
+  "unknowns": [
+    "每一级用了什么提示。",
+    "成片是否完全由代码生成。",
+    "制作耗时和费用。"
+  ],
+  "detail_level": "medium"
+}

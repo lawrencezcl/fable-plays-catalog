@@ -1,0 +1,32 @@
+{
+  "slug": "妄想山海天愚讨伐-由-fable-5-2-制作-d716ce62",
+  "title": "妄想山海天愚讨伐：作者称脚本、录制和剪辑由 Fable 5.2 完成",
+  "dek": "B 站简介写这是妄想山海叠加 DLSS5 的实机内容，脚本、录制和剪辑由 fable5.2 完成，总耗时 7 小时。",
+  "overview": "独角衙上传的视频标题是《妄想山海DLSS5系列——天愚讨伐（fable5.2制作）》。简介写本视频为妄想山海叠加 dlss5 实机内容，由 fable5.2 完成脚本制作、录制、剪辑工作，总耗时 7 小时，仅个人学习使用，并禁止搬运和用于私服传播。",
+  "background": "这是游戏实机向视频，不是从零做游戏。公开文字没有说明游戏本身是否由模型制作。",
+  "what_was_built": "能核对的是一段约 184 秒的实机向成片，主题是天愚讨伐，并叠加了作者所称的 DLSS5。",
+  "tools_and_models": [
+    "fable 5.2（简介如此写）",
+    "妄想山海",
+    "作者所称的 DLSS5"
+  ],
+  "process_steps": [
+    "按简介，模型负责脚本、录制和剪辑。",
+    "作者写总耗时 7 小时。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词，也没有说明模型如何操作录制软件。",
+  "result": "视频已公开。作者把它定位为个人学习，不是可再分发的素材包。",
+  "limitations": "没有观看完整成片。7 小时是作者说法。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1jpWz6PEqi 。",
+  "who_its_for": "想看这条实机向成片及其制作说明的人。",
+  "source_notes": "依据 B 站标题和简介。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1jpWz6PEqi"
+  ],
+  "unknowns": [
+    "提示词。",
+    "录制和剪辑具体用了哪些软件。",
+    "DLSS5 在此视频中的具体含义。"
+  ],
+  "detail_level": "low"
+}

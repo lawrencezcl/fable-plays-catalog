@@ -1,0 +1,31 @@
+{
+  "slug": "what-the-water-keeps-d16825cb",
+  "title": "What the Water Keeps：提灯夜航，可自己划，也可随流漂过八处河段",
+  "dek": "可玩页把作品写成提灯慢船：沿宽而安静的水道经过一连串很不相同的地方，可以自己掌舵，也可以让水流带着走。模型署名来自第三方介绍页对作者说法的转述。",
+  "overview": "可玩地址是 https://what-the-water-keeps.vercel.app/ 。打开时页面文字很少，主要是标题、Loading 和 Try again。Neon Gamewall 的介绍页写：这是第一人称、提灯照明的慢船，一夜之间沿同一条河经过八个很不相同的地方，从日落到天明；没有分数、没有敌人、也没有失败。",
+  "background": "介绍页写作者是 Kevin Ngo，并写 AI BUILD CREDIT：Creator says Claude Fable 5.2 made it。它还写 Kevin 于 2026-11-09 在 X 上发帖。作者原帖本次没有直接读到。可玩页本身没有写出模型名。",
+  "what_was_built": "一款免费浏览器游戏。玩家坐在小船低处，船头有灯，身后有一位年轻女子用长桨摇船。每个地方都有人留下一盏灯。水上的灯笼指向一座灯拱，到达时会显示地名。",
+  "tools_and_models": "介绍页把作品标成 Three.js，并转述作者使用了 Claude Fable 5.2。可玩页需要能运行页面脚本；介绍页写它需要 WebGL。",
+  "process_steps": [
+    "公开页没有写出制作步骤。",
+    "介绍页根据游戏自身文字整理了操作和选项。",
+    "作者对模型的署名，目前能直接读到的是介绍页的转述。"
+  ],
+  "prompt_or_method_notes": "可玩页和介绍页都没有提示词。",
+  "result": "介绍页在 2026-11-10 于 Windows 上的 Chrome 中做过短检查，记录体积约 15 MB，含音乐。操作包括：W 和 S 前后划，A、D 或方向键转向，拖动鼠标或按 Q、E 环视；手机上左拇指转向和划桨，右拇指环视，并要求横持；也支持手柄。本次打开了可玩页，没有划完全程。",
+  "limitations": "制作过程几乎没有公开。模型署名不是可玩页原文。介绍页是第三方指南。",
+  "how_to_try": "玩 https://what-the-water-keeps.vercel.app/ 。介绍页 https://neongamewall.com/game/what-the-water-keeps 。",
+  "who_its_for": "想找一款没有胜负的慢节奏浏览器船旅，并核对其公开说明的人。",
+  "source_notes": "依据可玩页和 Neon Gamewall 介绍页。作者原帖未读到。",
+  "sources": [
+    "https://what-the-water-keeps.vercel.app/",
+    "https://neongamewall.com/game/what-the-water-keeps"
+  ],
+  "unknowns": [
+    "作者原帖原文",
+    "提示词",
+    "制作时长和费用",
+    "是否开源"
+  ],
+  "detail_level": "source-read"
+}

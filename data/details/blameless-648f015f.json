@@ -1,0 +1,52 @@
+{
+  "slug": "blameless-648f015f",
+  "title": "BLAMELESS：一次尝试做成的值班射击，部署和排行榜来自第二条消息",
+  "dek": "Petyok 的 README 贴出完整测试提示：只给一次机会，笔记本至少 30 fps。Fable 5.2 自己决定故事、武器和音乐；统计、域名和公开仓库来自第二条消息。",
+  "overview": "仓库和站点把 BLAMELESS 写成值班射击：03:07 寻呼机响，生产环境挂了，别人都没醒。玩家亲自 kubectl exec 进生产，清掉导致故障的东西。共十起事故、四台主机、一个根因，结束时根据你实际做过的事写事后报告。试玩地址是 https://blameless.petruha.ge 。README 写全部由 Claude Fable 5.2 按所附提示做成。",
+  "background": "提示大意是：Fable 5.2 才一岁一天；作者想看它能做什么；用 gpu-serv 做构建和测试，做一款 three.js 射击；只有一次机会；这台笔记本至少要 30 fps，理想 60 fps；故事、风格、武器、手感、音乐都由模型自己决定；没有时限；其他模型只能在 gpu-serv 上本地运行，例如 minimax h3；并要求给作者一个惊喜。README 写此后一切都是模型的决定。统计服务器、部署和这个仓库来自第二条消息：部署它、给它域名、做统计和排行榜、做公开仓库。",
+  "what_was_built": "操作包括 WASD 和鼠标、按住开火、1 到 4 换武器。武器名来自 kill -15、kill -9、grep -r、rm -rf。没有弹药，每把武器有速率限制，打太久会回 429。生命是 error budget，咖啡可恢复。每起事故后要部署三个未测试热修之一。死亡会重开当前事故，已选热修保留。敌人包括僵尸进程、fork 炸弹、cron、SYN flood、竞态、内存泄漏、海森 bug、oom_reaper，以及被依赖护住的 legacy-billing-monolith.jar。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "three.js",
+    "gpu-serv",
+    "本地 MiniMax Music 3",
+    "本地 Piper 语音",
+    "Python 标准库统计服务"
+  ],
+  "process_steps": [
+    "作者发出只许一次尝试的测试提示。",
+    "模型自行决定故事、外观、武器、配乐和测试。",
+    "模型按提示在本地运行其他模型来做音乐和语音。",
+    "作者再发第二条消息，要求部署、域名、统计、排行榜和公开仓库。",
+    "作者后来用无头 Chromium 在提示所说的笔记本 GPU 上测帧率。"
+  ],
+  "prompt_or_method_notes": "README 把完整提示当作制作依据贴出。它也写明第二次消息才补上运维部分。",
+  "result": "作者在提示所说的笔记本（Intel HD 6000，1440×900）上测得最重事故自动游玩平均 60.0 fps，p99 帧时间 16.8 ms。三分钟运行时机身从 69°C 升到 88°C；第三分钟平均 57.8 fps。场景按启动时实测帧时降低分辨率，从不超过窗口的 0.72。",
+  "limitations": "排行榜分数由浏览器上报，服务器只能挡住明显伪造。语音所用 Blizzard 2013 训练数据带研究许可。作者笔记本放不下 node_modules，构建走远程主机。",
+  "how_to_try": "打开 https://blameless.petruha.ge 或仓库 https://github.com/Petyok/blameless 。本地可 npm ci 后 ./play.sh。",
+  "who_its_for": "想看一次受限硬件、一次尝试的完整小游戏，以及第二次消息如何补上线的读者。",
+  "source_notes": "依据 2026-12-21 读取的 BLAMELESS README。",
+  "sources": [
+    {
+      "url": "https://blameless.petruha.ge",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/Petyok/blameless",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Petyok/blameless/main/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "一次尝试实际跑了多久。",
+    "gpu-serv 的具体配置。",
+    "第二次消息之外作者还改过什么。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "jump-trading-在接近自有量化研究的代理评测里-让-fable-5-2-同时承担写代码-协调-规划和提交任务-58baf1d9",
+  "title": "Jump Trading：在接近自有研究流程的评测里，让 Fable 5.2 同时承担多个角色",
+  "dek": "发布页写，Jump Trading 用接近其量化研究任务的代理评测来试 Fable 5.2，并把它放进类似自家研究流程的 harness。",
+  "overview": "页面称，有一次运行里，Fable 5.2 同时充当写代码、协调、规划和提交任务的角色。先前的模型则需要大量人工重新分配角色，以迁就不同模型的强弱。",
+  "background": "这段话放在研究和分析小节，前面的总述是：早期测试者认为 Fable 5.2 更能处理含糊、数据很重的任务，也更会判断需要抽象推理和设计的问题。",
+  "what_was_built": "公开材料没有给出评测题、代码或分数表。能确认的是公司内部代理评测，以及一次多角色运行的描述。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Jump Trading 自有研究 harness 的近似版本"
+  ],
+  "process_steps": [
+    "公司准备接近量化研究任务的代理评测。",
+    "把模型放进类似内部研究流程的 harness。",
+    "观察它是否能同时承担写代码、协调、规划和提交。"
+  ],
+  "prompt_or_method_notes": "页面没有提示词或 harness 细节。Lucas Baker 的评价补充说，模型能定义问题、解释、协调并落实关键想法；在内部研究自动化基准上，错误率比第二名低整整 10%。",
+  "result": "这些都是发布页转述的公司说法。基准题目、数据和下一名是谁都没有公开。",
+  "limitations": "没有可复现实验。10% 只出现在高管评价里，没有误差定义。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 的研究和分析段，以及 Jump Trading 评价。",
+  "who_its_for": "想核对厂商页面如何描述买方研究场景的人。",
+  "source_notes": "依据 Anthropic 发布页正文和 Lucas Baker 署名评价。",
+  "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "代理评测的具体任务。",
+    "一次运行的时长和费用。",
+    "10% 错误率如何计算。"
+  ],
+  "detail_level": "medium"
+}

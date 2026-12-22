@@ -1,0 +1,30 @@
+{
+  "slug": "fable-5-2-just-changed-video-editing-forever-free-skills-a4bb8c1e",
+  "title": "Mitch Asser：Fable 5.2 剪辑视频，并放出免费 skills",
+  "dek": "视频标题写 Fable 5.2 改变了视频剪辑，并提供免费 skills。公开简介几乎只有下载链接和作者的其他业务入口。",
+  "overview": "视频于 2026-11-10 发布，时长约 529 秒。置顶评论再次给出下载地址。",
+  "background": "页面没有章节，也没有写出具体剪了什么片子。",
+  "what_was_built": "作者称为免费视频剪辑 skills。公开文字没有列出 skill 名称、安装方式或演示项目。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者发布演示视频。",
+    "把 skills 下载放到简介和置顶评论。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词或工作流步骤。",
+  "result": "视频和下载页公开。本次没有下载 skills，也没有核对其内容。",
+  "limitations": "没有字幕。文字页无法说明 Fable 5.2 在剪辑里具体做了什么。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=pDUDdvJGflQ 。简介给出的下载页是 https://bigmoves.ai/pDUDdvJGflQ 。",
+  "who_its_for": "想找到作者放出的剪辑 skills 入口的人。",
+  "source_notes": "依据 YouTube 标题、简介和置顶评论。未下载附件。",
+  "sources": [
+    "https://www.youtube.com/watch?v=pDUDdvJGflQ"
+  ],
+  "unknowns": [
+    "skills 里有哪些文件。",
+    "演示用了什么素材和提示。",
+    "是否需要付费工具配合。"
+  ],
+  "detail_level": "low"
+}

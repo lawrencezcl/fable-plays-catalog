@@ -1,0 +1,34 @@
+{
+  "slug": "saltline-this-100-ai-built-browser-fps-shocked-me-claude-fable-5-2-dcc32355",
+  "title": "Remakit：评测据称完全由 Fable 5.2 一次提示做出的 Saltline",
+  "dek": "这支评测把 Saltline 说成 Felix Rieseberg 的浏览器射击游戏，由 Fable 5.2 用一次性提示、没有人类反馈做成。说明写大约 8 小时、约 550 美元 API 费用，场景是港口交火。",
+  "overview": "视频约 8 分钟。作者问它能否跟人手做的射击游戏相比，以及短流程是不是限制。完整评测链到 Remakit。说明还写这是信息、评论和教育用途。",
+  "background": "同一作品还有更短的展示视频，以及中文溯源视频。",
+  "what_was_built": "对 Saltline 的评测，而不是重新生成游戏。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "评测者游玩并讲解。",
+    "对照生成成本和一次提示的说法。",
+    "给出是否受短流程限制的讨论。"
+  ],
+  "prompt_or_method_notes": "8 小时和 550 美元在多份转述里重复出现，原始账单未在本视频说明中附上。",
+  "result": "公开结果是评测视频和 Remakit 页面入口。",
+  "limitations": "评测分数本次没有从口播取出。",
+  "how_to_try": "https://www.youtube.com/watch?v=NUlk7kxa8CI 。试玩地址见同类来源给出的 claude.ai artifact。",
+  "who_its_for": "想看第三方怎么评价这支浏览器射击演示的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=NUlk7kxa8CI",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "评测者给出的分数。",
+    "实际游玩时长。"
+  ],
+  "detail_level": "medium"
+}

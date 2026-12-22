@@ -1,0 +1,29 @@
+{
+  "slug": "jake-eaton-让-fable-5-2-画一幅尽量像照片的画-4f0e20f8",
+  "title": "Jake Eaton：让 Fable 5.2 画一幅尽量像照片的画，约 70 万笔模拟笔触",
+  "dek": "帖文写：作者请 Fable 5.2 做一幅尽量无法和照片区分的画，并称这大约是 70 万笔模拟笔触。帖文附一张 3000×2000 的图。没有写出用什么语言、花了多久，或画的是什么景物。",
+  "overview": "原帖作者是 Jake Eaton，发布时间 2026 年 11 月 9 日。这是一条回复。作者主页写自己是 Anthropic 的工作人员。",
+  "background": "帖文没有说明这次是内部演示还是个人实验。",
+  "what_was_built": "能确认的是一张被作者称为绘画的图，以及笔触数量的约数。",
+  "tools_and_models": "帖文只点名 Fable 5.2。",
+  "process_steps": [
+    "作者请 Fable 5.2 做一幅尽量像照片的画。",
+    "作者称结果大约有 70 万笔模拟笔触。",
+    "作者附上成图。"
+  ],
+  "prompt_or_method_notes": "完整提示没有贴出。",
+  "result": "公开结果是一条短帖和一张图。",
+  "limitations": "来源很薄。没有代码或对照照片。",
+  "how_to_try": "查看 https://x.com/jkeatn/status/2119874018706874601 。",
+  "who_its_for": "适合想确认这条帖实际写了什么的人。",
+  "source_notes": "正文来自重新打开的 fxtwitter 帖文。没有根据图片内容补写景物。",
+  "sources": [
+    "https://x.com/jkeatn/status/2119874018706874601"
+  ],
+  "unknowns": [
+    "提示词、工具链和耗时没有写。",
+    "70 万是如何计数的，帖文没有写。",
+    "原帖如果还有上文，这条回复本身没有展开。"
+  ],
+  "detail_level": "source-thin"
+}

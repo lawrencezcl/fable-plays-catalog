@@ -1,0 +1,30 @@
+{
+  "slug": "0xdeliriumm-展示-fable-5-2-加-three-js-与-blender-的太阳朋克城市-c312cb8f",
+  "title": "Fable 5.2 加 Three.js 与 Blender：可漫游的太阳朋克城市",
+  "dek": "0xDeliriumm 的帖文写：Fable 5.2、Three.js 和 Blender 做出一座看起来像虚幻 5 的太阳朋克城市。作者称场景逻辑、Blender 几何和灯光都由 Fable 完成，token 花费不到 10 美元。",
+  "overview": "原帖作者是 Deliriumm（@0xDeliriumm）。帖文说这不是概念图，而是带天气、物理和实时灯光、可以漫游的三维世界。相机像无人机一样飞过城市：架空步道、爬满绿植的玻璃塔、弧形建筑里的公园、夜里的霓虹街道。",
+  "background": "作者用很长的句子形容画面：体积光、湿街反射、从公路里长出的植物、移动的交通和人群。作者把这种深度和气氛比作大型工作室花几个月、二十多名美术才能堆出来的效果。这是作者自己的形容，不是独立测量。",
+  "what_was_built": "公开帖文确认的是一座可漫游的太阳朋克城市场景，而不是可玩关卡说明。帖文写到体积光、湿街、植被、交通和人群，以及昼夜不同的街道。没有给出源码仓库或试玩地址。",
+  "tools_and_models": "帖文点名 Claude Fable 5.2、Three.js 和 Blender。作者写 Fable 负责场景逻辑、在 Blender 里生成几何，并处理灯光。作者还写不需要游戏引擎授权，也不需要环境美术团队，token 不到 10 美元，并提到模型价格是每百万 token 8 美元。",
+  "process_steps": [
+    "作者称用 Fable 5.2、Three.js 和 Blender 制作太阳朋克城市。",
+    "作者称 Fable 写了场景逻辑，在 Blender 中生成几何，并处理灯光。",
+    "作者称相机以无人机方式飞过城市。",
+    "作者称没有游戏引擎授权和环境美术团队，token 花费低于 10 美元。"
+  ],
+  "prompt_or_method_notes": "帖文没有贴提示词，也没有写迭代次数、Blender 版本或渲染分辨率。帖文附带媒体，但文字本身没有逐步制作记录。",
+  "result": "能确认的是作者公开展示了一座可漫游城市，并给出低于 10 美元的 token 说法。画面是否达到作者所说的虚幻 5 观感，本次没有对照视频逐帧核对。",
+  "limitations": "这是一条短帖，没有仓库、没有提示词、没有费用明细。天气、物理和实时灯光是作者表述，没有技术说明。“不到 10 美元”是自报。",
+  "how_to_try": "阅读原帖 https://x.com/0xDeliriumm/status/2131426489035894954 。帖文没有给出可打开的场景地址。",
+  "who_its_for": "适合想看模型如何把 Three.js 和 Blender 一起用于城市漫游的人。公开文字不够复现。",
+  "source_notes": "X 页面是脚本壳，正文来自 fxtwitter 接口返回的帖文。",
+  "sources": [
+    "https://x.com/0xDeliriumm/status/2131426489035894954"
+  ],
+  "unknowns": [
+    "提示词、源码和可玩地址都没有公开。",
+    "10 美元以内的账单没有附上。",
+    "城市是否可交互下载，帖文没有写。"
+  ],
+  "detail_level": "source-thin"
+}

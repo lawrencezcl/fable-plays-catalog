@@ -1,0 +1,40 @@
+{
+  "slug": "fable-5-2-人类画了六千多年鹈鹕-fa693a80",
+  "title": "《鹈鹕测试》：代码生成的二十种画法，简介没有写 Fable 的制作步骤",
+  "dek": "B 站视频标题是“fable5.2人类画了六千多年鹈鹕”，时长 138 秒。简介把它写成《鹈鹕测试》：一只白鹈鹕骑车穿过二十幅不同时代的画，画面和音乐全部由 p5.js、p5.brush 和 Web Audio 生成。简介没有写 Fable 5.2 具体做了哪一步。",
+  "overview": "视频 BV1GBs46bEiy 的作者是悠哉之神。简介先开玩笑说人类自古就痴迷画鹈鹕骑自行车，甚至早于自行车被发明。然后说明片子让白鹈鹕穿过二十种画法：撒哈拉岩画、汉画像石、宋代山水、浮世绘、星月夜、呐喊，再到示波器、8-bit 游戏、蒸汽波，最后在代码编辑器里被一行行 SVG 画出来。每过一道画框，世界和鹈鹕都换一种画法。",
+  "background": "简介写片中没有一张手绘图，也没有一秒录音。它还写：截至目前，人类共提交了 20 份答卷。开源仓库是 https://github.com/RoyceBella-commits/The-Pelican-Test 。简介致谢 Tunai-0511 的开源项目 meme67-art-history，并给出原作 B 站链接。页面标注含 AI 生成内容一类的提示在截图中可见。",
+  "what_was_built": "一部约 2 分 18 秒的程序动画。公开描述覆盖二十个时代或媒介的画风切换，以及纯代码画面和配乐。标题把作品归到 fable5.2，但简介正文没有出现 Fable 字样。",
+  "tools_and_models": [
+    "标题中的 fable5.2",
+    "p5.js",
+    "p5.brush",
+    "Web Audio",
+    "SVG"
+  ],
+  "process_steps": [
+    "公开简介描述的是成片结构和生成方式，不是制作日志。",
+    "作者声明画面和音乐由代码生成。",
+    "作者给出开源仓库，并说明创意和方法大幅参考了另一开源项目。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从标题把制作步骤补成“Fable 一次生成全片”。简介明确说方法和创意大幅参考了 meme67-art-history。",
+  "result": "成片可在 B 站观看，仓库地址已给出。本次没有克隆仓库，也没有在登录墙后完整观看视频。页面截图上播放器被登录框挡住，但标题、简介开头和时长可见。",
+  "limitations": "模型分工未知。没有字幕。不能把参考项目的流程写成这条视频的制作过程。",
+  "how_to_try": "打开 https://www.bilibili.com/video/BV1GBs46bEiy 。源码见 https://github.com/RoyceBella-commits/The-Pelican-Test 。",
+  "who_its_for": "想看用代码重画“鹈鹕骑自行车”这一测试、并穿过多种画史风格的读者。",
+  "source_notes": "依据 B 站公开接口返回的标题、简介、时长和作者，以及页面高清截图上可见的标题与简介开头。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.bilibili.com/video/BV1GBs46bEiy",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 5.2 在制作中具体负责什么。",
+    "提示和耗时。",
+    "二十份答卷分别指什么。",
+    "与参考项目 meme67-art-history 的代码重合程度。"
+  ],
+  "detail_level": "medium"
+}

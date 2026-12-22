@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-vs-opus-5-5-one-prompt-website-who-wins-b6329184",
+  "title": "一条提示做网站：Fable 5.2 与 Opus 5.5 对照，提示链接需要在浏览器里解密",
+  "dek": "Kyle Skelly 发布约 4 分钟视频，给新模型一条提示做网站，并和 Opus 5.5 的结果比较。简介给出 Prompt Used 链接，但该链接的正文要在浏览器里用密钥解密，本次没有读到提示全文。",
+  "overview": "视频时长 254 秒，查阅时播放约 1.8 万。简介写：作者试用 Anthropic 的新模型 Claude Fable 5.2，给它一条提示做网站，再和 Opus 5.5 的结果比较。",
+  "background": "这是一条短对照。标题直接问谁赢，简介没有写出胜者。",
+  "what_was_built": "两个由一条提示生成的网站，以及比较它们的短视频。",
+  "tools_and_models": "Claude Fable 5.2、Opus 5.5。关键词里出现 Claude Code。",
+  "process_steps": [
+    "准备一条网站提示。",
+    "交给 Fable 5.2 生成网站。",
+    "交给 Opus 5.5 生成网站。",
+    "比较两个结果。"
+  ],
+  "prompt_or_method_notes": "提示放在 https://sharetext.cc/e3eaucm1 。页面说明内容在浏览器中用链接里的密钥解密，服务器看不到正文。本次用普通请求只拿到页面外壳，没有读到提示。",
+  "result": "视频可看。谁赢需要看正片。",
+  "limitations": "提示全文未读到。没有费用和耗时。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=iTnq8ZwT_-k 。提示链接 https://sharetext.cc/e3eaucm1 。",
+  "who_its_for": "想看两个模型用同一条提示做网站的人。",
+  "source_notes": "依据 YouTube 标题、简介和时长。提示页未能解密读取。",
+  "sources": [
+    "https://www.youtube.com/watch?v=iTnq8ZwT_-k",
+    "https://sharetext.cc/e3eaucm1"
+  ],
+  "unknowns": [
+    "提示词全文",
+    "谁赢",
+    "是否允许修改",
+    "费用和时长"
+  ],
+  "detail_level": "source-read"
+}

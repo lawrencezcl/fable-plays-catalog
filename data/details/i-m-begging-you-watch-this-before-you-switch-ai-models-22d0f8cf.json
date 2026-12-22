@@ -1,0 +1,40 @@
+{
+  "slug": "i-m-begging-you-watch-this-before-you-switch-ai-models-22d0f8cf",
+  "title": "Chase AI：GPT-6.3 Astra、Fable 5.2 与 Gemini 4 Neon 的五场盲测",
+  "dek": "视频简介写三款模型都开 high effort，作者在看到模型名、耗时和费用之前先为每轮选出胜者。简介没有给出各轮胜负、总分或账单。",
+  "overview": "YouTube 视频标题是《I'm Begging You, Watch This Before You Switch AI Models》。简介写作者把 GPT-6.3 Astra、Claude Fable 5.2 和 Gemini 4 Neon 放在五场盲测里对打，全部使用 high effort。他在不知道模型名、运行时间和成本之前先选出每轮胜者，并拆解基准测试，最后谈自己每天使用三款模型后愿意为哪一款付费。",
+  "background": "章节显示视频先讲 API 价格和缓存 token，再讲六项基准、三款模型，然后进入五场实测：游戏开发、前端设计、交互式 3D 讲解、用 JavaScript 做动态图形、剪同一段原始素材。最后是总分、总成本和运行时间，以及日常使用感受和作者会付钱的模型。简介链到 Artificial Analysis 排行榜，以及作者自己的课程和社区。",
+  "what_was_built": "这是一条评测视频，不是单一作品。公开文字能确认的成品类型只有章节标题：一款游戏、一个前端设计、一个交互式 3D 讲解、一段 JavaScript 动态图形、一次对同一段原始素材的剪辑。各模型具体做出了什么画面、谁赢了，简介没有写。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "GPT-6.3 Astra",
+    "Gemini 4 Neon",
+    "Claude Code 与 Codex（简介推广语中出现）"
+  ],
+  "process_steps": [
+    "三款模型都开 high effort。",
+    "五场任务按章节顺序进行。",
+    "作者在看到模型名、耗时和费用之前先选胜者。",
+    "之后公布总分、总成本和运行时间，并谈日常使用。"
+  ],
+  "prompt_or_method_notes": "简介没有公布五场任务的提示原文，也没有写使用的具体客户端版本。能确认的方法只有：盲测、先选胜者、再看名字和账单。",
+  "result": "公开简介只承诺会给出胜负、成本和作者愿意付费的对象，没有把这些数字写进文字。本次没有观看成片，因此不能转述视频里的分数。",
+  "limitations": "没有字幕。标题、简介和章节之外，制作细节和结果都未知。简介含作者自己的付费课程链接。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=1I2_bRY01Cw 观看。简介没有给出五场成品的试玩地址。",
+  "who_its_for": "想先知道这场三模型盲测比了哪几类任务、但需要自己去看视频才能知道胜负的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片，也没有字幕。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=1I2_bRY01Cw",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "五场盲测各自的胜者。",
+    "总分、总成本和运行时间。",
+    "作者最终愿意付费的模型。",
+    "各场提示和具体工具链。"
+  ],
+  "detail_level": "low"
+}

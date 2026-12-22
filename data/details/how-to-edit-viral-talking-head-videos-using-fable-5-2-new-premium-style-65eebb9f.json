@@ -1,0 +1,39 @@
+{
+  "slug": "how-to-edit-viral-talking-head-videos-using-fable-5-2-new-premium-style-65eebb9f",
+  "title": "口播剪辑：把参考片和 Figma 拆解收成一套 Claude Code 技能",
+  "dek": "视频简介写 Fable 5.2 现在可以剪辑口播视频和 Instagram Reels，作者只用 Claude 完成。他拆出这种剪辑风格的四条原则，把 10 段参考剪辑和一份 Figma 拆解做成带 235 个动画的短视频剪辑技能，再按步骤剪一条原始播客片段。",
+  "overview": "YouTube 视频标题是《How to Edit VIRAL Talking Head Videos Using Fable 5.2! (New Premium Style)》，作者 Joseph，时长 1325 秒。简介前半是课程促销，后半才是这次演示的说明。",
+  "background": "四条原则是：色彩和字体、A-roll 字幕和开头文字、B-roll 和图片场景、全屏动画。剪辑步骤包括去掉静音、带说话人跟踪的 9:16 重构图、规划文档、字幕、动画、声音设计和音乐。",
+  "what_was_built": "一套可重复使用的 Claude Code 短视频剪辑技能，以及用它剪出的一条口播片段。简介没有给出成片链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Figma 拆解",
+    "10 段参考剪辑"
+  ],
+  "process_steps": [
+    "归纳四条剪辑原则。",
+    "用参考片和 Figma 拆解训练出带 235 个动画的技能。",
+    "对原始播客片段依次做静音剪切、竖屏重构、规划、字幕、动画、声音和音乐。"
+  ],
+  "prompt_or_method_notes": "简介说这是完整拆解，但没有贴出技能文件或提示。本次也没有下载课程材料。",
+  "result": "作者称可以按这套方法剪出口播视频。本次没有观看成片。",
+  "limitations": "没有字幕。视频带课程销售信息。成片质量和耗时不在简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=lnF3TUIWkO4 。简介没有给出技能文件的公开下载地址。",
+  "who_its_for": "想了解如何把一套口播剪辑风格收成可重复技能的剪辑师。",
+  "source_notes": "依据公开视频标题和简介。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=lnF3TUIWkO4",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "技能文件内容。",
+    "提示原文。",
+    "剪一条片子花了多久、多少钱。",
+    "成片效果。"
+  ],
+  "detail_level": "medium"
+}

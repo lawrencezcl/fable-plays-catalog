@@ -1,0 +1,44 @@
+{
+  "slug": "opus-5-5-vs-fable-5-2-make-steal-an-egg-0ab246d9",
+  "title": "Opus 5.5 和 Fable 5.2 用同一套提示重做 Roblox 游戏 Steal an Egg",
+  "dek": "Zo 让两个 Claude 模型在 Roblox Studio 里各用同一提示、同一技能和 ForgeGUI 重做 Steal an Egg，每个模型各跑两轮提示。",
+  "overview": "YouTube 频道 Zo 在 2026 年 12 月 20 日发布约 12 分 51 秒的对照视频。说明写明：因为 Fable 5.2 很贵，所以要看 Opus 5.5 是否差很多；两个模型都在 Roblox Studio 里重做 Steal an Egg，使用完全相同的提示、作者的 Roblox Game Maker skill，以及 ForgeGUI；每个模型各用两次提示。章节依次是开场、Opus 提示、Opus 试玩、Opus 第二版、Fable 提示、Fable 试玩、Fable 第二版，以及 11:42 起的 Verdict。说明没有写出胜负、耗时或费用数字。两款成品游戏放在作者的 Skool，下载入口没有在说明里给出独立公开链接。本次只打开了视频页的标题、说明和章节，没有看完口播，也没有下载 Skool 里的游戏。",
+  "background": "Steal an Egg 被作者当作对照题，而不是从零发明的新玩法。视频把模型选择放在成本和效果之间：说明第一句就问，Fable 很贵时 Opus 是否差很多。ForgeGUI 在说明里只以链接出现。作者同时推广自己的 Roblox AI School，称可在七天做出第一款 Roblox 游戏。",
+  "what_was_built": "公开材料能确认的成品是两套 Steal an Egg 重制：一套来自 Opus 5.5，一套来自 Fable 5.2。说明把它们称为 games，并说都在 Skool 可下载。章节显示每个模型先按提示做出一版并试玩，再做第二版。游戏具体关卡、操作和完成度要看视频画面；文字说明没有逐项列出玩法。",
+  "tools_and_models": [
+    "Claude Opus 5.5",
+    "Claude Fable 5.2",
+    "Roblox Studio",
+    "作者的 Roblox Game Maker skill",
+    "ForgeGUI（https://forgegui.com/）",
+    "成品放在作者 Skool"
+  ],
+  "process_steps": [
+    "说明写两个模型使用完全相同的提示、同一 skill 和 ForgeGUI。",
+    "章节显示先给 Opus 5.5 提示，再试玩，再做第二版。",
+    "随后给 Fable 5.2 提示，再试玩，再做第二版。每个模型一共两次提示。",
+    "最后一章是 Verdict。说明没有写出这一章的结论原文。",
+    "作者让观众在评论里提出下一组对照模型，并提供 Discord。"
+  ],
+  "prompt_or_method_notes": "说明称提示完全相同，但没有贴出提示全文。Roblox Game Maker skill 的内容和 ForgeGUI 在这次构建里具体做了什么，文字说明没有展开。本次没有进入 Skool，也没有拿到两款游戏的工程文件。",
+  "result": "公开结果是一段对照视频，以及作者称两款游戏可在 Skool 下载。胜负、画面差异和是否可玩，文字页没有给出。",
+  "limitations": "本次没有观看完整视频，因此不把试玩观感写成已核验事实。说明没有工时、token 或费用。游戏下载依赖 Skool。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=SHGuIB6pGLw 看对照。说明把两款游戏放在 https://www.skool.com/roblox-ai-school 。ForgeGUI 见 https://forgegui.com/ 。",
+  "who_its_for": "想比较两个 Claude 模型在同一 Roblox 题上表现、并关心 Fable 成本的 Roblox 创作者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。没有把未看完的口播或 Verdict 画面写成结论。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=SHGuIB6pGLw",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示全文。",
+    "Verdict 里作者如何判定胜负。",
+    "两轮提示各自改了什么。",
+    "耗时、费用和 Roblox 发布情况。",
+    "Skool 下载是否对未加入者开放。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "show-hn-klad-a-paint-app-your-coding-agent-can-drive-f2d4521a",
+  "title": "Klad：代理用真实画笔作画，人和代理改的是同一笔，而不是一张像素图",
+  "dek": "ambewas 在 Show HN 介绍用 Rust 写的绘画应用 Klad。代理通过命令行画画，人可以在界面里改每一笔。作者写 Fable 5.2 发布后的周一就开始用它，并认为画出的图已经相当不错。",
+  "overview": "HN 帖发布时约 85 分、34 条评论。作者做游戏时发现，AI 代理处理美术很别扭：要么每次改图都重新抽卡，要么只能画矢量。Klad 让代理先用真实画笔画出草稿，再由人或代理编辑每一笔和每一层。功能包括笔刷引擎、逐帧动画、骨骼和 IK、矢量、文字层、颜色、图层效果，以及重新打开文件后仍然可用的无限撤销。",
+  "background": "作者把 Klad 和当时 Adobe 展示的代理改 Photoshop 放在一起比较，并强调可编辑笔触是核心架构。应用是 source-available，不是开源：个人和小公司可免费构建使用，作者计划以后像 Aseprite 那样出售预编译版本。文件格式、命令行参考和 agent skill 是 MIT。",
+  "what_was_built": "一个可与编码代理共用的二维绘画和动画应用。仓库说明里有用 Claude Fable 5.2 逐笔完成的生物、夜景和道具套件。站点和指南在 klad.studio。",
+  "tools_and_models": "Klad 本身不含图像模型。作者试过 Claude Fable 5.2。评论者 vunderba 用 Fable 5.2 high 让代理按参考图重画松鼠并做行走绑定。另一位评论者用 Opus 5.5 画角色。",
+  "process_steps": [
+    "作者先做出可由命令行完全控制、同时有完整界面的绘画应用。",
+    "把仓库交给 Claude，让它构建并掌握绘画技能，再要求它画任意图。",
+    "人和代理都可以再改任何一笔。",
+    "作者自己在 Mac 上每天使用；Linux 能构建，但数位板压感仍需改进。",
+    "Windows 在 CI 中构建，作者当时还没自己用过，但收到可用的报告。",
+    "评论者用参考图测试代理绘画，并和传统生成模型做行走循环对照。",
+    "作者后来在仓库中补上像素画，并继续维护到 1.0.x。"
+  ],
+  "prompt_or_method_notes": "HN 上作者给出的起步方式是：把仓库交给 Claude，让它构建并学会绘画，再提具体画面要求。仓库后来把起步提示写成：先运行 klad skill 和 klad skill drawing，再画指定夜景。作者说网站上的海报大约花了 15 分钟，带旅人和生物的完整场景大约 10 分钟，这些是粗略数字，不是基准测试。",
+  "result": "项目可从 https://github.com/klad-app/klad 构建。作者认为画面质量主要取决于所用模型。评论者认为，当时传统的图生视频在自然度上仍然更好，但程序化绑定更容易保持一致、控制调色，并做精确修改。",
+  "limitations": "应用不是开源。Linux 压感不完善。作者没有做正式基准。评论者的松鼠对照是快速测试。本次没有实际安装 Klad。",
+  "how_to_try": "阅读讨论 https://news.ycombinator.com/item?id=50454951 。仓库 https://github.com/klad-app/klad 。指南 https://klad.studio 。Mac 也可购买签名应用。",
+  "who_its_for": "想让编码代理用可编辑笔触做游戏美术，而不是反复生成像素图的人。",
+  "source_notes": "依据 HN 帖、作者回复和仓库 README。README 是后来持续更新的版本，HN 帖反映的是发布当时的状态。",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50454951",
+    "https://github.com/klad-app/klad",
+    "https://klad.studio"
+  ],
+  "unknowns": [
+    "Fable 5.2 画示例图时的完整提示和费用",
+    "Klad 应用本身有多少代码由模型写成",
+    "像素画功能上线的确切日期"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "ocaso-e6172f63",
+  "title": "Ocaso：Fable 5.2 按一份 brief 在虚幻引擎里做成的日落犯罪开放世界",
+  "dek": "visbuilds 把 Claude Fable 5.2 在 Unreal Engine 5.9 里做出的小型开放世界游戏放到 itch。页面写明偷车、甩掉警察、在公用电话接任务，最后抢银行。",
+  "overview": "itch 项目页把 Ocaso 写成日落时分的小型开放世界犯罪游戏，由 Claude Fable 5.2 在 Unreal Engine 5.9 中根据一份 brief 建成，用途是配合 Vis 的视频《Does AI + 55 Hours = GTA 6?》。可核对的玩法只有页面列出的几项：偷车、甩掉警察、在公用电话接任务、最后抢银行。这是原创城市与车辆，灵感来自 Grand Theft Auto，页面声明与 Rockstar 或 Take-Two 无关。",
+  "background": "同一份 brief 也被拿去给 GPT-6.3 Astra 做对照游戏 Last Fare。对照页写两边都用 Unreal Engine 5.9，设定是日落海滩城市，有车、警察、五颗通缉星、武器环和结尾银行。Ocaso 是其中由 Fable 5.2 做出的那一版。",
+  "what_was_built": "成品是 Windows 可下载游戏，不是浏览器页。对照页写下载体积 1.99 GB，解压后运行 Ocaso.exe。安装页要求 Windows 10 或 11（64 位）和 DirectX 12 显卡；只在一台带 16 GB 显存的 RTX 5070 Ti 上以 1440p 试过。游戏不联网、不收集数据。对照页给出的作者账是：Fable 5.2 这一侧约 29.7 小时、约 944 美元。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Unreal Engine 5.9",
+    "Windows 10/11 与 DirectX 12",
+    "对照模型 GPT-6.3 Astra（另一款游戏 Last Fare）"
+  ],
+  "process_steps": [
+    "对照页写两个模型拿到同一份 brief：在这台 Windows 电脑上的 Unreal Engine 5.9 里做完整的小型开放世界犯罪游戏，最大努力、不设时限。",
+    "brief 要求紧凑的日落沿海城区和出城高速，驾驶是重点，并规定通缉星、警察、公用电话任务和结尾银行。",
+    "Fable 5.2 做出 Ocaso；页面写游戏名、城市和车辆都是原创。",
+    "作者把成品放到 itch，并在对照页写下载与运行步骤。"
+  ],
+  "prompt_or_method_notes": "对照页公开了 brief 的结构：工作范围限定在一个文件夹，模型单独完成全部部分；驾驶手感和城市观感被写成最优先；并要求自行检查画面、声音和关键流程。这里只概括页面写出的制作要求，不复述完整 brief。",
+  "result": "页面把 Ocaso 作为可下载成品公开。对照页同时给出与 Last Fare 的时间和费用对照。本次没有安装或游玩。",
+  "limitations": "itch 与对照页都写明只在一台 PC 上试过。页面没有给出模型逐步操作记录。本次打开 itch 时曾遇到限流，细节同时依据对照页和此前成功打开的项目页文字。",
+  "how_to_try": "阅读 https://visbuilds.itch.io/ocaso 与 https://visbuilds.com/v/gta-fable-astra/ 。按页面说明在 Windows 10/11 上下载运行。",
+  "who_its_for": "想核对 Fable 5.2 在虚幻引擎里做开放世界驾驶游戏的人，以及对照同一份 brief 的人。",
+  "source_notes": "依据 itch 项目页、Vis 对照页和视频简介。未粘贴完整 brief。未游玩成品。",
+  "sources": [
+    "https://visbuilds.itch.io/ocaso",
+    "https://visbuilds.com/v/gta-fable-astra/",
+    "https://www.youtube.com/watch?v=X5JLXQ7778A"
+  ],
+  "unknowns": [
+    "模型实际写了哪些系统，页面没有逐步清单。",
+    "29.7 小时和 944 美元的计量口径，对照页只给出结果数字。",
+    "除那一台 RTX 5070 Ti 以外的机器表现。"
+  ],
+  "detail_level": "high"
+}

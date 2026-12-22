@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-read-a-month-of-my-failed-attempts-and-got-it-right-the-first-t-31bf20ef",
+  "title": "Nate B Jones：把一个月失败记录交给 Fable 5.2，第一次做成桌面电子墨水屏",
+  "dek": "视频简介和通讯公开段落写：作者想做桌上的电子墨水屏，之前换过不同模型的三次尝试都没做成。Fable 5.2 读了这些历史，判断先前为什么不行，提出他马上认可的设计，并第一次就做对。这项工作落在他已有的每周额度里，没有额外账单。提示词全文在付费部分。",
+  "overview": "视频标题是 Claude Fable 5.2 read a month of my failed attempts and got it right the first time.，作者 Nate B Jones。通讯标题是 Is Claude Fable 5.2 Worth the Cost? What to Use It For，日期 2026 年 11 月 12 日，公开部分标为付费文章的开头。",
+  "background": "公开段落写，有人花 150 美元做一份策略文档，觉得不值。作者同意：如果结果只是把已有想法写得更好，就不划算。他最好的一次经历，是一个拖了一个多月的项目。",
+  "what_was_built": "公开文字确认做成了一个能放在桌上用的电子墨水显示设备。硬件型号、软件界面和接线，公开段落没有写。",
+  "tools_and_models": "点名 Claude Fable 5.2。视频简介还提到 Opus 5.5 在哪些日常任务上仍然够用。",
+  "process_steps": [
+    "作者为一个月都没做成的电子墨水屏保留了数百个文件和大量失败反馈。",
+    "作者说自己知道想要什么，但讲不清完整方案。",
+    "作者称 Fable 读了这些历史，找出先前尝试失败的原因。",
+    "作者称模型提出一个他马上喜欢的设计，并第一次就做对。",
+    "作者称这项工作用的是已有每周额度，没有额外账单。"
+  ],
+  "prompt_or_method_notes": "公开段落没有贴出提示词。它只说付费部分包含显示屏制作和驱动它的提示。作者建议先让模型估第一小段的成本和用量，看过结果再决定是否继续。",
+  "result": "作者称桌上有了一个一个月都没做成的可用设备。视频简介还提到模型主动做了设计和构建之间的交接文件，以及 Remote Labor Index 41% 对 21% 等章节，这些数字没有在公开段落里展开算法。",
+  "limitations": "通讯后半和完整音频对付费读者开放。设备细节和提示词本次没有读到。没有观看完整视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=owMtQh_3k4k ，并阅读 https://natesnewsletter.substack.com/p/claude-fable-5-2-worth-it 的公开开头。",
+  "who_its_for": "适合想了解作者如何用一次失败项目判断 Fable 是否值得用的人。",
+  "source_notes": "事实来自 YouTube 简介和 Substack 公开段落。没有补写付费部分。",
+  "sources": [
+    "https://www.youtube.com/watch?v=owMtQh_3k4k",
+    "https://natesnewsletter.substack.com/p/claude-fable-5-2-worth-it"
+  ],
+  "unknowns": [
+    "提示词全文和设备如何接线，公开文字没有写。",
+    "三次失败分别用了哪些模型，公开段落只写不同模型。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

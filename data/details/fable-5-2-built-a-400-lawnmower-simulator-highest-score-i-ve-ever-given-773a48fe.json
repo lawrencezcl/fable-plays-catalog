@@ -1,0 +1,34 @@
+{
+  "slug": "fable-5-2-built-a-400-lawnmower-simulator-highest-score-i-ve-ever-given-773a48fe",
+  "title": "Max Blade 一天里让 Fable 5.2 同时做六项构建，割草机模拟拿到他给过的最高分",
+  "dek": "作者在模型发布当天用最高努力档同时开了六项构建，直播跑了六小时。简介说割草机模拟和另一项拿到他给过的最高分，并给出试玩地址、外部价格指数和他自己的费用说明。",
+  "overview": "视频《Fable 5.2 built a $400 lawnmower simulator... ( highest score I've ever given )》由 Max Blade 发布。简介说，Anthropic 事先没有预告就放出 Fable 5.2，于是他在最高努力档同时开了六项构建，并直播跑了六小时：他的割草机模拟测试、多人 Only Up、Subway Surfers、一个可 3D 打印的指尖陀螺、给他自己应用做的超级碗广告，以及 Unreal Engine 5.9 里的恐怖游戏。他写这是 Artificial Analysis 上最贵的模型，最高档每项任务 26.54 美元，贵出一倍多。其中两项拿到他给过的最高分，另一项被他自己的聊天称为 slop。抓取时片长 876 秒，约 6.6 万次观看，发布日期为 2026-11-09。简介还写这支视频由 Fable 5.2 剪辑。",
+  "background": "章节从 400 美元的割草机模拟、模型发布后同时四项构建、价格、等待和用量墙，讲到广告、Subway Surfers 得分 9.37、3D 打印失败后再转起来、60 人一起玩的 Only Up、广告第二稿、割草机得分 9.47、虚幻恐怖游戏，以及账单和结论。标题里的 400 美元对应割草机这项，简介同时提醒 Artificial Analysis 的每任务价格。",
+  "what_was_built": "六项构建里，简介点名可玩地址的是多人割草机模拟和多人 Only Up。分数页写在 slopmaxing.com。Subway Surfers 被作者打到 9.37，割草机打到 9.47。3D 打印经历失败后才转起来。",
+  "tools_and_models": "简介点名 Fable 5.2、最高努力档、Unreal Engine 5.9。费用数字被作者说明为按代理日志折算的 API 等价估计，他实际用的是订阅，并没有按这些标价付款。",
+  "process_steps": [
+    "在模型发布当天，以最高努力档同时启动多项构建。",
+    "直播运行约六小时，中途遇到等待和用量限制。",
+    "分别检查广告、跑酷、打印件、多人攀爬、割草机和虚幻恐怖游戏。",
+    "给出分数、账单和是否值得的结论。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出六项任务的提示词。作者把评分标准放在自己长期使用的打分习惯里，并给出两个最高分。",
+  "result": "公开结果是六项构建的直播回顾，以及两个可玩地址。作者认为其中两项达到他给过的最高分，同时承认模型很贵，而且有一项被自己判定为 slop。",
+  "limitations": "字幕抓取为 0 字。分数是作者自评。费用是估计值。简介后半的结论数字没有全部写进文字。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=XZoQ1lBZGDA 。割草机试玩见 https://cnvs.dev/fablemo ，Only Up 见 https://cnvs.dev/fable-up ，分数和文件见 https://slopmaxing.com 。",
+  "who_its_for": "适合想看同一天多项最高努力构建、并对照作者自己打分和费用说明的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿转述了六项任务、作者给出的分数和费用口径。",
+  "sources": [
+    "https://www.youtube.com/watch?v=XZoQ1lBZGDA",
+    "https://cnvs.dev/fablemo",
+    "https://cnvs.dev/fable-up",
+    "https://slopmaxing.com"
+  ],
+  "unknowns": [
+    "六项任务的完整提示词。",
+    "每一项各自的 token 和费用拆分。",
+    "被作者称为 slop 的具体是哪一项，简介只说「其中一项」。",
+    "本次没有试玩，也没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

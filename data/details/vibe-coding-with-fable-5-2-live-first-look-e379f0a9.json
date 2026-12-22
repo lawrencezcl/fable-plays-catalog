@@ -1,0 +1,31 @@
+{
+  "slug": "vibe-coding-with-fable-5-2-live-first-look-e379f0a9",
+  "title": "Future Flynn：直播里第一次用 Fable 5.2，额度用完后升级到 Ultra",
+  "dek": "直播简介写：作者第一次直播试用 Fable 5.2，用它做自己的 Roblox 游戏，没有脚本也没有排练。章节列出校车游戏、Blender 里的剑、聊天里的挖矿想法、Three.js 中世纪击剑，以及和 Opus 5.5 的十分钟海滩测试。公开简介没有写出胜负数字。",
+  "overview": "视频标题是 Vibe Coding with Fable 5.2 LIVE (First Look!)，作者 Future Flynn。简介写章节总长超过两小时。后半段点名三款游戏：Corebound、Honeybrook School Bus Driver 和 Steelbind。",
+  "background": "章节里有购买用量额度，以及后来用量用完、升级到 Ultra。作者请聊天提出要做什么。",
+  "what_was_built": "能从章节确认的是多段现场尝试：校车游戏、Blender 剑、挖矿游戏、击剑游戏，以及 Fable 做的城镇和 Opus 做的城镇对照。游戏是否可玩，简介没有写。",
+  "tools_and_models": "点名 Fable 5.2、Opus 5.5、Roblox、Blender 和 Three.js。",
+  "process_steps": [
+    "作者宣布 Fable 5.2 发布，并购买用量额度。",
+    "作者依次发出校车游戏、Blender 剑、挖矿游戏和 Three.js 击剑的提示。",
+    "作者做了 Fable 5.2 和 Opus 5.5 的十分钟海滩测试。",
+    "用量用完后，作者升级到 Ultra。",
+    "后半段分别展示 Corebound、Honeybrook School Bus Driver 和 Steelbind，并做了投票。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词全文。海滩测试的结论在视频里，不在简介数字中。",
+  "result": "公开结果是一场无脚本直播。简介没有宣布 Fable 是否赢过 Opus。",
+  "limitations": "没有观看直播。章节名不能代替画面里的结果。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=FPkfLJolE58 。",
+  "who_its_for": "适合想知道这场直播公开列出了哪些尝试、以及额度何时用完的人。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=FPkfLJolE58"
+  ],
+  "unknowns": [
+    "各段提示词和是否一次成功，简介没有写。",
+    "海滩测试和投票的具体结果没有写在简介里。",
+    "本次没有观看直播。"
+  ],
+  "detail_level": "source-thin"
+}

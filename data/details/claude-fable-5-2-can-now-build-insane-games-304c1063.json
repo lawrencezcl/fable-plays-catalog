@@ -1,0 +1,42 @@
+{
+  "slug": "claude-fable-5-2-can-now-build-insane-games-304c1063",
+  "title": "HYPERLUME：一次 Claude 对话加上 Higgsfield MCP 做成的反重力赛车",
+  "dek": "WorldofAI 写自己给了 Fable 5.2 一次对话和 Higgsfield MCP，做出带 AI 对手、代码配乐、三维船、播音员和预告片的 HYPERLUME。简介贴出了四段提示的开头。",
+  "overview": "YouTube 视频 tAy1IZf_4kg，频道 WorldofAI，目录日期 2026-11-14。简介标明由 Higgsfield 赞助。作者说自己给了 Claude Fable 5.2 一次对话和 Higgsfield MCP，它做出 HYPERLUME：完整的反重力赛车，有 AI 对手、用代码写的配乐、Higgsfield 三维船、Higgsfield 播音员，以及 Seedance 2.5 发布预告。简介按从注册到成片的步骤列出章节。",
+  "background": "分工表写：Claude Fable 5.2 负责计划、全部游戏代码（three.js）、用代码写的声音和音乐，以及测试机器人。Higgsfield 负责主视觉、干净的船视图、三维船模、6 句播音员台词、Seedance 2.5 预告和托管。",
+  "what_was_built": "HYPERLUME，浏览器反重力赛车。简介没有给出独立试玩链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Higgsfield MCP",
+    "three.js",
+    "Seedance 2.5"
+  ],
+  "process_steps": [
+    "在 Higgsfield 注册并打开 MCP 页。",
+    "把 Higgsfield 连到 Claude，并选择 Fable 5.2。连接方式简介写成 Claude 的 Customize、Connectors、添加自定义连接器。",
+    "第一步生成 16:9 主视觉。",
+    "第二步做出第一轮可玩。",
+    "第三步按玩家笔记改：更快、把主视觉船做成三维模型、在 Higgsfield 做播音员台词。",
+    "第四步用 Seedance 2.5 把主视觉做成 15 秒 16:9 预告。"
+  ],
+  "prompt_or_method_notes": "简介贴出四段提示的开头，但第二到第四段在摘录里被省略号截断。第一段要求做名为 HYPERLUME 的浏览器赛车，并用 Higgsfield 画一张夜间霓虹峡谷里的反重力船主视觉。第二段要求用 three.js 做浏览器反重力赛车，其余自己写。第三段是作者试玩后的笔记。第四段要求做预告。",
+  "result": "简介把结果说成一次对话里做成的完整游戏加预告。没有费用和耗时数字。",
+  "limitations": "视频受赞助。提示没有全文。本次没有试玩。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=tAy1IZf_4kg 。MCP 地址简介写 https://mcp.higgsfield.ai/mcp 。",
+  "who_its_for": "想看 Claude 写游戏代码、Higgsfield 出图出模型和预告的分工演示的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介、章节和分工表。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=tAy1IZf_4kg",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "四段提示全文。",
+    "耗时和费用。",
+    "试玩地址。",
+    "作者自己改过多少。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "testing-fable-5-2-for-3d-modeling-a-big-step-2812511f",
+  "title": "用 Fable 5.2 在 SketchUp 里做三维建模：三项测试",
+  "dek": "TheSketchUpEssentials 让 Claude Fable 5.2 做三项建模：从图建一座拱顶图书馆、按建筑图纸建农舍，以及伯明翰 Spaghetti Junction 立交；并另外做出一段 Three.js 交通动画。",
+  "overview": "视频标题是《Testing Fable 5.2 for 3D Modeling - A big step?》。简介写明会看准确度、需要的返工、token 用量，以及一个意外收获：用 Three.js 做的可交互交通动画。章节从图书馆图像测试、要求模型做视觉检查和返工，讲到农舍图纸、核对模型自己的验证报告、在 SketchUp 里叠图，再进入立交测试，包括参考图和网上数据、平滑地形和桥梁、修补缺口、树木和道路标线。后半段是跟着一辆车穿过立交、Fable 与 Astra 该用哪个、token 和估计费用，以及最终判断。抓取时片长 1400 秒，约 3.5 万次观看，发布日期为 2026-11-18。",
+  "background": "频道 TheSketchUpEssentials 与 The AI Essentials 合作发布。农舍图纸作者被注明为 Jay Osborne，并给出图纸来源网站。评论区有人询问是否使用了 MCP、如何接到 SketchUp；简介本身没有回答这个问题。",
+  "what_was_built": "三项 SketchUp 模型：按参考图做的拱顶图书馆、按平面图做的农舍，以及 Spaghetti Junction 立交。另外还有一段可交互的 Three.js 动画，用来跟随车辆穿过立交。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、SketchUp 和 Three.js。章节把 Fable 与 Astra 做了对照，但简介没有写出对照结论。没有写明具体如何把模型接到 SketchUp。",
+  "process_steps": [
+    "先说明要测试 Fable 5.2 在 SketchUp 中的建模能力。",
+    "第一项：根据图像建拱顶图书馆，并提示模型做视觉检查和修改。",
+    "把图书馆结果与参考图对照。",
+    "第二项：根据建筑平面图建农舍，检查模型自己的验证报告，再在 SketchUp 里把图纸叠到模型上。",
+    "继续补外墙、屋面和场地细节。",
+    "第三项：根据参考图和网上数据建 Spaghetti Junction，平滑地形和桥梁，修补缺口、树木和道路标线。",
+    "回顾完成后的立交。",
+    "额外做一段 Three.js 交互交通动画，并跟随一辆车穿过立交。",
+    "讨论 Fable 与 Astra 会选哪个，并给出 token 用量和估计费用，最后下结论。"
+  ],
+  "prompt_or_method_notes": "公开方法强调视觉检查、返工、叠图核对和参考资料。简介没有贴出完整提示词。作者把“提示模型做视觉检查和修改”单独列成章节，说明返工是流程的一部分。",
+  "result": "简介把这次测试写成会同时看到准确度、返工、用量，以及额外的交通动画。具体哪一项最准、花了多少 token、作者最终是否认为这是一大步，需要看视频；简介只把这些问题列成章节，没有写出数字和结论句。",
+  "limitations": "本次没有观看完整视频，因此不能核对三项模型与参考的贴合程度。token 和费用数字没有出现在简介正文。接到 SketchUp 的具体连接方式，简介没有说明。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=cKXnPgCpWco 按时间戳观看。农舍图纸来源见简介中的 https://www.freefarmhouse.com 。公开页没有提供可直接粘贴的完整提示词。",
+  "who_its_for": "适合已经在用 SketchUp、想知道模型能否按图像或图纸辅助建模的人。它是带返工过程的实测，公开文字还没有给出最终分数。",
+  "source_notes": "主来源是 YouTube 观看页。详稿依据简介、时间戳和图纸出处转述，没有补写视频里才出现的费用数字或胜负判断。",
+  "sources": [
+    "https://www.youtube.com/watch?v=cKXnPgCpWco"
+  ],
+  "unknowns": [
+    "三项测试的具体准确度评价和最终结论句没有写在简介里。",
+    "token 用量和估计费用的数字没有出现在简介中。",
+    "模型如何接到 SketchUp，简介没有说明。",
+    "Fable 与 Astra 的选择结论需要看视频。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

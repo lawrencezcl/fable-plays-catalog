@@ -1,0 +1,34 @@
+{
+  "slug": "fable-5-2-生成一百六十四张原生下拉框样式样张-3af9cad6",
+  "title": "Simon Willison 让 Fable 5.2 做出 164 张原生下拉框样式样张",
+  "dek": "作者嫌各浏览器默认的 select 样子不统一，于是让 Fable 5.2 做一页展示所有可样式化方式的测试纸，准备在桌面和手机浏览器里截图。",
+  "overview": "Simon Willison 在 2026-11-22 发布 Select Styling Specimens。页面是 164 张卡片、13 个分区的测试纸，每张卡片展示一种施加在原生 select 上的 CSS，并印出所用的准确 CSS。页面还有功能检测面板，检查当前浏览器是否支持例如 base-select、选择器伪元素、:has() 和锚点定位，并把对应样张标成通过或失败。",
+  "background": "作者写自己不满 HTML select 在不同浏览器里默认样子不同，并且觉得 Chrome 里相当难看。于是他让 Claude Fable 5.2 做这一页。",
+  "what_was_built": "样张页按原生渲染、appearance、盒模型、字体、替换箭头、完整设计、状态、选项与分组、列表容器、尺寸布局、配色、触控与移动端、可定制 select 等分区排列。需要先打开才能看见的卡片会标明。作者后来选定一套自己最喜欢的 select CSS，并展示它在三个浏览器里的样子。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "HTML select",
+    "CSS"
+  ],
+  "process_steps": [
+    "作者给出提示：做一页展示 select 所有可样式化方式的 HTML，因为他打算在每个桌面和手机浏览器里截图。",
+    "Fable 5.2 做出样张页。",
+    "作者在多个浏览器里查看，并选出自己偏好的一套写法。"
+  ],
+  "prompt_or_method_notes": "博文公开了那句很短的提示。作者没有写制作耗时。他贴出的偏好 CSS 是作者后续选择，不是样张页本身的全部内容。",
+  "result": "样张页和博文都已公开。作者用它比较不同浏览器，并选定一套日常写法。",
+  "limitations": "博文没有给出完整对话或费用。本次没有在所有浏览器里逐张截图核对。",
+  "how_to_try": "阅读 https://simonwillison.net/2026/Nov/22/select-styling/ ，并打开样张页 https://tools.simonwillison.net/select-styling 。",
+  "who_its_for": "要处理原生下拉框跨浏览器样式的前端，以及想看一句短提示能做出怎样测试页的人。",
+  "source_notes": "依据博文和样张页。未粘贴作者偏好 CSS 全文。",
+  "sources": [
+    "https://simonwillison.net/2026/Nov/22/select-styling/",
+    "https://tools.simonwillison.net/select-styling"
+  ],
+  "unknowns": [
+    "制作耗时和是否一次完成。",
+    "作者截了哪些浏览器。",
+    "样张是否经过作者手工修改。"
+  ],
+  "detail_level": "high"
+}

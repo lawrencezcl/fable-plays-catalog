@@ -1,0 +1,36 @@
+{
+  "slug": "i-tested-claude-fable-5-2-all-effort-levels-three-js-436bf2be",
+  "title": "Code Bear：同一提示跑 Fable 5.2 五档 effort 做锦鲤池",
+  "dek": "作者给 Fable 5.2 一条提示：用 three.js 做可在浏览器运行的三维锦鲤池。他只改 effort，从 Low 跑到 Max，再把同一提示交给 Opus 5.5 和 GPT-6 Astra 的 high 档。",
+  "overview": "视频于 2026-11-12 发布，时长约 548 秒。代码、提示和各次运行自己的笔记放在 GitHub。作者写视频里每个场景都是模型自己的输出，没有图片和三维模型，只有代码；一次运行期间没有人帮忙。",
+  "background": "这是可控对照：同一提示，只改 Fable 的 effort，再拿另外两个模型的 high 档做参照。",
+  "what_was_built": "五次 Fable 运行，加上 Opus 5.5 high 和 GPT-6 Astra high，各自产出一个 three.js 锦鲤池。作者还让 Fable 5.2 做了一个展示结果的网站。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "GPT-6 Astra",
+    "three.js"
+  ],
+  "process_steps": [
+    "写下一条提示。",
+    "Fable 5.2 分别以 Low、Medium、High、XHigh、Max 各跑一次。",
+    "同一提示交给 Opus 5.5 high 和 GPT-6 Astra high。",
+    "把运行记录里的时间、费用和代码行数写进简介。"
+  ],
+  "prompt_or_method_notes": "完整提示和各模型笔记在仓库里。简介没有选定哪一次最好，而是请观众评论。",
+  "result": "作者公布的运行记录：Low 12 分钟、4.03 美元、980 行；Medium 22 分钟、7.86 美元、1564 行；High 44 分钟、18.01 美元、2394 行；XHigh 73 分钟、32.07 美元、3008 行；Max 101 分钟、51.71 美元、4607 行。Opus 5.5 high 为 35 分钟、8.92 美元、2369 行。Astra high 为 7 分钟、298 行，费用未给出。",
+  "limitations": "这些数字来自作者运行记录，本次没有重跑。没有字幕。Astra 没有费用。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=VNvvDWEaFU4 ，仓库 https://github.com/realcodebear/threejs-fable-5.2-all-effort-koi-pond 。",
+  "who_its_for": "想看 effort 如何同时改变时间、费用和场景体量的人。",
+  "source_notes": "依据 YouTube 简介中的运行数字。未重跑，未打开全部线上场景。",
+  "sources": [
+    "https://www.youtube.com/watch?v=VNvvDWEaFU4",
+    "https://github.com/realcodebear/threejs-fable-5.2-all-effort-koi-pond"
+  ],
+  "unknowns": [
+    "作者最终认为哪一次最好。",
+    "提示词全文需到仓库阅读。",
+    "Astra 的费用。"
+  ],
+  "detail_level": "high"
+}

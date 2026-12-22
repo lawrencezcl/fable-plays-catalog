@@ -1,0 +1,31 @@
+{
+  "slug": "omage-1-b61f5945",
+  "title": "omage-1：浏览器里的 OP-1 Field 非官方致敬合成器",
+  "dek": "James Bickerton 发帖称自己让 Fable 5.2 把 Teenage Engineering 的 OP-1 Field 重做成浏览器应用。站点写明这是非官方致敬，与原厂无隶属。",
+  "overview": "网站 omage-1 的说明是：对 Teenage Engineering OP-1 Field 的非官方致敬，一台可在浏览器里演奏的袖珍合成器，带四轨磁带录音机，方便在购买真机前感受操作。作者署名 James Bickerton。",
+  "background": "作者在 X 上写，自己为真机存了一年零一天，本以为这个网页能打消念头，结果更想买了。帖末开玩笑说请不要起诉。",
+  "what_was_built": "一个可在浏览器打开的合成器与四轨磁带机致敬页。首页文字很少，主要是名称、非官方声明和作者名。",
+  "tools_and_models": "作者帖写 I asked Fable 5.2。没有写客户端、是否一次完成，或用了哪些音频库。",
+  "process_steps": [
+    "作者向 Fable 5.2 提出重建 OP-1 Field 为浏览器应用。",
+    "作者判断结果可用，并公开网站。",
+    "页面标明非官方、非授权。"
+  ],
+  "prompt_or_method_notes": "帖子只写 asked，没有贴提示词。首页也没有制作手记。",
+  "result": "网站可打开。作者帖查阅时约 3 万次观看、570 个赞。本次没有完整弹奏所有功能。",
+  "limitations": "这是对现有商业硬件的致敬，不是官方模拟器。公开文字没有功能清单、延迟或采样说明。",
+  "how_to_try": "打开 https://www.omage1.xyz/ 。作者帖：https://x.com/jamesmbickerton/status/2122688041219133815 。",
+  "who_its_for": "想先在浏览器里感受 OP-1 Field 一类工作流的人。",
+  "source_notes": "依据网站首页和作者公开帖。",
+  "sources": [
+    "https://www.omage1.xyz/",
+    "https://x.com/jamesmbickerton/status/2122688041219133815"
+  ],
+  "unknowns": [
+    "提示词和制作时长",
+    "功能是否覆盖真机的主要模式",
+    "音频引擎实现",
+    "人工修改幅度"
+  ],
+  "detail_level": "source-read"
+}

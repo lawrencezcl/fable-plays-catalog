@@ -1,0 +1,991 @@
+{
+  "slice": "02-github",
+  "queries": [
+    "https://api.github.com/search/repositories?q=%22Fable+5.2%22&sort=updated&order=desc",
+    "https://api.github.com/search/repositories?q=claude-fable-5-2&sort=updated&order=desc",
+    "https://api.github.com/search/repositories?q=%22Claude+Fable+5.2%22&sort=stars&order=desc",
+    "https://api.github.com/search/repositories?q=%22Fable+5.2%22+game&sort=updated&order=desc",
+    "https://api.github.com/search/repositories?q=%22Fable+5.2%22+Claude+Code&sort=updated&order=desc",
+    "https://api.github.com/search/repositories?q=topic:claude-fable-5-2&sort=updated&order=desc",
+    "https://api.github.com/search/repositories?q=%22Fable+5.2%22+created:%3E=2026-11-09&sort=updated&order=desc",
+    "https://gist.github.com/search?q=Fable+5.2",
+    "https://gist.github.com/search?q=Claude+Fable+5.2",
+    "https://gist.github.com/search?q=claude-fable-5-2"
+  ],
+  "items": [
+    {
+      "title": "Ironvale：Claude Fable 5.2 在 Claude Code 里写出的 3D 即时战略",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "SharpWizard",
+      "source_urls": [
+        "https://github.com/SharpWizard/ironvale"
+      ],
+      "summary_zh": "Ironvale 是一款面向电脑的原创三维即时战略：采集、建造、历经三个时代，并击败赤红进军。仓库说明它既可在桌面浏览器游玩，也可下载 Windows 可执行文件；另有四章战役和五种地图的遭遇战。",
+      "how_zh": "公开 README 写明，整局游戏由 Claude Fable 5.2 在 Claude Code 中根据短白话提示写成。三维引擎打包在仓库内，也可离线打开页面。",
+      "why_zh": "它把白话提示做完整即时战略落成可玩成品，并公开了战役、地图和平台范围，适合当作发布后的游戏案例。",
+      "evaluation_zh": "依据已打开的仓库页与 README：模型署名、玩法结构和运行方式都写得很具体。触屏和小屏尚未在真机上验证。本次没有实际进入对局。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "BLAMELESS：一次提示生成的值班事故射击游戏",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "Petyok",
+      "source_urls": [
+        "https://github.com/Petyok/blameless"
+      ],
+      "summary_zh": "这是一款网页值班射击：凌晨寻呼响起，生产环境宕机，玩家要清掉十起事故和四台主机，最后根据实际操作生成复盘。",
+      "how_zh": "README 收录了交给 Claude Fable 5.2 的完整提示，并说明故事、武器、配乐和测试都由模型决定；第二次消息才要求部署、统计和公开仓库。",
+      "why_zh": "它把运维梗做成可玩关卡，并公开了一次机会的实验条件，是发布次日就出现的游戏样本。",
+      "evaluation_zh": "仓库页和 README 已打开，提示词和操作都写明。评价只依据这些公开文字，没有打完十起事故。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Red Clay Chase：无引擎、零素材的浏览器警匪追逐",
+      "category": "game",
+      "date": "2026-11-25",
+      "author": "noclipepe",
+      "source_urls": [
+        "https://github.com/noclipepe/red-clay-chase"
+      ],
+      "summary_zh": "Red Clay Chase 是浏览器里的警匪追逐：五种通缉等级，警察会撞尾、夹击和急刹，车辆可掉引擎盖和车门。",
+      "how_zh": "README 称全程由 Claude Fable 5.2 根据聊天完成，没有手写代码；驾驶和碰撞写在三维引擎之上，贴图、模型和音效都在运行时生成。",
+      "why_zh": "它证明发布后仍有人用纯聊天把开放追逐做成可玩成品，并留下成本和工时。",
+      "evaluation_zh": "依据已打开的 GitHub README。物理和通缉描述具体，但手感未经本次试玩核对。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Dustfall：用来测试 Claude Fable 5.2 的浏览器西部开放世界",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "webKing021",
+      "source_urls": [
+        "https://github.com/webKing021/dustfall"
+      ],
+      "summary_zh": "Dustfall 是原创西部开放世界：骑马、打猎、钓鱼、打牌，并了结旧账。昼夜、暴雨和沙尘都会变化。",
+      "how_zh": "README 写明整个游戏从剧情到着色器，都由 Claude Fable 5.2 在 Claude Code 中按聊天提示写成，目的是测试该模型。",
+      "why_zh": "系统面较宽，适合观察模型能否一次铺开开放世界循环。",
+      "evaluation_zh": "公开说明覆盖玩法和本地运行步骤。评价依据仓库文字，未本地运行。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Bayhaven：Fable 5.2 按会话持续提交的开放世界犯罪游戏",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "fablestar",
+      "source_urls": [
+        "https://github.com/fablestar/bayhaven"
+      ],
+      "summary_zh": "Bayhaven 自称原创开放世界犯罪游戏，由 Claude Fable 5.2 现场写代码并提交，计划和美术来自工作室，代码归模型。",
+      "how_zh": "README 说明每场会话都会读取同一份路线图和游戏圣经；源码是三维模块，并有每场必须通过的检查。",
+      "why_zh": "它不是一次性导出，而是把模型放进可持续开发流程。",
+      "evaluation_zh": "仓库页已打开。README 强调每一行和每一次提交，但本次没有核对全部提交作者。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "回声游戏厅：18 个由 Claude Fable 5.2 制作的每日网页小游戏",
+      "category": "mini-game",
+      "date": "2026-11-15",
+      "author": "zhgarylu",
+      "source_urls": [
+        "https://github.com/zhgarylu/everyday-game"
+      ],
+      "summary_zh": "回声游戏厅收集 18 个打开即玩的网页小游戏，题材贴近生活梗。README 称代码、玩法、画面、音效和首页都由 Fable 在 Claude Code 里完成。",
+      "how_zh": "每个游戏大致是一个页面加少量脚本，模型和音效由代码生成。人负责出题和反馈，模型自己截图检查再改。",
+      "why_zh": "它展示发布后持续日更的小游戏生产，而不是单次炫技演示。",
+      "evaluation_zh": "已打开仓库 README，游戏列表和分工写得很清楚。本次没有逐个试玩 18 款。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Concrete Echo：仓库名标明 Fable 5.2 的随身摄像射击",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "Rikinshah787",
+      "source_urls": [
+        "https://github.com/Rikinshah787/Game-Fable-5.2",
+        "https://github.com/Rikinshah787/Game-Fable-5.2/commits"
+      ],
+      "summary_zh": "当前版本 Concrete Echo 是浏览器随身摄像风格射击：玩家清掉两层废弃建筑里的武装人员，画面带鱼眼、颗粒和手持晃动。",
+      "how_zh": "README 描述了物理、换弹和武器，但没有在正文里再次写出模型名。仓库名和已打开的提交列表把项目标成 Game-Fable-5.2。",
+      "why_zh": "画面规格和物理细节完整，且创建于发布次日，属于具体可玩项目。",
+      "evaluation_zh": "模型归属主要来自仓库名，README 与已打开的提交标题没有重复写出 Claude Fable 5.2。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Saltline：Fable 5.2 单提示射击游戏的可本地运行镜像",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "KDayInSummer",
+      "source_urls": [
+        "https://github.com/KDayInSummer/saltline-fable-5.2"
+      ],
+      "summary_zh": "Saltline 是约 1.4MB 的单文件浏览器射击：在雨夜集装箱港口切断上行链路，同时躲避无人机和机器狗。",
+      "how_zh": "README 写明游戏由 Claude Fable 5.2 生成，实验由 Anthropic 的 Felix Rieseberg 在 2026-11-09 公开。本仓库是镜像，游戏代码未改。",
+      "why_zh": "它把发布当天流传的单文件射击变成可下载、可本地打开的公开仓库。",
+      "evaluation_zh": "镜像仓库已打开。费用和耗时数字来自原作者帖子，README 自己也说未核验。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "盐线行动：在 Fable 5.2 单提示港口射击上加的多人在线版",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "wenzhengshi",
+      "source_urls": [
+        "https://github.com/wenzhengshi/fable5-2-salt-online"
+      ],
+      "summary_zh": "这是浏览器多人港口枪战：进入战场的玩家互为敌人，倒下后可重新加入。后来版本还加入排行、赛车和多张地图。",
+      "how_zh": "README 明确写：源头是公开的 Fable 5.2 单次提示游戏；本仓库由维护者补上联机、复活和排行榜，并声明不是官方仓库。",
+      "why_zh": "它展示发布后社区如何把一次性模型产物改成可持续运营的在线玩法。",
+      "evaluation_zh": "已打开 README。原始单机体验应归功于 Fable 5.2 实验，联机系统是维护者后加的。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Cogspire：一条提示、未手改的钟楼首领连战",
+      "category": "mini-game",
+      "date": "2026-11-27",
+      "author": "gradedprompts",
+      "source_urls": [
+        "https://github.com/gradedprompts/cogspire"
+      ],
+      "summary_zh": "Cogspire 是单文件钟楼首领连战：学徒带着发条钥匙剑，一层层击败五个两阶段守卫。",
+      "how_zh": "仓库说明它由 Claude Code 中的 Fable 5.2 单条提示生成，页面文件是该次运行的未编辑输出，并给出校验哈希。",
+      "why_zh": "单提示、未手改、可游玩，适合核对模型一次交付小游戏的说法。",
+      "evaluation_zh": "README 对生成条件和操作写得很清楚。本次没有下载文件核对哈希，也没有实际通关。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Crash Quota：Fable 5.2 做的浏览器载具战斗",
+      "category": "game",
+      "date": "2026-11-20",
+      "author": "Mythfinity",
+      "source_urls": [
+        "https://github.com/Mythfinity/crash-quota-fable"
+      ],
+      "summary_zh": "Crash Quota 是原创浏览器载具战斗：试车场的自动驾驶样车失控，玩家要在倒计时里完成圈数、撞毁样车或撞飞假人。",
+      "how_zh": "仓库标题和 README 将其标为 Claude Fable 5.2 的原创游戏，加时规则按圈、撞击和滞空分开计算。",
+      "why_zh": "它是发布后针对街机品类的完整可玩条目，规则表可直接对照。",
+      "evaluation_zh": "依据已打开的仓库页。本次没有打开其外部游玩页。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Saltline Brawl：短时间内由 Fable 5.2 做出的横版清版",
+      "category": "mini-game",
+      "date": "2026-11-20",
+      "author": "Mythfinity",
+      "source_urls": [
+        "https://github.com/Mythfinity/saltline-brawl-fable"
+      ],
+      "summary_zh": "Saltline Brawl 是原创横版清版：渡轮机械师在黄昏码头对抗走私团伙，最后面对港务长。",
+      "how_zh": "README 记录提示、模型为 Claude Fable 5.2 中等推理、工具是 Claude Code，耗时 7 分 26 秒。画面和音效都由代码生成。",
+      "why_zh": "生成条件、耗时和依赖都公开，适合当作短时小游戏样本。",
+      "evaluation_zh": "公开记录完整。本次未实际游玩。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "NIGHTSHIFT：Fable 5.2 在 Claude Code 里无人手写的雨夜高速赛车",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "EddizEge",
+      "source_urls": [
+        "https://github.com/EddizEge/nightshift-fable"
+      ],
+      "summary_zh": "NIGHTSHIFT 是雨夜无尽高速驾驶：穿车流、开氮气，并经历脚本场面，直到车辆损毁。",
+      "how_zh": "README 写明游戏由 Claude Fable 5.2 在 Claude Code 中写成，没有人手写代码；模型还拆给子代理，并自建浏览器测试。",
+      "why_zh": "它同时给出对照实验、工时和模型自己验收的制作记录。",
+      "evaluation_zh": "README 信息密度高。工时来自作者记录，本次未复现构建。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 单提示三维飞行模拟",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "Para-FR",
+      "source_urls": [
+        "https://github.com/Para-FR/claude-fable-5.2-flight-sim"
+      ],
+      "summary_zh": "这是发布当天、用与其他 Claude 型号相同提示生成的浏览器飞行模拟，场景是代码生成的整颗三维行星。",
+      "how_zh": "README 标明模型为 claude-fable-5-2，日期 2026-11-09；规则是一条提示、零代码干预，完整提示单独存放。",
+      "why_zh": "它是最早一批带日期和对照条件的 Fable 5.2 可玩构建。",
+      "evaluation_zh": "已打开仓库说明。对照的其他模型构建放在另一个仓库，本次没有并排试飞。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Takeoff：提交记录署名为 Claude Fable 5.2 的写实飞行模拟",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "jaydenaleung",
+      "source_urls": [
+        "https://github.com/jaydenaleung/takeoff-flight-sim",
+        "https://github.com/jaydenaleung/takeoff-flight-sim/commits"
+      ],
+      "summary_zh": "Takeoff 是浏览器写实飞行模拟：多架按公开尺寸建模的民航机和战斗机，带六自由度飞模、真实地形机场和空管频率。",
+      "how_zh": "GitHub 简介称其为 Claude Fable 5.2 演示。README 正文没有重复模型名，但已打开的提交页多次出现 Claude Fable 5.2 共同作者署名。",
+      "why_zh": "规模明显大于单提示玩具：机型、机场和空管都写进了公开说明。",
+      "evaluation_zh": "模型参与有提交署名和仓库简介支持。本次未打开托管页确认是否已上线。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Apex Lap：一次会话里由 Fable 5.2 做成的三维赛车",
+      "category": "game",
+      "date": "2026-11-16",
+      "author": "ololo-dev",
+      "source_urls": [
+        "https://github.com/ololo-dev/apex-lap-fable-5-2"
+      ],
+      "summary_zh": "Apex Lap 是三维赛车，包含计时圈、与对手竞速和手感三轮任务，并由评委打分。",
+      "how_zh": "README 写明由 Claude Fable 5.2 在一次公开会话中完成，并给出得分；事后只补了说明文件和发布流程。",
+      "why_zh": "它把模型放进有评分的公开竞赛会话，而不是事后包装的仓库。",
+      "evaluation_zh": "仓库说明简短但署名和会话信息清楚。本次未实际比赛。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "星烬原野：Fable 5.2 编写的二次元开放世界动作演示",
+      "category": "game",
+      "date": "2026-11-18",
+      "author": "weit0529",
+      "source_urls": [
+        "https://github.com/weit0529/gamedemo_by_Fable5.2"
+      ],
+      "summary_zh": "星烬原野是浏览器二次元开放世界动作演示：多名角色、滑翔攀爬、元素技能和一座可绕行的岛。模型和音效由代码生成。",
+      "how_zh": "仓库简介写明这是让 Claude Fable 5.2 做开放世界动作演示的测试；README 写明代码由该模型编写。",
+      "why_zh": "它覆盖开放世界动作游戏里常见的移动、战斗和探索系统。",
+      "evaluation_zh": "已打开 README。系统清单很长，完成度和手感未经试玩确认。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "The County：Fable 5.2 的土豆农场策略游戏",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "TheMizeGuy",
+      "source_urls": [
+        "https://github.com/TheMizeGuy/fable-5.2-potatobench"
+      ],
+      "summary_zh": "The County 把土豆种植做成策略游戏：从少量田地和一名农夫开始，再租地、雇人、盖仓并履约。",
+      "how_zh": "README 称这是公开基准中 Fable 5.2 的答卷：一条提示要求做并上线完整的浏览器土豆农场游戏，之后设计、模拟、美术、音效、测试和部署都由该模型完成。",
+      "why_zh": "它是带公开基准设定的完整游戏，而不是片段演示。",
+      "evaluation_zh": "生成规则写在已打开的 README 中。本次没有实际经营一季农场。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Pantastic：Fable 5.2 做的三维面包店经营游戏",
+      "category": "game",
+      "date": "2026-11-14",
+      "author": "gavilanbe",
+      "source_urls": [
+        "https://github.com/gavilanbe/pantastic"
+      ],
+      "summary_zh": "这是舒适向三维游戏：揉面、发酵、柴火烘烤，再把面包卖给村里的邻居。",
+      "how_zh": "仓库简介和 README 都写明使用 Claude Fable 5.2。游戏使用三维引擎，模型、贴图、图标和音乐由代码生成。",
+      "why_zh": "题材离开射击和赛车，展示模型也能做经营与生活循环。",
+      "evaluation_zh": "说明简洁但署名明确。本次未进入游戏。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "COLD BOOT：Fable 5.2 与 Opus 5.5 自主完成的浏览器恐怖射击",
+      "category": "game",
+      "date": "2026-11-12",
+      "author": "rossinek",
+      "source_urls": [
+        "https://github.com/rossinek/cold-boot"
+      ],
+      "summary_zh": "COLD BOOT 是受经典恐怖射击启发的短篇浏览器第一人称游戏，作者称其为实验作品。",
+      "how_zh": "仓库简介和 README 写明由 Fable 5.2 与 Opus 5.5 自主创建。部分头模来自公开素材，并列出许可。",
+      "why_zh": "它是可打开的恐怖品类样本，并如实写出双模型协作和外部素材。",
+      "evaluation_zh": "公开说明较短。两个模型如何分工，README 没有拆开。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "blackjack_fable：Claude Code Fable 5.2 做的二十一点应用",
+      "category": "app",
+      "date": "2026-12-05",
+      "author": "matthewfporter",
+      "source_urls": [
+        "https://github.com/matthewfporter/blackjack_fable"
+      ],
+      "summary_zh": "这是单用户二十一点应用，含后端、前端和数据库。作者用同一套环境和提示，分别交给多个 Claude 型号对比。",
+      "how_zh": "README 写明项目完全在 Claude Code Fable 5.2 中创建，并记录了界面、后端质量和花费上的对照观察。",
+      "why_zh": "它同时是可运行应用和带成本记录的模型对照。",
+      "evaluation_zh": "对照结论来自作者自己的实验记录，本次没有复跑模型，也没有启动数据库。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "湾区体素轨道交通建造：由 Fable 5.2 完成的浏览器游戏",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "jakozaur",
+      "source_urls": [
+        "https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game"
+      ],
+      "summary_zh": "这是浏览器里的体素旧金山湾区：规划线位、挖隧道、建车站，并处理审批手续。",
+      "how_zh": "README 写明由 Claude Fable 5.2 在 Claude Code 中完成，并给出提示次数、工时、代码量和大致费用。",
+      "why_zh": "工程量和公开成本都高，适合观察发布初期长会话能做到哪一步。",
+      "evaluation_zh": "成本和行数来自作者自述。本次未本地构建。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "青云渡：Fable 5.2 与 Opus 5.5 参与生成的修仙开放世界",
+      "category": "game",
+      "date": "2026-11-17",
+      "author": "NorwinYu",
+      "source_urls": [
+        "https://github.com/NorwinYu/qingyun-du"
+      ],
+      "summary_zh": "青云渡是单人第三人称修仙游戏：测灵根、御剑、渡劫、炼丹和秘境，多片区域连成一张地图。",
+      "how_zh": "仓库简介和 README 写明由 Fable 5.2 与 Opus 5.5 参与生成。地形、人物和音效在运行时生成。",
+      "why_zh": "中文开放世界系统较完整，并公开了双模型参与。",
+      "evaluation_zh": "README 玩法说明充分。两个模型如何分工，首页没有拆成逐步日志。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "自然灾害三部曲：Fable 5.2 做的引擎第一人称灾难体验",
+      "category": "game",
+      "date": "2026-11-18",
+      "author": "Cryptopiy",
+      "source_urls": [
+        "https://github.com/Cryptopiy/Claude-Fable-5.2-Natural-Disasters"
+      ],
+      "summary_zh": "仓库收录三款第一人称灾难体验：火山与超级海啸、超级单体与龙卷风，以及小行星撞击。",
+      "how_zh": "README 写明由 Claude Fable 5.2 在 Unity 中完成，并提供下载和源码入口。",
+      "why_zh": "它离开纯网页，进入引擎项目，并给出可下载构建。",
+      "evaluation_zh": "已打开双语 README。未下载安装包，也未核对三款游戏是否都能完整运行。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Last Return：最短提示下的三维激光雷达恐怖游戏",
+      "category": "game",
+      "date": "2026-11-14",
+      "author": "StefanKnol",
+      "source_urls": [
+        "https://github.com/StefanKnol/Last-Return"
+      ],
+      "summary_zh": "Last Return 是第一人称恐怖游戏：黑暗地下空间里，只有手持激光雷达扫出的点云能看见环境。",
+      "how_zh": "GitHub 简介写明这是 Claude Fable 5.2 测试，起始提示几乎只有做一款三维激光雷达恐怖游戏。README 说明构建后可直接打开页面。",
+      "why_zh": "玩法设定独特，且创建于发布后数日。",
+      "evaluation_zh": "模型名称出现在已打开的仓库简介中；当前 README 正文没有再次写出 Fable。本次未构建游玩。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Jungle Loop：标明用 Fable 5.2 做的像素无限跑酷",
+      "category": "game",
+      "date": "2026-11-15",
+      "author": "burnout293",
+      "source_urls": [
+        "https://github.com/burnout293/Jungle-Loop"
+      ],
+      "summary_zh": "Jungle Loop 是像素风无限跑酷，含故事、无尽和对战模式。",
+      "how_zh": "仓库简介写明用 Fable 5.2 制作。README 说明线上分支来自引擎工程的网页导出。",
+      "why_zh": "它是可游玩的完整小游戏，而不只是源码片段。",
+      "evaluation_zh": "Fable 5.2 署名目前主要见于仓库简介；已打开的 README 侧重发布方式。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "daedalus：用 Fable 5.2 做的希腊神话解谜",
+      "category": "mini-game",
+      "date": "2026-11-10",
+      "author": "S77FFY",
+      "source_urls": [
+        "https://github.com/S77FFY/daedalus"
+      ],
+      "summary_zh": "daedalus 的公开说明是一款希腊神话解谜游戏，仓库里有页面入口和构建目录。",
+      "how_zh": "GitHub 简介和很短的 README 都写明使用 Fable 5.2。页面没有展开关卡或生成过程。",
+      "why_zh": "它仍是发布次日出现的具体游戏仓库，但公开制作记录很薄。",
+      "evaluation_zh": "只能确认署名和仓库里有可运行入口文件。玩法深度不足。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 solo：五次单提示测试，含可玩小游戏",
+      "category": "mini-game",
+      "date": "2026-11-10",
+      "author": "KostiKoNeuro",
+      "source_urls": [
+        "https://github.com/KostiKoNeuro/fable-5-2-solo"
+      ],
+      "summary_zh": "这组测试让 Claude Fable 5.2 各用一条提示完成五项作品，包括动画、物理装置、桌面宠物、迷你高尔夫和三维栖息地。",
+      "how_zh": "README 写明模型在 Claude Code 中自己写、运行并检查，提示单独存放，作者给出总分。",
+      "why_zh": "同一仓库里同时有动画、物理小游戏和桌面应用。",
+      "evaluation_zh": "分数是作者自评。README 还给出讲解视频链接，本次没有打开该视频。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "BLACKOUT：Fable 5.2 用三维网页代码做的动画短片",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "anstapnever",
+      "source_urls": [
+        "https://github.com/anstapnever/blackout"
+      ],
+      "summary_zh": "BLACKOUT 是约 79 秒动画短片：全国分区熄灯，把电力送进轨道武器，再与漂浮装置对射。",
+      "how_zh": "README 写明由 Claude Fable 5.2 在 Claude Code 中制作，每一帧由浏览器三维渲染和后期画出，不用视频模型。",
+      "why_zh": "发布当天就出现完整代码影片流程，并公开渲染思路。",
+      "evaluation_zh": "已打开 README。本次没有下载成片观看。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "The Last Good Pelican：纯代码手绘风短片",
+      "category": "video",
+      "date": "2026-11-18",
+      "author": "ChetasLua",
+      "source_urls": [
+        "https://github.com/ChetasLua/the-last-good-pelican-fable-5.2"
+      ],
+      "summary_zh": "这部短片用骑车鹈鹕测试来写新模型发布：镇上每敲一次钟，就有一只新鹈鹕被画进世界。",
+      "how_zh": "README 说明整部片子是单个离线页面，只用二维画布和网页音频，没有任何外部素材。仓库名标明 fable-5.2。",
+      "why_zh": "它把常见模型测试梗做成可播放短片，并公开确定性渲染约束。",
+      "evaluation_zh": "README 对制作约束写得很严。本次未在浏览器播放。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "城堡影片：Fable 5.2 一条提示生成的代码短片",
+      "category": "video",
+      "date": "2026-11-15",
+      "author": "Leonxlnx",
+      "source_urls": [
+        "https://github.com/Leonxlnx/castle-cinematic"
+      ],
+      "summary_zh": "这是悬崖上哥特城堡的短片。每一帧由三维软件中的脚本生成，没有下载模型或贴图。",
+      "how_zh": "README 写明一条提示加参考图交给 Claude Code 里的 Claude Fable 5.2。主流程由该模型完成，部分子任务用了其他模型。",
+      "why_zh": "它是完整的代码到成片流程，并记录了渲染耗时。",
+      "evaluation_zh": "制作分工写得清楚，但不是百分之百单模型。本次未运行渲染。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "FAST FORWARD：Fable 5.2 导演并逐帧渲染的动画短片",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "sn3hhaa",
+      "source_urls": [
+        "https://github.com/sn3hhaa/fastforward"
+      ],
+      "summary_zh": "这是约 90 秒动画短片：一名轮滑者穿过滨水小镇，城市一直在动。",
+      "how_zh": "README 写明由 Claude Fable 5.2 端到端导演和制作，用三维网页技术离线逐帧渲染，没有使用视频模型。",
+      "why_zh": "镜头表、制作笔记和成片入口都在仓库里。",
+      "evaluation_zh": "已打开 README。本次没有点开成片观看。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "动画开头曲的纯代码逐帧重制流程",
+      "category": "video",
+      "date": "2026-12-10",
+      "author": "trebell16",
+      "source_urls": [
+        "https://github.com/trebell16/Deathnote-OP-Fable-5.2",
+        "https://github.com/trebell16/Deathnote-OP-Fable-5.2/commits"
+      ],
+      "summary_zh": "仓库用二维绘图库和数值计算逐帧重绘一段动画开头，再合成高清视频。",
+      "how_zh": "README 详细说明镜头、引擎和渲染脚本，但没有在正文写出模型名。公开仓库名包含 Fable 5.2；已打开的提交标题只描述代码重制。",
+      "why_zh": "它是完整的代码视频流程，创建于发布之后，并以仓库名关联 Fable 5.2。",
+      "evaluation_zh": "制作流程可核验，但由 Fable 5.2 完成目前主要靠仓库名。涉及现有动画片头重制，使用时需自行考虑版权。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "水族箱短片：Fable 5.2 做的路径追踪造景影片",
+      "category": "video",
+      "date": "2026-11-27",
+      "author": "beese54",
+      "source_urls": [
+        "https://github.com/beese54/claude-fable-aquarium"
+      ],
+      "summary_zh": "短片从真实拍摄的空鱼缸开始，灯亮之后变成多种水草造景，鱼群沿一条不断的路径游过。",
+      "how_zh": "README 写明由 Claude Fable 5.2 制作：灯亮之后的画面是按实拍解算相机、再做路径追踪的三维场景。",
+      "why_zh": "它把实拍、相机解算和代码造景接成一条可见的影片流程。",
+      "evaluation_zh": "README 对成片规格写得很具体。本次没有下载成片观看。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "FULL FATHOM FIVE：Fable 5.2 做的五分钟程序化实时演示",
+      "category": "video",
+      "date": "2026-11-18",
+      "author": "KayStorto74",
+      "source_urls": [
+        "https://github.com/KayStorto74/FullFathomFive"
+      ],
+      "summary_zh": "这是 Windows 上的五分钟实时演示：一盏灯沿绳下降，画面全是像素着色器，配乐在启动时合成。",
+      "how_zh": "README 署名写明由 Claude Fable 5.2 创作代码、画面、字体和声音。程序无外部素材。",
+      "why_zh": "它是发布后少见的原生实时演示，而不是网页小品。",
+      "evaluation_zh": "署名和运行方式清楚。本次环境无法运行该 Windows 程序。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "X-Ray Mirror：Fable 5.2 做的摄像头透视镜像",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "Hashem-Al-Ghaili",
+      "source_urls": [
+        "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+        "https://github.com/Hashem-Al-Ghaili/xray-mirror/commits"
+      ],
+      "summary_zh": "这个页面用浏览器摄像头，实时把使用者的脸显示成可见颅骨、大脑和肌肉的透视效果。整个项目是单个页面。",
+      "how_zh": "GitHub 简介写明由 Claude Fable 5.2 建成。已打开的提交页里，补充作者署名的提交带有该模型的共同作者记录。",
+      "why_zh": "单文件、可感知的交互应用，发布次日就公开。",
+      "evaluation_zh": "README 本身很短，模型署名主要在简介和提交记录。本次没有打开摄像头实测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Bevel OS：Fable 5.2 为单板机写的复古风格桌面系统",
+      "category": "app",
+      "date": "2026-11-14",
+      "author": "andrisgauracs",
+      "source_urls": [
+        "https://github.com/andrisgauracs/bevel-os"
+      ],
+      "summary_zh": "Bevel OS 跑在一块单板机上，输出低分辨率彩色画面。它有重叠窗口、任务栏、文件管理、编辑器、终端、文本浏览器，以及可加载的小游戏。",
+      "how_zh": "README 写明操作系统由 Claude Fable 5.2 作为 Claude Code 编程代理写成。接线等物理工作由人完成，并有公开记录。",
+      "why_zh": "这是真实硬件上的完整桌面系统，公开记录也区分了人和模型的工作。",
+      "evaluation_zh": "说明较完整。本次没有硬件，无法复现启动。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "地球全史：一条提示做成的可交互三维地球仪",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "arpitpatel25",
+      "source_urls": [
+        "https://github.com/arpitpatel25/earth-whole-story"
+      ],
+      "summary_zh": "这是可交互三维地球：时间可从很早拨到今天，大陆会移动，并带有大量带日期和地点的事件与故事。",
+      "how_zh": "仓库简介写明由 Claude Fable 5.2 根据一条提示、无人监督建成。站点是静态页面，音乐在浏览器里生成。",
+      "why_zh": "数据规模和叙事层都远超普通演示页。",
+      "evaluation_zh": "README 列出事件数量和构建命令。耗时与一条提示来自作者说明，本次没有重建站点。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "把摄像头画面变成三维代码雨的浏览器工具",
+      "category": "app",
+      "date": "2026-12-05",
+      "author": "noclipepe",
+      "source_urls": [
+        "https://github.com/noclipepe/enter-the-matrix"
+      ],
+      "summary_zh": "这个工具把摄像头或任意视频实时变成三维下落代码：人物被抠出并重建为可旋转的字形点云。",
+      "how_zh": "README 写明完全由 Claude Fable 5.2 通过聊天完成，没有手写代码，并记录了大致耗时。同一提示也曾与另一模型对照。",
+      "why_zh": "它是可试用的视觉应用，并留下对照结果。",
+      "evaluation_zh": "公开说明具体。本次没有打开工具验证本地处理是否属实。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 一条提示做出的五个概念网站",
+      "category": "app",
+      "date": "2026-11-09",
+      "author": "akashmakesdesigns",
+      "source_urls": [
+        "https://github.com/akashmakesdesigns/fable-sites"
+      ],
+      "summary_zh": "五个虚构品牌网站由同一模型发明、设计和建成，其中包括随滚动拆解的三维页面。",
+      "how_zh": "README 写明由 Claude Fable 5.2 根据单条提示完成，视觉全部由代码绘制。",
+      "why_zh": "发布当天就出现可打开的多站点设计样本。",
+      "evaluation_zh": "品牌均为虚构。README 较短，本次没有逐站检查交互。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "用 Claude Fable 5.2 写成的 Windows 下载管理器",
+      "category": "app",
+      "date": "2026-11-24",
+      "author": "saffetcelik",
+      "source_urls": [
+        "https://github.com/saffetcelik/hukukfix-indirme-yoneticisi"
+      ],
+      "summary_zh": "这是面向 Windows 的免费开源下载管理器和浏览器扩展，支持分段下载、暂停续传和视频捕获。",
+      "how_zh": "仓库简介和 README 都写明程序代码由 Claude Fable 5.2 写成，并提供安装包说明。",
+      "why_zh": "它是发布后真正可安装的桌面工具，而不是演示页。",
+      "evaluation_zh": "功能列表和安装步骤完整。本次未在 Windows 上安装。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Sumi OS：空文件夹加一条提示做出的桌面试用系统",
+      "category": "coding",
+      "date": "2026-11-10",
+      "author": "hama-jp",
+      "source_urls": [
+        "https://github.com/hama-jp/sumi-os-claude-fable-5-2"
+      ],
+      "summary_zh": "Sumi OS 是能在模拟器中启动的桌面系统原型，包含内核、驱动、文件系统、窗口和多个应用。",
+      "how_zh": "README 写明发布后的 Claude Fable 5.2 只拿到空文件夹和一条课题；源码按模型停下时的样子公开，制作方用事先定好的检查项验收。",
+      "why_zh": "提示、条件、检查和未手改源码都公开，适合当作可复查的系统生成实验。",
+      "evaluation_zh": "记录非常完整。本次没有在模拟器中启动。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "PDF4Free：完全由 Claude Fable 5.2 写成的 Windows PDF 编辑器",
+      "category": "app",
+      "date": "2026-11-25",
+      "author": "Raed-DevJourney",
+      "source_urls": [
+        "https://github.com/Raed-DevJourney/PDF4Free"
+      ],
+      "summary_zh": "PDF4Free 是免费的 Windows PDF 查看和编辑器，覆盖批注、整理、转换、文字识别、表单、涂黑和签名。",
+      "how_zh": "README 写明研究、架构、代码、检查、图标、安装包和说明，都由 Claude Fable 5.2 在 Claude Code 中根据白话需求完成。",
+      "why_zh": "功能面接近日常生产力软件，并提供安装包。",
+      "evaluation_zh": "作者声明完整。本次未安装，也未逐项验证功能。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "滑雪场网站：Claude Code 中由 Fable 5.2 写的滚动页面",
+      "category": "app",
+      "date": "2026-12-10",
+      "author": "realcodebear",
+      "source_urls": [
+        "https://github.com/realcodebear/fable-5-2-alpenglow-ridge-ski-resort-website"
+      ],
+      "summary_zh": "这是虚构滑雪场的滚动叙事网站，带分层山景和一段穿过森林的滚动飞行。",
+      "how_zh": "README 写明 Claude Fable 5.2 在 Claude Code 中写代码，图片主要由另一图像模型生成。",
+      "why_zh": "它展示代码模型与图像模型分工做展示站的具体做法。",
+      "evaluation_zh": "说明建议桌面浏览。本次没有打开在线页做滚动验收。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "tinydaw：提交署名为 Claude Fable 5.2 的小型时间线音序器",
+      "category": "app",
+      "date": "2026-11-26",
+      "author": "WaywardSkylark",
+      "source_urls": [
+        "https://github.com/WaywardSkylark/tinydaw",
+        "https://github.com/WaywardSkylark/tinydaw/commits"
+      ],
+      "summary_zh": "tinydaw 是小型音乐制作工具：生成鼓、合成器和弦，在时间线上编排、混音并导出歌曲。",
+      "how_zh": "GitHub 简介写明由多个模型共同制作，其中包括 Claude Fable 5.2。已打开的提交页多次出现该模型的共同作者署名。",
+      "why_zh": "它是持续迭代的本地创作工具，并留下可核对的模型记录。",
+      "evaluation_zh": "不能把全部后期功能都算成单一模型一次完成。本次未编译运行。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "人体模型 Fable 5.2 版：给医学生的浏览器三维解剖图谱",
+      "category": "app",
+      "date": "2026-12-18",
+      "author": "kumata4-del",
+      "source_urls": [
+        "https://github.com/kumata4-del/anatomy-model-fable"
+      ],
+      "summary_zh": "这是可离线打开的三维人体模型，收录大量解剖部位，点击后可读说明，并带测验。",
+      "how_zh": "GitHub 标题写明是 Fable 5.2 版。README 详细描述功能和打开方式，但正文没有再次展开模型如何参与制作。",
+      "why_zh": "内容量和教学功能都具体，属于发布后仍在出现的专业向应用。",
+      "evaluation_zh": "应用说明充分，模型参与的证据目前主要是仓库标题。本次没有逐部位检查。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "SimpleTune：Claude Fable 5.2 写成的赛车游戏改装模组",
+      "category": "app",
+      "date": "2026-12-18",
+      "author": "Johkuuu",
+      "source_urls": [
+        "https://github.com/Johkuuu/SimpleTune"
+      ],
+      "summary_zh": "SimpleTune 是赛车游戏模组，在游戏内一个窗口里完成换发动机和简单调校。",
+      "how_zh": "README 写明全部代码和文字都由 Claude Fable 5.2 在 Claude Code 中写成；人类作者只用白话指挥，并承认没有逐行审阅。",
+      "why_zh": "它把模型用到现成游戏模组，并诚实写出审查不足。",
+      "evaluation_zh": "作者自己提示代码未经人工审查。本次没有加载模组。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "夜间街区：Fable 5.2 多智能体写成的地铁剖面微缩景观",
+      "category": "other",
+      "date": "2026-12-08",
+      "author": "xsun4231",
+      "source_urls": [
+        "https://github.com/xsun4231/night-block-diorama"
+      ],
+      "summary_zh": "这是实时三维微缩景观：夜间街区被剖开，露出下方车站和地铁线。车辆、行人和信号灯按同一张时刻表循环。",
+      "how_zh": "README 写明设计、写代码、评审和验收由 Claude Fable 5.2 完成，并派出多个子代理；口语需求先由另一模型改写成提示。",
+      "why_zh": "它记录了发布后的多代理工作流，而不只是最终画面。",
+      "evaluation_zh": "分工表很清楚。本次未运行观察实际帧率。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "视线的圣堂：只在移开目光时才会变化的第一人称场景",
+      "category": "other",
+      "date": "2026-11-11",
+      "author": "sidoyu",
+      "source_urls": [
+        "https://github.com/sidoyu/gaze-cathedral-claude-fable-5.2"
+      ],
+      "summary_zh": "这是一座第一人称大教堂：注视时一切静止，转头或眨眼后，场景才会变化。",
+      "how_zh": "README 写明场景代码由 Claude Fable 5.2 无人值守写成；公开整理部分由另一模型完成。画面和声音由代码生成。",
+      "why_zh": "交互点子清楚，并公开了无人值守时长和提示。",
+      "evaluation_zh": "已打开 README。本次没有打开场景。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "三张打字机书桌：Fable 5.2 写的可交互三维场景",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "az9713",
+      "source_urls": [
+        "https://github.com/az9713/fable-5.2-typewriter-demos"
+      ],
+      "summary_zh": "仓库提供三个年代的书桌，每张都有可敲的打字机、同时代唱机和房间，声音在运行时生成。",
+      "how_zh": "README 写明由 Claude Fable 5.2 写成。仓库不含音频或图片文件。",
+      "why_zh": "它是可立即打开的交互三维小品，制作约束明确。",
+      "evaluation_zh": "说明完整。本次没有打开页面试打。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "可飞行的三维夜城：用 Fable 5.2 做的网页实验",
+      "category": "other",
+      "date": "2026-11-10",
+      "author": "tornikegomareli",
+      "source_urls": [
+        "https://github.com/tornikegomareli/Matrix"
+      ],
+      "summary_zh": "这是浏览器三维夜城：城市、云、天气和车流在飞行中生成。里面还有脚本化镜头路径。",
+      "how_zh": "README 写明这是评估 Claude Fable 5.2 的实验，并可构建为静态站点。",
+      "why_zh": "可玩、可飞、可重新生成城市，属于发布初期的沉浸式网页实验。",
+      "evaluation_zh": "已打开 README。本次未实际飞行。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Spectra：Fable 5.2 参与写成的实时光学实验室",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "Seawolf0",
+      "source_urls": [
+        "https://github.com/Seawolf0/Spectra"
+      ],
+      "summary_zh": "Spectra 是单文件浏览器光学工具：三维模式做光谱追踪，二维模式可摆透镜和棱镜。",
+      "how_zh": "README 写明 Claude Fable 5.2 生成了大部分代码；作者测试、手改了部分错误，并指挥每一次变更。",
+      "why_zh": "它把物理可视化和人机协作写进同一份公开说明。",
+      "evaluation_zh": "作者明确说不是纯模型交付。本次未打开演示。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "浏览器实时三维火焰模拟：由 Fable 5.2 完成的研究演示",
+      "category": "research",
+      "date": "2026-11-16",
+      "author": "alan-araya",
+      "source_urls": [
+        "https://github.com/alan-araya/ai.fable5_2.fire-simulation"
+      ],
+      "summary_zh": "这是浏览器里的实时火焰研究：火不是粒子贴图，而是在显卡上跑的热气、烟和燃料流体。",
+      "how_zh": "README 写明代码、研究和主要模型由 Fable 5.2 在 Claude Code 会话中完成，贴图由另一工具生成。",
+      "why_zh": "技术栈新，且公开了作者分工和演示条件。",
+      "evaluation_zh": "需要支持新图形接口的浏览器。本次未运行模拟。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Exosphere：Fable 5.2 一次做完的程序化行星工作室",
+      "category": "other",
+      "date": "2026-11-16",
+      "author": "VideoGameOutlaw",
+      "source_urls": [
+        "https://github.com/VideoGameOutlaw/exosphere"
+      ],
+      "summary_zh": "这个工作室用单个着色器绘制不存在的行星：大陆、海洋、云和光环都按种子逐像素计算。",
+      "how_zh": "README 写明由 Claude Fable 5.2 一次完成设计、构建、测试和发布，并声明这是概念而非产品。",
+      "why_zh": "视觉实验完整，且公开了一次交付的条件。",
+      "evaluation_zh": "作者已标明不维护。本次没有打开演示。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Emberfall Forge：Fable 5.2 写的第一人称铁匠场景",
+      "category": "mini-game",
+      "date": "2026-11-11",
+      "author": "NineTigers",
+      "source_urls": [
+        "https://github.com/NineTigers/emberfall-forge-claude-fable-5.2"
+      ],
+      "summary_zh": "这是纯代码第一人称铁匠场景：在铁砧上锤打发光的刀坯。没有模型、图片或声音文件。",
+      "how_zh": "README 写明游戏代码由 Claude Fable 5.2 写成；人负责定向和验收，公开整理部分由另一模型完成。",
+      "why_zh": "交互单一但制作记录完整，适合当作短时场景生成样本。",
+      "evaluation_zh": "已打开 README。场景更接近可交互演示，不是长线游戏。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "humanoidHarness：让 Claude Fable 5.2 指挥人形机器人抓取",
+      "category": "workflow",
+      "date": "2026-11-10",
+      "author": "EMendezJ",
+      "source_urls": [
+        "https://github.com/EMendezJ/humanoidHarness"
+      ],
+      "summary_zh": "这套流程让 Claude Fable 5.2 在仿真里指挥人形机器人和五指手做抓取放置，只把指定物体放进托盘。",
+      "how_zh": "README 写明模型看相机并点像素，本地代码再做识别和运动。示例任务记录了调用次数和大致费用。真机部署仍标为进行中。",
+      "why_zh": "它是发布后少见的具身智能体工作流，并公开了工具接口。",
+      "evaluation_zh": "仿真演示描述具体。真机部分尚未完成，本次未运行仿真。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "dirigent：让 Fable 5.2 负责规划和验收的 Claude Code 插件",
+      "category": "workflow",
+      "date": "2026-11-16",
+      "author": "Kompas",
+      "source_urls": [
+        "https://github.com/Kompas/dirigent"
+      ],
+      "summary_zh": "这个插件让较小任务自己完成；大任务交给 Fable 5.2 规划和审查，较便宜的模型并行实现。",
+      "how_zh": "README 用一次多屏设计任务举例，说明先问一轮问题，再由规划模型和工人模型分工。",
+      "why_zh": "它把 Fable 5.2 放在计划和评审位置，是具体的代理编排方案。",
+      "evaluation_zh": "流程说明来自作者的一次真实运行记录。本次没有安装插件复现。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "三模型 Claude Code 小队：Fable 5.2 当队长，并留下示例应用",
+      "category": "workflow",
+      "date": "2026-11-11",
+      "author": "selmakcby",
+      "source_urls": [
+        "https://github.com/selmakcby/fable-ajan-takimi"
+      ],
+      "summary_zh": "仓库提供三人小队：Fable 5.2 写计划并做最终审查，另外两个模型分别写代码和测试。小队写出一个分账应用。",
+      "how_zh": "README 记录了一次运行的大致时间和费用，以及审查中发现并修好的界面错误。",
+      "why_zh": "角色分工、成本和示例应用都公开，是可复述的多模型工作流。",
+      "evaluation_zh": "数字来自作者那一次运行。本次没有重跑脚本。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "用 Claude Code 和 Fable 5.2 做成的三套交付工具",
+      "category": "workflow",
+      "date": "2026-11-12",
+      "author": "FarhanR15",
+      "source_urls": [
+        "https://github.com/FarhanR15/agent-stack-kits"
+      ],
+      "summary_zh": "三套小工具分别把访谈转写改成社媒稿、把带出处的事实做成幻灯片，以及整理成就绪度审计。",
+      "how_zh": "仓库简介写明三套工具由 Claude Code 和 Fable 5.2 建成并测试。每套都有提示、已生成工具和运行日志。",
+      "why_zh": "它展示模型被用来生产可重复的代理工作流。",
+      "evaluation_zh": "README 同时包含销售路线，商业效果未经独立验证。本次没有重建。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "同一作者用 Fable 5.2 做的多项目仓库",
+      "category": "other",
+      "date": "2026-11-13",
+      "author": "h4ni0",
+      "source_urls": [
+        "https://github.com/h4ni0/fable-5.2-projects"
+      ],
+      "summary_zh": "这个仓库把多份作品放在同一处，目录包括视频编辑、无人机、射击靶场、赛车、扫描和世界编辑等。",
+      "how_zh": "仓库简介写明这些项目由 Claude Fable 5.2 建成。已打开的首页列出了项目文件夹，但没有单独的长说明。",
+      "why_zh": "它是发布后出现的多品类作品集，而不是外链清单。",
+      "evaluation_zh": "能确认目录和总署名，但各子项目完成度首页没有逐项说明。按规则只计为一个仓库条目。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 短时间内做出的多个演示项目",
+      "category": "other",
+      "date": "2026-11-17",
+      "author": "bibinjacobm",
+      "source_urls": [
+        "https://github.com/bibinjacobm/Claude-Fable-5.2-Demo-Projects"
+      ],
+      "summary_zh": "仓库标题称 Claude Fable 5.2 在四十分钟里做了八个项目。首页可见演示目录和入口页面。",
+      "how_zh": "已打开的 README 只有一句总述，没有逐项写出八个项目的名称和运行方法。",
+      "why_zh": "它明确自称短时批量交付，并提供了可浏览的演示目录。",
+      "evaluation_zh": "公开文字过短。本次没有逐个打开子目录，因此只把它记为一条薄证据。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Code 页脚里的 Fable 5.2 模型与努力程度切换器",
+      "category": "coding",
+      "date": "2026-11-27",
+      "author": "SixiS",
+      "source_urls": [
+        "https://gist.github.com/SixiS/0f687aa7bb52d30614e92b998fa124b3"
+      ],
+      "summary_zh": "这是一份公开 gist：给 Claude Code 提示框加上可点击的 Fable 5.2 和努力程度标签，点开后走内置选择器。",
+      "how_zh": "gist 给出安装脚本和版本要求，并写明在哪些 Claude Code 版本上构建和复查。",
+      "why_zh": "它是发布后针对 Fable 5.2 日常使用的小型编码插件。",
+      "evaluation_zh": "安装步骤和版本要求清楚。本次没有在本机安装该 gist。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "各类 Fable 5.2 作品合集与视频清单",
+      "reason": "搜索结果中有多个 awesome 或案例目录仓库。它们主要外链别人的作品，不是单一具体项目，因此不计入本切片条目。"
+    },
+    {
+      "title": "RainSanctify/claude-fable-5-2",
+      "reason": "仓库简介宣传无审查、无限制的免费客户端，不是可核验的 Fable 5.2 创作项目。"
+    },
+    {
+      "title": "Revenn0/starship-launch",
+      "reason": "已打开仓库页。README 只说受 Fable 作品合集启发，没有写明由 Claude Fable 5.2 制作。"
+    },
+    {
+      "title": "lawrencezcl/fable-games",
+      "reason": "已打开仓库和提交页。README 说游戏根据 Fable 5.2 提示词合集建成，但没有写明这些游戏由 Claude Fable 5.2 生成。"
+    },
+    {
+      "title": "safintamerlan000-cloud/Bodycam",
+      "reason": "已打开仓库页。简介提到 Fable 5.2，但 GitHub 显示仓库为空，没有可查看的项目内容。"
+    },
+    {
+      "title": "thesolimate/crimson-eye",
+      "reason": "已打开仓库页。简介写由 Claude Fable 5.2 制作，但仓库里几乎只有一个页面文件，没有说明作品内容和制作过程。"
+    },
+    {
+      "title": "引流、转载说明和虚拟卡长文仓库",
+      "reason": "若干仓库只是借 Fable 5.2 热点写入口或支付文章，与模型创作项目无关。"
+    },
+    {
+      "title": "gist 搜索中的价格表、用量记录和中转监测",
+      "reason": "已打开多份发布后的 gist。它们提到该模型，但不是具体项目或演示。"
+    },
+    {
+      "title": "仅被宽搜命中的大型老项目",
+      "reason": "这些仓库因关键词或更新时间进入结果，公开简介没有把自身写成 Claude Fable 5.2 项目。"
+    }
+  ],
+  "stopped_because": "已用 GitHub 公开仓库搜索收集到数百条候选，并实际打开了其中一批发布后创建或更新、且名称、简介、README 或提交明确提到 Fable 5.2 的具体项目页。gist 搜索也已打开，但合格的项目型 gist 很少。没有穷尽全部仓库命中，也没有克隆代码或实际游玩。继续翻页会大量重复清单、镜像、引流页和只在简介里擦边的仓库。"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "claude-fable-5-2-builds-stunning-websites-here-s-what-it-still-can-t-do-b164f5b6",
+  "title": "Laith Wallace 用 Fable 5.2 重做 VeraMusic 落地页，并记下它还需要人来判断的地方",
+  "dek": "作者在 Claude Code 里给真实产品 VeraMusic.ai 重做落地页。他先用一句话提示，再改用详细设计简报，随后用 Mobbin、SaaS Crisp 和 Higgsfield 做研究，并把前后版本并排比较。",
+  "overview": "YouTube 频道 Laith Wallace 在 2026 年 11 月 12 日发布约 19 分 13 秒的视频。说明写：他测试 Claude Fable 5.2，用来重做 VeraMusic.ai 的 SaaS 落地页；先从一句话提示开始，再试详细设计简报，然后用 Mobbin、SaaS Crisp 和 Higgsfield 的研究回头改这两版。观众能看到原稿和改稿并排，以及他说差别最大的提示变化。说明还写，他会指出页面仍然需要设计判断的地方、上线后该跟踪的落地页指标，以及一套可拿来测自己网站的计划。章节从设计师向评测开始，经过测试设置、一句话提示、详细简报、设计研究、研究后重做、交互式前后对比、并排比较、结论、一次成型演示、设计品味、会不会取代设计师、三个上线后指标、四周 A/B 测试，最后到免费落地页简报和 CRISP 审计。说明邀请观众投票：你会把哪一版 VeraMusic 页面发出去。本次只打开了标题、说明和章节，没有取回字幕，因此不转述他最终选哪一版上线。",
+  "background": "作者自称有 12 年以上产品设计经验，做过 British Airways、Eurosport 和 Aviva 相关团队，现在通过 FlowConverts 帮企业做网站和数字产品。说明里有预约、Mobbin 联盟链接，以及他自己的设计学院。这些不影响页面是否公开，但读者应把这支视频看成带商业推广的个人测试。",
+  "what_was_built": "同一产品的多轮落地页。说明给出两个可打开地址：Claude Code 原始设计，以及研究之后的设计。中间还有一次交互式前后对比演示，用来把改动讲清楚。页面具体文案、布局和转化数字，文字说明没有列出。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Mobbin",
+    "SaaS Crisp",
+    "Higgsfield",
+    "作者另列的剪辑工具是 Adobe Premiere Pro"
+  ],
+  "process_steps": [
+    "先搭 Claude Code 落地页测试。",
+    "用一句话提示做 SaaS 落地页。",
+    "再给详细设计简报，看差别。",
+    "用 Mobbin、SaaS Crisp 和 Higgsfield 做设计研究。",
+    "按研究结果重做落地页。",
+    "做交互式前后对比。",
+    "把各版并排比较。",
+    "给出网页设计结论，并回头看一次成型演示。",
+    "讨论品味、是否取代设计师、上线后指标和四周测试计划。"
+  ],
+  "prompt_or_method_notes": "说明强调提示变化带来的差别，并提供免费落地页简报入口。完整提示没有贴在说明里。研究工具的具体参考页和每一轮改了哪些模块，文字页没有写。",
+  "result": "公开结果是约 19 分钟的测试视频，以及 v1、v2 两套可打开的落地页。作者把设计判断仍然必要这件事写进说明，但没有用文字给出最终上线选择。",
+  "limitations": "这是单案例，而且作者在做转化设计业务。没有字幕，不能核对口播里的具体页面问题和指标名单。本次没有打开两套 Vercel 页面逐项对照。",
+  "how_to_try": "视频：https://www.youtube.com/watch?v=jZDl8QP2MJg 。原始设计：https://veramusic-landing-v1.vercel.app/#round-1 。研究后设计：https://veramusic-landing-v2.vercel.app/#round-1 。",
+  "who_its_for": "做 SaaS 落地页、想看提示从一句话变到设计简报、再叠加研究之后页面如何变化的设计师和独立开发者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。没有把未看完的口播结论写成事实。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=jZDl8QP2MJg",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者最终推荐上线哪一版。",
+    "一句话提示和详细简报的原文。",
+    "研究后具体改了哪些区块。",
+    "三个上线后指标的名单，说明只写了会分享，没有列出。"
+  ],
+  "detail_level": "high"
+}

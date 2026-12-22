@@ -1,0 +1,35 @@
+{
+  "slug": "16-wildest-fable-5-2-builds-you-need-to-see-5101a9b5",
+  "title": "Eric Michaud 盘点 16 个公开的 Fable 5.2 作品",
+  "dek": "作者说 Fable 5.2 刚发布，人们已经做出一条提示的射击游戏、可以骑进去的画，以及浏览器里的整颗行星。他挑了 16 个作品，并说自己跑了其中几个。",
+  "overview": "视频于 2026-11-14 发布，时长约 527 秒。简介列出前六项章节名，第 7 到第 16 项在时间轴上只写序号。来源名单把 16 个作品的原作者和链接列了出来。",
+  "background": "这是盘点片，不是作者自己从零做的一个产品。简介点名的工具包括 Claude Fable 5.2、Claude Code、Blender 和 Three.js。",
+  "what_was_built": "公开来源名单包括：摄像头 X 光镜子；Felix Rieseberg 的 Saltline；An Xuan 的芝诺悖论三维短片；Ebby Amir 的星夜可骑游戏；Blendi 称可在浏览器以 200 fps 运行的手绘游戏；Riley Brown 一条提示建出的 Blender 房间；Matt Shumer 的 Mirror Earth；二维蓝图转三维漫游；Ethan Mollick 的传送门；内置 Claude 的操作系统；一条让模型做梦想视频的帖子；Jake Eaton 的代码绘画；Mia 的一百个互不相同的网站；Richard Davey 的 Six Finger Punch；五十辆车学开车；以及一个把额度用满才做出来的视频。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Blender",
+    "Three.js"
+  ],
+  "process_steps": [
+    "作者收集别人已经发布的 Fable 5.2 作品。",
+    "按视频顺序介绍至少前六项，后十项在简介时间轴上未写出名称。",
+    "作者说来源名单里的部分作品是他自己跑过的。",
+    "结尾讨论 Fable 5.2 的用量是否值得。"
+  ],
+  "prompt_or_method_notes": "这是二次盘点。各原作的提示词不在这页视频简介里。",
+  "result": "视频把分散的公开演示收成一份可看清单。本次没有逐项打开原帖复核完成度。",
+  "limitations": "第 7 到第 16 项的章节名没有写在时间轴上，只能用来源名单对应。没有字幕。作者自己跑过哪几项，简介没有点名。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=lA5o_j0fnug ，并按简介里的来源名单打开原作者链接。",
+  "who_its_for": "想先看到一批公开作品，再回头查原帖的人。",
+  "source_notes": "依据 YouTube 标题、简介、章节和来源名单。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=lA5o_j0fnug"
+  ],
+  "unknowns": [
+    "第 7 到第 16 项在成片里的具体对应。",
+    "作者自己复现了哪些作品。",
+    "各原作费用和提示词。"
+  ],
+  "detail_level": "medium"
+}

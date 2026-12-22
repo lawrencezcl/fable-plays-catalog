@@ -1,0 +1,34 @@
+{
+  "slug": "reservoir-hill-claude-edition-4b446a30",
+  "title": "Reservoir Hill：Fable 5.2 在约 22.6 小时里做成的小镇追逐",
+  "dek": "itch 页面写：Claude Fable 5.2 以 Extra 努力程度，配合 Claude Code、Unity 和 Blender，用 22 小时 36 分 07 秒做成可下载的开放小镇。素材花费 0 美元，模型、贴图、动画和声音都在运行中由代码生成。",
+  "overview": "游戏页标题是 Reservoir Hill — Claude Edition，作者 abedev1。页面把玩法写成：在温暖的下午，以 Maya 的身份走在 Reservoir Hill 的 Main Street 上。铜色 Ridge Coupe 停在前方，测速警车等在镇东头，山路经过三个发卡弯到达水库桥。",
+  "background": "作者写：自己把同一份小型开放世界 brief 同时交给 ChatGPT 和 Claude。这是 YouTube 视频 I Gave ChatGPT and Claude 24 Hours to Build a GTA-Style Game 里的 Claude 参赛作品。ChatGPT 版本另有 itch 页。页面标注 AI Assisted，涉及代码、图像、声音和文本。",
+  "what_was_built": "可下载包是 ReservoirHill_Claude.zip，70 MB。玩家从 Market Hall 钟楼外出发，走到约 30 米外右侧的 Ridge Coupe，在驾驶门按 E 上车。向东沿 Main Street 以大约超过 28 mph 的速度驶过 Ridgeline Fuel 的警车，即可开始追逐。逃脱方式包括爬上发卡弯并穿过水库桥、钻进碎石坝路的大门（警车不会跟进去），或在被追上前开进红色船屋，再从码头划船离开。不追逐时，可以去 Switchback Diner 喝咖啡、向 Otis 要苹果、骑 Switchback Cycles 外的自行车、坐 Hill Loop 公交、和 Hal 在码头钓鱼、去电影院看日场，以及替镇上的人办三件委托。待得够久，傍晚到来，路灯会亮。",
+  "tools_and_models": "页面写明模型是 Claude Fable 5.2，努力程度 Extra，工具是 Claude Code、Unity 和 Blender。追踪到的项目工时是 22:36:07。素材花费 0 美元。",
+  "process_steps": [
+    "作者给 ChatGPT 和 Claude 同一份小型开放世界 brief。",
+    "Claude 一侧使用 Fable 5.2 Extra、Claude Code、Unity 和 Blender。",
+    "作者记录项目工时 22 小时 36 分 07 秒，素材花费为 0。",
+    "作者称模型、贴图、动画和声音都在这次运行中由代码做出。",
+    "成品发布到 itch，并提供 Windows 向的 70 MB 下载包。页面没有写操作系统限制，下载文件名是 zip。"
+  ],
+  "prompt_or_method_notes": "itch 页没有贴出完整 brief 或提示词。页面只说明这是同一 brief 下的 Claude 版本，细节指向那条 24 小时对照视频。本次没有打开视频逐字稿。",
+  "result": "公开结果是可下载、可按页面说明游玩的小镇游戏。操作覆盖步行、驾驶、地图、重试和手柄。作者把追逐和镇民日常都写进了说明。",
+  "limitations": "工时和“全部由代码生成”是作者自报。页面没有给出源码仓库。本次没有下载游戏实测。ChatGPT 对照版的完成度不在本页展开。",
+  "how_to_try": "打开 https://abedev1.itch.io/reservoir-hill-claude 下载 ReservoirHill_Claude.zip。步行用 WASD 或方向键，Shift 奔跑，鼠标看向，E 交谈或上下车。驾驶用 W 加速、S 刹车倒车、A/D 转向、空格手刹。按 R 可重新开始一次干净的测速。",
+  "who_its_for": "适合想直接玩一个由模型在限定时间内做成的小型开放世界，并对照同一 brief 下另一模型版本的人。",
+  "source_notes": "玩法、操作、工时和工具来自 itch 页面。第一次抓取曾遇到 429，随后重试成功。对照视频本次没有逐字核对。",
+  "sources": [
+    "https://abedev1.itch.io/reservoir-hill-claude",
+    "https://abedev1.itch.io/reservoir-hill-chatgpt",
+    "https://youtu.be/biwIFoHfzR8"
+  ],
+  "unknowns": [
+    "完整 brief 和提示词没有贴在 itch 页上。",
+    "下载包支持哪些操作系统，页面没有写明。",
+    "本次没有实际游玩。",
+    "视频里两边的完成度对照，本次没有逐段观看。"
+  ],
+  "detail_level": "source-read"
+}

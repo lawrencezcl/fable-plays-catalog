@@ -1,0 +1,37 @@
+{
+  "slug": "claude-fable-5-2-for-construction-take-offs-and-3d-models-4a2d362e",
+  "title": "Tim Fairley：把 Fable 5.2 用到施工算量和三维模型",
+  "dek": "视频标题直接写施工场景：Take-offs and 3D Models。说明几乎只有课程和咨询链接，章节是重新思考基准、Fable 对 Opus、三维建模对照、更稳的架构，以及施工里的新能力。",
+  "overview": "频道 Tim Fairley。视频约 14 分半。没有章节细目之外的文字步骤。本次没有字幕。",
+  "background": "作者同时推广 ContractorOS 的施工 AI 课程和咨询。",
+  "what_was_built": "一支面向施工从业者的模型应用讲解。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus，章节里作为对照"
+  ],
+  "process_steps": [
+    "视频先谈不要只看基准。",
+    "再比较 Fable 与 Opus。",
+    "中间有三维建模对照。",
+    "后面谈架构和施工能力。"
+  ],
+  "prompt_or_method_notes": "不能从章节名写出算量公式或模型操作。",
+  "result": "公开材料确认主题和对照结构。",
+  "limitations": "缺少字幕和演示文件。",
+  "how_to_try": "https://www.youtube.com/watch?v=ChYnZwJS498",
+  "who_its_for": "施工估算和建模方向、想看模型对照的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=ChYnZwJS498",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "具体工程图纸。",
+    "对照结论。",
+    "软件工具。"
+  ],
+  "detail_level": "thin"
+}

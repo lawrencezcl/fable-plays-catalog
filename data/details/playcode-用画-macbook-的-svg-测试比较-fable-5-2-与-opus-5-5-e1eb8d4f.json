@@ -1,0 +1,40 @@
+{
+  "slug": "playcode-用画-macbook-的-svg-测试比较-fable-5-2-与-opus-5-5-e1eb8d4f",
+  "title": "Playcode 用画 MacBook 的 SVG 测试比较 Fable 5.2 与 Opus 5.5",
+  "dek": "Playcode 的 MacBook SVG 基准比较 41 个模型。作者认为 Fable 5.2 最好的笔记本接近 Opus 5.5 最高档，但同档位会写更多 token、花费更高；流式接口在很高档位上可能得到空文件。",
+  "overview": "Ruslan Ianberdin 维护的 Playcode 基准页在 2026-12-05 更新，收录 41 个模型、299 次运行，测量费用合计 116.94 美元。页面专门讨论：Fable 5.2 是不是只是把 Opus 5.5 的努力档位调高了。每个格子只保留第一次接口输出，按各家账单计费。作者用肉眼给画质排序，同时记录 token、费用和耗时。整页最好的画被标成 Opus 5.5 max。",
+  "background": "这是一个具体绘图任务：让模型画出 MacBook 的 SVG。页面在十一月后补入 Fable 5.2。作者把 Fable 5、Fable 5.1、Fable 5.2 和 Opus 5.5 从 medium 到 max 的结果并排，没有跑过的格子用破折号表示。",
+  "what_was_built": "基准产出是各模型、各 effort 下的 MacBook SVG，以及对应的 token、价格和耗时。对 Fable 5.2，页面给出 medium、high，以及流式失败后改走 Batch API 的 xhigh 与 max。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Fable 5.1",
+    "Claude Fable 5",
+    "Claude Opus 5.5",
+    "其他对照模型，包括 GPT-6 系列与 Gemini 4 系列",
+    "流式接口与 Batch API",
+    "SVG 绘图任务"
+  ],
+  "process_steps": [
+    "向模型请求绘制 MacBook SVG，每个格子保留第一次输出。",
+    "记录 token、按账单计算的费用和耗时。",
+    "作者用肉眼比较画质，并在页面写明所有排名都是这种目测。",
+    "对 Fable 5.2，先跑 medium 和 high；xhigh 与 max 在流式接口上碰到 128,000 token 上限后返回空文件。",
+    "随后在 Batch API 上把额度提到 300,000，Fable 5.2 才完成 xhigh 和 max。",
+    "把 Fable 5.2 high 的 token 量与 Opus 5.5 xhigh 对齐，比较两者是否只是在调努力程度。"
+  ],
+  "prompt_or_method_notes": "页面没有在已读段落中贴出完整绘图提示词。它强调第一次运行、按账单计费，以及流式输出上限对高 effort 的影响。",
+  "result": "Fable 5.2 medium：97,827 token，3.91 美元，约 15.9 分钟。high：76,158 token，3.05 美元；作者说 high 画出同一台笔记本，但 token 少 22%，并提醒单次运行的差距意义有限。流式 xhigh 与 max：用满 128,000 token 上限后得到空文件，各花 5.12 美元。Batch API 上 xhigh 为 156,135 token；max 为 250,082 token，半价 5.00 美元，约 31.8 分钟。作者认为 Fable 5.2 最好的笔记本接近 Opus 5.5 max，但后者半价 2.56 美元，且作者觉得 Opus 5.5 略好。在四家都跑过的 high 档，Fable 5.2 写了 76,158 token，Opus 5.5 写了 19,767。作者据此认为，按 token 对齐后，两者看起来更像在调努力程度。",
+  "limitations": "画质排序是作者目测。每个格子一次运行，作者自己也写明单次差距不能说明太多。Batch 时间包含排队。页面比较的是 SVG 绘图，不是通用编码能力。本次重写依据公开页面，没有重跑模型。",
+  "how_to_try": "打开 https://playcode.io/blog/macbook-svg-benchmark ，查看 Fable 5.2 与 Opus 5.5 各档的图和数字。页面末尾写有自行尝试的入口。",
+  "who_its_for": "关心 Fable 5.2 与 Opus 5.5 在同一绘图任务上成本、token 和失败模式的开发者。",
+  "source_notes": "依据 Playcode 2026-12-05 更新的公开基准页。数字来自该页自述，未独立复测。未粘贴整页模型列表。",
+  "sources": [
+    "https://playcode.io/blog/macbook-svg-benchmark"
+  ],
+  "unknowns": [
+    "完整绘图提示词未在已读正文中给出。",
+    "Fable 5.2 high 的精确耗时未在已读段落中单独写出。",
+    "作者没有公布每次运行的原始 API 响应。"
+  ],
+  "detail_level": "high"
+}

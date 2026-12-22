@@ -1,0 +1,39 @@
+{
+  "slug": "被-1-4-mb-的射击游戏震撼后-我认真拆了一遍-fable-的实现-8cda4618",
+  "title": "拆解 Saltline：作者把中文改名版追回原作，并列出十八项实现",
+  "dek": "浪浪山_大橙子在掘金写，群里流传的《几猫》约 1.4 MB 射击游戏，主体与 Saltline 一致。文章把建模、程序材质、雨港光照、后处理、武器、机械犬、敌人、音效和性能预算拆开说明。",
+  "overview": "文章发布于 2026-11-13，打开时显示 5,473 阅读、约 15 分钟。作者先回应质疑：最初收到的文件名是《几猫国产3A大作_V1.html》，页面写着 Fable5.2。对照公开镜像后，天空、渲染、材质、雨、音频等多处主体实现一致；中文版主要改了界面、字体、标题和项目介绍。因此技术亮点应归到 Saltline，不能算成改名版新增的技术。",
+  "background": "作者随后用 GPT / Codex 做了《雾港》，并承认《雾港》参考了雨港氛围、第一人称射击、机械守卫，以及关闭三处目标后撤离的玩法。文章写明自己没有独立复核 Saltline 的完整生成过程，出处依据镜像说明、原始 Claude Artifact 和 Felix Rieseberg 的发布帖。",
+  "what_was_built": "这是一篇实现拆解，外加作者自己的对照作品说明。收到的 HTML 实测 1,425,707 字节。作者强调文件里包含 Three.js，体积小是因为模型、纹理和声音用生成规则代替素材文件。",
+  "tools_and_models": "原作被归到 Claude Fable 5.2 实验，作者是 Felix Rieseberg。拆解对象使用 Three.js。作者自己的《雾港》用 GPT / Codex 重做。",
+  "process_steps": [
+    "先核对收到的中文 HTML 与 Saltline 公开镜像，确认主体一致。",
+    "补全原始 Artifact、作者发布帖和镜像链接。",
+    "说明《雾港》借鉴了哪些玩法和视觉方向。",
+    "解释 1.4 MB 小在生成规则，而不是没有引擎。",
+    "按建模、程序材质、三个尺度、文字和细线拆画面。",
+    "按天空、软阴影、湿地过渡、反射和雨的遮蔽拆光照。",
+    "按 HDR、接触阴影、体积光、Bloom 和调色拆后处理。",
+    "拆第一人称武器、机械犬步态、敌人感知和程序音效。",
+    "拆构件复用、画质预算、预热和后备路径。",
+    "对照《雾港》0.2 与 1.0 的体积、材质路线和代码组织。"
+  ],
+  "prompt_or_method_notes": "文章没有复述 Saltline 的原始提示。作者的拆解方法是读 HTML 和镜像源码，并在高画质、关闭动态分辨率、1500×748 窗口下看实机。作者写明本文没有把不同提示、时间预算和迭代次数的作品当成同条件跑分。",
+  "result": "作者的结论是：单看某一项技术未必稀奇，完成度来自这些系统被放进同一个可玩小场景，并且视觉方向统一。单凭一个作品，他不把它推广成所有模型和所有任务的排名。",
+  "limitations": "作者声明未独立复核原作完整生成过程，也不替任何作品作版权结论。《雾港》1.0 离线 HTML 为 853,360 字节，作者明确说更小不等于画面更好。本次打开了文章，没有重新跑两款游戏的对照测试。",
+  "how_to_try": "阅读 https://juejin.cn/post/7707205288390803466 。作者给出的出处包括 https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp 和 https://x.com/felixrieseberg/status/2119925633564463609 。镜像是 https://github.com/realcodebear/saltline-fable-5.2 。",
+  "who_its_for": "想把爆火演示的来源和实现分开核对，并了解程序化浏览器 FPS 具体做了什么的人。",
+  "source_notes": "curl 访问掘金时遇到 WAF。随后在浏览器中打开文章并读取正文。",
+  "sources": [
+    "https://juejin.cn/post/7707205288390803466",
+    "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+    "https://x.com/felixrieseberg/status/2119925633564463609",
+    "https://github.com/realcodebear/saltline-fable-5.2"
+  ],
+  "unknowns": [
+    "Saltline 原始提示全文",
+    "中文改名版由谁制作",
+    "作者拆解时使用的具体源码版本"
+  ],
+  "detail_level": "source-read"
+}

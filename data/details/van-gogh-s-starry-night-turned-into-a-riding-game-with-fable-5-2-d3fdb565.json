@@ -1,0 +1,52 @@
+{
+  "slug": "van-gogh-s-starry-night-turned-into-a-riding-game-with-fable-5-2-d3fdb565",
+  "title": "星夜里骑行：原帖说用 Fable 做的，试玩页标题后来写成 Astra 6.3",
+  "dek": "两条 HN 都指向 @ebbyamir 的帖。原帖写用 Fable 5.2 把梵高骑进《星夜》做成游戏。2026-12-21 打开试玩页时，标题写成 Starry Nightrider · Astra 6.3。",
+  "overview": "Hacker News 50451801 由 hackerbeat 提交，标题 Van Gogh's Starry Night turned into a riding game with Fable 5.2，链到 twitter.com/ebbyamir 的状态。页面约 3 分，有 1 条评论。另一条 50466652 由 nreece 提交，标题略短，同样指向该帖，约 3 分，没有评论。原帖经公开接口读到的正文是：作者说自己用 Fable 5.2 把梵高骑过《星夜》做成了游戏，并给出 https://starrynightrider.com 。发帖时间接口记为 2026-11-10。",
+  "background": "HN 帖本身几乎没有正文。唯一评论来自 gus_massa：他问地图是旧图、新图还是假图；他说撞墙时半个身子会进墙；路人会让到一边；但他能穿过树和其他结构。这是玩家评论，不是作者说明。",
+  "what_was_built": "原帖称为可玩的骑行游戏。2026-12-21 打开试玩页时，HTML 标题是 “Starry Nightrider · Astra 6.3”，页面可见 “after Vincent van Gogh · The Starry Night, 1889”、进入画中、VR、排行榜，以及收集光球之类的残句。这说明当前试玩页的模型署名已经和 11 月原帖不一致，不能把今天的页面标题倒写成原帖内容。",
+  "tools_and_models": [
+    "原帖写的 Fable 5.2",
+    "试玩页当前标题写的 Astra 6.3"
+  ],
+  "process_steps": [
+    "作者发帖，称用 Fable 5.2 做成骑行游戏，并给出试玩地址。",
+    "两条 HN 转了这条帖。",
+    "一位 HN 评论者试玩后报告碰撞和穿模问题。",
+    "本次打开试玩页时，页面标题已改成 Astra 6.3。"
+  ],
+  "prompt_or_method_notes": "原帖没有写提示、耗时或引擎。",
+  "result": "可确认的是原帖声明和试玩入口。当前页面署名变化必须单独记下。",
+  "limitations": "原帖很短。试玩页本次只读到标题和少量可见字，没有完整游玩。页面何时从 Fable 改署到 Astra，公开接口没有说明。",
+  "how_to_try": "读原帖 https://x.com/ebbyamir/status/2120284261089673376 ，再打开 https://starrynightrider.com ，并自己核对页面当前署名。",
+  "who_its_for": "想核对这条星夜骑行演示的原始说法，以及后来页面标题变化的读者。",
+  "source_notes": "依据 2026-12-21 读取的两条 HN、原帖接口文本和试玩页标题。高清截图拍的是目录主来源 HN 页。",
+  "sources": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50451801",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50466652",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://x.com/ebbyamir/status/2120284261089673376",
+      "role": "original-post",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://starrynightrider.com",
+      "role": "demo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "制作提示和引擎。",
+    "试玩页何时改署。",
+    "HN 评论里的碰撞问题后来是否修过。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-made-this-game-from-one-sentence-def61ac9",
+  "title": "Futuranatomy：同一句话做游戏，对照低档、高档和 Opus 5.5",
+  "dek": "作者称把一句话输入周一发布的 Fable 5.2，并跑了三种设置：Fable 低档、Fable 高档，以及 Opus 5.5 高档。",
+  "overview": "视频于 2026-11-09 发布，时长约 28 秒。简介写三种运行分别是 6 分钟 1.94 美元、18.5 分钟 6.14 美元、17.2 分钟 3.16 美元。",
+  "background": "作者写费用按各次运行所用 token 的 API 标价计算；每种只试一次，所以是例子，不是基准。游戏由简单输入脚本代玩。画面注明来自 Anthropic 发布片。",
+  "what_was_built": "三次生成的游戏。公开简介没有写出游戏名称、类型或那一句话原文。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5"
+  ],
+  "process_steps": [
+    "准备同一句话。",
+    "分别用 Fable 5.2 low、Fable 5.2 high 和 Opus 5.5 high 各跑一次。",
+    "用输入脚本代玩，并按 API 标价记账。"
+  ],
+  "prompt_or_method_notes": "那一句话没有出现在简介里。作者把完整说明链到另一条介绍 Fable 5.2 新能力和 effort 的视频。",
+  "result": "短视频和费用数字公开。本次没有重跑，也没有从简介得知哪一次更好玩。",
+  "limitations": "一次尝试不能当基准。游戏标题、提示原文和胜负都没有写在简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=r2MD4vqfBVA 。",
+  "who_its_for": "想看同一句话在不同模型和档位上的时间和标价例子的人。",
+  "source_notes": "依据 YouTube 简介。未观看完整短片以外的说明视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=r2MD4vqfBVA"
+  ],
+  "unknowns": [
+    "那一句话原文。",
+    "做成的是什么游戏。",
+    "三次结果的可玩差异。"
+  ],
+  "detail_level": "medium"
+}

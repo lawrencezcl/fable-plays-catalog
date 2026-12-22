@@ -1,0 +1,38 @@
+{
+  "slug": "claude-code-fable-5-2-games-are-insane-7b9309e8",
+  "title": "TrapDeer：发布后两天里的五款浏览器游戏，以及成本和品味问题",
+  "dek": "作者回顾自己一年前用 AI 做游戏有多粗糙，再讲 Fable 5.2 的价格、速度、努力档和安全测试，然后看发布后两天里别人做出的五款游戏，并强调这些仍是演示。",
+  "overview": "频道 TrapDeer 在 2026 年 11 月 10 日发布约 11 分 40 秒的视频。说明写：一年前他用 AI 做了一款游戏，看起来很粗糙；这周 Anthropic 发布 Claude Fable 5.2，人们已经在做看起来像这样的浏览器游戏。他过一遍新模型的价格、速度、努力设置、基准和安全，官方自己的演示，发布后头两天别人做的五款游戏，这些游戏花了多少，以及老实的限制：成本、品味，以及这些仍是演示。章节对应这些段落，并单独给 Felix Rieseberg 的一次提示射击游戏、一张 550 美元收据、带传送门的竞技场射击、魂类首领战、生活模拟、直升机对中世纪军队、老实的部分，以及最后落到品味。说明点名的创作者是：在 Anthropic 工作的 Felix Rieseberg，仓库射击；在 Anthropic 工作的 Sholto Douglas，Parallax 竞技场射击；Kevin Ngo 的 Evensong 魂类首领战；Steven Quacles 的 Homelight 生活模拟；JW 的 Siege Wing，并给出 itch 地址；以及 Evan Milenko 的剑斗游戏。说明写，那张「如果完全不走缓存」的费用是他按标价估算：4.45 亿输入 token 按每百万 8 美元，加上 270 万输出 token 按每百万 40 美元。游戏片段归原作者，用于带署名的评论。本次没有字幕。",
+  "background": "这是评论视频。作者把自己一年前的 AI 游戏旧作当作对照。费用估算依赖作者假设，不是本视频重新跑出来的账单。",
+  "what_was_built": "一支评论视频，串起官方信息和他人作品。可玩入口以说明列出的原帖和 itch 页为准。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code"
+  ],
+  "process_steps": [
+    "对比一年前和现在。",
+    "介绍模型变化。",
+    "看官方演示和安全测试。",
+    "逐个看五款游戏和费用说法。",
+    "最后谈成本、品味，以及演示不等于成品。"
+  ],
+  "prompt_or_method_notes": "550 美元收据被单独成章。说明用脚注解释未缓存估算，但没有把 550 这个数字本身写成估算公式的结果。",
+  "result": "公开结果是评论视频和创作者名单。",
+  "limitations": "没有字幕。估算费用依赖作者假设。安全测试只作高层记录。",
+  "how_to_try": "https://www.youtube.com/watch?v=HgUfHK42YYo 。Siege Wing：https://bannerfall.itch.io/siege-wing 。其余作品链接见该视频说明。",
+  "who_its_for": "游戏开发者，想看发布初期作品和保留意见。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=HgUfHK42YYo",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者对每款游戏的口头评价。",
+    "估算是否与原作者账单一致。",
+    "「五款游戏」和说明里第六位创作者如何取舍，口播未知。"
+  ],
+  "detail_level": "high"
+}

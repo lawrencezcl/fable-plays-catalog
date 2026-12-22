@@ -1,0 +1,39 @@
+{
+  "slug": "i-made-gpt-6-3-fable-5-2-and-gemini-4-build-the-same-app-raw-results-67e4b5c1",
+  "title": "Bart Slodyczka：让 GPT-6.3、Fable 5.2 和 Gemini 4 做同一组作品并盲评",
+  "dek": "作者对三个模型做了 10 项相同提示的盲测。配套仓库给出总分、费用、耗时和分项名次：Astra 总分最高，Fable 5.2 在 3D 破坏游戏、键盘产品揭示和复刻视频三项拿第一。",
+  "overview": "Bart Slodyczka 在 2026-12-12 发布约 40 分 52 秒的视频，盲测 GPT-6.3 Astra、Claude Fable 5.2 和 Gemini 4 Neon。简介写明覆盖网站设计、3D 游戏、Blender 和动态图形，提示相同，排名时不知道作品出自哪个模型，最后才揭晓胜者、费用和耗时。视频简介把完整提示、成品和结果指向 GitHub 仓库 Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon。",
+  "background": "仓库 README 把测试写成 10 个构建、同一提示、盲评。工具分别是 Codex CLI、Claude Code 和 Antigravity CLI，三者都用 high effort。每个测试都是新会话、独立文件夹，没有个人说明、记忆或技能。三项去 AI 味测试只给一次机会；第 2 到第 4 组先构建，再给同一条 review.txt；复刻视频在构建提示之后用 wrap.txt 把任务截到前 22.5 秒。",
+  "what_was_built": "十项测试分别是：去掉网站、路演稿和仪表盘的 AI 味；3D 城市破坏游戏；Blender 皮卡；键盘产品揭示；后端讲解；海底电缆纪录片；火柴人短视频；以及复刻一段视频。仓库保存各模型成品、提示和预览图。视频章节对应五轮：修复 AI 味、3D 游戏、Blender 建模、动态图形、复刻 OpenAI 发布视频，最后是揭晓、费用和总结。",
+  "tools_and_models": [
+    "GPT-6.3 Astra，Codex CLI，high effort",
+    "Claude Fable 5.2，Claude Code，high effort",
+    "Gemini 4 Neon，Antigravity CLI，high effort",
+    "Blender 5.2（查看皮卡工程）",
+    "GitHub 仓库中的提示、构建脚本和盲评页"
+  ],
+  "process_steps": [
+    "为每个模型准备独立命令行环境和 high effort。",
+    "每项测试新开会话、使用独立文件夹，不带个人记忆或技能。",
+    "三项去 AI 味测试只给一次机会。",
+    "3D 游戏、Blender 和动态图形测试先构建，再发送同一条复查消息。",
+    "复刻视频先给构建提示，再用 wrap.txt 把任务限制到前 22.5 秒。",
+    "作者在不知道模型身份的情况下给作品排名，最后揭晓费用和耗时。"
+  ],
+  "prompt_or_method_notes": "仓库公开了各项提示文件，例如 unslop.txt、destruction-game.txt、blender-truck-PROMPT.md 和 reverse-engineer.txt。复查使用同一份 review.txt。作者强调这是盲评，且每项通常只有一次构建加一次复查，不能直接当成全面基准。",
+  "result": "仓库总分：Astra 27 分，Fable 5.2 22 分，Neon 11 分。第一名次数分别是 7、3、0；轮次获胜分别是 3、2、0。API 费用估算为 57.81、258.56、29.57 美元；构建时间为 4 小时 52 分、13 小时 32 分、7 小时 25 分；写出的 token 约为 434K、3.3M、1.0M。Fable 5.2 拿到第一的三项是 3D 城市破坏游戏、键盘产品揭示和复刻视频。去 AI 味的仪表盘一项里，Fable 排第三。",
+  "limitations": "费用是估算。仓库没有公开完整会话日志，重新渲染视频需要重新安装依赖并获取声音。本次依据视频简介和仓库 README，没有逐项打开全部成品做二次盲评。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Ik-qFyGGBN4 ，并打开 https://github.com/Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon 。网站、路演稿、仪表盘和游戏可打开对应 index.html；视频看 out.mp4 或 render.mp4。",
+  "who_its_for": "想看三个前沿模型在同一组真实构建任务上盲评结果、费用和耗时的人。",
+  "source_notes": "视频页提供方法概述和章节；分项名次、费用和测试规则来自作者公开仓库 README。未获取视频字幕。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Ik-qFyGGBN4",
+    "https://github.com/Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon"
+  ],
+  "unknowns": [
+    "视频口播中的额外评价未通过字幕核对。",
+    "RESULTS.md 里每项测试的细账本次没有逐行摘录。",
+    "盲评由谁执行、是否只有作者一人，README 只写了 ranked blind。"
+  ],
+  "detail_level": "high"
+}

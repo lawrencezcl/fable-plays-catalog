@@ -1,0 +1,33 @@
+{
+  "slug": "i-gave-fable-5-2-one-prompt-and-2-000-higgsfield-credits-here-s-the-movie-it-mad-24861d31",
+  "title": "Adam Campbell：一条提示加 2000 Higgsfield 积分，让 Fable 5.2 自己做短片",
+  "dek": "作者称只给 Fable 5.2 一条提示、2000 点 Higgsfield 积分，并且零协助，模型自己做出一部电影感短片。",
+  "overview": "视频于 2026-11-10 发布，时长约 451 秒。简介写模型自己选故事、跑模型测试、生成每个镜头和配音，并完成剪辑。作者声明没有赞助，也与 Higgsfield 没有关联。",
+  "background": "章节是 Intro、The rules、The full film、How it thought、What it nailed、Where it slipped、The numbers、Verdict。出镜主持是作者的 AI 形象，声音来自他自己的 ElevenLabs 克隆。",
+  "what_was_built": "一部由模型自主完成的短片。公开简介没有写出片名、故事梗概或最终成片时长。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Higgsfield",
+    "ElevenLabs 声音克隆（仅主持人口播）"
+  ],
+  "process_steps": [
+    "作者设定规则：一条提示、固定积分、不提供帮助。",
+    "模型自行选题、测试模型、出镜头和配音、剪辑。",
+    "作者再按章节讲决策、做成的部分、失误和数字。"
+  ],
+  "prompt_or_method_notes": "简介没有贴那条提示，也没有写出“The numbers”一节的具体数字。",
+  "result": "视频已公开。文字页不足以复述成片质量或实际消耗了多少积分。",
+  "limitations": "没有字幕。提示词、积分明细和作者结论都不在简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Fx2dB7XtEZ8 。",
+  "who_its_for": "想看把选题到剪辑整段交给模型的实验说明的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Fx2dB7XtEZ8"
+  ],
+  "unknowns": [
+    "那条提示的原文。",
+    "实际用掉多少积分。",
+    "短片故事和作者最终评价。"
+  ],
+  "detail_level": "medium"
+}

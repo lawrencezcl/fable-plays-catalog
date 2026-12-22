@@ -1,0 +1,37 @@
+{
+  "slug": "clauded-my-fable-over-3-weeks-straight-to-make-a-fast-and-strong-general-purpose-61538009",
+  "title": "连续三周让 Fable 夜间试验，做出通用压缩工具 Sloot",
+  "dek": "Reddit 用户 Ninka_Too 写道，Fable 5.2 发布后，他让模型整夜自行试验压缩算法，做出名为 Sloot 的工具。帖子给出目标和成绩，网站与仓库则公开了配置档、对照表和作者自己的使用警告。",
+  "overview": "帖子标题是《Clauded my Fable over 3 weeks straight to make a fast and strong general purpose data compression algorithm》，作者 Ninka_Too，分区标签 Built with Claude。作者说自己投入了很多算力和 token，所以把结果发出来。实时 Reddit 本次被拦截，正文来自网页存档。随后又打开了 GitHub 仓库和 sloot.stellar.moe，用来核对公开实现和基准表。",
+  "background": "作者的目标很具体：压缩率接近 ZPAQ，速度接近 7-Zip，并且自己真能日常使用。他把作品命名为 Sloot。帖子写到，大约一周后它已经很强；作者本来打算写详细原理解释，但因为模型几乎每天都让输出更小、更快，他自己逐渐跟不上内部细节。作者也明确说，这不是魔法。他曾要求模型发明新数学、使用前所未闻的技术，结果主要仍是针对多种数据类型、经过高度优化的现有技术和模型组合。",
+  "what_was_built": "Sloot 被作者写成免费开源的通用压缩与归档工具，用 Rust 实现，并带一个小图形界面。帖子称它使用并行化的上下文混合，不用慢的神经网络。作者给出的成绩包括：最快几档在多数文件上超过 7-Zip Ultra 和 ZPAQ m5；在 Wikipedia 文本上接近 paq，但耗时短得多；enwik9 成绩为 134.36 MB，往返约 100 分钟，并称这使它位于 large text compression benchmark 第 37 名，比最接近的对手 gleipnir 1.2.0 略小，且快 88%。网站上的对照表与 enwik9 的 134.36 MB 一致，并写明 ultra 档压缩约 45 分钟、解压约 45 分钟。仓库 README 补充了六个配置档、增量归档、去重、多种加密算法、恢复记录、多线程和 sloot-gui。网站还写明：代码经过充分测试，但没有经过人工审查，包括加密实现，因此不要用于重要或敏感数据。",
+  "tools_and_models": "帖子点名的模型是 Fable 5.2，并称让它在夜间自主试验。实现语言是 Rust。仓库页当时显示最新版本 v0.1.8，约 16 星，贡献者包括 Ninka-Rex 与名为 claude 的账号。网站基准写明测试机器为 Intel i7-12700KF、Windows 11。许可证为 Mozilla Public License 2.0。从源码构建需要 Rust 1.95 或更新版本。",
+  "process_steps": [
+    "Fable 5.2 发布后，作者让模型在夜间自主试验压缩算法，目标是做出又强又快的通用压缩器。",
+    "作者把目标进一步说成：接近 ZPAQ 的压缩率，同时达到 7-Zip 那样可日常使用的速度。",
+    "作者称试验持续约三周，模型不断把结果做得更小、更快。",
+    "作品被命名为 Sloot，并用 Rust 实现，同时提供小型图形界面。",
+    "作者公开网站和 GitHub 仓库，供人下载和查看说明。",
+    "作者同时写下限制：Claude 做过测试和模糊测试，但他不能保证没有缺陷，也不愿把它用于重要数据。"
+  ],
+  "prompt_or_method_notes": "帖子没有贴出完整提示词。能确认的方法是：给出长期、可重复的压缩目标，让模型在夜间自行试验；作者后来承认，若要向读者解释内部原理，他只能再去问模型。网站提供了按数据类型和配置档理解工具的简要说明，作者也把读者指向那里。",
+  "result": "公开结果是可下载的 Sloot、带基准表的网站，以及作者对成绩和风险的书面说明。帖子里的 134.36 MB 和约 100 分钟往返，与网站上 enwik9 ultra 档的数字能够对上。作者自己的评价很克制：他已经跟不上全部细节，也不信任它处理重要数据。评论里有人欣赏这种诚实，也有人开玩笑问 Pied Piper 或 Weisemann 分数。",
+  "limitations": "排行榜名次、88% 更快和“多数文件上超过 7-Zip Ultra 与 ZPAQ m5”都是作者自报，本次没有重跑基准。网站注明部分 cmix、paq8px 和 zpaq 数字来自已发表结果，不是该页自己测的。实时帖打不开。仓库和网站没有再次展开三周夜间试验的逐日日志。作者明确警告不要用于重要数据。",
+  "how_to_try": "可先看原帖或存档：https://www.reddit.com/r/ClaudeAI/comments/1ydsam9/clauded_my_fable_over_3_weeks_straight_to_make_a/ 以及 https://web.archive.org/web/20261210184111/https://www.reddit.com/r/ClaudeAI/comments/1ydsam9/clauded_my_fable_over_3_weeks_straight_to_make_a/ 。下载和说明见 https://sloot.stellar.moe/ 与 https://github.com/Ninka-Rex/Sloot 。网站写明压缩包内含命令行程序和图形界面，无需安装。试用时请同时阅读作者关于未经人工审查、不宜存放重要数据的警告。",
+  "who_its_for": "适合关心长时间让模型做算法试验、以及压缩率和速度能否同时靠近现有工具的开发者。它不适合作为存放重要资料的首选归档工具，因为作者自己就不这样建议。",
+  "source_notes": "制作动机、三周试验和帖内成绩来自 Reddit 存档中的原帖。配置档、安装方式、对照表和安全警告来自随后打开的网站与仓库。两边数字大体能对上，但排行榜名次仍按作者帖文记录，本次没有独立复核榜单。",
+  "sources": [
+    "https://www.reddit.com/r/ClaudeAI/comments/1ydsam9/clauded_my_fable_over_3_weeks_straight_to_make_a/",
+    "https://web.archive.org/web/20261210184111/https://www.reddit.com/r/ClaudeAI/comments/1ydsam9/clauded_my_fable_over_3_weeks_straight_to_make_a/",
+    "https://github.com/Ninka-Rex/Sloot",
+    "https://sloot.stellar.moe/"
+  ],
+  "unknowns": [
+    "完整提示词和每晚试验日志没有公开。",
+    "三周里的 token 费用没有写在帖子里。",
+    "作者所说的 large text compression benchmark 第 37 名，本次没有打开榜单核对。",
+    "本次没有下载 Sloot 重跑 enwik9 或其他对照。",
+    "名为 claude 的仓库贡献者具体提交了哪些改动，页面没有解释。"
+  ],
+  "detail_level": "source-read"
+}

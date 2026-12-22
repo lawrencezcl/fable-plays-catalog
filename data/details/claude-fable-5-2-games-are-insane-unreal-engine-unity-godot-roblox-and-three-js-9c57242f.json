@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-games-are-insane-unreal-engine-unity-godot-roblox-and-three-js-9c57242f",
+  "title": "盘点 Fable 5.2 在多个引擎里做出的游戏演示",
+  "dek": "Abiodun 汇总多位开发者用 Fable 5.2 做的可玩游戏，覆盖虚幻、Unity、Godot、Roblox 和 Three.js，并写明这些是实验原型，不一定是成品。",
+  "overview": "视频《Claude Fable 5.2 GAMES are INSANE! Unreal Engine, Unity, Godot, Roblox and Three js》由 Abiodun | AI Educator 发布。简介说，Fable 5.2 正被用来在 Unreal Engine、Unity、Godot、Roblox Studio 和 Three.js 里做可玩游戏，这期要看实际结果好不好。作者写会看玩法、环境、角色系统和互动体验，也会提到开发中遇到的缺陷、限制和改进。抓取时片长 755 秒，约 775 次观看，发布日期为 2026-11-17。字幕抓取为 0 字。",
+  "background": "这是 The AI Playbook 的一期盘点，不是作者自己从零做完所有这些游戏。简介列出多条被引用的原视频链接，并提醒有些项目还用了 Blender、Tripo、Forge GUI 和 Higgsfield 等额外工具。",
+  "what_was_built": "简介列出的项目包括：在 Godot、Unity 和 Unreal 里重做的 Nuketown，带射击、武器、手雷和空袭；Roblox 里受 GTA 启发的 Heatwave；Roblox 里受 Rocket League 启发的车球；Unreal 里按 10 分钟、1 小时、4 小时和 8 小时推进的大逃杀；用 Unreal Engine 5.9、Blender 和 Tripo 做的 Rooftop Rally 匹克球；Unity 和 Roblox 里的 Minecraft 风格重做；原创英雄射击；Godot 伐木经营；Godot 二维跑酷 Lumigami；用 Claude、Three.js 和 Higgsfield 做的赛车 Hyperloom；以及代码生成的第三人称浏览器射击。",
+  "tools_and_models": "简介点名 Claude Fable 5.2，以及 Unreal Engine、Unity、Godot、Roblox Studio、Three.js。额外工具写到 Blender、Tripo、Forge GUI 和 Higgsfield。没有给出每个项目各自用了哪套代理或提示。",
+  "process_steps": [
+    "先总述 Fable 5.2 被用于多引擎游戏开发。",
+    "按章节展示 Nuketown、Roblox 开放世界、Roblox 车球和 Unreal 大逃杀的不同时长版本。",
+    "继续展示匹克球、Minecraft 重做、英雄射击、伐木经营、二维跑酷、赛车和第三人称射击。",
+    "最后请观众选出印象最深的演示。"
+  ],
+  "prompt_or_method_notes": "这期公开文字是二手汇总。作者没有给出各项目的提示词，也没有说明自己是否复现了这些游戏。简介把作品定位为创作者演示和实验原型。",
+  "result": "公开结果是一条带时间戳的盘点视频。简介没有给出统一评分，也没有宣布哪个引擎或哪个项目最好。",
+  "limitations": "各项目的原始制作记录要回到被引用的视频核对。本次没有观看完整盘点，也没有打开全部原项目。费用、耗时和缺陷的具体描述如果只出现在画面里，公开简介没有写出。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=gQFkJHM-tnY ，并按简介里的原视频链接继续核对各个项目。",
+  "who_its_for": "适合想先看 Fable 5.2 游戏演示分布在哪些引擎里的读者。它适合当索引，不适合当作单一项目的制作说明书。",
+  "source_notes": "主来源是 YouTube 观看页和简介。详稿只转述简介列出的项目、章节和工具提醒。",
+  "sources": [
+    "https://www.youtube.com/watch?v=gQFkJHM-tnY"
+  ],
+  "unknowns": [
+    "各项目的原始提示词和作者是否独立复现。",
+    "每个演示的具体缺陷和改进，简介只说会谈到，没有写出内容。",
+    "本次没有观看完整视频。",
+    "被引用原视频的完整结论需要另行打开。"
+  ],
+  "detail_level": "source-read"
+}

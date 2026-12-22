@@ -1,0 +1,47 @@
+{
+  "slug": "i-made-fable-5-2-gpt-6-2-astra-gemini-4-carbon-build-the-same-3-apps-raw-results-4dc55b09",
+  "title": "Pat Simmons 让三家模型用同一套提示各做三个应用",
+  "dek": "YouTube 视频和 AI for Mortals 长文记录了一次单次生成对照：CapCut 风格 iPhone 剪辑器、爵士听力工具，以及照片级开放世界犯罪题材浏览器游戏。文章给出 token、按公开价折算的费用和用时。",
+  "overview": "Pat Simmons 在 2026-11-20 的文章和对应视频里说，他把同一套提示分别交给 Claude Fable 5.2、GPT-6.2 Astra 和 Gemini 4 Carbon。每个模型只允许一次生成、不许改稿，并部署到网上。Fable 跑在 Claude Code，Astra 在 Codex，Carbon 在 Antigravity。每次运行都以同一句开场：按提示逐条执行，直到 DONE 行全部满足才停。作者强调这是每个模型各跑一次，看到的是第一次结果。",
+  "background": "作者想比较当时三家领先模型，并把提示、规格和起步套件公开，方便别人复跑。公开提示去掉了本地路径、个人工具和账号细节，发布步骤改成任意静态主机。视频章节按三次构建和最后的费用、时间与结论分段。",
+  "what_was_built": "第一项是原生 SwiftUI iPhone 剪辑应用，要能真正剪辑并导出 MP4，布局和手势接近 CapCut，但不能用对方的名称、图标或素材。第二项是浏览器爵士听力工具，要有看得见、听得见、可独奏和静音的现场乐队。第三项是按设计规格制作的照片级开放世界犯罪题材浏览器游戏，规格含大量验收检查和现成城市地图。这些是对照任务，本文只记录公开规格、费用和时间，不展开可复现的犯罪玩法步骤。",
+  "tools_and_models": [
+    "Claude Fable 5.2 / Claude Code",
+    "GPT-6.2 Astra / Codex",
+    "Gemini 4 Carbon / Antigravity",
+    "第一项用 Xcode、Simulator 和自备测试素材",
+    "第二项有公开起步套件，并要求按一本爵士听力书的框架来教",
+    "第三项使用作者提供的城市地图、模型和音频包"
+  ],
+  "process_steps": [
+    "同一规则、同一提示，每个模型一次生成，结果上线。",
+    "剪辑器：Fable 输入约 259M、输出约 1.2M，费用 $136.43，用时 7h 13m；Astra $47.35、2h 14m；Carbon $34.26、4h 55m。",
+    "爵士工具：Fable $170.24、3h 7m；Astra $18.58、58 min；Carbon $10.01、2h 38m。",
+    "开放世界对照：Fable $1,299.74、5h 42m；Astra $387.17、4h 27m；Carbon $21.11、2h 15m。",
+    "三次合计：Fable $1,606.41、16h 1m；Astra $453.10、7h 38m；Carbon $65.38、9h 48m。"
+  ],
+  "prompt_or_method_notes": "文章写这些费用是 API 等价成本：用各次真实 token 数乘以公开价，尽管构建本身跑在订阅上。每百万 token，Fable 与 Astra 都是输入 $8、输出 $40，Carbon 当时按发布价 $2 / $10。缓存读取分别是 $0.20、$0.40、$0.10。作者补充，Carbon 若按发布期之后的 $4 / $20，三次会贵一倍。本文不粘贴完整提示或规格书。",
+  "result": "文章把三个模型的构建都做成可打开的线上结果，并给出费用和时间表。视频标题承诺 raw results，但本次没有拿到完整口播字幕，因此不转述作者在视频里对每一版观感的逐项打分。",
+  "limitations": "每个模型只跑一次。费用是按公开价重算，不是订阅账单。第三项是犯罪题材游戏对照，公开材料含武器、警察等规格，本文保持高层。YouTube 字幕本次没有完整取回。",
+  "how_to_try": "视频：https://www.youtube.com/watch?v=7VlRYjy33lo 。文章与费用表：https://www.aiformortals.co/blog/fable-5-2-gpt-6-2-astra-gemini-4-carbon-results 。",
+  "who_its_for": "想看同一长提示在三家代理工具里一次生成差异、并关心时间和 API 等价成本的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 页面说明、章节，以及 AI for Mortals 文章中的费用表。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=7VlRYjy33lo",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.aiformortals.co/blog/fable-5-2-gpt-6-2-astra-gemini-4-carbon-results",
+      "role": "author-notes",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "视频里作者对每一版完成度和观感的具体评价。",
+    "三次线上构建当前是否仍可访问。",
+    "订阅实付与 API 等价成本的差额。"
+  ],
+  "detail_level": "high"
+}

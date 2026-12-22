@@ -1,0 +1,40 @@
+{
+  "slug": "matt-shumer-称-fable-5-2-做出按真实尺度的-gta-风格纽约-8557943b",
+  "title": "Matt Shumer 称 Fable 5.2 做出按真实尺度的纽约风城市演示",
+  "dek": "Shumer 发帖说 Fable 5.2 做了一个按尺度的 GTA 风格纽约游戏，并给出 nyc.somethingbig.ai。线上作品名叫 CROSSTOWN，页面写明这是很早的预览。",
+  "overview": "推文很短，重点是尺度和仍在迭代。可玩页写：目前只有城市的一部分，玩法远未完成，现在先确认底座的样子和手感。玩家可随时按 B，或按 Esc 后点右下角 Feedback。这是免费、非商业技术演示，不出售、无广告，与纽约市及画面中的建筑、品牌无关。",
+  "background": "页面还说明：如果游戏崩溃或变慢，会发送匿名报告，包括错误、帧率、显卡和浏览器；出错时带上最后一分钟的位置、游戏内按键和一张画面。可用 ?telemetry=0 关闭。",
+  "what_was_built": "一个仍在施工的浏览器城市演示。加载说明里有步行、开车、跳跃、手刹、上下车、瞄准等操作，也支持手柄。",
+  "tools_and_models": [
+    "Claude Fable 5.2，推文如此归属"
+  ],
+  "process_steps": [
+    "作者发布可玩预览并征求反馈。",
+    "页面说明当前只放出部分城市。",
+    "模型仍在继续迭代，公开文本没有写轮次。"
+  ],
+  "prompt_or_method_notes": "没有提示、用时或费用。本文只记录公开的演示状态，不写可复现的犯罪或战斗步骤。",
+  "result": "可打开的早期城市预览。",
+  "limitations": "「to scale」是作者说法，页面没有给出测绘数据。玩法未完成。",
+  "how_to_try": "https://nyc.somethingbig.ai 。原帖：https://x.com/mattshumer_/status/2123134336891318350 。",
+  "who_its_for": "想看大规模城市底座演示的人。",
+  "source_notes": "依据 2026-12-21 打开的推文和可玩页。高清截图拍的是可玩页。",
+  "sources": [
+    {
+      "url": "https://x.com/mattshumer_/status/2123134336891318350",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://nyc.somethingbig.ai",
+      "role": "product",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "城市覆盖了多少街区。",
+    "哪些代码由模型写、哪些由人改。",
+    "制作时长。"
+  ],
+  "detail_level": "medium"
+}

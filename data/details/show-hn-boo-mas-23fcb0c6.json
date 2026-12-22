@@ -1,0 +1,32 @@
+{
+  "slug": "show-hn-boo-mas-23fcb0c6",
+  "title": "Boo-Mas：一条提示做出的圣诞幽灵 three.js 游戏，作者公布了 token 用量",
+  "dek": "robinduckett 在 Show HN 写：用 Fable 5.2 的 max thinking 加一条提示，做出戴圣诞帽的小幽灵游戏。同一提示给 Astra 6.2 时，作者认为结果很差。",
+  "overview": "HN 帖发布时约 1 分。作者贴出完整提示：做一个基于 three.js、围绕戴圣诞帽的可爱小幽灵的超有创意三维网页游戏，不设限制，要好玩、界面贴题、画面和手感都到位。作者说自己被质量吓到，也承认这类游戏可能常见于训练数据。用量是 123 次模型请求、共 61,514,232 tokens。",
+  "background": "作者把这次实验同时当成模型对照。可玩页标题是 Boo-mas — be the Christmas spirit. Literally. 页面描述：小幽灵在雪球行星上赶在午夜前串彩灯；没有图像或音频素材，全是代码。",
+  "what_was_built": "一款可在浏览器玩的 three.js 游戏。玩家控制幽灵 Boo，用彩灯圈住物体来点亮，按空格或点击发出 Boo 来翻转 Humbugs，再把它们缠成礼物。有暂停、重开、计分和下一夜。",
+  "tools_and_models": "Fable 5.2，max thinking，three.js。对照模型是 Astra 6.2。游戏页写 three.js，具体小版本在页面上显示为 r 后接动态数字。",
+  "process_steps": [
+    "作者用一条提示要求 Fable 5.2 在 max thinking 下做游戏。",
+    "得到可玩的 three.js 作品后发到 Show HN。",
+    "用同一提示测试 Astra 6.2，作者认为输出很差。",
+    "公开请求次数和 token 总量。",
+    "把游戏放到 GitHub Pages 供人试玩。"
+  ],
+  "prompt_or_method_notes": "作者把提示全文贴在 HN 上。核心要求包括：无需教程也能玩、界面要有节日气氛、画面和果汁感要足。本文只摘短句，不把提示当成长文复述之外再扩写。",
+  "result": "游戏可打开。操作包括鼠标跟随、WASD、空格 Boo、E 使用花环、M 静音、G 大雪球、H 隐藏界面。作者自己也说并不完美。",
+  "limitations": "HN 帖很短，没有制作时长和费用。Astra 对照没有附上对方成品链接。本次打开了试玩页，没有完整通关。",
+  "how_to_try": "玩 https://robinduckett.github.io/boo-mas/ 。讨论见 https://news.ycombinator.com/item?id=50553152 。",
+  "who_its_for": "想看单提示 three.js 小游戏，并核对作者公布的 token 用量的人。",
+  "source_notes": "依据 HN 帖全文和试玩页可见说明。",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50553152",
+    "https://robinduckett.github.io/boo-mas/"
+  ],
+  "unknowns": [
+    "制作墙钟时间",
+    "是否有人工改代码",
+    "Astra 6.2 对照成品是否公开"
+  ],
+  "detail_level": "source-read"
+}

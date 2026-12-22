@@ -1,0 +1,38 @@
+{
+  "slug": "uber-工程师称用-fable-5-2-跑完-10-12-小时安全审计并产出修复-pr-acda3025",
+  "title": "Uber 工程师引语：一次持续 10 到 12 小时的长审计",
+  "dek": "Anthropic 发布页把 Andrew Mager 的评价放在 Uber 测试者面板里：他让 Fable 5.2 跑了约 10 到 12 小时的安全审计，模型派出约 170 个审查代理，交回书面报告、修复拉取请求和一份政策提案。",
+  "overview": "2026 年 12 月 21 日打开的发布页里，这条引语出现在 Uber 面板。说话人是 Andrew Mager，头衔 Staff Engineer, Agentic Systems。引语大意是：他让 Claude Fable 5.2 跑了一次 10 到 12 小时的安全审计；模型派出大约 170 个审查代理，交回书面说明、修复拉取请求和一份政策提案；它会做到任务真正完成，而不是停在看起来合理的检查点；它的自我纠正，以及对缺口的坦白，给他留下印象；在 High 努力档，他会把这类长时间无人值守审计和文档密集工作交给它，而不是他现在用的工具。本文只记录这条公开引语，不写审计方法、漏洞或修复细节。",
+  "background": "同一发布页也写明 Fable 5.2 带有网络安全防护，许多相关请求可能被转到能力更低的模型。客户引语和产品防护需要放在一起读。",
+  "what_was_built": "公开材料只确认一次长时间审计的产出类型：报告、修复拉取请求和政策提案。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "约 170 个审查代理，引语如此写",
+    "High effort，说话人如此写"
+  ],
+  "process_steps": [
+    "工程师把长审计任务交给模型。",
+    "模型派出多路审查代理。",
+    "运行约 10 到 12 小时。",
+    "交回报告、修复拉取请求和政策提案。"
+  ],
+  "prompt_or_method_notes": "没有提示、范围或漏洞细节。按规则只保留高层结果。",
+  "result": "这是发布页上的客户评价，不是可复现实验报告。",
+  "limitations": "没有独立核验。不提供任何安全操作信息。",
+  "how_to_try": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "who_its_for": "想了解官方如何描述长程企业审计案例的读者。",
+  "source_notes": "依据 2026-12-21 打开的发布页。引语位于 Uber 测试者面板，署名 Andrew Mager。高清截图拍的是该发布页，并已点开 Uber 面板，画面里能看到这条引语。",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "审计对象和范围。",
+    "修复是否被合并。",
+    "人工复核花了多久。"
+  ],
+  "detail_level": "medium"
+}

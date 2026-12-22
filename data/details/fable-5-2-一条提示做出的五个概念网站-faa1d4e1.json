@@ -1,0 +1,32 @@
+{
+  "slug": "fable-5-2-一条提示做出的五个概念网站-faa1d4e1",
+  "title": "五条概念网站：同一模型用一条提示发明、设计和建成",
+  "dek": "仓库写明五个虚构品牌网站由 Claude Fable 5.2 从一条提示发明、设计和建成。所有品牌都是虚构的，所有视觉都在代码里绘制。",
+  "overview": "README 给出五个站点：Counterpunch 是随光标反应的可变字体标题字厂；Pith 是按口味换色的气泡柑橘品牌；Nadir Lodge 是随滚动出现星轨、并显示真实月相的暗夜旅馆；Oriel 38 是滚动时三维拆解的机械表；Tacta 75 是七层三维拆解的机械键盘。后两个使用 Three.js。",
+  "background": "这是概念站，不是真实品牌官网。线上地址是 GitHub Pages。",
+  "what_was_built": "五个可分别本地启动的静态站。开发端口从 5181 到 5185，构建结果写到 docs/。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Three.js（其中两站）"
+  ],
+  "process_steps": [
+    "用一条提示让模型发明品牌并做成网站。",
+    "把五个站放进同一仓库。",
+    "发布到 GitHub Pages。"
+  ],
+  "prompt_or_method_notes": "README 没有贴那条提示，也没有写耗时和费用。",
+  "result": "仓库和线上地址公开。本次没有逐站完整浏览交互。",
+  "limitations": "没有提示词原文。无法从 README 判断一条提示之后有没有人工改稿。",
+  "how_to_try": "打开 https://github.com/akashmakesdesigns/fable-sites ，线上地址 https://akashmakesdesigns.github.io/fable-sites/ 。",
+  "who_its_for": "想并排看模型一次做出多种品牌页的人。",
+  "source_notes": "依据仓库 README 和 GitHub 简介。未完整浏览五站。",
+  "sources": [
+    "https://github.com/akashmakesdesigns/fable-sites"
+  ],
+  "unknowns": [
+    "那条提示的原文。",
+    "五个站是否真的一次生成、没有返工。",
+    "制作时间和费用。"
+  ],
+  "detail_level": "medium"
+}

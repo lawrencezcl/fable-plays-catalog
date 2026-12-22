@@ -1,0 +1,43 @@
+{
+  "slug": "claude-fable-5-2-i-forced-ai-to-build-gta-6-sorry-rockstar-af056846",
+  "title": "Enigma 让 Fable 5.2 在虚幻引擎里继续做粉丝向 GTA 风格游戏第二部分",
+  "dek": "作者称用十天把上一支视频里的游戏做成更完整的作品：新地图与画面、Tripo 做的三维武器、会运转的城市，最后打开 DLSS 5。说明写这是粉丝实验，与 Rockstar 无关。",
+  "overview": "Enigma 在 2026 年 12 月 11 日发布约 11 分 35 秒的视频，说明写这是 Part 2。作者给 Claude Fable 5.2 的材料是上一段视频里的游戏、一块 GTA 6 地图和三条大提示，目标是把 AI 做的 GTA 6 变成真正的游戏。计划分三部分：迈阿密风格新地图和更好的画面；用 Tripo AI 做三维武器；有夜店、可抢的商店、任务、手机和动物的活城市。工具列为 Claude Fable 5.2（Claude Code）、Unreal Engine 5、Tripo AI 和 ElevenLabs。章节另写引擎为 Unreal Engine 5.8，并有打开 DLSS 5 的段落。说明声明这是粉丝向 AI 实验，与 Rockstar Games 或 Take-Two 无关。视频同时推广 Tripo 积分、Game Jam 和作者的 Enigma Game Kit。本次没有看完十天过程的口播。",
+  "background": "标题使用 GTA 6 和 Rockstar，但说明明确这不是官方作品。作者把这一集定位成上一集的延续，而不是从空白项目开始。推广信息占说明很大篇幅，包括十万美元奖金池的 Game Jam。",
+  "what_was_built": "按说明和章节，作者展示的是虚幻引擎里的粉丝向开放世界实验：新地图与画面、Tripo 武器、可游玩的第二部分、有任务和动物的城市，以及打开 DLSS 5 之后的画面。说明没有提供可下载构建或源码。",
+  "tools_and_models": [
+    "Claude Fable 5.2，说明写在 Claude Code 中使用",
+    "Unreal Engine 5，章节写 5.8",
+    "Tripo AI，用于三维武器",
+    "ElevenLabs",
+    "DLSS 5（章节）"
+  ],
+  "process_steps": [
+    "作者把上一段视频的游戏、一块地图和三条大提示交给模型，计划用十天完成。",
+    "第一部分做新地图和画面。",
+    "第二部分用 Tripo 做三维武器，并进入试玩章节。",
+    "第三部分加入活城市、可进入的商店、任务、手机和动物。",
+    "之后打开 DLSS 5，并介绍作者的 Game Kit。"
+  ],
+  "prompt_or_method_notes": "说明提到三条大提示，没有贴出原文。地图从哪里来、哪些资产是模型生成、哪些来自商店或素材库，文字没有拆开。ElevenLabs 具体用在配音还是音效，说明只把它列进工具。",
+  "result": "公开结果是这段 Part 2 视频。作者用“Day 1 到 Day 10”描述过程。没有独立评测。",
+  "limitations": "粉丝实验，无官方授权声明以外的发行信息。提示词、费用、人工修改比例未公布。本次没有把试玩观感写成已核验完成度。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=xWGA3S4I3qY 观看。说明没有给出游戏下载地址。",
+  "who_its_for": "想看大模型在虚幻引擎里连续多天推进粉丝向开放世界原型的观众。",
+  "source_notes": "依据 2026-12-21 打开的视频说明和章节。玩法描述停在说明列出的系统，没有补写未观看的任务细节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=xWGA3S4I3qY",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三条提示的原文。",
+    "十天里人工导演和返工的比例。",
+    "费用。",
+    "可玩构建是否公开。",
+    "ElevenLabs 的具体用途。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "the-truth-about-claude-fable-5-2-in-roblox-studio-they-lied-dd6216a3",
+  "title": "Roblox Studio 实测：不用 Forge，只用 Fable 5.2 和官方 MCP 做生存游戏",
+  "dek": "SlashTest 发布约 18 分钟视频，称多数 AI Roblox 视频靠 Forge UI 完成。作者改用 Fable 5.2 High 和 Roblox Studio MCP，按自己的提示做完整生存游戏，再在不做修改的情况下测试好坏和漏洞。",
+  "overview": "视频发布于 2026-11-12，时长 1095 秒，查阅时播放约 1.13 万。作者要求的内容包括：按种子随机生成世界、山和洞穴、生物群系、制作与建造、会互相打斗的动物、巨型黄蜂首领、战斗、弓和矛、骑马、带鲨鱼的木筏、昼夜循环，以及 Blender 三维模型和特效。",
+  "background": "作者明确说不用 Forge、不用插件。章节里有一段专门解释为什么达不到 Forge 的质量：Claude 不是图像模型。",
+  "what_was_built": "一款可在视频里看到的 Roblox 生存游戏原型。没有给出公开游戏链接。",
+  "tools_and_models": "Claude Fable 5.2，努力程度 High；Roblox Studio MCP；Blender 模型和特效。测试中发现的部分漏洞，在另一次 Claude Opus 5.5 会话里修复。",
+  "process_steps": [
+    "配置 Fable 5.2 High。",
+    "说明为什么不用 Forge UI。",
+    "先看世界和动物。",
+    "测试狼、制作、洞穴、特效和 Blender 资产。",
+    "看动物互相打斗，以及巨型黄蜂首领。",
+    "进入地下，试用矛和弓。",
+    "建造基地，看夜里的基地，并走过丛林、沙漠和雪地。",
+    "找到马并骑乘，再试木筏和鲨鱼。",
+    "给出最终评价。"
+  ],
+  "prompt_or_method_notes": "简介写大约 8 小时、大约 12 条提示。提示正文没有贴出。作者说测试时没有先改游戏，以便同时看到好的部分和漏洞。",
+  "result": "作者给出诚实评分，分数在正片结尾。简介还写：如果视频达到 100 个赞，会让 Opus 5.5 Max 和 Fable 5.2 做同一款游戏。",
+  "limitations": "没有公开可玩地址。8 小时和 12 条提示是作者自己的说法。本文没有看完正片，因此不转述最终分数。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=swS4TY-Ontw 。",
+  "who_its_for": "想知道只靠 Roblox Studio MCP、不用 Forge 时，Fable 5.2 能做到哪一步的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=swS4TY-Ontw"
+  ],
+  "unknowns": [
+    "提示词原文",
+    "最终评分",
+    "费用",
+    "游戏是否公开发布"
+  ],
+  "detail_level": "source-read"
+}

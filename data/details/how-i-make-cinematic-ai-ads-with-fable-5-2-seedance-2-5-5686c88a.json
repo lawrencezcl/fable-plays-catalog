@@ -1,0 +1,28 @@
+{
+  "slug": "how-i-make-cinematic-ai-ads-with-fable-5-2-seedance-2-5-5686c88a",
+  "title": "Dan Kieft：用 Fable 5.2 和 Seedance 2.5 做电影感广告，步骤在视频里",
+  "dek": "视频简介写：作者教人用 Fable 5.2 和 Seedance 2.5 做自己的电影感人工智能广告，从提示词、做素材到生成视频。简介没有逐步写出流程。提示和技能放在作者给出的页面，视频同时推广 Higgsfield 促销。",
+  "overview": "视频标题是 How I Make Cinematic AI Ads with Fable 5.2 & Seedance 2.5，作者 Dan Kieft。简介说看完会知道从提示到素材再到成片的步骤。",
+  "background": "简介开头推广 Higgsfield Black Friday Sale。作者也给出免费社群。",
+  "what_was_built": "能确认的是作者声称有一套做人工智能广告的流程。具体广告片名、时长和是否可复现，简介没有写。",
+  "tools_and_models": "点名 Fable 5.2 和 Seedance 2.5。简介同时出现 Higgsfield。",
+  "process_steps": [
+    "作者称会讲如何做自己的人工智能广告。",
+    "作者列出的范围包括提示、制作素材和生成视频。"
+  ],
+  "prompt_or_method_notes": "简介把用过的提示和技能放在 https://realism-site.vercel.app/ 。本次没有打开该页核对具体提示。",
+  "result": "公开结果是一条教程视频和两个外部入口。成片效果要看视频。",
+  "limitations": "公开简介很短，且带销售链接。没有观看视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=jeMl0OSwDss 。简介给出的提示页是 https://realism-site.vercel.app/ 。",
+  "who_its_for": "适合想确认这期教程点名了哪些工具的人。它不够当操作手册。",
+  "source_notes": "事实来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=jeMl0OSwDss"
+  ],
+  "unknowns": [
+    "具体步骤、提示词和成片案例没有写在简介里。",
+    "Fable 和 Seedance 各自负责哪一段，简介没有拆开。",
+    "本次没有观看视频，也没有打开提示页。"
+  ],
+  "detail_level": "source-thin"
+}

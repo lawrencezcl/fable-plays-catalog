@@ -1,0 +1,44 @@
+{
+  "slug": "spectra-fable-5-2-参与写成的实时光学实验室-f1b68d1e",
+  "title": "Spectra：Fable 写出大部分代码，作者逐版测试并亲手修了一部分 bug",
+  "dek": "Seawolf0 的 README 写，Spectra 是浏览器里的实时光学游乐场。Fable 5.2 按作者设计并改过的提示生成大部分代码；作者测试、追查，有的问题交回模型，有的自己改。",
+  "overview": "GitHub 仓库 Seawolf0/Spectra 的 README 把 Spectra 写成单 HTML、无库、无构建、无安装的实时光物理游乐场，有两个模式：三维光谱路径追踪，和二维光学“光台”。README 明确说，这是看前沿模型能从详细提示做出什么的实验。Claude Fable 5.2 从作者设计并细化的提示生成大部分代码。作者测试每一版，深入代码追查 bug，亲手修了一部分，并指导每一次改动。",
+  "background": "在线试用地址是 seawolf0.github.io/Spectra。本地只需下载 index.html，用 Safari 或 Chrome 打开。它要求带 WebGL2 和浮点渲染目标的桌面浏览器。开发机是 Apple Silicon MacBook Pro。许可写目前保留所有权利。",
+  "what_was_built": "三维模式是带弧形背景的工作室，玻璃和金属物体最多由三盏灯照明，全部在片元着色器里渲染。路径携带约 380 到 700 纳米的真实波长，色散会把白光拆成彩虹。还有菲涅耳反射折射、全反射、有色玻璃吸收、GPU 光子焦散、可见光束、薄透镜景深、ACES 和泛光、引导式降噪。物体包括棱镜、球、晶体、立方体、双凸透镜、明亮式切割钻石、金属环、平面镜和接光谱的后墙。二维模式是俯视光具座，每帧数万条光谱光线，可放透镜、棱镜、玻璃块、镜子等。两边共享光谱颜色管线和 PNG 截图。另有首次访问导览，以及 18 个短挑战。",
+  "tools_and_models": [
+    "Claude Fable 5.2（high thinking）",
+    "单文件 HTML",
+    "WebGL2"
+  ],
+  "process_steps": [
+    "作者写提示，描述目标、物理、交互和质量门槛。",
+    "Fable 5.2 以 high thinking 从每条提示产出完整程序。",
+    "作者在浏览器测试每一版，出问题就进代码。",
+    "有的问题，例如三维噪声，作为后续提示交回 Fable；另一些由作者手改。",
+    "版本从 1.0 的双模式和少量预设，做到 2.0 的降噪、更多物体、20 个新预设、导览和 18 个挑战。"
+  ],
+  "prompt_or_method_notes": "README 没有贴提示原文。它把分工写清楚：模型生成大部分代码，作者负责测试、追查、部分手修和每一次改动的方向。",
+  "result": "公开结果是可在线打开的 Spectra 1.0 到 2.0。三维有 14 个预设，二维有 13 个。README 说后续版本会先做声音和电影感开场。",
+  "limitations": "许可未开源。提示、耗时和费用都没写。移动端不在要求内。本次没有逐项跑完 18 个挑战。",
+  "how_to_try": "打开 https://seawolf0.github.io/Spectra/ ，或读仓库 https://github.com/Seawolf0/Spectra 。",
+  "who_its_for": "想看“模型写大部分代码、人盯物理和交互”的光学演示的读者。",
+  "source_notes": "依据 2026-12-21 读取的 Spectra README。",
+  "sources": [
+    {
+      "url": "https://github.com/Seawolf0/Spectra",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Seawolf0/Spectra/main/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "各版本耗时和费用。",
+    "手修与回交模型的问题清单全文。"
+  ],
+  "detail_level": "high"
+}

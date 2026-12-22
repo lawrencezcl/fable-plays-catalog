@@ -1,0 +1,35 @@
+{
+  "slug": "50-more-wild-things-built-with-fable-5-2-845c4da5",
+  "title": "Code Bear：再盘点 50 个用 Fable 5.2 做的作品",
+  "dek": "这是 Fable 5.2 发布六天后的第二份倒计时。作者说从约 460 位创作者的时间线里筛选，并仔细看了 82 个作品的帖子、回复，以及能打开的仓库或页面。",
+  "overview": "频道 Code Bear，视频约 25 分钟。说明写排名按 2026-11-15 统计的点赞，不与第一份重复。排除表情包、广告、转发，以及由视频模型直接画出来的片段。若另一模型、贴图库或库存音效承担了部分工作，视频会说明。",
+  "background": "章节从第 50 名到第 1 名，内容包括重力奏鸣曲、320 KB 的行星、玻璃键盘、会自己画的画、250 年的湾区、无关键帧的龙飞行、下雨的武士刀游戏、147 行 CPU、一平方公里的 Indiranagar、虚幻引擎自然场景，以及带保留意见的 Jeep 等。",
+  "what_was_built": "一份带挑选规则的作品盘点，而不是作者自己的单一作品。",
+  "tools_and_models": [
+    "Claude Fable 5.2，作为被盘点作品共同声称使用的模型"
+  ],
+  "process_steps": [
+    "浏览大量创作者时间线。",
+    "对入选或候选作品核对原帖、回复和可打开的页面。",
+    "按点赞排序并配章节。",
+    "在结尾总结这 50 个作品显示了什么。"
+  ],
+  "prompt_or_method_notes": "挑选规则写在说明里。各作品的原始提示不在本视频说明中展开。",
+  "result": "公开结果是倒计时视频和完整章节名单。",
+  "limitations": "点赞会变。本次没有字幕，不能转述作者对每一件作品的口头评价。",
+  "how_to_try": "https://www.youtube.com/watch?v=cspxeHGEk9Y",
+  "who_its_for": "想快速浏览发布初期作品谱系的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明和章节。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=cspxeHGEk9Y",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每个作品的原始链接是否都还有效。",
+    "口头点评。"
+  ],
+  "detail_level": "medium"
+}

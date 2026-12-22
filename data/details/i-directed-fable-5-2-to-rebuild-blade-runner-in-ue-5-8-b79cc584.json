@@ -1,0 +1,37 @@
+{
+  "slug": "i-directed-fable-5-2-to-rebuild-blade-runner-in-ue-5-8-b79cc584",
+  "title": "在 UE 5.8 里重建《银翼杀手》街景：作者自称导演，Fable 5.2 做雨水等系统",
+  "dek": "echtzeittokyo 发帖称，在 Unreal Engine 5.8 里重建 Bradbury Street、J.F. Sebastian 公寓前的夜景，场景可在其 RTX 4090 上实时运行。作者后来补充：没有一条魔法提示，更像在导演一名视效师。",
+  "overview": "Reddit 原帖直播页本次被拦截，正文来自公开存档接口保存的帖文和作者回复。帖子说这是上周的侧面项目，场景是作者从小喜欢的《银翼杀手》地点。帖内 21 秒、1920×1080 视频。Hacker News 有一条转帖，标题写成 I instructed Fable 5.2 to rebuild Blade Runner in UE 5.8。",
+  "background": "作者在回复里写自己有传统艺术学习经历，并做过很长时间的视效艺术家以及艺术/技术指导。评论区有人指认场景来自现成资产包；作者回应称这是谎言，并给出制作分解视频。本文只记录双方说法，不裁定资产来源。",
+  "what_was_built": "一个可在作者 RTX 4090 上实时跑的 UE 5.8 街道夜景。作者写雨水系统包括地面和道具上的水花冠、玻璃和车身上的水滴水痕、被风吹起的碎片。未优化时大约 30 fps，高模和高分辨率贴图偏重，许多纹理到了 8K。",
+  "tools_and_models": "帖子写 Claude 在虚幻里编写并运行 Python，负责关卡、灯光、材质和镜头；少数烟雾参数用了屏幕控制。建模通过 MCP 控制 Blender。道具来自 Tripo3D，参考图用 Seedream 生成。Fable 5.2 建了雨水系统。声音和音乐用 Fable 5.2 的提示词加上 Suno。作者另说开始这个场景前额度用尽，曾改用自己的 Claude 账户；也试过 Astra 和 Sol 6.2。",
+  "process_steps": [
+    "作者先准备若干参考图，并事先决定：复杂模型用 Tripo，其余多边形建模走 Blender MCP。",
+    "先让模型在虚幻里做街道的雨水系统：大雨、落点的水花冠、玻璃上的水滴和水痕。",
+    "Claude 用 Python 和 HLSL 写出材质和设置，渲染测试帧，作者再按看到的画面给反馈。",
+    "作者把多数提示写成短的美术指导，而不是直接告诉模型怎么改技术。",
+    "每一帧测试都对照电影静帧；一次测试只改一处；描述哪里看着不对，让模型自己找技术修法。",
+    "最后一天反复改水滴和水花，因为从美术指导角度看很难一次到位。",
+    "作者用大约五天做这个侧面项目，并说是半日投入，不是全职。"
+  ],
+  "prompt_or_method_notes": "作者明确写：Honestly, there wasn't one magic prompt。起步可以很宽，例如让模型为这条街建雨水系统，再进入逐帧对照。作者建议后来者先想大关系，再收到小细节。道具库有了之后，工作变成指导 Claude 布置环境。",
+  "result": "作者称用了 Claude ultra 套餐大约一半到 50–60% 的周额度，Tripo3D 费用大约 25 美元，历时 5 天。场景能实时运行，但作者自己说还需要减面和降贴图才能更顺、才能考虑 VR。存档显示帖子约 531 分、595 条评论。",
+  "limitations": "Reddit 直播页本次无法直接打开。没有公开工程文件。评论区对是否使用现成资产包有争议，作者否认但未在已读回复里逐项列出资产清单。分解视频存在，本次因 YouTube 限流没有读到完整简介。",
+  "how_to_try": "原帖地址是 https://www.reddit.com/r/UnrealEngine5/comments/1y99c0c/i_directed_fable_52_to_rebuild_blade_runner_in_ue/ 。作者给出的分解视频是 https://www.youtube.com/watch?v=q-5Kg0xxjE8 。没有公开可下载的 UE 工程。",
+  "who_its_for": "想看人如何连续导演模型做电影感实时场景，而不是只看一次生成结果的人。",
+  "source_notes": "Reddit 原页返回拦截。正文和作者回复来自 arctic-shift 保存的公开帖文；HN 转帖只提供标题。没有把 595 条评论全部读完。",
+  "sources": [
+    "https://www.reddit.com/r/UnrealEngine5/comments/1y99c0c/i_directed_fable_52_to_rebuild_blade_runner_in_ue/",
+    "https://web.archive.org/web/20261204225019/https://www.reddit.com/r/UnrealEngine5/comments/1y99c0c/i_directed_fable_52_to_rebuild_blade_runner_in_ue/",
+    "https://news.ycombinator.com/item?id=50767964",
+    "https://www.youtube.com/watch?v=q-5Kg0xxjE8"
+  ],
+  "unknowns": [
+    "完整资产清单，以及评论区所指 Fab 资源包是否被使用",
+    "分解视频里的逐步操作",
+    "最终可下载工程是否存在",
+    "优化后的帧率"
+  ],
+  "detail_level": "source-read"
+}

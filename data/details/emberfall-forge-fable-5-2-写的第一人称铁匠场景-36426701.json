@@ -1,0 +1,36 @@
+{
+  "slug": "emberfall-forge-fable-5-2-写的第一人称铁匠场景-36426701",
+  "title": "Emberfall Forge：Fable 5.2 写的第一人称铁匠场景",
+  "dek": "仓库写明游戏代码由 Claude Fable 5.2 写成。这是纯代码第一人称铁匠场景：在铁砧上锤打发光的刀坯，没有三维模型、图片或声音文件。",
+  "overview": "README 给出制作记录：模型 Fable 5.2，推理强度 xhigh，日期 2026-11-11，从写下第一段游戏代码到最后一次改代码约 42 分钟。仓库于 2026-11-15 被所有者归档，现为只读。",
+  "background": "人负责定方向和检查结果。公开用的 README 增补、LICENSE 和 .gitignore 由 Claude Opus 5.5 整理。项目使用 three.js，MIT 许可，并写明不是 Anthropic 制作或背书。",
+  "what_was_built": "可在浏览器打开的单文件 HTML。几何、纹理和音效在运行时生成。构建结果是自包含的 dist/forge.html。另有一份给 claude.ai artifact 用的 forge-artifact.html。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "three.js",
+    "手写着色器"
+  ],
+  "process_steps": [
+    "范围在更早一次对话里定下，这段对话没有公开。",
+    "代码工作以“xhigh로 시작”开始；第一轮只做出项目骨架和临时画面后停下。",
+    "应用里把推理强度调到 xhigh 后，第二条指示“바꿨어, 계속”开始正式制作。",
+    "游戏完成后，Fable 5.2 又改了 artifact 发布、触控锤打、减少动态效果和安全区，这些不计入 42 分钟。",
+    "Opus 5.5 挑选公开文件并补仓库说明。"
+  ],
+  "prompt_or_method_notes": "公开的只有这两句启动指示。着色器使用公开图形技法，README 点名 Hash without Sine、交错梯度噪声、13 抽头 bloom 下采样、FXAA、五次插值、Worley 噪声和 Henyey–Greenstein 相位函数。",
+  "result": "仓库可打开。操作是鼠标转视角、点击锤打、R 重新加热、N 换一块坯料、Esc 暂停。本次没有本地构建或试玩。",
+  "limitations": "范围对话未公开。没有费用数字。归档后不能再改仓库。",
+  "how_to_try": "打开 https://github.com/NineTigers/emberfall-forge-claude-fable-5.2 。按 README：npm install，npm run build，再打开 dist/forge.html。",
+  "who_its_for": "想看纯代码第一人称场景如何被记录成可复查制作账的人。",
+  "source_notes": "依据仓库页面、README 制作记录和操作说明。未运行构建。",
+  "sources": [
+    "https://github.com/NineTigers/emberfall-forge-claude-fable-5.2"
+  ],
+  "unknowns": [
+    "更早那次范围对话的原文。",
+    "42 分钟对应的 token 和费用。",
+    "xhigh 之前默认强度是什么。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "claude-code-页脚里的-fable-5-2-模型与努力程度切换器-0a599823",
+  "title": "Claude Code 页脚里的模型和努力程度切换器",
+  "dek": "SixiS 发布一个 Claude Code 小改动：在提示框页脚右侧显示可点击的模型名和努力程度，例如 Fable 5.2 与 high，点击后打开内置的 /model 或 /effort 选择器。",
+  "overview": "公开来源是 GitHub Gist 0f687aa7bb52d30614e92b998fa124b3。说明书写这是一个 small Claude Code mod。页脚右侧增加两个标签，选完或手动输入 /model、/effort 后，标签会更新。",
+  "background": "Claude Code 本来就能用命令切换模型和努力程度。这个改动只是把当前状态做成可点击标签，减少反复输入命令。",
+  "what_was_built": "一个可安装的 skill/plugin。安装后，新会话的提示框页脚会出现模型和努力程度两个下拉标签。",
+  "tools_and_models": "面向 Claude Code。说明要求 Claude Code 2.1.325 或更新，作者在 2.1.325 上构建，并在 2.1.332 上检查；更旧版本未测试。点击需要全屏界面，也就是在 ~/.claude/settings.json 里设置 tui 为 fullscreen。标签示例写成 Fable 5.2，但切换器本身不绑定只显示这一个模型。",
+  "process_steps": [
+    "克隆该 Gist 到临时目录。",
+    "运行其中的 install.sh。",
+    "新开一个 Claude Code 会话，用 claude plugin list 确认 model-switcher@skills-dir 已加载。",
+    "脚本会把文件复制到 ~/.claude/skills/model-switcher/。",
+    "点击模型标签打开内置 /model 选择器，点击努力程度标签打开内置 /effort 选择器。",
+    "可用 claude plugin validate 和 claude plugin test 检查；改 hooks/register.tsx 后，运行中的会话会在保存时重载。",
+    "删除 ~/.claude/skills/model-switcher 即可移除。"
+  ],
+  "prompt_or_method_notes": "这不是一次 Fable 5.2 生成游戏的记录。来源没有写这个 mod 是不是由 Fable 5.2 写成。目录把它收进 Fable 相关编码条目，是因为界面示例直接显示 Fable 5.2。",
+  "result": "公开结果是可安装的页脚切换器，以及安装、检查和卸载说明。本次没有在本机安装验证。",
+  "limitations": "依赖较新的 Claude Code 和全屏终端界面。普通非全屏模式收不到点击。来源没有说明它与官方 /model、/effort 行为是否在所有账户设置下一致。",
+  "how_to_try": "打开 https://gist.github.com/SixiS/0f687aa7bb52d30614e92b998fa124b3 ，按说明克隆并运行 install.sh，然后新开 Claude Code 会话。",
+  "who_its_for": "已经在用较新 Claude Code、想少打 /model 和 /effort 的人。",
+  "source_notes": "依据 Gist 页面和 raw 说明全文。",
+  "sources": [
+    "https://gist.github.com/SixiS/0f687aa7bb52d30614e92b998fa124b3"
+  ],
+  "unknowns": [
+    "该 mod 是否由 Fable 5.2 编写",
+    "在 2.1.325 之前版本上的具体失败表现"
+  ],
+  "detail_level": "source-read"
+}

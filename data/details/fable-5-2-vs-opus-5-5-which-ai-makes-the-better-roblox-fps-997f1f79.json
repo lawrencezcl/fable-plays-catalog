@@ -1,0 +1,40 @@
+{
+  "slug": "fable-5-2-vs-opus-5-5-which-ai-makes-the-better-roblox-fps-997f1f79",
+  "title": "Roblox 射击对照：简介只有章节，没有规则细节和胜负",
+  "dek": "SyphoDev 的视频简介几乎只有时间轴：规则、中途检查、两边各自的游戏和试玩，以及最后裁决。规则内容和谁赢都没有写在文字里。",
+  "overview": "YouTube 视频 I25iBr2vk0c，作者 SyphoDev，目录日期 2026-11-10。标题是 Fable 5.2 vs Opus 5.5: Which AI Makes the Better Roblox FPS? 简介正文只有章节：Intro、The Rules、Check-In、Opus 5.5's Game、Playing Opus 5.5、Fable 5.2's Game、Playing Fable 5.2、The Verdict。",
+  "background": "从章节可以确认这是一场两边各做一款 Roblox 第一人称射击、再分别试玩、最后裁决的对照。规则具体是什么，文字没有给出。",
+  "what_was_built": "两款 Roblox FPS 对照。没有试玩链接。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "Opus 5.5",
+    "Roblox（标题）"
+  ],
+  "process_steps": [
+    "先说明规则。",
+    "中途检查进度。",
+    "展示并试玩 Opus 5.5 的游戏。",
+    "展示并试玩 Fable 5.2 的游戏。",
+    "给出裁决。"
+  ],
+  "prompt_or_method_notes": "没有提示、时限或评分表。",
+  "result": "裁决在视频里，简介没有写出谁更好。",
+  "limitations": "只有章节。不能从标题推断胜负。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=I25iBr2vk0c 。",
+  "who_its_for": "想先确认这场 Roblox 对照结构、还需要看片才能知道结果的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 标题和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=I25iBr2vk0c",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "比赛规则。",
+    "提示和时限。",
+    "谁赢。",
+    "两款游戏是否公开。"
+  ],
+  "detail_level": "thin"
+}

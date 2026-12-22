@@ -1,0 +1,33 @@
+{
+  "slug": "how-to-build-a-personal-website-in-11-minutes-w-fable-5-2-9ca294e4",
+  "title": "Luke does robotics 用 Fable 5.2 在短时间里做个人作品站",
+  "dek": "作者把一个文件夹里的项目照片交给 Fable 5.2，做成新的作品集网站，再用 Higgsfield MCP 把照片变成铅笔素描，悬停时露出真实项目图。标题写 11 分钟，简介按步骤列出注册、提示、改字体和完成页。",
+  "overview": "视频《How to Build a Personal Website in 11 Minutes (w Fable 5.2)》由 Luke does robotics 发布。简介说，他在一次 Fable 5.2 的 Claude 对话里，用自己的项目照片文件夹做出新的个人作品集网站，再通过 Higgsfield MCP 把每张项目照片变成铅笔素描，悬停时显示下面的真实项目。视频由 Higgsfield 赞助，简介花了不少篇幅说明三天试用、需要支付卡，以及不取消就会转成付费计划。抓取时片长 693 秒，约 1407 次观看，发布日期为 2026-11-10。",
+  "background": "章节从完成站点、为什么需要个人网站，讲到注册 Higgsfield、连接 MCP、查看网站示例、把照片放进一个文件夹、在 Fable 5.2 上开始、写第一条提示、看第一版、改字体颜色和头像、做素描悬停、说明试用条款、让素描更像铅笔、展示完成网站，以及计划和试用。标题中的 11 分钟更像对建成速度的概括，完整视频接近 12 分钟。",
+  "what_was_built": "公开结果是一个个人作品集网站，项目图先显示为铅笔素描，悬停后露出原图。简介没有给出网站公开地址，也没有写出页面栏目。",
+  "tools_and_models": "简介点名 Fable 5.2、Claude、Higgsfield MCP。照片来自作者自己的项目文件夹。",
+  "process_steps": [
+    "注册 Higgsfield，并把它的 MCP 连接到 Claude。",
+    "把项目照片放进同一个文件夹。",
+    "在 Fable 5.2 上开始，并写下第一条提示。",
+    "查看第一版，再改字体、颜色和头像。",
+    "用 Higgsfield 做素描图块和悬停揭示，并继续把素描调得更像铅笔。",
+    "展示完成的网站。"
+  ],
+  "prompt_or_method_notes": "简介有「Writing the first prompt」章节，但没有贴出提示原文。作者把输入材料写成一个照片文件夹。",
+  "result": "公开结果是一条从照片文件夹到完成站点的过程视频。简介没有给出费用或网站链接。",
+  "limitations": "字幕抓取为 0 字。赞助条款占了简介很大一部分。没有成品地址，本次无法打开网站。标题中的 11 分钟和视频总长需要分开理解。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=pQurrR22W5Q 。公开简介没有给出该作品集的访问地址。",
+  "who_its_for": "适合想看如何用现成项目照片快速做出个人站，并加上素描悬停效果的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿依据简介和章节，没有补写未公开的提示词。",
+  "sources": [
+    "https://www.youtube.com/watch?v=pQurrR22W5Q"
+  ],
+  "unknowns": [
+    "第一条提示的原文。",
+    "完成网站的公开地址。",
+    "11 分钟具体从哪一步算到哪一步。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "red-clay-chase-无引擎-零素材的浏览器警匪追逐-1862d4c6",
+  "title": "Red Clay Chase：Fable 5.2 用聊天做成的无引擎浏览器警匪追逐",
+  "dek": "仓库写这是浏览器里的 GTA 风格警察追逐，全部由 Claude Fable 5.2 根据普通聊天做成，没有人手写代码。",
+  "overview": "noclipepe 把 Red Clay Chase 写成可在浏览器玩的警察追逐，试玩地址是 https://noclipepe.com/chase/ 。作者强调没有游戏引擎、没有物理库，驾驶、撞击和碰撞都是在 three.js 上从零写的。",
+  "background": "仓库把制作过程写成三天里 28 条聊天：一条详细起始提示，然后是多轮反馈。大约 9.5 小时，API 等价费用大约 208 美元。",
+  "what_was_built": "零外部素材：每张贴图在加载时由代码画出，每辆车、每个人、每棵树都由几何体搭成，每种声音用 Web Audio 合成。大约 5400 行 JavaScript，连同 three.js 一共 1.1 MB。警察有分工：一辆撞你的保险杠，两辆把你夹住，一辆赶到前面急刹。通缉分 5 级，到 5 星会开始计时，撑过去警察就放弃。损伤包括引擎盖掀起扯掉，侧面撞击时车门荡开飞走。还有实时车身反射、为保住 60 帧而自适应分辨率、Esc 设置菜单，以及手机触控。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "three.js",
+    "Web Audio API"
+  ],
+  "process_steps": [
+    "用一条详细起始提示开始。",
+    "三天里继续用聊天反馈迭代。",
+    "作者记录大约 9.5 小时和大约 208 美元 API 等价费用。",
+    "把可玩版本放到 noclipepe.com/chase，源码公开在 GitHub。"
+  ],
+  "prompt_or_method_notes": "仓库没有贴出那条起始提示。文件分工写得很清楚：主循环、追逐与损伤、红土路堑地形、车辆与行人、植被道具和程序贴图分开。",
+  "result": "仓库和试玩地址都已公开。作者写没有人手写代码。",
+  "limitations": "本次没有实际游玩。起始提示和逐轮对话没有公开。",
+  "how_to_try": "打开 https://noclipepe.com/chase/ 。源码在 https://github.com/noclipepe/red-clay-chase ，可用本地静态服务器打开。",
+  "who_its_for": "想看不用引擎、不用外部素材的浏览器追逐游戏怎么被交代清楚的人。",
+  "source_notes": "依据 GitHub README。未游玩。",
+  "sources": [
+    "https://github.com/noclipepe/red-clay-chase",
+    "https://noclipepe.com/chase/"
+  ],
+  "unknowns": [
+    "起始提示全文。",
+    "28 条消息各自改了什么。",
+    "不同设备上是否稳定 60 帧。"
+  ],
+  "detail_level": "high"
+}

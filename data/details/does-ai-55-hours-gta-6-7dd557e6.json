@@ -1,0 +1,36 @@
+{
+  "slug": "does-ai-55-hours-gta-6-7dd557e6",
+  "title": "Vis 用同一份 brief 让 Fable 5.2 与 GPT-6.3 Astra 各做一款 GTA 风格游戏",
+  "dek": "公开视频和对照页写：两个模型拿到同一份 Unreal Engine 5.9 开放世界 brief。Fable 做出 Ocaso，Astra 做出 Last Fare。",
+  "overview": "vis 在 2026-12-17 发布视频《Does AI + 55 Hours = GTA 6?》。简介写：GTA 6 花了很长时间、预算以十亿计，于是他把 Claude Fable 5.2 和 GPT-6.3 Astra 放进同一份 brief，在 Unreal Engine 5.9 里做带车、警察、五颗通缉星、武器轮和结尾银行的 GTA 风格开放世界，然后自己玩两边，最后给出各自花了多少。",
+  "background": "视频页和对照页都强调两款游戏是原创，有自己的名字、城市和车辆，只是灵感来自 Grand Theft Auto，与 Rockstar 或 Take-Two 无关。",
+  "what_was_built": "对照页把两款成品并列：Ocaso 属于 Fable 5.2，约 29.7 小时、约 944 美元，itch 下载约 1.99 GB；Last Fare 属于 GPT-6.3 Astra，约 25.2 小时、约 696 美元，下载约 527 MB。两款都要求 Windows 10/11 和 DirectX 12，只在一台 RTX 5070 Ti 上以 1440p 试过。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "GPT-6.3 Astra",
+    "Unreal Engine 5.9"
+  ],
+  "process_steps": [
+    "给两个模型同一份 brief：小型 GTA 风格开放世界，最大努力，不设时限。",
+    "Fable 5.2 做出 Ocaso，Astra 做出 Last Fare。",
+    "作者分别游玩，视频章节包括开场、Ocaso、抢 Ocaso 的银行、Last Fare，以及时间、费用和胜负。",
+    "对照页公开下载入口、运行步骤和 brief。"
+  ],
+  "prompt_or_method_notes": "对照页写实际发给模型的话是先读 BRIEF.md 再按它把游戏做完。brief 把驾驶手感和城市观感放在最前，并要求模型自行检查。本次没有观看完整成片，章节里的胜负口述以视频为准，这里不补视频没写在简介里的结论。",
+  "result": "作者公开了两款可下载游戏和对照页。简介承诺片尾给出费用和胜负，但胜负的具体口述本次没有从字幕核对。",
+  "limitations": "没有完整观看 8 分钟左右的成片，也没有安装游玩。费用和时间数字来自对照页，不是本次复测。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=X5JLXQ7778A ，并打开 https://visbuilds.com/v/gta-fable-astra/ 对照下载页。",
+  "who_its_for": "想看同一份虚幻引擎 brief 在两个模型上分别做出什么的人。",
+  "source_notes": "依据 YouTube 简介、章节和 Vis 对照页。未粘贴完整 brief 或字幕。",
+  "sources": [
+    "https://www.youtube.com/watch?v=X5JLXQ7778A",
+    "https://visbuilds.com/v/gta-fable-astra/",
+    "https://visbuilds.itch.io/ocaso"
+  ],
+  "unknowns": [
+    "视频里作者最后判定谁赢，简介没有写出结论。",
+    "游玩时两边实际完成度如何，本次没有实测。",
+    "字幕与口播细节。"
+  ],
+  "detail_level": "medium"
+}

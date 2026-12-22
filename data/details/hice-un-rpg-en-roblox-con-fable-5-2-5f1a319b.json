@@ -1,0 +1,29 @@
+{
+  "slug": "hice-un-rpg-en-roblox-con-fable-5-2-5f1a319b",
+  "title": "用 Fable 5.2 在 Roblox Studio 里做 RPG",
+  "dek": "NightMare DroiDe 的西语视频简介写：将用 Claude Fable 5.2 在 Roblox Studio 里制作一款 RPG，并给出 Goblin RPG 的试玩地址。简介没有写步骤、提示或结果评价。",
+  "overview": "视频标题是 HICE UN RPG EN ROBLOX CON FABLE 5.2。简介原文说，本片将在 Roblox Studio 中制作 RPG，使用 Claude Fable 5.2 这个人工智能模型。试玩链接指向 Roblox 上的 Goblin RPG。",
+  "background": "简介还推广 ForgeGUI、频道会员、作者的 Roblox 主页、Discord 和社群。这些是频道信息，不是制作记录。",
+  "what_was_built": "能确认的是作者声称要用 Fable 5.2 做 Roblox RPG，并给出名为 Goblin RPG 的公开游戏页。关卡、系统和完成度简介没有描述。",
+  "tools_and_models": "简介点名 Claude Fable 5.2 和 Roblox Studio。",
+  "process_steps": [
+    "作者称将使用 Claude Fable 5.2 在 Roblox Studio 中创建 RPG。",
+    "简介给出游戏试玩地址。"
+  ],
+  "prompt_or_method_notes": "没有提示词，没有制作步骤。",
+  "result": "公开结果是一条视频和一个可打开的 Roblox 游戏页。游戏是否完全由该次制作完成，简介没有说明。",
+  "limitations": "来源很薄。没有观看视频。不能从简介补写战斗、任务或代码结构。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=lPnH6laTKKo 。试玩 https://www.roblox.com/es/games/136454679945139/Goblin-RPG 。",
+  "who_its_for": "适合想找一条明确把 Roblox RPG 制作归到 Fable 5.2 的公开视频的人。",
+  "source_notes": "事实来自 YouTube 播放器简介。观看页 429。",
+  "sources": [
+    "https://www.youtube.com/watch?v=lPnH6laTKKo",
+    "https://www.roblox.com/es/games/136454679945139/Goblin-RPG"
+  ],
+  "unknowns": [
+    "制作步骤、提示词、耗时和费用都没有写。",
+    "Goblin RPG 与视频中的制作是否为同一版本，简介没有说明。",
+    "本次没有进入游戏，也没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

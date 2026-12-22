@@ -1,0 +1,34 @@
+{
+  "slug": "中崎工房用-claude-code-hyperframes-做日语-ai-虚拟形象讲解片-50fc695d",
+  "title": "中崎工房的日语讲解片：Fable 5.2 负责编辑，虚拟形象和配音交给其他模型",
+  "dek": "作者请 Fable 5.2 先做一支看起来不错的 AI 虚拟形象视频，并写明台本、编辑、曲子和插入的三维画面都交给了它。作者也说，也许 Opus 5.5 同样做得到。",
+  "overview": "帖子发布于 2026-11-10，查阅时约 11.8 万次观看、621 个赞。作者列出分工：编辑是 Claude Fable 5.2；声音是 Gemini TTS；虚拟形象是 LTX 2.3；图像是 GPT Image；三维是 Blender；字幕时间是 Soniox；曲子由代码合成；环境是 Claude Code 加 HyperFrames。",
+  "background": "这是一条制作记录，不是单一模型包办全部工序。作者把 Fable 5.2 放在编辑位置，其他模型分别负责声音、形象、图像、三维和字幕对齐。",
+  "what_was_built": "一支日语 AI 虚拟形象讲解视频。帖子附有成片。",
+  "tools_and_models": "Claude Fable 5.2、Gemini TTS、LTX 2.3、GPT Image、Blender、Soniox、Claude Code、HyperFrames。",
+  "process_steps": [
+    "作者向 Fable 5.2 提出做虚拟形象视频。",
+    "由它处理台本、编辑、曲子和插入的三维画面。",
+    "配音使用 Gemini TTS。",
+    "虚拟形象使用 LTX 2.3。",
+    "图像使用 GPT Image。",
+    "三维画面使用 Blender。",
+    "字幕时间轴使用 Soniox。",
+    "整条流程放在 Claude Code 和 HyperFrames 中。"
+  ],
+  "prompt_or_method_notes": "帖子只写“取り急ぎいい感じの”这类请求，没有贴完整提示词。",
+  "result": "成片可在帖子中观看。作者自己保留了 Opus 5.5 或许也能做到的判断。",
+  "limitations": "没有制作时长、费用和返工次数。本文没有逐秒看完成片。",
+  "how_to_try": "观看 https://x.com/nakazakifam/status/2119946561941606493 。",
+  "who_its_for": "想看多模型分工做日语虚拟形象讲解片的人。",
+  "source_notes": "依据作者公开帖全文。",
+  "sources": [
+    "https://x.com/nakazakifam/status/2119946561941606493"
+  ],
+  "unknowns": [
+    "提示词原文",
+    "制作时长和费用",
+    "人工修改幅度"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-built-gta-6-in-godot-with-meshy-and-the-result-is-impressive-e911273e",
+  "title": "Godot 里的 GTA 风格开放世界：Fable 5.2 写玩法，Meshy 出全部三维模型",
+  "dek": "Letta Corporation 的 Marco Paoletta 发布约 13 分钟视频，称 Claude Fable 5.2 在 Godot 里做了 GTA 风格开放世界，玩家、警察、车辆、武器、建筑和山体都由 Meshy 生成。",
+  "overview": "视频发布于 2026-11-19，时长 792 秒，播放量查阅时约 9.5 万。简介写从参考图到绑定并带动画的角色，使用 Meshy 7 的 8K 纹理，以及作者称为能在三维里直接生成颜色的 Meshy N1。页面没有章节。",
+  "background": "频道主要讲 Godot 和 AI 游戏开发。简介前部是 Meshy 推广和折扣码。标题把作品叫作 GTA 6，简介则写成 GTA style open world，二者不是同一件事。",
+  "what_was_built": "一条展示 Godot 开放世界原型的视频。简介点名的模型包括玩家、警察、汽车、武器、建筑和山。没有给出可玩下载或仓库。",
+  "tools_and_models": "Claude Fable 5.2、Godot、Meshy、Meshy 7、Meshy N1。",
+  "process_steps": [
+    "以参考图为起点。",
+    "用 Meshy 生成并绑定角色，补上动画。",
+    "用 Meshy 生成车辆、武器、建筑和地形相关模型。",
+    "由 Fable 5.2 在 Godot 里把这些模型做成可展示的开放世界。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词，也没有写耗时和费用。页面没有章节，过程细节主要在正片里。",
+  "result": "公开结果是一条高播放量展示视频。作者称结果令人印象深刻，这是标题用语。本次没有运行游戏。",
+  "limitations": "标题使用 GTA 6 字样，但简介只支持“GTA 风格”。没有开源地址。简介含推广。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=4FPojY6pp7o 。没有公开试玩链接。",
+  "who_its_for": "想看 Godot 加三维生成模型做开放世界原型的人。",
+  "source_notes": "依据 YouTube 标题、简介和时长。没有章节可核对。",
+  "sources": [
+    "https://www.youtube.com/watch?v=4FPojY6pp7o"
+  ],
+  "unknowns": [
+    "提示词",
+    "制作时长和费用",
+    "是否可玩、是否开源",
+    "人工修改幅度"
+  ],
+  "detail_level": "source-read"
+}

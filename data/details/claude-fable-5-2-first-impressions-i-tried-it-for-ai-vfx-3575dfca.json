@@ -1,0 +1,45 @@
+{
+  "slug": "claude-fable-5-2-first-impressions-i-tried-it-for-ai-vfx-3575dfca",
+  "title": "一分钟特效花了一个多小时：硬币在“思维速度”那句时自己加快了",
+  "dek": "Ashe Magalhaes 把存储卡里的原始视频和一条提示交给 Fable 5.2，让它在达芬奇和 Blender 里做特效。她说自己没要求加速，硬币却在那句话时加快了。",
+  "overview": "YouTube 视频 emIl6Ugmoik，作者 Ashe Magalhaes，目录日期 2026-11-09。简介说她给了 Claude Fable 5.2 一段存储卡里的原始视频，以及一条在 DaVinci Resolve 和 Blender 里做视觉特效的提示。当她说到 “at the speed of thought” 时，绕着她飞的硬币真的加快了。她写自己并没有要求这样做。一分钟视频花了一个多小时。她还写了自己会再用 Fable 的地方、会留给 Codex 的地方，以及她后悔没给的动画参考。",
+  "background": "章节包括初印象、观看一分钟实验、她给的提示、硬币加速、后悔没给的参考、把脑子里的世界做成视频、为何每天拍长视频、Claude 和 Codex 在她流程里的位置。另有独立短片链接。",
+  "what_was_built": "一段约一分钟的特效实验。完整提示简介说可以在视频里看到，文字没有贴出。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "DaVinci Resolve",
+    "Blender",
+    "Codex（作者说会留给它的部分）"
+  ],
+  "process_steps": [
+    "作者提供原始视频和一条特效提示。",
+    "Fable 在达芬奇和 Blender 流程里做特效。",
+    "成片里硬币在特定台词处加速，作者称这不是她要求的。",
+    "作者回顾耗时、分工和缺失的参考。"
+  ],
+  "prompt_or_method_notes": "提示以视频展示为准。简介没有写出 effort 或费用。",
+  "result": "作者确认实验做成了一分钟片子，并记下未要求的加速和超过一小时的耗时。",
+  "limitations": "没有转写口播。哪些镜头成功、哪些失败，文字没有展开。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=emIl6Ugmoik 。单独实验短片：https://www.youtube.com/shorts/JRZwyD18KI8 。",
+  "who_its_for": "想看 Fable 接手真实素材做特效、并关心它会不会擅自改节奏的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=emIl6Ugmoik",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/JRZwyD18KI8",
+      "role": "companion",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "一小时里人和模型各做了什么。",
+    "费用。",
+    "她会留给 Codex 的具体工作。"
+  ],
+  "detail_level": "medium"
+}

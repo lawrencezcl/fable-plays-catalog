@@ -1,0 +1,40 @@
+{
+  "slug": "fable-5-2-made-a-godzilla-minus-zero-mod-in-minecraft-b3a6ae52",
+  "title": "Roch Dev：用 Fable 5.2 做我的世界怪兽模组",
+  "dek": "作者让 Fable 5.2 按电影题材做模组，要求带上片中的哥斯拉和王者基多拉。过程中他碰到五小时额度上限，之后模组完成。现在模组在 CurseForge 上的名字是 Roch Kaiju。",
+  "overview": "频道 Roch Dev 在 2026 年 11 月 10 日发布约 11 分 21 秒的视频。说明写：Fable 5.2 刚出，Godzilla Minus Zero 也刚出，所以他让 Fable 5.2 做最好的我的世界模组，带上电影里的哥斯拉和王者基多拉。章节包括：开始做模组；碰到五小时限制；模组完成；从海里召出哥斯拉；哥斯拉摧毁村庄；变成哥斯拉；召唤王者基多拉；两者对战；变成基多拉；最后比较 Fable 5.2 和 Opus 5.5 做模组。说明给出 CurseForge 地址，并写模组现在叫 Roch Kaiju。本次没有字幕，不转述对照结论。",
+  "background": "作者同时推广自己的 Minecraft Skills 社区和 Discord。这是粉丝向模组视频。",
+  "what_was_built": "一个可召唤、可变身、可对战的我的世界模组。演示顺序在章节里写得很清楚。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "对照章节中的 Opus 5.5",
+    "Minecraft",
+    "CurseForge"
+  ],
+  "process_steps": [
+    "提出做该题材模组。",
+    "做到一半碰到五小时限制。",
+    "限制过后模组完成。",
+    "作者按章节演示召唤、破坏、变身和对战。",
+    "最后谈两个模型做模组的差别。"
+  ],
+  "prompt_or_method_notes": "原提示未全文给出。说明只写他要求做出最好的该题材模组。",
+  "result": "公开结果是演示视频和 CurseForge 页面。",
+  "limitations": "没有字幕。模组是否完全由模型写成，文字页没有写。",
+  "how_to_try": "https://www.youtube.com/watch?v=3Bv0Wr3pCRA 。模组：https://www.curseforge.com/minecraft/mc-mods/roch-kaiju 。",
+  "who_its_for": "做我的世界模组、想看模型长任务中途撞额度的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=3Bv0Wr3pCRA",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "对照结论。",
+    "模组代码里人工改了多少。",
+    "五小时限制具体卡在哪一步。"
+  ],
+  "detail_level": "medium"
+}

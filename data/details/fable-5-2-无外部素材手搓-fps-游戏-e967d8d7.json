@@ -1,0 +1,33 @@
+{
+  "slug": "fable-5-2-无外部素材手搓-fps-游戏-e967d8d7",
+  "title": "青龙圣者：无外部素材的 Fable 5.2 射击游戏演示",
+  "dek": "B 站标题写 Fable5.2 无外部素材手搓 FPS 游戏。简介给出游玩地址，指向一篇 claude.ai artifact。视频只有 49 秒。截图里的演示画面是工业场景里的第一人称射击，任务字幕写 CUT THE THREE UPLINK RELAYS。",
+  "overview": "UP 主青龙圣者。标题是「Fable5.2 无外部素材手搓FPS游戏」，发布时间 2026-11-10 05:04:43。简介三行：制作 FPS 游戏；游玩地址；以及 https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp 。时长 49 秒。抓取时约 8.9 万次播放、783 赞、26 硬币、528 收藏、2766 转发。简介没有制作步骤，也没有写作者是不是原作者。高清截图里，播放器停在第一人称画面：前景是带瞄准镜的武器，场景是厂房和黄色条纹立柱，顶部字幕写 CUT THE THREE UPLINK RELAYS，右下角弹药显示 25。给出的试玩地址与本切片其他 Saltline 相关视频里的 artifact 相同，打开通常需要能访问 claude.ai。",
+  "background": "同一作品在本切片里还有展示、评测和中文溯源条目。本条来源是这则中文短视频。标题强调无外部素材，简介没有展开这句话。截图只能记录演示画面，不能代替试玩。",
+  "what_was_built": "一支短演示，并给出试玩链接。可见画面是工业场景里的第一人称射击，带任务字幕和弹药显示。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "公开简介只确认制作主题和试玩地址。"
+  ],
+  "prompt_or_method_notes": "没有提示或过程。",
+  "result": "公开结果是短视频和试玩链接。",
+  "limitations": "49 秒视频几乎不提供方法细节。本次没有打开 artifact 核对完整玩法，只记录了视频页上可见的一帧。",
+  "how_to_try": "https://www.bilibili.com/video/BV1Z9WA6KEWU 。简介中的试玩：https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp 。",
+  "who_its_for": "想从中文短视频入口打开该演示的人。",
+  "source_notes": "依据 2026-12-21 打开的 B 站标题、简介、时长和页面画面。高清截图拍的是该视频页，登录弹窗已关掉，播放器底部仍有登录提示条，标题和演示画面可读。",
+  "sources": [
+    {
+      "url": "https://www.bilibili.com/video/BV1Z9WA6KEWU",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者是否为原作者。",
+    "「无外部素材」在视频里如何被说明。",
+    "视频里有没有补充制作说明。"
+  ],
+  "detail_level": "thin"
+}

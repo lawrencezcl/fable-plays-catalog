@@ -1,0 +1,31 @@
+{
+  "slug": "20-秒动态视频-fable-5-2-vs-6-2-astra-3a30ebf0",
+  "title": "20 秒动态视频对照：作者认为 Fable 5.2 仍领先，灰测中的 6.2 Astra 进步明显",
+  "dek": "ZiRCON丨 发布 86 秒视频，对比 Fable 5.2 和 6.2 Astra 做 20 秒动态视频。简介写 Fable 用 Claude Code 完成，6.2 Astra 用 Codex。",
+  "overview": "视频发布于哔哩哔哩，查阅时播放约 1.44 万。标题写进步明显，但仍有差距。作者说灵感来自另一支对比 Opus 5.5 和 6 Astra 的视频 BV1aChm6TEU2。",
+  "background": "作者把这次对照放在模型迭代的语境里：先有 Opus 5.5 对 6 Astra，再看新一代前端动效有没有追上。",
+  "what_was_built": "一支很短的对照视频。页面没有给出两个作品的独立播放地址。",
+  "tools_and_models": "Fable 5.2 与 Claude Code；6.2 Astra 与 Codex。对照对象是动态视频，不是游戏。",
+  "process_steps": [
+    "作者分别让两个模型制作 20 秒动态视频。",
+    "Fable 5.2 在 Claude Code 中完成。",
+    "6.2 Astra 在 Codex 中完成。",
+    "作者比较前端动效质量，并加上对灰测版本的保留。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词，也没有写是否同一条提示、是否允许返工。",
+  "result": "作者的判断是：Fable 5.2 仍保持很高完成度；6.2 Astra 的前端动效仍不及 Fable，甚至作者认为也不及 Opus，但比 6 Astra 进步明显，已经进入靠前一批。作者同时提醒，当时的 6.2 Astra 是灰测版，不能代表最终品质，也不能据此判定上限；风格相近也不能推断 ChatGPT 蒸馏了 Claude。",
+  "limitations": "这是作者观看后的评价，页面没有公开评分表。本文没有逐帧比较正片。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1WBsT6oEzn 。",
+  "who_its_for": "想看作者如何评价两个模型做短动态视频的人。",
+  "source_notes": "依据哔哩哔哩标题、简介、时长和播放数据。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1WBsT6oEzn"
+  ],
+  "unknowns": [
+    "提示词是否相同",
+    "是否允许修改",
+    "制作耗时和费用",
+    "两个成片的独立地址"
+  ],
+  "detail_level": "source-read"
+}

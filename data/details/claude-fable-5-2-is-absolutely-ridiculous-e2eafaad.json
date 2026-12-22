@@ -1,0 +1,33 @@
+{
+  "slug": "claude-fable-5-2-is-absolutely-ridiculous-e2eafaad",
+  "title": "TheAIGRID 综述 Fable 5.2：基准、官方演示和作者判断",
+  "dek": "这是一条半小时综述，按章节讲模型是什么、基准、操作系统演示、早期测试者说法、硬件设计、物理问题、费马大定理形式化、生物与材料、Mythos、机器人和游戏，以及价格。简介列出大量外部来源，但没有写出作者自己的最终结论正文。",
+  "overview": "视频《Claude Fable 5.2 Is Absolutely RIDICULOUS》由 TheAIGRID 发布。抓取时片长 1800 秒，约 66 万次观看，发布日期为 2026-11-10。简介几乎全是章节和来源清单。章节包括：介绍、Fable 5.2 究竟是什么、基准、它做了一个操作系统、早期测试者怎么说、它设计真实硬件、它在解物理开放问题、30 小时形式化费马大定理、生物和材料科学、Mythos 5.2 的网络能力、机器人和游戏、价格战、这是否算 AGI、Anthropic 留下的一项能力，以及作者的坦白看法。",
+  "background": "简介注明视频片段来自 Anthropic 官方介绍、语音助手中枢、治疗用衣壳、操作系统演示，以及其他测评频道和公开帖。文字来源包括 Anthropic 发布页、TechCrunch、Ethan Mollick 的文章等。这是二手综述，不是作者自己做的单一作品。",
+  "what_was_built": "这条视频本身是讲解和评论。它讨论的对象包括官方展示的操作系统、硬件设计和多项基准，但简介没有复述这些演示的具体参数。",
+  "tools_and_models": "标题点名 Claude Fable 5.2。章节还提到 Mythos 5.2。具体引用哪些第三方帖子，简介列了账号，但没有摘录内容。",
+  "process_steps": [
+    "先介绍模型定位。",
+    "再讲基准和操作系统演示。",
+    "随后汇总早期测试者、硬件、物理和数学形式化。",
+    "再谈到生物材料、Mythos、机器人和游戏。",
+    "最后讨论价格、能力边界和作者看法。"
+  ],
+  "prompt_or_method_notes": "综述没有提供可复做的提示词。它的方法是串联官方材料和公开讨论。",
+  "result": "公开结果是一条高观看量的发布综述。作者的坦白看法和「留下的一项能力」具体指什么，简介没有写出来。",
+  "limitations": "字幕抓取为 0 字。没有观看视频，就不能把章节标题扩写成作者结论。官方数字应以 Anthropic 原文为准，不能只凭综述标题引用。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=GipTWtfaiLs ，并按简介中的来源链接回官方发布页核对。",
+  "who_its_for": "适合想先看一条发布期综述覆盖了哪些话题的观众。具体事实仍应回到被引用的原始来源。",
+  "source_notes": "主来源是 YouTube 观看页的章节和来源清单。详稿没有把章节标题写成已经核实的细节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=GipTWtfaiLs",
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "作者对是否值得使用、以及是否接近 AGI 的具体结论。",
+    "「Anthropic 留下的一项能力」指什么。",
+    "视频中引用的各项基准数字。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "claude-fable-5-2-is-absolutely-insane-e9f84340",
+  "title": "NeuralNine：价格、基准和三个自拟实验",
+  "dek": "视频先讲概览和价格、基准，再做三个实验：三维 MOBA 原型、CNN 可视化，以及权重空间编程。说明几乎只给了时间戳。",
+  "overview": "频道 NeuralNine 在 2026 年 11 月 10 日发布约 18 分 19 秒的视频。说明只有咨询入口、两本书，以及时间戳：开场、概览与定价、基准、作者自己的一项基准、实验一 MOBA 3D 原型、实验二 CNN 可视化、实验三权重空间编程、结论、结尾。没有章节正文，没有实验产物链接。本次没有字幕。",
+  "background": "这是模型评测加小实验，不是单一产品发布。作者也提到自己的咨询和书籍。",
+  "what_was_built": "三个作者自拟实验，外加对公开基准的讲解。实验做成什么样，要以视频为准。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "介绍和定价。",
+    "看基准。",
+    "作者自己的一项基准。",
+    "实验一：MOBA 3D 原型。",
+    "实验二：CNN 可视化。",
+    "实验三：权重空间编程。",
+    "结论。"
+  ],
+  "prompt_or_method_notes": "各实验提示未公开。",
+  "result": "公开材料确认实验名单和时间顺序。结论要以视频为准。",
+  "limitations": "缺少字幕和实验产物链接。",
+  "how_to_try": "https://www.youtube.com/watch?v=W-kpXELz6DI",
+  "who_its_for": "想看开发者向小实验的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和时间戳。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=W-kpXELz6DI",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三个实验的完成度。",
+    "作者自己的基准怎么做。",
+    "作者结论。"
+  ],
+  "detail_level": "thin"
+}

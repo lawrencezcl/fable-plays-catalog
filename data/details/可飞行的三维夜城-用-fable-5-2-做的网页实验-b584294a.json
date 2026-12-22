@@ -1,0 +1,37 @@
+{
+  "slug": "可飞行的三维夜城-用-fable-5-2-做的网页实验-b584294a",
+  "title": "Matrix Vibe：用约 22 小时对话做成的可飞行三维夜城",
+  "dek": "仓库写这是测试 Fable 5.2 的实验。人只负责用平常语言提要求，模型写代码、着色器、影片、录像器和文档。",
+  "overview": "tornikegomareli 的仓库把 Matrix Vibe 写成在浏览器里运行的三维世界：飞行时生成城市、云、天气和交通，夜景和配色取自 90 年代电影《黑客帝国》。试玩地址是 https://matrix-vibe.whoopscope.workers.dev 。",
+  "background": "实验说明写：问题是在人只做指挥时，模型能把实时三维世界推到哪一步。人描述世界该长什么样、上一版哪里不对，并写下两部短片的脚本。",
+  "what_was_built": "仓库表格写：JavaScript 和 GLSL 共 3900 行、38 个模块；三部脚本影片，时长 41 秒、70 秒和 45 秒，另有一个静帧场景；160 行逐帧录像器，能录声音；十份文档；20 个带出处和许可证的音效；七十多次提交，每次一个逻辑改动。对话连同暂停大约 22 小时。音乐轨由人提供。模型找来音效并核对许可证。",
+  "tools_and_models": [
+    "Claude Fable 5.2，运行在 Claude Code",
+    "Three.js 与 Vite",
+    "Cloudflare 部署",
+    "需要 WebGL2 的浏览器"
+  ],
+  "process_steps": [
+    "人用平常语言提出结果要求，模型计划、编写、运行并报告检查结果。",
+    "模型不能看屏幕，就用无窗口 Chrome 和虚拟时钟在精确时刻取帧并查看。",
+    "模型不能听，就离线渲染影片声音并测量电平；其中一条结果是音乐至少比其他声音低 6 dB。",
+    "人定下规则：所有声音都是录音，不合成；每次提交只做一个逻辑改动；文档用平实技术英文。",
+    "第一版是一个 HTML 和一个脚本，合计 3800 行。模型分四步拆成模块，每步都要求四条游览和自由飞行的 26 帧与拆分前逐位相同。"
+  ],
+  "prompt_or_method_notes": "实验说明没有贴完整对话。人要求的规则和失败记录是公开来源里最具体的方法说明。",
+  "result": "仓库公开了可飞行版本和三部影片入口。作者也写下失败：云做了四次才改用已发表的 Nubis 方法；一次 40 分钟 4K 录制丢失；运动问题有时要人看出来；第一帧选图也要人拍板。手机、弱 GPU、Safari 和 Firefox 没有测试。",
+  "limitations": "22 小时是作者记录，含暂停。本次没有完整飞完夜城。",
+  "how_to_try": "打开 https://matrix-vibe.whoopscope.workers.dev 。源码和实验说明见 https://github.com/tornikegomareli/Matrix 。",
+  "who_its_for": "想看长时间、由人指挥的实时三维网页实验，以及模型如何自检画面和声音的人。",
+  "source_notes": "依据 GitHub README 和 docs/experiment.md。",
+  "sources": [
+    "https://github.com/tornikegomareli/Matrix",
+    "https://matrix-vibe.whoopscope.workers.dev"
+  ],
+  "unknowns": [
+    "完整提示和每轮修改原文。",
+    "费用。",
+    "未测试平台上的实际表现。"
+  ],
+  "detail_level": "high"
+}

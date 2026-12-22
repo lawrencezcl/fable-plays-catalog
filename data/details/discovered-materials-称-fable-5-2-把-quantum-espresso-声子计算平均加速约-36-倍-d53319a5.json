@@ -1,0 +1,44 @@
+{
+  "slug": "discovered-materials-称-fable-5-2-把-quantum-espresso-声子计算平均加速约-36-倍-d53319a5",
+  "title": "Discovered Materials：声子计算从 3.3 小时降到四分钟以内",
+  "dek": "发布页引用该公司联合创始人 Akash Ramdas：Fable 5.2 让 Quantum ESPRESSO 的声子代码在同一块 GPU 上平均比原版快约 36 倍，13 个基准案例从 3.3 小时降到四分钟以内。",
+  "overview": "2026 年 12 月 21 日打开的发布页研究评价段，引用 Discovered Materials 联合创始人 Akash Ramdas。引语先解释背景：声子计算是计算材料科学里最贵的常规步骤之一，所以实验室筛选新材料时常常跳过稳定性检查。然后给出结果：Claude Fable 5.2 让 Quantum ESPRESSO 的声子代码在同一块 GPU 上，平均比原版快约 36 倍，把他们的 13 个基准案例从 3.3 小时降到四分钟以内；这比 Fable 5.1 的加速再好 3 到 4 倍。Fable 产品页本身主要是模型介绍、价格和能力概述，没有另写这次加速的实验方法。产品页写明定价为每百万输入 8 美元、每百万输出 40 美元，并概述模型能做数日级任务、协调子代理、做科学和三维硬件设计。",
+  "background": "这是客户引语，出现在发布页的研究与客户评价段落。",
+  "what_was_built": "公开材料确认的是加速结果，不是新的材料发现。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "对照中提到的 Fable 5.1",
+    "Quantum ESPRESSO",
+    "GPU，引语写同一块卡"
+  ],
+  "process_steps": [
+    "公开引语没有写优化步骤。",
+    "结果用 13 个基准案例的总时长对比。",
+    "再用与 Fable 5.1 的加速幅度做比较。"
+  ],
+  "prompt_or_method_notes": "不提供实现或调参细节。",
+  "result": "平均约 36 倍，13 个案例从 3.3 小时到四分钟以内。相对 5.1 再快 3 到 4 倍。",
+  "limitations": "没有公开代码或原始日志。加速是否可复现未知。",
+  "how_to_try": "https://www.anthropic.com/claude-fable-and-mythos-5-2 。产品页：https://www.anthropic.com/claude/fable 。",
+  "who_its_for": "做计算材料、关心昂贵常规步骤能否被模型加速的人。",
+  "source_notes": "依据 2026-12-21 打开的发布页引语和 Fable 产品页。高清截图拍的是发布页，并已点开 Discovered Materials 面板，画面里能看到 Akash Ramdas 的引语。",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.anthropic.com/claude/fable",
+      "role": "related",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "改了哪些代码。",
+    "13 个案例的具体材料。",
+    "是否在其他 GPU 上同样成立。",
+    "人工复核花了多久。"
+  ],
+  "detail_level": "medium"
+}

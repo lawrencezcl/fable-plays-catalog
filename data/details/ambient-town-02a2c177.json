@@ -1,0 +1,49 @@
+{
+  "slug": "ambient-town-02a2c177",
+  "title": "Ambient Town：Frontier 实验页介绍作品，Fable 署名出现在作者推文里",
+  "dek": "Every Frontier 的实验页把 Ambient Town 写成 Kieran Klaassen 的作品，日期 2026-10-08，阶段是 Exploring。这一页写他问模型能把事情推多远、能不能做一套 DAW，并用大约一周的晚上 vibe code 出环境音乐工作站，但正文没有写出 Fable。作者推文则写 Fable 5.2 非常有创造力，他在夜里用大约一周做出这套软件。",
+  "overview": "实验页以第一人称写他一直做音乐、曾为电影作曲，于是问自己能把模型推多远。页面说明这套软件如何叠声音：场地有从前到后的 24 行，越往下越远、越闷。每个声音按自己的长度循环。作者可以捕捉刚演奏的内容，也能用嗓音记录旋律。底层是基于 JUCE、以 WebAssembly 在浏览器运行的声音引擎，并有 Mac 应用和网页版。页面写应用是 agent native，并举例让它生成 Lydian 调式的鸟叫。",
+  "background": "推文补充了模型分工：支持 Ableton Push、多支麦克风、效果器、一台合成器，以及一个和他一起作曲的代理。他举例说自己要 Lydian 调式的鸟叫，它就弹出了 Lydian 的鸟叫。试用地址是 ambient.town，页面写用 Every 账户登录，访问免费。",
+  "what_was_built": "一个可演奏、可捕捉、可加效果的环境音乐工具，外加公开作品的 Radio。实验页用第一人称描述使用过程，并写作者仍在学习如何控制这些效果。",
+  "tools_and_models": [
+    "推文中的 Claude Fable 5.2",
+    "JUCE 与 WebAssembly",
+    "Ableton Push、Ableton Link",
+    "应用内代理、WebMCP 与普通 MCP 服务器"
+  ],
+  "process_steps": [
+    "Frontier 实验页介绍作品本身，并写作者用大约一周的晚上做出这套工作站。",
+    "作者在推文里点名 Fable 5.2，并再次写大约一周、夜里完成。",
+    "使用者到 ambient.town 登录后试用。"
+  ],
+  "prompt_or_method_notes": "实验页没有写提示，也没有点名 Fable，只说他问了模型能走多远。推文点名 Fable 5.2，并写 Ableton Push、多支麦克风、效果器、合成器和作曲代理，但没有公开完整提示。两个来源要分开读：作品说明和“用了一周晚上”在实验页，模型名字在推文。",
+  "result": "作者称软件已经能做出他想要的效果，并且有些能力是 Ableton Live 没有的。本次没有登录试用。",
+  "limitations": "实验页日期是 2026-10-08，早于目录记录的 2026-11-09。页面已经提到模型和约一周的夜间开发，但没有点名 Fable。不能单凭这一页把开发过程全部归到 Fable 5.2 发布之后。推文没有工期以外的费用。",
+  "how_to_try": "阅读 https://frontier.every.to/experiments/ambient-town ，再打开 https://ambient.town/ 。作者推文是 https://x.com/kieranklaassen/status/2119868196773929160 。",
+  "who_its_for": "想了解这套环境音乐工具做什么，以及模型署名出现在哪一份来源里的读者。",
+  "source_notes": "依据 Frontier 实验页正文、ambient.town 可打开的记录，以及公开推文接口返回的文本。高清截图拍的是 Frontier 实验页。",
+  "sources": [
+    {
+      "url": "https://frontier.every.to/experiments/ambient-town",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://ambient.town/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://x.com/kieranklaassen/status/2119868196773929160",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和会话记录。",
+    "一周开发里人工改了多少。",
+    "实验页日期与推文日期相差的原因。",
+    "当前登录后的完整功能是否与页面描述一致。"
+  ],
+  "detail_level": "high"
+}

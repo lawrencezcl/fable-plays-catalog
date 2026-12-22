@@ -1,0 +1,38 @@
+{
+  "slug": "so-i-ve-had-fable-5-2-for-a-month-now-b6f09b88",
+  "title": "Matt Shumer 用一个月早期权限复盘 Fable 5.2：体素引擎、对战游戏和镜像地球",
+  "dek": "视频简介写他拿到早期权限一个月，认为这是他用过的最强模型，同时也很爱按规矩办事。完整长文补充了体素引擎、Hogwarts Royale 和仍在进行的地球体素世界。",
+  "overview": "Matt Shumer 在 2026-11-09 发布视频和长文。长文写他一拿到测试版就把公司里的代理、一款游戏和一颗行星都压上去，并估计自己用了将近 4000 亿 token，其中大部分是代理重读自己的上下文。",
+  "background": "他过去一年几乎拿每个模型试过从零做物理体素引擎，这次他认为模型做成了：有从零写的破坏效果，并能在他的 MacBook 上跑。",
+  "what_was_built": "长文和视频列出三件可玩演示：浏览器里的体素引擎，射击建筑时不是预定爆炸；Hogwarts 遇上 Fortnite 的大逃杀，作者写几乎没有他来掌舵，模型自己迭代了几周；以及把体素引擎做成地球尺度的镜像世界，能去真实地点、镜像当地样子和天气，并在做纽约地铁且对齐真实时刻，但仍在进行中。试玩地址分别在 Spawn。长文还写了一次机器人设计，只在物理模拟里测试，没有制造。",
+  "tools_and_models": [
+    "Claude Fable 5.2 早期测试版",
+    "Spawn 上的可玩演示",
+    "机器人设计所用的 MuJoCo 模拟（长文如此写）"
+  ],
+  "process_steps": [
+    "先用体素引擎这个他长期失败的基准测试模型。",
+    "再把引擎推向更大目标，最后做成仍在进行的地球镜像。",
+    "大逃杀先用多代理，结果一般后改成单代理，之后进展明显加快。",
+    "视频还单独讲单代理、速度、设计，以及一条提示建议。"
+  ],
+  "prompt_or_method_notes": "作者写这种长任务里提示极其重要，对他来说是杠杆最高的一段话，但没有在已读正文里贴出全文。他建议大多数事先用 low 或 medium，把 extra high 留给极难的问题；软件构建尽量交给一个代理。",
+  "result": "作者认为模型很强，也仍然需要人来定方向。他也写下问题：过度按规矩办事、多代理时堆流程、还会说 Claude 式术语、不一定分得清轻重。",
+  "limitations": "4000 亿 token 是作者估计。地球世界仍在进行。本次没有进入 Spawn 完整游玩。长文里还有他公司产品和一部 49 分钟影片，那些不是这条目录的主演示。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=1N3Sk4oWxlI 。长文是 http://somethingbig.ai/fable-5-2-review 。演示见 https://www.spawn.co/@mattshumer/voxel-engine 、https://www.spawn.co/@mattshumer/hogwarts-royale 和 https://www.spawn.co/@mattshumer/earth?room=local 。",
+  "who_its_for": "想看早期权限使用者如何评价 Fable 5.2，并直接试玩三件体素演示的人。",
+  "source_notes": "依据 YouTube 简介、章节和 Matt Shumer 长文。未粘贴长文。",
+  "sources": [
+    "https://www.youtube.com/watch?v=1N3Sk4oWxlI",
+    "http://somethingbig.ai/fable-5-2-review",
+    "https://www.spawn.co/@mattshumer/voxel-engine",
+    "https://www.spawn.co/@mattshumer/hogwarts-royale",
+    "https://www.spawn.co/@mattshumer/earth?room=local"
+  ],
+  "unknowns": [
+    "三件演示各自的完整提示词。",
+    "制作费用。",
+    "地球镜像世界目前完成到哪一步。"
+  ],
+  "detail_level": "high"
+}

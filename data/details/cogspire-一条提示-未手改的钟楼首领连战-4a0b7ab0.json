@@ -1,0 +1,33 @@
+{
+  "slug": "cogspire-一条提示-未手改的钟楼首领连战-4a0b7ab0",
+  "title": "Cogspire：一条提示生成、事后未手改的钟楼首领连战",
+  "dek": "仓库 README 写：Cogspire 是单文件钟楼首领连战，由 Claude Code 上的 Fable 5.2 用一条提示做成。index.html 是那次运行的未编辑输出，并给出 SHA-256。提示词仍在准备公开。",
+  "overview": "项目是 gradedprompts/cogspire。README 第一句是：A clocktower boss rush in one HTML file, built by a single prompt on Claude Code (Fable 5.2)。试玩地址是 https://games.gradedprompts.com/cogspire/ 。",
+  "background": "作者强调 index.html 是提示运行一次的未编辑输出，运行之后没有人手改过。文件哈希为 ab1153d6fcce8b5d6da666d9ae8457f84cd862b3f10d095f9d163c3d1cd95bd2。做出它的提示正在为 Graded Prompts 准备，页面链到 gradedprompts.com/prompts/apps。",
+  "what_was_built": "玩法是：大钟停了，一个拿发条钥匙当剑的小学徒爬上钟楼，每层打一个发条守卫，共五名：Bellwarden、Pendulum Knight、Cog Spider、Forge Hammer、Clockmaster，每名两阶段。每次攻击先在地上画出逐渐填满的标记，玩家走开或翻滚躲开后再反击。在最后一刻滚过攻击算一次 close dodge；三次可以上紧钥匙，下一记打中的攻击造成四倍伤害并让守卫硬直。玩家有五颗心、两瓶药剂，每过一层得一件遗物。输掉的楼层可以重试，Practice 可打开已经到达过的守卫。最佳攀爬记录存在浏览器里。",
+  "tools_and_models": "README 点名 Claude Code 与 Fable 5.2。页面从 CDN 加载 Three.js，因此需要网络。",
+  "process_steps": [
+    "作者称用一条提示在 Claude Code 中调用 Fable 5.2。",
+    "运行产出单个 index.html。",
+    "作者称运行后没有人手修改该文件，并公布 SHA-256。",
+    "成品发布到 games.gradedprompts.com/cogspire/ 供人游玩。"
+  ],
+  "prompt_or_method_notes": "README 明确说提示词还在准备中，本次打开仓库时没有读到提示全文。玩法说明是作者对成品的描述，不是提示原文。",
+  "result": "公开结果是可玩的单文件首领连战，以及“未手改”和哈希这两项作者声明。操作支持键盘、鼠标和手机触控。",
+  "limitations": "提示词尚未公开，因此无法核对“一条提示”的原文。未手改是作者声明，本次没有重跑模型。游戏依赖 CDN 上的 Three.js。",
+  "how_to_try": "打开 https://games.gradedprompts.com/cogspire/ 。键盘用 WASD 或方向键移动，J、X 或左键攻击，空格、K、Shift 或右键翻滚，Q 喝药。仓库见 https://github.com/gradedprompts/cogspire 。",
+  "who_its_for": "适合想直接玩一款声称由单次提示生成、且作者声明未手改的浏览器动作游戏的人。",
+  "source_notes": "玩法、哈希和提示尚未公开的说明来自仓库 README。试玩页本次作为来源入口记录，玩法细节以 README 为准。",
+  "sources": [
+    "https://github.com/gradedprompts/cogspire",
+    "https://games.gradedprompts.com/cogspire/",
+    "https://www.gradedprompts.com/prompts/apps"
+  ],
+  "unknowns": [
+    "提示词全文尚未公开。",
+    "这次运行的耗时和费用没有写。",
+    "本次没有重新计算 SHA-256，也没有通关。",
+    "Graded Prompts 页面是否已经放出该提示，本次没有核对到正文。"
+  ],
+  "detail_level": "source-read"
+}

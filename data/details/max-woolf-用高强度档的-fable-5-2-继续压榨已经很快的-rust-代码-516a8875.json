@@ -1,0 +1,47 @@
+{
+  "slug": "max-woolf-用高强度档的-fable-5-2-继续压榨已经很快的-rust-代码-516a8875",
+  "title": "Max Woolf：高强度 Fable 5.2 在已优化的 Rust 项目上再做出 1.5 到 2.0 倍",
+  "dek": "2026-11-27 的博文写，作者把 Fable 5.2 开到 high effort，接上他原来的优化提示，并把研究子代理换成 Opus 5.5。许多项目得到 1.5 到 2.0 倍加速，高于他此前看到的每一代 1.2 到 1.5 倍。",
+  "overview": "Max Woolf 的文章标题是《Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized》。文章前半主要写他如何从 Codex 转到 Claude 桌面应用，用 Opus 5.5 继续做代理迭代：单次通过就能在已经用 GPT-6.1 Astra 优化过的多个项目上再快 1.2 到 1.5 倍，并且 Opus 5.5 很愿意先用 samply 做性能剖析。后半才专门写 Fable 5.2。",
+  "background": "作者的目标是让已经快过现成库的 Rust 代码继续逼近硬件极限，基准最好能量到微秒。他强调要有检查，避免回归，也避免模型靠作弊刷基准。Fable 5.2 发布后，他认为纸面基准只是还好，并不比 Opus 5.5 强多少，尤其在不到 max effort 时，而且更贵。因为还有剩余额度，他才让 Fable 5.2 走同一套流程。",
+  "what_was_built": "这不是一个新应用，而是一轮性能优化实验，以及作者更新后的迭代流水线。他写词云项目在文本解析和生成上都有大幅加速；后来给出的数字是：已经被他做到接近 1 毫秒的词云生成器，现在生成一次是 374 微秒。他还写 Fable 5.2 让他的 Rust 搜索工具 byteseek 在内存中的合成基准上大幅快过 ripgrep，但这是在他要求突破之后；真实 CLI 场景另有文件打开开销，所以他又做了命令行对照。文章发布时他把 byteseek 作为研究预览开源。",
+  "tools_and_models": [
+    "Claude Fable 5.2，high effort",
+    "Opus 5.5，用作研究子代理",
+    "Claude Code 桌面应用",
+    "Rust",
+    "samply 剖析",
+    "byteseek"
+  ],
+  "process_steps": [
+    "先用 Opus 5.5 按更新后的 Ur-Prompt 做加速，并另做降峰值内存和看汇编的轮次。",
+    "再把同一套加速提示交给 high effort 的 Fable 5.2，研究子代理改用 Opus 5.5。",
+    "Fable 这一轮在许多项目上得到 1.5 到 2.0 倍，而不是他熟悉的 1.2 到 1.5 倍。",
+    "作者更新后的流水线依次是：Opus 5.5 加速、Opus 5.5 降峰值内存、Opus 5.5 看汇编、Fable 5.2 加速，以及额度有余时可选的 Fable 5.2 看汇编。",
+    "他写，相对 GPT-6.1 Astra 已经优化过的基线，这些 Rust 软件平均累计约快 4 倍，内存占用也更低，并且在多个项目上可复现。"
+  ],
+  "prompt_or_method_notes": "作者的 Ur-Prompt 要求在不回归、不作弊的前提下，把基准速度至少提高指定幅度。他还有一个写在项目外 Markdown 文件里的后续指令，要求当前任务完成之后才去读，用来避免模型提前看到“去做突破”。Fable 那一轮他把子代理提升到 Opus 5.5，以匹配模型能力。他抱怨 Fable 只能用掉 Claude Code 每周额度的一半。",
+  "result": "作者给出的结果是：Fable 5.2 high effort 在他的项目上常见 1.5 到 2.0 倍；词云生成到 374 微秒；整条流水线相对更早的 Astra 基线平均约 4 倍。这些是作者自己的基准，本次没有复跑。",
+  "limitations": "文章很长，许多图表没有在文字摘录里展开。4 倍是累计结果，不能全部记到 Fable 单独一轮上。作者自己也说纸面基准看不出这次加速。Hacker News 讨论页被列为目录来源，本文主要依据博文。",
+  "how_to_try": "阅读 https://minimaxir.com/2026/11/opus-fable/ 。讨论页是 https://news.ycombinator.com/item?id=50671220 。byteseek 按作者所说已作为研究预览开源，具体仓库地址以博文链接为准。",
+  "who_its_for": "已经有代理优化流水线、想知道 Fable 5.2 高强度档还能不能继续挖性能的 Rust 开发者。",
+  "source_notes": "依据 2026-12-21 读取的 Max Woolf 博文正文。高清截图拍的是该博文页。",
+  "sources": [
+    {
+      "url": "https://minimaxir.com/2026/11/opus-fable/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50671220",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每个 Rust 项目各自的加速倍数。",
+    "Fable 这一轮的实际花费和耗时。",
+    "HN 讨论里是否出现作者未写进博文的限制。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,1257 @@
+{
+  "shard": 0,
+  "count": 41,
+  "ok": 37,
+  "skip": 2,
+  "fail": 2,
+  "entries": [
+    {
+      "slug": "an-animated-lamb-in-blender-with-fable-5-2-workflow-costs-bcdaace7",
+      "title": "An Animated Lamb in Blender With Fable 5.2 (Workflow & Costs)",
+      "status": "ok",
+      "screenshot": "media/screenshots/an-animated-lamb-in-blender-with-fable-5-2-workflow-costs-bcdaace7.jpg",
+      "capture_url": "https://web.archive.org/web/20261129165106/https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/",
+      "attempts": [
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/",
+          "ok": false,
+          "reason": "blocked:http-403",
+          "status": 403,
+          "title": ""
+        },
+        {
+          "url": "https://web.archive.org/web/20261129165106/https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Reddit - The heart of the internet"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:18:09Z",
+      "final_url": "https://web.archive.org/web/20261129165106/https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/?solution=c8c1af8164b009f0c8c1af8164b009f0&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c3319645159ef9ea0facb6f6035ec9a3b3db&jsc_orig_r=",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 80983,
+        "avg": [
+          185.0,
+          185.1,
+          185.4
+        ],
+        "var": 30970.2
+      },
+      "page_title": "Reddit - The heart of the internet",
+      "bytes": 80983
+    },
+    {
+      "slug": "i-built-a-swimmable-underwater-world-in-one-97-kb-html-file-with-fable-5-2-2b5bb5d2",
+      "title": "I built a swimmable underwater world in one 97 KB HTML file with Fable 5.2",
+      "status": "ok",
+      "screenshot": "media/screenshots/i-built-a-swimmable-underwater-world-in-one-97-kb-html-file-with-fable-5-2-2b5bb5d2.jpg",
+      "capture_url": "https://web.archive.org/web/20261120060328/https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
+      "attempts": [
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
+          "ok": false,
+          "reason": "blocked:http-403",
+          "status": 403,
+          "title": ""
+        },
+        {
+          "url": "https://web.archive.org/web/20261120060328/https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Reddit - The heart of the internet"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:28:48Z",
+      "final_url": "https://web.archive.org/web/20261120060328/https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/?solution=ae19a2e8fde30b8dae19a2e8fde30b8d&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c3319033e61d3fc46d5616916f969f70e555&jsc_orig_r=",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 96467,
+        "avg": [
+          183.8,
+          184.1,
+          184.6
+        ],
+        "var": 30835.5
+      },
+      "page_title": "Reddit - The heart of the internet",
+      "bytes": 96467
+    },
+    {
+      "slug": "史上最强ai-claude-fable-5-2-unity引擎重建清明上河图-从古画变成可自由探索的游戏世界-穿梭河道-还能近距离看船只放倒桅杆过桥-人物-建筑-32ce6ac7",
+      "title": "🚀史上最强AI！Claude Fable 5.2+Unity引擎重建清明上河图！从古画变成可自由探索的游戏世界！穿梭河道，还能近距离看船只放倒桅杆过桥，人物、建筑与环境音效都做出来了，真实效果有多惊艳",
+      "status": "ok",
+      "screenshot": "media/screenshots/史上最强ai-claude-fable-5-2-unity引擎重建清明上河图-从古画变成可自由探索的游戏世界-穿梭河道-还能近距离看船只放倒桅杆过桥-人物-建筑-32ce6ac7.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=hA2FGW2HQww",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=hA2FGW2HQww",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "🚀史上最强AI！Claude Fable 5.2+Unity引擎重建清明上河图！从古画变成可自由探索的游戏世界！穿梭河道，还能近距离看船只放倒桅杆过桥，人物、建筑与环境音效都做出来了，真实效果有多惊艳 - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:18:41Z",
+      "final_url": "https://www.youtube.com/watch?v=hA2FGW2HQww",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 53687,
+        "avg": [
+          179.0,
+          171.2,
+          171.8
+        ],
+        "var": 29176.5
+      },
+      "page_title": "🚀史上最强AI！Claude Fable 5.2+Unity引擎重建清明上河图！从古画变成可自由探索的游戏世界！穿梭河道，还能近距离看船只放倒桅杆过桥，人物、建筑与环境音效都做出来了，真实效果有多惊艳 - YouTube",
+      "bytes": 164719
+    },
+    {
+      "slug": "fable-5-2-指挥一堆-opus-5-5-48-小时做出浏览器-fps-3ecaf452",
+      "title": "Fable 5.2 指挥一堆 Opus 5.5，48 小时做出浏览器 FPS",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-指挥一堆-opus-5-5-48-小时做出浏览器-fps-3ecaf452.jpg",
+      "capture_url": "https://www.bilibili.com/video/BV1rWWo64EqF",
+      "attempts": [
+        {
+          "url": "https://www.bilibili.com/video/BV1rWWo64EqF",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2 指挥一堆 Opus 5.5，三个模型逐轮评审死磕 48 小时，120 亿 token 换来一个浏览器 FPS_哔哩哔哩_bilibili"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:18:45Z",
+      "final_url": "https://www.bilibili.com/video/BV1rWWo64EqF/",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 112593,
+        "avg": [
+          168.9,
+          173.2,
+          180.3
+        ],
+        "var": 21659.0
+      },
+      "page_title": "Fable 5.2 指挥一堆 Opus 5.5，三个模型逐轮评审死磕 48 小时，120 亿 token 换来一个浏览器 FPS_哔哩哔哩_bilibili",
+      "bytes": 111879
+    },
+    {
+      "slug": "用-fable-5-2-做个网页-fps-从一段音效到一个-html-a05ca91d",
+      "title": "用 Fable 5.2 做个网页 FPS，从一段音效到一个 HTML",
+      "status": "failed",
+      "screenshot": null,
+      "capture_url": null,
+      "attempts": [
+        {
+          "url": "https://blog.csdn.net/qq_51808107/article/details/170611694",
+          "ok": false,
+          "reason": "blocked:http-521",
+          "status": 521,
+          "title": "请进行安全验证(Security Verification)"
+        }
+      ],
+      "reason": "blocked:http-521",
+      "captured_at": "2026-12-21T03:29:16Z",
+      "bytes": 0
+    },
+    {
+      "slug": "vaquitas-de-bloque-a0224ec1",
+      "title": "Vaquitas de Bloque",
+      "status": "skipped-existing",
+      "screenshot": "media/screenshots/vaquitas-de-bloque-a0224ec1.jpg",
+      "capture_url": "https://vaquitas-de-bloque.vercel.app",
+      "reason": "skipped-existing",
+      "bytes": 140194
+    },
+    {
+      "slug": "new-claude-fable-5-2-is-insane-yes-again-ce038add",
+      "title": "New Claude Fable 5.2 Is Insane (Yes, Again!)",
+      "status": "ok",
+      "screenshot": "media/screenshots/new-claude-fable-5-2-is-insane-yes-again-ce038add.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=6RAjpFNnST8",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=6RAjpFNnST8",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "New Claude Fable 5.2 Is Insane (Yes, Again!) - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:00Z",
+      "final_url": "https://www.youtube.com/watch?v=6RAjpFNnST8",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 116979,
+        "avg": [
+          180.0,
+          179.4,
+          176.9
+        ],
+        "var": 15217.8
+      },
+      "page_title": "New Claude Fable 5.2 Is Insane (Yes, Again!) - YouTube",
+      "bytes": 167671
+    },
+    {
+      "slug": "fable-5-2-new-king-of-3d-but-at-what-cost-opus-5-5-gpt-sol-and-astra-in-blender-dc6c8128",
+      "title": "Fable 5.2: New King of 3D, but at What Cost? Opus 5.5, GPT Sol and Astra in Blender",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-new-king-of-3d-but-at-what-cost-opus-5-5-gpt-sol-and-astra-in-blender-dc6c8128.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=hSvLs0_0Mw4",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=hSvLs0_0Mw4",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2: New King of 3D, but at What Cost? Opus 5.5, GPT Sol and Astra in Blender - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:03Z",
+      "final_url": "https://www.youtube.com/watch?v=hSvLs0_0Mw4",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 131197,
+        "avg": [
+          138.3,
+          138.6,
+          139.0
+        ],
+        "var": 35852.3
+      },
+      "page_title": "Fable 5.2: New King of 3D, but at What Cost? Opus 5.5, GPT Sol and Astra in Blender - YouTube",
+      "bytes": 131197
+    },
+    {
+      "slug": "claude-fable-5-2-remakes-roblox-rivals-from-scratch-c1f088ee",
+      "title": "Claude Fable 5.2 Remakes Roblox Rivals From Scratch",
+      "status": "skipped-existing",
+      "screenshot": "media/screenshots/claude-fable-5-2-remakes-roblox-rivals-from-scratch-c1f088ee.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=oFGVr6sVDXM",
+      "reason": "skipped-existing",
+      "bytes": 131397
+    },
+    {
+      "slug": "build-anything-with-claude-fable-5-2-d2d181cd",
+      "title": "Build Anything with Claude Fable 5.2",
+      "status": "ok",
+      "screenshot": "media/screenshots/build-anything-with-claude-fable-5-2-d2d181cd.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=zpduQ309Mqk",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=zpduQ309Mqk",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Build Anything with Claude Fable 5.2 - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:07Z",
+      "final_url": "https://www.youtube.com/watch?v=zpduQ309Mqk",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 133970,
+        "avg": [
+          164.2,
+          161.8,
+          161.9
+        ],
+        "var": 22475.2
+      },
+      "page_title": "Build Anything with Claude Fable 5.2 - YouTube",
+      "bytes": 165742
+    },
+    {
+      "slug": "如何看待-fable-5-2-用纯代码生成-1-4mb-视觉作品-d7ad7391",
+      "title": "如何看待 Fable 5.2 用纯代码生成 1.4MB 视觉作品",
+      "status": "ok",
+      "screenshot": "media/screenshots/如何看待-fable-5-2-用纯代码生成-1-4mb-视觉作品-d7ad7391.jpg",
+      "capture_url": "https://juejin.cn/post/7706740769264566322",
+      "attempts": [
+        {
+          "url": "https://juejin.cn/post/7706740769264566322",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "如何看待 Fable 5.2 用纯代码生成 1.4MB 视觉作品：光追、水面、倒影、火光的程序化生成原理Fable 5. - 掘金"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:29Z",
+      "final_url": "https://juejin.cn/post/7706740769264566322",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 126261,
+        "avg": [
+          238.2,
+          239.3,
+          240.7
+        ],
+        "var": 1364.3
+      },
+      "page_title": "如何看待 Fable 5.2 用纯代码生成 1.4MB 视觉作品：光追、水面、倒影、火光的程序化生成原理Fable 5. - 掘金",
+      "bytes": 131640
+    },
+    {
+      "slug": "the-county-b94b601a",
+      "title": "The County",
+      "status": "ok",
+      "screenshot": "media/screenshots/the-county-b94b601a.jpg",
+      "capture_url": "https://themizeguy.github.io/fable-5.2-potatobench/",
+      "attempts": [
+        {
+          "url": "https://themizeguy.github.io/fable-5.2-potatobench/",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "The County"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:44Z",
+      "final_url": "https://themizeguy.github.io/fable-5.2-potatobench/",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 13837,
+        "avg": [
+          24.4,
+          33.2,
+          30.1
+        ],
+        "var": 709.5
+      },
+      "page_title": "The County",
+      "bytes": 13837
+    },
+    {
+      "slug": "meng-to-用-fable-5-2-把-three-js-公寓重建到-blender-32058b50",
+      "title": "Meng To 用 Fable 5.2 把 Three.js 公寓重建到 Blender",
+      "status": "ok",
+      "screenshot": "media/screenshots/meng-to-用-fable-5-2-把-three-js-公寓重建到-blender-32058b50.jpg",
+      "capture_url": "https://x.com/MengTo/status/2120316203738829180",
+      "attempts": [
+        {
+          "url": "https://x.com/MengTo/status/2120316203738829180",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Meng To：“I recreated my three.js apartment in Blender with Fable 5.2 Just mind-blowing. I was already obsessed with Opus 5.5, but this model is something else. Faster, more ac"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:49Z",
+      "final_url": "https://x.com/MengTo/status/2120316203738829180",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 93561,
+        "avg": [
+          199.0,
+          199.8,
+          200.0
+        ],
+        "var": 24421.7
+      },
+      "page_title": "X 上的 Meng To：“I recreated my three.js apartment in Blender with Fable 5.2 Just mind-blowing. I was already obsessed with Opus 5.5, but this model is something else. Faster, more ac",
+      "bytes": 120433
+    },
+    {
+      "slug": "i-tested-claude-fable-5-2-vs-opus-5-5-wild-results-5a65021c",
+      "title": "I Tested Claude Fable 5.2 vs Opus 5.5 (WILD RESULTS)",
+      "status": "ok",
+      "screenshot": "media/screenshots/i-tested-claude-fable-5-2-vs-opus-5-5-wild-results-5a65021c.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=AQWgE5LWQ4A",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=AQWgE5LWQ4A",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "I Tested Claude Fable 5.2 vs Opus 5.5 (WILD RESULTS) - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:56Z",
+      "final_url": "https://www.youtube.com/watch?v=AQWgE5LWQ4A",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 129615,
+        "avg": [
+          130.2,
+          127.5,
+          125.3
+        ],
+        "var": 29612.2
+      },
+      "page_title": "I Tested Claude Fable 5.2 vs Opus 5.5 (WILD RESULTS) - YouTube",
+      "bytes": 145639
+    },
+    {
+      "slug": "fable-5-2-做的国产-3a-大作-汉化一下就敢叫自主研发-0f520b45",
+      "title": "Fable 5.2 做的国产 3A 大作？汉化一下就敢叫自主研发？",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-做的国产-3a-大作-汉化一下就敢叫自主研发-0f520b45.jpg",
+      "capture_url": "https://www.bilibili.com/read/cv53866681",
+      "attempts": [
+        {
+          "url": "https://www.bilibili.com/read/cv53866681",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "哔哩哔哩专栏 - 哔哩哔哩"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:20:18Z",
+      "final_url": "https://www.bilibili.com/read/cv53866681/?jump_opus=1",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 28745,
+        "avg": [
+          242.9,
+          245.4,
+          247.9
+        ],
+        "var": 664.3
+      },
+      "page_title": "哔哩哔哩专栏 - 哔哩哔哩",
+      "bytes": 28807
+    },
+    {
+      "slug": "claude-fable-5-2-is-scary-good-at-3d-9545dd95",
+      "title": "Claude Fable 5.2 is Scary Good at 3D",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-is-scary-good-at-3d-9545dd95.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=HaFfexk1h84",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=HaFfexk1h84",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 is Scary Good at 3D - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:20:41Z",
+      "final_url": "https://www.youtube.com/watch?v=HaFfexk1h84",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 187389,
+        "avg": [
+          161.1,
+          157.6,
+          162.0
+        ],
+        "var": 17976.1
+      },
+      "page_title": "Claude Fable 5.2 is Scary Good at 3D - YouTube",
+      "bytes": 147321
+    },
+    {
+      "slug": "claude-fable-5-2-this-godot-ai-plugin-revolutionizes-game-development-ziva-0ce586e1",
+      "title": "Claude Fable 5.2 + This Godot AI Plugin Revolutionizes Game Development (Ziva)",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-this-godot-ai-plugin-revolutionizes-game-development-ziva-0ce586e1.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=-FiB6vj6NsM",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=-FiB6vj6NsM",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 + This Godot AI Plugin Revolutionizes Game Development (Ziva) - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:03Z",
+      "final_url": "https://www.youtube.com/watch?v=-FiB6vj6NsM",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 190858,
+        "avg": [
+          177.3,
+          139.4,
+          128.3
+        ],
+        "var": 23225.7
+      },
+      "page_title": "Claude Fable 5.2 + This Godot AI Plugin Revolutionizes Game Development (Ziva) - YouTube",
+      "bytes": 129836
+    },
+    {
+      "slug": "隔着夹丝玻璃按上来的外星人三维场景-d1f3aa5f",
+      "title": "隔着夹丝玻璃按上来的外星人三维场景",
+      "status": "ok",
+      "screenshot": "media/screenshots/隔着夹丝玻璃按上来的外星人三维场景-d1f3aa5f.jpg",
+      "capture_url": "https://wired-glass.sandcastle.ffmux.com/alien.html",
+      "attempts": [
+        {
+          "url": "https://wired-glass.sandcastle.ffmux.com/alien.html",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Wired Sheet — Visitor"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:25Z",
+      "final_url": "https://wired-glass.sandcastle.ffmux.com/alien.html",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 191807,
+        "avg": [
+          81.4,
+          105.2,
+          111.2
+        ],
+        "var": 4622.1
+      },
+      "page_title": "Wired Sheet — Visitor",
+      "bytes": 190411
+    },
+    {
+      "slug": "可飞行的三维夜城-用-fable-5-2-做的网页实验-b584294a",
+      "title": "可飞行的三维夜城：用 Fable 5.2 做的网页实验",
+      "status": "ok",
+      "screenshot": "media/screenshots/可飞行的三维夜城-用-fable-5-2-做的网页实验-b584294a.jpg",
+      "capture_url": "https://github.com/tornikegomareli/Matrix",
+      "attempts": [
+        {
+          "url": "https://github.com/tornikegomareli/Matrix",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "GitHub - tornikegomareli/Matrix: Fly through Matrix, A 3D browser world created with Claude Fable 5.2 as an experiment · GitHub"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:29Z",
+      "final_url": "https://github.com/tornikegomareli/Matrix",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 97936,
+        "avg": [
+          228.3,
+          229.0,
+          229.1
+        ],
+        "var": 11906.9
+      },
+      "page_title": "GitHub - tornikegomareli/Matrix: Fly through Matrix, A 3D browser world created with Claude Fable 5.2 as an experiment · GitHub",
+      "bytes": 97957
+    },
+    {
+      "slug": "x-ray-mirror-ab1d1375",
+      "title": "X-Ray Mirror",
+      "status": "ok",
+      "screenshot": "media/screenshots/x-ray-mirror-ab1d1375.jpg",
+      "capture_url": "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+      "attempts": [
+        {
+          "url": "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "GitHub - Hashem-Al-Ghaili/xray-mirror: Live webcam X-ray mirror: see the skull, brain and muscles inside your head. Built with Claude Fable 5.2. · GitHub"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:33Z",
+      "final_url": "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 92237,
+        "avg": [
+          228.3,
+          228.6,
+          228.7
+        ],
+        "var": 11998.3
+      },
+      "page_title": "GitHub - Hashem-Al-Ghaili/xray-mirror: Live webcam X-ray mirror: see the skull, brain and muscles inside your head. Built with Claude Fable 5.2. · GitHub",
+      "bytes": 92270
+    },
+    {
+      "slug": "simon-willison-用-fable-5-2-做扬克斯机甲三维动画-7d140e19",
+      "title": "Simon Willison 用 Fable 5.2 做扬克斯机甲三维动画",
+      "status": "ok",
+      "screenshot": "media/screenshots/simon-willison-用-fable-5-2-做扬克斯机甲三维动画-7d140e19.jpg",
+      "capture_url": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
+      "attempts": [
+        {
+          "url": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Tool: Yonkers Rises"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:35Z",
+      "final_url": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 109221,
+        "avg": [
+          229.6,
+          228.6,
+          231.8
+        ],
+        "var": 5324.6
+      },
+      "page_title": "Tool: Yonkers Rises",
+      "bytes": 109221
+    },
+    {
+      "slug": "justin-schroeder-称-fable-5-2-一次提示做出无外部资产的场景-f9e6f124",
+      "title": "Justin Schroeder 称 Fable 5.2 一次提示做出无外部资产的场景",
+      "status": "ok",
+      "screenshot": "media/screenshots/justin-schroeder-称-fable-5-2-一次提示做出无外部资产的场景-f9e6f124.jpg",
+      "capture_url": "https://x.com/jpschroeder/status/2120274979614851145",
+      "attempts": [
+        {
+          "url": "https://x.com/jpschroeder/status/2120274979614851145",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Justin Schroeder：“Fable 5.2 made this without blender, without CAD software, without a game engine, without music files or models, without external assets, all from a single p"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:39Z",
+      "final_url": "https://x.com/jpschroeder/status/2120274979614851145",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 99956,
+        "avg": [
+          219.5,
+          217.5,
+          216.3
+        ],
+        "var": 14765.9
+      },
+      "page_title": "X 上的 Justin Schroeder：“Fable 5.2 made this without blender, without CAD software, without a game engine, without music files or models, without external assets, all from a single p",
+      "bytes": 109889
+    },
+    {
+      "slug": "how-to-build-a-voice-agent-with-claude-code-and-claude-fable-5-2-aeef7b44",
+      "title": "How to Build a Voice Agent with Claude Code and Claude Fable 5.2",
+      "status": "ok",
+      "screenshot": "media/screenshots/how-to-build-a-voice-agent-with-claude-code-and-claude-fable-5-2-aeef7b44.jpg",
+      "capture_url": "https://www.retellai.com/blog/claude-code-voice-agent-fable-5-2",
+      "attempts": [
+        {
+          "url": "https://www.retellai.com/blog/claude-code-voice-agent-fable-5-2",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Build a Voice Agent with Claude Code + Fable 5.2 | Retell AI"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:45Z",
+      "final_url": "https://www.retellai.com/blog/claude-code-voice-agent-fable-5-2",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 89181,
+        "avg": [
+          208.7,
+          220.7,
+          247.1
+        ],
+        "var": 6642.4
+      },
+      "page_title": "Build a Voice Agent with Claude Code + Fable 5.2 | Retell AI",
+      "bytes": 89167
+    },
+    {
+      "slug": "fable-5-2-首发测评-我用-fable-5-2-建了一座北京城-168e6c12",
+      "title": "Fable 5.2 首发测评：我用 Fable 5.2 建了一座北京城",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-首发测评-我用-fable-5-2-建了一座北京城-168e6c12.jpg",
+      "capture_url": "https://www.bilibili.com/video/BV1vDWM6CEz5",
+      "attempts": [
+        {
+          "url": "https://www.bilibili.com/video/BV1vDWM6CEz5",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2首发测评：我用Fable5.2建了一座北京城_哔哩哔哩bilibili"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:57Z",
+      "final_url": "https://www.bilibili.com/zh-Hans/video/BV1vDWM6CEz5/",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 64589,
+        "avg": [
+          141.7,
+          141.8,
+          142.4
+        ],
+        "var": 41824.4
+      },
+      "page_title": "Fable 5.2首发测评：我用Fable5.2建了一座北京城_哔哩哔哩bilibili",
+      "bytes": 115594
+    },
+    {
+      "slug": "fable-5-2-vs-opus-5-5-who-made-the-better-minecraft-natural-disaster-mod-b603f70a",
+      "title": "Fable 5.2 vs Opus 5.5 Who Made The Better Minecraft Natural Disaster Mod? ",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-vs-opus-5-5-who-made-the-better-minecraft-natural-disaster-mod-b603f70a.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=Yy8QYI1UwRM",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=Yy8QYI1UwRM",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2 vs Opus 5.5 Who Made The Better Minecraft Natural Disaster Mod? - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:04Z",
+      "final_url": "https://www.youtube.com/watch?v=Yy8QYI1UwRM",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 131148,
+        "avg": [
+          144.2,
+          145.4,
+          148.6
+        ],
+        "var": 20915.2
+      },
+      "page_title": "Fable 5.2 vs Opus 5.5 Who Made The Better Minecraft Natural Disaster Mod? - YouTube",
+      "bytes": 131148
+    },
+    {
+      "slug": "fable-5-2-beats-every-frontier-model-in-blender-c173920f",
+      "title": "Fable 5.2 Beats every Frontier model in Blender!",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-beats-every-frontier-model-in-blender-c173920f.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=Pzni9r49_hY",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=Pzni9r49_hY",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2 Beats every Frontier model in Blender! - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:26Z",
+      "final_url": "https://www.youtube.com/watch?v=Pzni9r49_hY",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 121795,
+        "avg": [
+          127.5,
+          124.9,
+          123.5
+        ],
+        "var": 31087.8
+      },
+      "page_title": "Fable 5.2 Beats every Frontier model in Blender! - YouTube",
+      "bytes": 150795
+    },
+    {
+      "slug": "claude-fable-5-2-vs-opus-5-5-make-a-3d-animated-video-from-scratch-9a0056d4",
+      "title": "Claude Fable 5.2 vs Opus 5.5 Make a 3D Animated Video From Scratch",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-vs-opus-5-5-make-a-3d-animated-video-from-scratch-9a0056d4.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=b6Va2Rmh1SQ",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=b6Va2Rmh1SQ",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 vs Opus 5.5 Make a 3D Animated Video From Scratch - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:48Z",
+      "final_url": "https://www.youtube.com/watch?v=b6Va2Rmh1SQ",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 130344,
+        "avg": [
+          172.8,
+          168.7,
+          164.7
+        ],
+        "var": 18664.3
+      },
+      "page_title": "Claude Fable 5.2 vs Opus 5.5 Make a 3D Animated Video From Scratch - YouTube",
+      "bytes": 148598
+    },
+    {
+      "slug": "claude-fable-5-2-is-getting-ridiculous-i-tested-it-b22a33b5",
+      "title": "Claude Fable 5.2 Is Getting Ridiculous. I Tested It.",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-is-getting-ridiculous-i-tested-it-b22a33b5.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=Hcu2-7zXKic",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=Hcu2-7zXKic",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 Is Getting Ridiculous. I Tested It. - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:10Z",
+      "final_url": "https://www.youtube.com/watch?v=Hcu2-7zXKic",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 139516,
+        "avg": [
+          128.7,
+          122.3,
+          123.2
+        ],
+        "var": 32563.3
+      },
+      "page_title": "Claude Fable 5.2 Is Getting Ridiculous. I Tested It. - YouTube",
+      "bytes": 139516
+    },
+    {
+      "slug": "anthropic-转发-kevin-ngo-用代码逐个细胞器搭出的三维细胞-dc83bb20",
+      "title": "Anthropic 转发 Kevin Ngo 用代码逐个细胞器搭出的三维细胞",
+      "status": "ok",
+      "screenshot": "media/screenshots/anthropic-转发-kevin-ngo-用代码逐个细胞器搭出的三维细胞-dc83bb20.jpg",
+      "capture_url": "https://x.com/claudeai/status/2120174844822298730",
+      "attempts": [
+        {
+          "url": "https://x.com/claudeai/status/2120174844822298730",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Claude：“A thread of early experiments with Claude Fable 5.2: A 3D model of a cell, built entirely from code one organelle at a time. Built by @kevin_t_ngo.” / X"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:32Z",
+      "final_url": "https://x.com/claudeai/status/2120174844822298730",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 112643,
+        "avg": [
+          238.3,
+          235.5,
+          238.0
+        ],
+        "var": 4118.4
+      },
+      "page_title": "X 上的 Claude：“A thread of early experiments with Claude Fable 5.2: A 3D model of a cell, built entirely from code one organelle at a time. Built by @kevin_t_ngo.” / X",
+      "bytes": 112638
+    },
+    {
+      "slug": "从空文件夹出发-fable-5-2-协调千余子代理做出可启动的原型操作系统-b00e5481",
+      "title": "从空文件夹出发，Fable 5.2 协调千余子代理做出可启动的原型操作系统",
+      "status": "ok",
+      "screenshot": "media/screenshots/从空文件夹出发-fable-5-2-协调千余子代理做出可启动的原型操作系统-b00e5481.jpg",
+      "capture_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "attempts": [
+        {
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:36Z",
+      "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 58532,
+        "avg": [
+          33.0,
+          29.8,
+          30.4
+        ],
+        "var": 5378.4
+      },
+      "page_title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic",
+      "bytes": 57017
+    },
+    {
+      "slug": "claude-dev-演示-fable-5-2-把街巷照片写成绘图程序逐层画完-dd8ce6ac",
+      "title": "claude.dev 演示：Fable 5.2 把街巷照片写成绘图程序逐层画完",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-dev-演示-fable-5-2-把街巷照片写成绘图程序逐层画完-dd8ce6ac.jpg",
+      "capture_url": "https://claude.dev/blog/which-claude-model-should-you-build-with/",
+      "attempts": [
+        {
+          "url": "https://claude.dev/blog/which-claude-model-should-you-build-with/",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku / claude.dev Blog"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:44Z",
+      "final_url": "https://claude.dev/blog/which-claude-model-should-you-build-with/",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 72121,
+        "avg": [
+          243.7,
+          242.3,
+          238.1
+        ],
+        "var": 1227.0
+      },
+      "page_title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku / claude.dev Blog",
+      "bytes": 72121
+    },
+    {
+      "slug": "so-i-ve-had-fable-5-2-for-a-month-now-b6f09b88",
+      "title": "So I've had Fable 5.2 for a month now...",
+      "status": "ok",
+      "screenshot": "media/screenshots/so-i-ve-had-fable-5-2-for-a-month-now-b6f09b88.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=1N3Sk4oWxlI",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=1N3Sk4oWxlI",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "So I've had Fable 5.2 for a month now... - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:51Z",
+      "final_url": "https://www.youtube.com/watch?v=1N3Sk4oWxlI",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 130061,
+        "avg": [
+          183.3,
+          179.5,
+          175.3
+        ],
+        "var": 14062.5
+      },
+      "page_title": "So I've had Fable 5.2 for a month now... - YouTube",
+      "bytes": 169513
+    },
+    {
+      "slug": "peter-yang-用-fable-5-2-做可浏览器游玩的-turbo-tails-卡丁车-14335cc0",
+      "title": "Peter Yang 用 Fable 5.2 做可浏览器游玩的 Turbo Tails 卡丁车",
+      "status": "ok",
+      "screenshot": "media/screenshots/peter-yang-用-fable-5-2-做可浏览器游玩的-turbo-tails-卡丁车-14335cc0.jpg",
+      "capture_url": "https://x.com/petergyang/status/2119901658394358005",
+      "attempts": [
+        {
+          "url": "https://x.com/petergyang/status/2119901658394358005",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Peter Yang：“Here's my new 3D kart racer game I built with @claudeai Fable 5.2: → It runs directly in your browser → 6 racers with drifting, ramps, and items → Supports both si"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:12Z",
+      "final_url": "https://x.com/petergyang/status/2119901658394358005",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 108425,
+        "avg": [
+          228.8,
+          235.3,
+          237.9
+        ],
+        "var": 5055.9
+      },
+      "page_title": "X 上的 Peter Yang：“Here's my new 3D kart racer game I built with @claudeai Fable 5.2: → It runs directly in your browser → 6 racers with drifting, ramps, and items → Supports both si",
+      "bytes": 108171
+    },
+    {
+      "slug": "mathias-chapelon-用-fable-5-2-十分钟做出-weespy-产品片-ab0835fa",
+      "title": "Mathias Chapelon 用 Fable 5.2 十分钟做出 weespy 产品片",
+      "status": "ok",
+      "screenshot": "media/screenshots/mathias-chapelon-用-fable-5-2-十分钟做出-weespy-产品片-ab0835fa.jpg",
+      "capture_url": "https://x.com/mathiaschpl/status/2119878412181676283",
+      "attempts": [
+        {
+          "url": "https://x.com/mathiaschpl/status/2119878412181676283",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Mathias Chapelon：“Fable 5.2 did this in 10 minutes 😳 this is insanee” / X"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:16Z",
+      "final_url": "https://x.com/mathiaschpl/status/2119878412181676283",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 101282,
+        "avg": [
+          227.0,
+          228.2,
+          226.3
+        ],
+        "var": 8164.1
+      },
+      "page_title": "X 上的 Mathias Chapelon：“Fable 5.2 did this in 10 minutes 😳 this is insanee” / X",
+      "bytes": 101282
+    },
+    {
+      "slug": "imc-称-fable-5-2-在四道已完成的量化研究题中有三道刷新最好成绩-13c8d735",
+      "title": "IMC 称 Fable 5.2 在四道已完成的量化研究题中有三道刷新最好成绩",
+      "status": "ok",
+      "screenshot": "media/screenshots/imc-称-fable-5-2-在四道已完成的量化研究题中有三道刷新最好成绩-13c8d735.jpg",
+      "capture_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "attempts": [
+        {
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "ok": true,
+          "cached": true
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:20Z",
+      "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "shared_from_url_cache": true,
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 58532,
+        "avg": [
+          33.0,
+          29.8,
+          30.4
+        ],
+        "var": 5378.4
+      },
+      "bytes": 55917
+    },
+    {
+      "slug": "fundamental-research-labs-用-fable-5-2-从-10-k-填预测模型并核对加总错误-4447c9ec",
+      "title": "Fundamental Research Labs 用 Fable 5.2 从 10-K 填预测模型并核对加总错误",
+      "status": "ok",
+      "screenshot": "media/screenshots/fundamental-research-labs-用-fable-5-2-从-10-k-填预测模型并核对加总错误-4447c9ec.jpg",
+      "capture_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "attempts": [
+        {
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "ok": true,
+          "cached": true
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:20Z",
+      "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "shared_from_url_cache": true,
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 58532,
+        "avg": [
+          33.0,
+          29.8,
+          30.4
+        ],
+        "var": 5378.4
+      },
+      "bytes": 57017
+    },
+    {
+      "slug": "fable-5-2-is-incredible-my-live-reactions-to-the-games-it-built-b4c088db",
+      "title": "Fable 5.2 is Incredible - My Live Reactions To The Games it Built",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-is-incredible-my-live-reactions-to-the-games-it-built-b4c088db.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=RnE_Rla6GTo",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=RnE_Rla6GTo",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2 is Incredible - My Live Reactions To The Games it Built - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:20Z",
+      "final_url": "https://www.youtube.com/watch?v=RnE_Rla6GTo",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 234821,
+        "avg": [
+          169.4,
+          164.3,
+          149.9
+        ],
+        "var": 19787.9
+      },
+      "page_title": "Fable 5.2 is Incredible - My Live Reactions To The Games it Built - YouTube",
+      "bytes": 234821
+    },
+    {
+      "slug": "claude-fable-5-2-首发测评-20-美元从零写出操作系统-对比-opus-5-5-mia-码上-ai-33c5bdea",
+      "title": "Claude Fable 5.2 首发测评：20 美元从零写出操作系统，对比 Opus 5.5｜Mia 码上 AI",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-首发测评-20-美元从零写出操作系统-对比-opus-5-5-mia-码上-ai-33c5bdea.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=ABWIr61GjVc",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=ABWIr61GjVc",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 首发测评：20 美元从零写出操作系统，对比 Opus 5.5｜Mia 码上 AI - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:42Z",
+      "final_url": "https://www.youtube.com/watch?v=ABWIr61GjVc",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 138630,
+        "avg": [
+          188.7,
+          183.3,
+          181.2
+        ],
+        "var": 18363.6
+      },
+      "page_title": "Claude Fable 5.2 首发测评：20 美元从零写出操作系统，对比 Opus 5.5｜Mia 码上 AI - YouTube",
+      "bytes": 146239
+    },
+    {
+      "slug": "claude-fable-5-2-deep-dive-real-builds-benchmarks-costs-28304029",
+      "title": "Claude Fable 5.2 Deep Dive: Real Builds, Benchmarks & Costs",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-deep-dive-real-builds-benchmarks-costs-28304029.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=2_WXyIKkI7I",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=2_WXyIKkI7I",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 Deep Dive: Real Builds, Benchmarks & Costs - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:25:03Z",
+      "final_url": "https://www.youtube.com/watch?v=2_WXyIKkI7I",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 176434,
+        "avg": [
+          151.9,
+          143.3,
+          133.7
+        ],
+        "var": 28328.2
+      },
+      "page_title": "Claude Fable 5.2 Deep Dive: Real Builds, Benchmarks & Costs - YouTube",
+      "bytes": 163229
+    },
+    {
+      "slug": "anthropic-工程师用较早版本-fable-5-2-把关键生产服务从-python-迁到-rust-91e36df0",
+      "title": "Anthropic 工程师用较早版本 Fable 5.2 把关键生产服务从 Python 迁到 Rust",
+      "status": "ok",
+      "screenshot": "media/screenshots/anthropic-工程师用较早版本-fable-5-2-把关键生产服务从-python-迁到-rust-91e36df0.jpg",
+      "capture_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "attempts": [
+        {
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "ok": true,
+          "cached": true
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:25:06Z",
+      "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "shared_from_url_cache": true,
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 58532,
+        "avg": [
+          33.0,
+          29.8,
+          30.4
+        ],
+        "var": 5378.4
+      },
+      "bytes": 58532
+    },
+    {
+      "slug": "brasa-75399a56",
+      "title": "BRASA",
+      "status": "failed",
+      "screenshot": null,
+      "capture_url": null,
+      "attempts": [
+        {
+          "url": "https://fzf-dev.itch.io/brasa",
+          "ok": false,
+          "reason": "blocked:http-429",
+          "status": 429,
+          "title": "429 Too Many Requests"
+        }
+      ],
+      "reason": "blocked:http-429",
+      "captured_at": "2026-12-21T03:30:27Z",
+      "bytes": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "fable-5-2-made-a-avengers-mod-in-minecraft-ed7d964d",
+  "title": "Roch Dev 让 Fable 5.2 做《复联》主题 Minecraft 模组",
+  "dek": "作者要求 Fable 5.2 按 2012 年电影做复仇者联盟模组：六名英雄带上电影能力，洛基作为首领。视频按角色分段展示，最后还有与 Opus 5.5 的对照。",
+  "overview": "视频《Fable 5.2 Made a Avengers Mod in Minecraft》由 Roch Dev 发布。简介说，他请新的 Fable 5.2 做最好的 Minecraft 复仇者联盟模组，依据是 2012 年的电影：六名复仇者都要有电影里的能力，洛基作为首领。抓取时片长 931 秒，约 1.7 万次观看，发布日期为 2026-11-14。简介还给出 CurseForge 模组页。",
+  "background": "章节从开始制作、完成，依次展示钢铁侠、美国队长、雷神、浩克、黑寡妇、鹰眼、洛基首领战、钢铁侠对洛基，最后是 Fable 5.2 与 Opus 5.5 对照。简介同时推广作者的 Minecraft 技能社群。",
+  "what_was_built": "公开结果是一个可在 CurseForge 查看的模组，主题是纽约之战。视频按六名英雄和洛基战分段。简介没有写出 Minecraft 版本、加载器或模组是否完整可下载安装，这些要到 CurseForge 页核对。本次没有打开 CurseForge。",
+  "tools_and_models": "简介点名 Fable 5.2 和 Minecraft，对照段点名 Opus 5.5。没有写明使用哪个模组开发工具或代理环境。",
+  "process_steps": [
+    "向 Fable 5.2 提出按 2012 年电影做复仇者模组的要求。",
+    "模型完成后，按英雄逐个展示能力。",
+    "展示洛基首领战，以及钢铁侠对洛基。",
+    "最后比较 Fable 5.2 与 Opus 5.5。"
+  ],
+  "prompt_or_method_notes": "简介只保留了任务目标：六名英雄的电影能力，加上洛基首领。完整提示词没有公开。对照段的规则和胜负也没有写在简介里。",
+  "result": "公开结果是一条模组演示视频和一个 CurseForge 链接。简介没有宣布对照胜负。",
+  "limitations": "字幕抓取为 0 字。没有安装模组，就不能核对能力是否按简介实现。社群推广与模组演示需要分开看。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Vu-0vB5rMvE 。模组页写在简介中的 CurseForge 链接。",
+  "who_its_for": "适合想看 Fable 5.2 做角色能力型 Minecraft 模组的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿没有把评论里的评价写成作者结论。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Vu-0vB5rMvE",
+    "https://www.curseforge.com/minecraft/mc-mods/the-avengers-battle-of-new-york"
+  ],
+  "unknowns": [
+    "完整提示词和开发环境。",
+    "Minecraft 版本与加载器，简介没有写。",
+    "与 Opus 5.5 对照的规则和结果。",
+    "本次没有安装模组，也没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

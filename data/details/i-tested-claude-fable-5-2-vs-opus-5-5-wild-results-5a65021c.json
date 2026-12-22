@@ -1,0 +1,35 @@
+{
+  "slug": "i-tested-claude-fable-5-2-vs-opus-5-5-wild-results-5a65021c",
+  "title": "Brock Mesarich 用同一提示让 Fable 5.2 和 Opus 5.5 做网站、三维游戏和短片剪辑",
+  "dek": "视频简介写两边拿到完全相同的提示，做三项真实测试，并会给出每次运行的费用和耗时。具体数字在视频里，简介没有写出。",
+  "overview": "Brock Mesarich 的视频标题是 I Tested Claude Fable 5.2 vs Opus 5.5 (WILD RESULTS)。简介写他要回答新模型是否值得按纸面价格付双倍。三项测试是：完整的发布网站、超写实三维游戏，以及剪辑他自己的一条短视频。",
+  "background": "作者写 Fable 纸面价格是两倍。他预告有一项结果出乎他此前测试的预料，最终费用拆解也和他按两倍价格的预期不同。",
+  "what_was_built": "公开简介能确认三项成品类型。网站、游戏和剪辑的具体内容，简介没有展开。章节显示网站测试后还有用 Hostinger 上线的一段。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Hostinger（简介中的赞助链接）"
+  ],
+  "process_steps": [
+    "先说明测试怎么做。",
+    "第一项：两边做网站，并比较费用和时间。",
+    "第二项：两边做三维游戏，并比较费用和时间。",
+    "第三项：两边剪辑短视频，并比较费用和时间。",
+    "最后给出总费用、并排回顾和作者结论。"
+  ],
+  "prompt_or_method_notes": "简介说使用完全相同的提示，但没有贴出提示原文。",
+  "result": "视频已公开。本次没有观看成片，因此不能转述费用、耗时或哪一项让作者意外。",
+  "limitations": "关键数字不在简介里。赞助链接不能当成测试方法的一部分。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=AQWgE5LWQ4A 。",
+  "who_its_for": "想看同一提示下网站、游戏和剪辑三项对照的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=AQWgE5LWQ4A"
+  ],
+  "unknowns": [
+    "三项测试的费用和耗时。",
+    "作者最终更推荐哪一个模型。",
+    "提示词原文和游戏内容。"
+  ],
+  "detail_level": "medium"
+}

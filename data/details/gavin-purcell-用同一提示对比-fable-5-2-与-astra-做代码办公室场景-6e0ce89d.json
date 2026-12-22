@@ -1,0 +1,35 @@
+{
+  "slug": "gavin-purcell-用同一提示对比-fable-5-2-与-astra-做代码办公室场景-6e0ce89d",
+  "title": "Gavin Purcell 用同一提示对比 Fable 5.2 与 Astra 做代码办公室场景",
+  "dek": "作者给 Astra 6.2 和 Fable 5.2 同一条提示，要求只用代码做事情很多的办公室场景，并让子代理自评后再展示。",
+  "overview": "2026-11-17/18，Gavin Purcell 发布第一次 Astra 6.2 对 Fable 5.2 的创意测试。两边拿到同一条较具体的提示。他认为 Fable 5.2 的结果更好，也更贴近他要的东西；Astra 的结果仍然有趣。",
+  "background": "作者自称对 AI 很熟。提示要求场景复杂、事情很多，并尽量让他吃惊；最好是动画，且在完全满意前不要展示。",
+  "what_was_built": "两个用代码做的办公室场景。作者把 Astra 放在左边，Fable 放在右边，并附两段视频。后续回复写两边给自己作品起的名字：Astra 是 night migration，Fable 是 hold still。",
+  "tools_and_models": [
+    "Astra 6.2",
+    "Fable 5.2",
+    "子代理反馈"
+  ],
+  "process_steps": [
+    "作者准备一条要求只用代码做复杂办公室场景的提示，并要求用子代理给反馈再改进。",
+    "两边都在不到十分钟内完成。",
+    "Astra 的第一版看起来像网站、比较平淡，作者又推了一次。",
+    "Fable 5.2 是一次生成。",
+    "作者并排发布结果，并让两边用自己的话描述作品。"
+  ],
+  "prompt_or_method_notes": "提示要求只用代码、事情很多、子代理反馈、满意后再展示，并允许使用 /goal。作者写明 Astra 不是第一次结果，Fable 是 one-shot。",
+  "result": "作者个人判断 Fable 5.2 更好。两边都很快。Astra 视频约 89 秒，Fable 视频约 182 秒。",
+  "limitations": "这是作者观感，不是盲测。没有费用、代码仓库或第三方复测。本次未逐帧比较两段视频。",
+  "how_to_try": "阅读 https://x.com/gavinpurcell/status/2122790881413763380 并观看帖内两段视频。",
+  "who_its_for": "想看同一条创意提示下两个模型成品差异的人。",
+  "source_notes": "依据原帖、作者回复和视频元数据。没有打开可交互成品。",
+  "sources": [
+    "https://x.com/gavinpurcell/status/2122790881413763380"
+  ],
+  "unknowns": [
+    "两边实际费用和 token。",
+    "使用的具体产品界面和 effort。",
+    "是否有公开可运行的成品链接。"
+  ],
+  "detail_level": "high"
+}

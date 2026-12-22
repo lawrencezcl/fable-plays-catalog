@@ -1,0 +1,30 @@
+{
+  "slug": "同一作者用-fable-5-2-做的多项目仓库-9bb65adc",
+  "title": "h4ni0 的 Fable 5.2 多项目仓库",
+  "dek": "仓库简介写这些项目用 Claude Fable 5.2 建成。首页列出十三个文件夹，没有 README。",
+  "overview": "GitHub 仓库 h4ni0/fable-5.2-projects 的 About 是 Projects built with Claude Fable 5.2。抓取时可见 1 次提交、37 个星标、15 个 fork。语言比例包括 TypeScript、JavaScript、Kotlin、Rust、Python 和 GDScript。",
+  "background": "这是同一作者把多份作品放在一处的集合。raw README 返回 404。",
+  "what_was_built": "首页文件夹名为 ai-video-editor、detailed-capture、fpv-drone、hyperreal-fps-range、mechanical-invention-workshop、minecraft-single-html、multiplayer-racing、plane-game、pocket-3d-scanner、procedural-world-editor、web-design-5、web-design-arabic、world-intelligence-map。各项目完成度首页没有逐项说明。",
+  "tools_and_models": [
+    "Claude Fable 5.2（仅仓库简介写明）"
+  ],
+  "process_steps": [
+    "作者把多份项目放进同一仓库。",
+    "唯一一次提交的说明是 Publish Fable 5.2 project collection。"
+  ],
+  "prompt_or_method_notes": "没有提示词、耗时或费用。文件夹名只能说明作者给项目起的名字，不能据此描述内部实现。",
+  "result": "仓库公开可浏览。本次没有进入各子目录核对每个项目是否可运行。",
+  "limitations": "没有 README。minecraft-single-html 只保留文件夹名，不展开内容。没有试玩地址。",
+  "how_to_try": "打开 https://github.com/h4ni0/fable-5.2-projects 。",
+  "who_its_for": "想看同一作者用 Fable 5.2 覆盖多少种项目类型的人。",
+  "source_notes": "依据仓库首页、About 和语言统计。README 不存在。",
+  "sources": [
+    "https://github.com/h4ni0/fable-5.2-projects"
+  ],
+  "unknowns": [
+    "各子项目是否可运行。",
+    "提示词、时间和费用。",
+    "作者是否还用了其他模型。"
+  ],
+  "detail_level": "low"
+}

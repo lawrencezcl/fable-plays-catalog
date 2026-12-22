@@ -1,0 +1,34 @@
+{
+  "slug": "gpt-6-3-astra-destroys-fable-5-2-in-blender-b8fb696d",
+  "title": "同一套八场卡通：GPT-6.3 Astra 与 Fable 5.2 在 Blender 里对照",
+  "dek": "Code Bear 让两个模型从同一份空 Blender 文件出发，按同一组八个 brief 做卡通。日志写 Astra 约 88 分钟、297 次调用，Fable 约 160 分钟、194 次调用。两张记分卡分别是 8 比 0 和 7 比 1。",
+  "overview": "视频标题是 GPT-6.3 Astra Destroys Fable 5.2 in Blender。简介写：Fable 5.2 和 GPT-6.3 Astra 各自在 Blender 里做同一部八场卡通，从一个人出门跑步，到一辆巴士撞上他的卡车。双方 brief 相同，空文件相同，没有素材库，也没有模型生成器。画面全部由 Blender Python 建成。",
+  "background": "作者把比较做成八轮，每轮建立在上一轮之上。章节依次是规则、跑步的人、世界、卡车、门把手、特技、花、双方上车、巴士、Astra 为何获胜，以及两张记分卡。",
+  "what_was_built": "公开文字确认的是两套八场 Blender 卡通，而不是一个可玩游戏。故事线从跑步开始，经过世界、卡车、门把手、特技和花，最后双方上车，巴士撞上卡车。",
+  "tools_and_models": "两边都用 Blender 5.3.1，机器是 M3 Pro MacBook Pro（36 GB），EEVEE，24 fps。同一个 Blender MCP 服务器，素材库和三维生成器关闭。Astra 跑在 Codex CLI，能直接发送代码并取回图片。Fable 5.2 作为 Claude Code 代理，用一条小命令接到同一座桥，并打开 Blender 存下的图片。",
+  "process_steps": [
+    "固定共同条件：同一台机器、同一 Blender 版本、同一 MCP、关闭素材库和生成器、同一组八个 brief。",
+    "Astra 在 Codex CLI 中直接收发代码和图片；Fable 在 Claude Code 中通过命令桥接并打开已保存图片。",
+    "八轮依次推进：跑步的人、世界、卡车、门把手、特技、花、双方上车、巴士。",
+    "作者从日志统计总时长和 Blender 调用次数。",
+    "Fable 写了各轮评语，结果 Astra 8、Fable 0。",
+    "Astra 检查脚本，只根据书面报告把第 7 轮判给 Fable，结果 Astra 7、Fable 1。",
+    "评语文件把第 2、5、7、8 轮标为接近。"
+  ],
+  "prompt_or_method_notes": "作者写了两处需要知道的公平性说明。第一，双方被要求每轮大约 15 分钟时，Fable 已经做到第一轮中途，而 Astra 从一开始就有这条说明。第二，第 6 轮 Fable 先收到多了一行的 brief，大约一分钟后才发出正确 brief，并注明忽略第一份。简介没有贴出八个 brief 全文。",
+  "result": "作者给出的数字是：Astra 总计约 88 分钟、297 次 Blender 调用；Fable 总计约 160 分钟、194 次调用。Fable 在第 2、3 轮更快。记分卡上 Astra 领先。这些都是作者根据自己日志和互评写出的结果，本次没有重跑。",
+  "limitations": "标题已经站在 Astra 一边。互评由两个参赛模型自己完成，不是第三方盲评。15 分钟目标和第 6 轮 brief 事故会影响公平性，作者自己也写了。没有观看成片核对画面。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=cXk4tKwxXYM 。简介没有给出工程文件或提示词仓库。",
+  "who_its_for": "适合想看两个编程模型如何在无窗口 Blender 里做连续分镜卡通的人。它不是某个可玩游戏的制作记录。",
+  "source_notes": "规则、日志数字、记分卡和公平性说明都来自视频简介。没有观看八轮画面。",
+  "sources": [
+    "https://www.youtube.com/watch?v=cXk4tKwxXYM"
+  ],
+  "unknowns": [
+    "八个 brief 的全文没有贴在简介里。",
+    "每轮具体画面差异要看视频。",
+    "费用没有写。",
+    "本次没有重跑同一套 brief。"
+  ],
+  "detail_level": "source-read"
+}

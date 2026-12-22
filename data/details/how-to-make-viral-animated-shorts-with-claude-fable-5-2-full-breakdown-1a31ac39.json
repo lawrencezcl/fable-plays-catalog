@@ -1,0 +1,38 @@
+{
+  "slug": "how-to-make-viral-animated-shorts-with-claude-fable-5-2-full-breakdown-1a31ac39",
+  "title": "kaye.creatives：用普通 Claude 对话和 Higgsfield MCP 做火柴人短片",
+  "dek": "作者说，她用常规 Claude 对话窗口、Fable 5.2 和 Higgsfield MCP 做正在流行的火柴人 Shorts。先比较三种常见做法，再把同一个故事从 2D 做到 3D。",
+  "overview": "视频约 14 分半。说明强调不用 Blender、不用 Claude Code、不用剪辑软件，也不用自己写提示。作者自称做 AI 内容一年多，并认为 Gemini Omni Flash 是这种风格里又好又便宜的视频模型。她还讲创作者靠这类视频赚钱的三种方式。",
+  "background": "说明把这类动画短片说成当时很好做的无脸内容形式。提示和免费技能放在 Higgsfield 链接里。",
+  "what_was_built": "一支方法拆解视频：先做 2D 火柴人短片，再把同一故事升级到完整 3D。",
+  "tools_and_models": [
+    "Claude Fable 5.2 对话窗口",
+    "Higgsfield MCP",
+    "作者提到的 Gemini Omni Flash"
+  ],
+  "process_steps": [
+    "先比较三种流行做法。",
+    "在对话里做 2D 火柴人短片。",
+    "再用 Fable 5.2 把同一故事做成 3D。",
+    "最后谈费用和变现。说明里的具体积分数字被写成占位符，没有给出。"
+  ],
+  "prompt_or_method_notes": "说明声称零提示，实际流程仍依赖技能和 MCP。本次没有字幕。",
+  "result": "公开结果是教程视频和它指向的技能链接。",
+  "limitations": "费用数字在说明里缺失。没有成片源文件。",
+  "how_to_try": "https://www.youtube.com/watch?v=_7Qx019FaRA",
+  "who_its_for": "想用对话而不是代码环境做动画短片的创作者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=_7Qx019FaRA",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "完整步骤口播。",
+    "实际花费。",
+    "三种做法各自的失败点。"
+  ],
+  "detail_level": "medium"
+}

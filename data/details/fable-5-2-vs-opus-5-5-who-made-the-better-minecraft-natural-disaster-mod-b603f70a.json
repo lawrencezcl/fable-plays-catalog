@@ -1,0 +1,35 @@
+{
+  "slug": "fable-5-2-vs-opus-5-5-who-made-the-better-minecraft-natural-disaster-mod-b603f70a",
+  "title": "SlashTest 对照 Fable Disasters 与 Opus 5.5 的 Dynamic Disasters",
+  "dek": "视频简介写 Fable 5.2 从零做了自己的 Minecraft 自然灾害模组，再和作者先前用 Opus 5.5 Extra 做的灾难模组对照。两边都涉及龙卷风、海啸、洪水、风暴云、闪电和雷达。",
+  "overview": "SlashTest 的视频标题是 Fable 5.2 vs Opus 5.5 Who Made The Better Minecraft Natural Disaster Mod?。简介列出测试项：体积风暴云和超级单体；锥形、绳状、多涡和雨包龙卷风；传奇龙卷风 El Reno 2011 和 1925 年三州龙卷风；带波列、回卷和积水的海啸；洪水里的 TNT 和淹没石屋；闪电、夜间龙卷风和动物逃离风暴；以及并排的多普勒天气雷达。",
+  "background": "作者写 Opus 5.5 Ultra 的录像卡顿太严重，不能用，所以 Ultra 只以截图出现。简介还写如果视频达到 1000 赞，就会发布模组。",
+  "what_was_built": "简介点名两边模组：Dynamic Disasters，用 Claude Opus 5.5 Extra 制作；Fable Disasters，用 Claude Fable 5.2 制作，环境是 Minecraft 26.3 和 NeoForge。另有 CurseForge 上的 Opus Ultra 龙卷风天气模组链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5 Extra，以及只以截图出现的 Ultra",
+    "Minecraft 26.3",
+    "NeoForge"
+  ],
+  "process_steps": [
+    "先展示 Opus 5.5 Extra 的龙卷风、云、El Reno、洪水、海啸，以及 Ultra 的雷达截图。",
+    "再做 Fable 5.2 的第一次测试，并看雷达和缺陷。",
+    "随后复测海啸、火龙卷、锥形龙卷风、El Reno 与风暴云、洪水、TNT、多涡龙卷风，以及三州和绳状龙卷风。",
+    "最后给出结论。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。结论要以视频为准，本次没有看完整成片。",
+  "result": "视频已公开。简介没有写出谁更好。",
+  "limitations": "没有费用和耗时。模组是否已按点赞条件发布，简介当时只写了条件。这些是作者自己的模组实验，不是官方 Minecraft 内容。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Yy8QYI1UwRM 。",
+  "who_its_for": "想看两个 Claude 模型在同一类 Minecraft 天气模组上如何对照的人。",
+  "source_notes": "依据 YouTube 简介和章节。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Yy8QYI1UwRM"
+  ],
+  "unknowns": [
+    "作者最终判定哪边更好。",
+    "提示词、耗时和费用。",
+    "模组是否已经公开发布。"
+  ],
+  "detail_level": "medium"
+}

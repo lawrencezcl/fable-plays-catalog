@@ -1,0 +1,42 @@
+{
+  "slug": "fable-5-2-with-opus-5-5-sub-agents-in-claude-code-setup-c25b44ac",
+  "title": "Claude Code 里让 Fable 主持、子代理改走 Opus 5.5",
+  "dek": "Nitin Rao 按 11 月 13 日查阅的官方文档，整理主会话用 Fable 5.2、子代理默认改到 Opus 5.5 的设置。作者写明自己还没在项目上测过节省。",
+  "overview": "TechAI Insight 文章署名 Nitin Rao，发布和更新都写 2026-11-14。导语说：在 Claude Code 里，子代理默认复制主模型，所以主会话一旦用 Fable 5.2，每个帮手也按 Fable 计价。作者建议主会话留 Fable，用 settings.json 里的 CLAUDE_CODE_SUBAGENT_MODEL=claude-opus-5-5 把子代理送到 Opus 5.5；若要覆盖每一个子代理，再加 CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1。文首写 Fable 需要 Claude Code v2.1.321 及以上，FORCE 从 v2.1.257 起可用。作者列出的 API 输出价是 Fable 每百万 token 40 美元、Opus 20 美元。",
+  "background": "文章明确说，写法来自 Claude Code 子代理和模型配置文档，以及 Anthropic 的 Fable 5.2 定价；这套设置当周在 X 上传播过。作者写：我们还没有在自己的项目上测量节省，请在你自己的项目上测试。",
+  "what_was_built": "这是设置指南，不是某次生成作品。它说明为何子代理影响账单、两分钟设置步骤、FORCE 何时需要、Explore 和 Plan 各自怎么跟模型、划算与否、常见错误，以及何时不必上 Fable。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Claude Code v2.1.321+",
+    "CLAUDE_CODE_SUBAGENT_MODEL",
+    "CLAUDE_CODE_SUBAGENT_MODEL_FORCE"
+  ],
+  "process_steps": [
+    "先更新 Claude Code：运行 claude update，再用 claude --version 确认不低于 v2.1.321。",
+    "主会话选 Fable：/model fable，或 claude --model fable。若选择器提示需要 usage credits，Fable 会记到该计划的额度。",
+    "在 ~/.claude/settings.json 或项目内 .claude/settings.json 的 env 中写入子代理模型和可选的 FORCE。",
+    "重启会话，给一个需要帮手的任务，观察子代理行和用量。",
+    "可用别名 opus；完整 ID claude-opus-5-5 用于钉住版本。",
+    "事后用 /cost 或用量页核对第一笔大任务。"
+  ],
+  "prompt_or_method_notes": "不加 FORCE 时，该变量只是默认。文章给出的选择顺序是：Claude 启动该子代理时传入的模型、子代理文件里的 model 行、CLAUDE_CODE_SUBAGENT_MODEL、主会话模型。因此 model: inherit 的自定义子代理仍会跑 Fable。FORCE=1 会覆盖上述顺序，Explore 也包括在内。若你故意把某个审查子代理钉在 Fable 上，作者建议不要开 FORCE。Explore 在订阅或 Console 且主会话为 Fable 时，已经跑 Opus；在 Bedrock、Google Cloud、Microsoft Foundry 和部分网关上仍留在 Fable。单靠该变量改不了 Explore，FORCE 才能改。Plan 除非 FORCE，否则继承主模型。若要让 Explore 走 Haiku 5.5，可建 .claude/agents/explore.md，name 为 Explore、model 为 haiku。",
+  "result": "作者的结论是：若用 Fable 做长的多步骤任务，这一项设置能让最强模型负责判断，把大量读写交给输出价大约一半的模型。他也提醒，Opus 帮手可能漏掉 Fable 会抓住的问题；数据库迁移、安全修复应留在主会话，或特意钉在 Fable 上。若只做短任务，作者建议全程用 Opus 5.5，不必上 Fable。",
+  "limitations": "作者没有给出自己项目上的实测账单。价格和文档以 2026-11-13/14 查阅为准，之后可能变化。未知或被拦截的模型 ID 会退回主模型，于是仍按 Fable 计价却不容易被发现。文章还建议把 effort 设合理，并链到另一篇 effort 说明，本篇没有展开那套档位实验。",
+  "how_to_try": "阅读 https://techaiinsight.com/claude-code-fable-5-2-opus-5-5-subagents-setup ，按文中顺序更新、选模型、写 env、重启并核对 /cost。",
+  "who_its_for": "已经在 Claude Code 里用 Fable 5.2，并希望子代理不要默认按 Fable 计价的人。",
+  "source_notes": "依据 2026-12-21 打开的 TechAI Insight 正文。节省幅度按作者自己的限定转述，不写成实测。",
+  "sources": [
+    {
+      "url": "https://techaiinsight.com/claude-code-fable-5-2-opus-5-5-subagents-setup",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者自己项目上的真实节省。",
+    "当前 Claude Code 版本是否仍按同一模型选择顺序。",
+    "各云厂商账号上 Explore 的现行默认模型。"
+  ],
+  "detail_level": "high"
+}

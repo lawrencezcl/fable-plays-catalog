@@ -1,0 +1,40 @@
+{
+  "slug": "i-tested-gemini-4-carbon-vs-claude-fable-5-2-to-build-a-game-8e32169e",
+  "title": "Stefan 3D AI：同一份英雄射击简报下对照 Carbon 与 Fable",
+  "dek": "作者给两个模型同一份详细简报，以及 Higgs World、Foley 和 Unity。任务是生成角色、做完整关卡，再组装成可玩的英雄射击。说明写两边都没能一次做出打磨好的游戏。",
+  "overview": "视频约 21 分钟。章节按角色、关卡、整局游戏、费用时间和总结分开。完整简报、概念图和两份模型报告放在 Patreon。",
+  "background": "作者另有 Unity 里做 Fortnite 风格对照、以及 Fable 做三维的旧视频。本片由 Higgsfield 推广。",
+  "what_was_built": "两个模型各自尝试的原创英雄射击，分三个阶段推进。",
+  "tools_and_models": [
+    "Gemini 4 Carbon",
+    "Claude Fable 5.2",
+    "Higgs World",
+    "Foley",
+    "Unity"
+  ],
+  "process_steps": [
+    "先给同一简报和同一组工具。",
+    "分别生成角色。",
+    "分别搭建关卡。",
+    "分别组装可玩游戏。",
+    "最后比较开发时间、token 和费用。"
+  ],
+  "prompt_or_method_notes": "说明明确：两边都没有一次交付打磨完成的游戏。具体分数和费用在视频里，本次没有字幕。",
+  "result": "公开结论停在「都没有一次做成成品」，以及作者比较了时间和成本。",
+  "limitations": "详细报告在 Patreon，公开说明没有数字。",
+  "how_to_try": "https://www.youtube.com/watch?v=_BjMCeHFle0",
+  "who_its_for": "用 Unity 和生成资产做游戏、想看两模型对照的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明和章节。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=_BjMCeHFle0",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "具体费用和时间数字。",
+    "两边最终可玩程度。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "隔着夹丝玻璃按上来的外星人三维场景-d1f3aa5f",
+  "title": "夹丝玻璃后的外星人：Amir Soleimani 用 Fable 5.2 做的 Three.js 场景",
+  "dek": "场景页标题是 Wired Sheet — Visitor，页脚写明用 Fable 5.2 制作。Hacker News 帖把它介绍成隔着夹丝玻璃按上来的外星人。",
+  "overview": "公开场景页能看到 Wired Sheet、Visitor、Fish、Alien 等字样，以及作者的 X 与 GitHub 链接，并写 Built using Fable 5.2。Hacker News 的 Show HN 标题是：一个在 Three.js 里隔着夹丝玻璃按上来的外星人，并点名 Claude Fable 5.2。",
+  "background": "目录把这条记为三维场景展示。公开文字没有制作日志。",
+  "what_was_built": "能核对的是一个可打开的网页三维场景，主题是访客或外星人与夹丝玻璃。页面上的 Fish、Alien 等词暗示可切换对象，但本次没有实际操作确认。",
+  "tools_and_models": [
+    "Claude Fable 5.2（页面与 HN 标题如此写）",
+    "Three.js（HN 标题如此写）"
+  ],
+  "process_steps": [
+    "公开来源没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示词、耗时或费用。",
+  "result": "场景页和 Show HN 帖都可打开。HN 帖当时显示 1 分。",
+  "limitations": "没有源码说明。本次没有长时间操作场景。",
+  "how_to_try": "打开 https://wired-glass.sandcastle.ffmux.com/alien.html 。讨论帖见 https://news.ycombinator.com/item?id=50438714 。",
+  "who_its_for": "想直接看这个夹丝玻璃三维场景的人。",
+  "source_notes": "依据场景页可见文字和 Hacker News 标题。",
+  "sources": [
+    "https://wired-glass.sandcastle.ffmux.com/alien.html",
+    "https://news.ycombinator.com/item?id=50438714"
+  ],
+  "unknowns": [
+    "提示词和制作时长。",
+    "页面上 Fish、Alien 等切换的完整玩法。",
+    "是否开源。"
+  ],
+  "detail_level": "low"
+}

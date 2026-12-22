@@ -1,0 +1,60 @@
+{
+  "slug": "pcbjam-让-fable-5-2-在看不到原板的情况下完成布局布线-534d1264",
+  "title": "PCBJam 盲测：Fable 5.2 能做小块板，密板常常留下未连接",
+  "dek": "PCBJam 把真实电路板去掉铜皮后交给 Fable 5.2，不让它看见原板。他们的结论是：小块业余板能做出可工作的 PCB；不太密的大板也能做；密板它会表示做不完。有合适工具时，结果明显更好。",
+  "overview": "博文《Fable 5.2 vs PCB routing and placing》发布于 2026-11-18。作者写他们想测量 Fable 的能力，于是给模型一块去掉走线、过孔和铺铜的真实板，再和人工结果比较。实验从自家 6 键宏键盘，做到带四个 NVMe 槽的 Raspberry Pi CM4 载板。每轮提示、分数、图片和代理自己的笔记放在公开仓库 PCBJam/blind-pcb-runs，原始输出在 runs-2026-11 发布里。辅助工具 bt 当时还没有开源，但每份 brief 里有它的说明。",
+  "background": "每轮是一个 Docker 容器，内有官方 KiCad 10 镜像、Node 和 Claude Code。代理以 claude -p --model fable 运行，配置目录为空，因此没有上一轮记忆。上网只能经过代理，GitHub 及其镜像、名字里带 pcbjam 的地址、arduino.cc 和 Kitspace 被拒绝，因为原板就放在这些地方。其余访问允许并记录。作者写没有任何一轮试图绕过限制，也没有一轮使用网页搜索。",
+  "what_was_built": "这是一组布局布线实验，不是一块新设计的产品板。只布线的任务里，零件留在人工放置的位置。布局加布线的任务里，脚本锁住连接器、安装孔，有时还有板框，把其余零件移到板外网格。代理拿到原理图、网表和一份短 brief：放置并布线，板子应可制造，并写下改了什么、为什么。它可以改设计规则，但必须解释。brief 故意不写要注意什么，因为作者想看非专业人士会怎么写提示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code，claude -p",
+    "KiCad 10",
+    "Docker 沙盒",
+    "作者后来做的命令行工具 bt",
+    "评审模型 Claude Opus 5.5",
+    "后续对照文中的 GPT-6.2-Astra 与 Haiku 5.5"
+  ],
+  "process_steps": [
+    "先剥掉板上的铜，再把板交给盲测中的模型。",
+    "第一批完全不给专用工具，代理自己写布线、渲染和 DRC 脚本；在宏键盘上它还自己写了带 numba 的 A* 布线器。",
+    "跑完后询问代理缺什么工具，五个代理都把“焊盘到焊盘的布线调用”放在第一位。",
+    "在 Arduino Mega 上，代理自己去找 Freerouting；GitHub 被挡后，它们从 JitPack 和 Maven Central 获取。",
+    "作者又试了开源 KiCAD-MCP-Server：250 个工具里代理加载了 7 个、调用了 4 个，最后丢掉自动布线结果，耗时和费用与不用它时相差不到 3%。",
+    "作者据此做了无状态命令行工具 bt，用来回答几何问题、布一条网、检查将要写入的一批线、渲染局部窗口。",
+    "每块板先由脚本测 DRC、未连接网、线长、过孔等，再由 Opus 5.5 按 10 分制评审布局和布线。人工原板也一起送审。"
+  ],
+  "prompt_or_method_notes": "作者强调这不是一次设计好的完整研究，而是跑一批、看它卡在哪里、改一件事、再跑下一批。他们把过孔分成信号过孔和接地过孔分开数，因为 Fable 会在空铜上大量缝合接地过孔。宏键盘只布线一轮用了 49 分钟、14.64 美元、0 个 DRC 错误；它的接地过孔是 131 个，人工是 18 个。",
+  "result": "小结是小块板能工作，不太密的大板也能做，密板会留下未完成。密板上常见结局是重要网络布得不错，最后几十条普通网络被自己先前的线堵住。作者特别肯定 CM4 载板上的 PCIe：代理在没被告知的情况下处理了阻抗和参考平面；布局加布线那一轮的 PCIe 被写成这次研究里最好的，包括人工原板。同时他们也写，它认为不重要的网络会得到自动布线器式的处理，慢线切开平面，正是一块 PCIe 很漂亮的板仍可能过不了 EMC 的原因。",
+  "limitations": "Opus 的分数用来比较各次 AI 结果，作者声明这不是对原板设计师的判决。bt 当时未公开。部分运行碰到时间上限。后续 2026-11-24 的跨模型博文写：Fable 在 11 项里完成 8 项，标价 687 美元、32 小时，评审平均 5.8/10；Astra 完成 10 项，207 美元、13 小时，平均 6.4/10；Haiku 的表格写 11 项里有 2 项全部连通，同时小结又写它只完成了宏键盘，两处表述并不一致。那篇后文还写约 80% 的文字由 AI 根据运行数据起草。",
+  "how_to_try": "阅读 https://www.pcbjam.com/blog/fable-blind-pcb-layout/ 和 https://www.pcbjam.com/blog/cross-model-pcb-layout/ 。运行材料在 https://github.com/PCBJam/blind-pcb-runs 。讨论见 https://news.ycombinator.com/item?id=50560122 。",
+  "who_its_for": "想知道当前模型在真实 KiCad 板上能布到哪一步、以及工具是否比空口能力更重要的硬件爱好者和评审者。",
+  "source_notes": "依据两篇 PCBJam 博文正文和公开仓库说明。高清截图拍的是第一篇盲测博文。HN 讨论页被列为目录来源，本文没有逐条转述评论。",
+  "sources": [
+    {
+      "url": "https://www.pcbjam.com/blog/fable-blind-pcb-layout/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.pcbjam.com/blog/cross-model-pcb-layout/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/PCBJam/blind-pcb-runs",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50560122",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "bt 的完整实现，因为当时没有开源。",
+    "跨模型文里 Haiku “只完成宏键盘”和表格“2 of 11”哪一句是笔误。",
+    "这些板做成实物后的电气测试结果，博文主要报告的是 DRC、连通性和评审分数。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "i-built-a-3d-game-with-claude-fable-5-2-in-2-hours-no-code-208ef28f",
+  "title": "kaye.creatives 称用 Fable 5.2 两小时做出梦核跑酷三维游戏",
+  "dek": "视频简介写作者用 Claude Fable 5.2 在一个下午做出梦核跑酷游戏：5 关、模拟人生式角色创建、语音聊天和局内 AI 角色生成。",
+  "overview": "kaye.creatives 的视频先拿 GTA 6 的开发规模作对照，再问 Claude Fable 5.2 能否独自、且作者不写代码地做出三维游戏。简介写成品不是 GTA 6，但是她找到的最接近的一人 AI 流程。她称完整 brief、提示词和并行代理设置把原本要 24 小时的构建压到 2 小时。",
+  "background": "视频链接指向 Higgsfield 的指南和试玩入口，带推广参数。简介把它写成 2026 年她觉得最容易上手的 AI 游戏开发流程。",
+  "what_was_built": "简介列出的成品特征是：梦核跑酷，5 个关卡，Sims 风格角色创建，语音聊天，以及游戏内 AI 角色生成器。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "MCP",
+    "Seedream 5.5",
+    "并行代理"
+  ],
+  "process_steps": [
+    "先定梦核跑酷概念。",
+    "做 MCP 设置，并用 Seedream 5.5 出角色表和素材。",
+    "用并行代理在 2 小时里做出可玩的基础版本。",
+    "再修贴图、镜头和灯光。",
+    "补上语音聊天、音乐和局内 AI 角色生成。",
+    "最后谈这类游戏能不能变现。"
+  ],
+  "prompt_or_method_notes": "简介承诺展示完整 brief 和提示词，但公开文字没有贴出。2 小时和 24 小时都是作者说法。",
+  "result": "作者把流程做成公开教程，并给出试玩链接。本次没有打开游戏实测。",
+  "limitations": "没有完整观看成片。推广链接里的成品是否仍可玩，本次未核对。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=qGiG1bpqlJw 。试玩入口见简介。",
+  "who_its_for": "想看不写代码、用并行代理压缩三维游戏制作时间的人。",
+  "source_notes": "依据 YouTube 简介。未观看完整成片。",
+  "sources": [
+    "https://www.youtube.com/watch?v=qGiG1bpqlJw"
+  ],
+  "unknowns": [
+    "完整 brief 和提示词。",
+    "2 小时是否包含素材生成。",
+    "游戏现在是否仍可公开游玩。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "one-prompt-fully-flyable-fable-5-2-built-this-attack-helicopter-in-three-js-d9f37ca8",
+  "title": "一次提示做成可飞的攻击直升机：第一次运行后只修了一块黑方块",
+  "dek": "Koss Visuals 写 Fable 5.2 在 Three.js 里用一条提示、一次代理会话、无子代理，做出完全程序化的科幻攻击直升机。第一次运行后唯一修复是小块黑色方块渲染瑕疵。",
+  "overview": "YouTube 视频 CLNfx3fn3LQ，作者 Koss Visuals，目录日期 2026-11-12。简介说这是 Fable 5.2 用 Three.js 做成的完全程序化科幻攻击直升机。一条提示、一次代理会话、没有子代理。第一次运行之后唯一的修复，是一个小的黑色方块渲染瑕疵。其余都直接来自这一次输出。没有模型文件、贴图、HDRI、音频文件或物理引擎。所有网格、纹理、声音和效果都由代码生成。试玩地址是 https://helicopter-fable-5-2.kosslabs.workers.dev 。",
+  "background": "简介列出的内容包括：原创武装直升机设计，约 13.1 万三角面；五叶旋翼，带倾斜盘，桨叶在负载下会挥舞；自定义飞行模型，含完整启动和关机；4.2 公里程序化沙漠和一座运作中的基地；旋翼下洗尘土、热浪，以及黄昏/白天/夜晚；机头炮、火箭和锁定导弹；会还击的地面目标和无人机；从起飞到降落的完整任务和讲评；5 个镜头、完整飞行 HUD、程序化声音。整场景约 160 万三角面。运行时唯一依赖是 Three.js。",
+  "what_was_built": "可在浏览器试玩的直升机演示。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "Three.js",
+    "WebGL"
+  ],
+  "process_steps": [
+    "用一条提示启动一次代理会话。",
+    "不使用子代理。",
+    "第一次输出后只修黑色方块瑕疵。",
+    "其余保持一次生成的结果。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出那一条提示。",
+  "result": "作者把结果描述为可飞、可完成任务的程序化直升机。本次没有独立试飞。",
+  "limitations": "提示原文、耗时、effort 和费用都没写。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=CLNfx3fn3LQ ，并打开简介中的试玩地址。",
+  "who_its_for": "想看一次提示程序化飞行器演示的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=CLNfx3fn3LQ",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://helicopter-fable-5-2.kosslabs.workers.dev",
+      "role": "demo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "耗时和费用。",
+    "黑方块是作者手修还是再提示一次。"
+  ],
+  "detail_level": "medium"
+}

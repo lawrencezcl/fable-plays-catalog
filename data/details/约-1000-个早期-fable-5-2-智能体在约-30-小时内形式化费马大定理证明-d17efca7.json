@@ -1,0 +1,62 @@
+{
+  "slug": "约-1000-个早期-fable-5-2-智能体在约-30-小时内形式化费马大定理证明-d17efca7",
+  "title": "费马大定理形式化：发布页写 30 小时，技术博文写早期版本 28.7 小时",
+  "dek": "官方发布页把形式化写成 30 小时。claude.dev 博文写早期 Fable 5.2、28.7 小时、不用 Prove2Me，并给出沙箱、数据库和安全层细节。两个数字都保留。",
+  "overview": "目录条目把几份官方材料放在一起。2026 年 11 月 9 日的发布页写，模型在预发布测试里形式化了费马大定理证明，用时 30 hours。claude.dev 博文《Safely scaling multi-agent teams with Claude Fable 5.2》署名 Barry Zhang、Tianyi Peng、Elle Najt、Keller Scholl 和 Lance Martin，同日发布。博文说，在这次玩具实验里，一支 1000 个代理的团队运行早期版本 Claude Fable 5.2，在没有 Prove2Me 脚手架、也没有研究员逐步指挥的情况下重做了这份证明。团队用了 28.7 小时，输出 token 约为原来的三分之一，写出的证明长度约为原来的七分之一。",
+  "background": "博文回顾九月那次形式化：一名研究员加几十个代理，用了 11 天、大约 60 亿输出 token，写出约 1300 万行 Lean。那次后来靠 Prove2Me 的共享图解决代理跟丢项目状态的问题。这次实验想看，只用通用工具、共享数据库和分层安全控制，早期 Fable 5.2 能不能做成。发布页还写，Fable 与 Mythos 是同一底层模型，Fable 带更强的网络安全和生物安全护栏。",
+  "what_was_built": "博文描述的结果是一份可被 Lean 检查的形式化证明。最终定理在第 28.7 小时完成；此前 Langlands–Tunnell 在第 28.4 小时被证明。",
+  "tools_and_models": [
+    "早期版本 Claude Fable 5.2",
+    "Lean 与 Mathlib",
+    "Git",
+    "共享 Postgres",
+    "无网络沙箱"
+  ],
+  "process_steps": [
+    "每个代理在自己的轻量虚拟机沙箱里工作，没有网络。",
+    "单机在大约 100 个代理时就顶不住，所以改成 1000 个独立沙箱，并用 SQL 数据库共享任务和笔记。",
+    "代理拿到 60 条待证陈述、一句经典路线草图、这些陈述用到的定义，以及先前形式化里已证的 47 条引理，并被指定领导和帮手角色。除此之外，没有人告诉它们如何证明或如何组织。",
+    "代理只能通过数据库和 Git 协调；每个代理只能推自己的分支，合并进 main 由单独作业完成。",
+    "分类器在每条工具调用执行前检查；被拦住时全队停止，需人工复核才能重启。另有离线监视。",
+    "领导在最终定理完成后写下收束文字。"
+  ],
+  "prompt_or_method_notes": "博文结论写：这个结果并不取消专用平台的必要，Prove2Me 仍可能让编译更快、便于检索人类结果。人也仍可能有用，因为代理容易在难题上放弃并误判难度。早期帮手曾判断 60 条陈述里有 47 条在本次预算内不可行，后来团队仍证明了其中大部分。",
+  "result": "博文给出 28.7 小时、更少输出 token、更短证明。发布页和官方短帖使用 30 小时这一更圆的数字。两者应并列，不应改成同一个数。",
+  "limitations": "这是 Anthropic 自己的实验记录。目录还列了 unhobbling 博文、scaling-agents 页和一条 HN，那些页面不是这次形式化实验的主记录。证明本身本次没有下载核对。",
+  "how_to_try": "先读发布页 https://www.anthropic.com/claude-fable-and-mythos-5-2 ，再读 https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/ 。",
+  "who_its_for": "想分清官方短数字和技术博文细节的读者。",
+  "source_notes": "依据 2026-12-21 读取的发布页摘录和 claude.dev 博文。高清截图拍的是目录列出的主来源发布页。",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+      "role": "technical-writeup",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "role": "related",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "role": "related",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50430968",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "28.7 与 30 小时为何取整不同。",
+    "Opus 对照是否与这次早期版本同一套设置。",
+    "形式化仓库是否公开。"
+  ],
+  "detail_level": "high"
+}

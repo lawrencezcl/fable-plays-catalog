@@ -1,0 +1,34 @@
+{
+  "slug": "claude-fable-5-2-make-minecraft-magic-mod-from-scratch-fb6284d9",
+  "title": "Andrew Vikuk：让 Claude Fable 5.2 从零做 Minecraft 魔法模组",
+  "dek": "公开视频页写明作者请 Fable 5.2 从零制作 Minecraft 魔法模组。文字材料只有标题、简介和章节，完整提示和下载要等点赞门槛后发到 Discord。",
+  "overview": "Andrew Vikuk 在 2026-12-11 发布约 10 分 9 秒的视频。简介说他请 Claude Fable 5.2 从零做 Minecraft Magic Mod，并认为最终结果令人意外。章节依次是 Intro、Claude Fable 5.2、Minecraft Result、Magic Mod、Outro。页面没有给出仓库、试玩地址或完整提示。",
+  "background": "这是作者一系列“从零做 Minecraft 模组”视频中的一条，同一作者还发布过爆炸模组视频。简介把提示和模组下载绑在点赞数上：达到 300 个赞后发到 Discord。",
+  "what_was_built": "按标题和章节，产出是一个 Minecraft 魔法模组，并在视频中展示了游戏内结果。公开文字没有列出法术、物品或系统清单，因此这里不补写具体玩法。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Minecraft"
+  ],
+  "process_steps": [
+    "作者在视频开头引入任务。",
+    "章节显示随后进入 Claude Fable 5.2 段落。",
+    "再展示 Minecraft 中的结果和魔法模组内容。",
+    "最后进入片尾。公开页没有写出中间提示、修复轮次或耗时。"
+  ],
+  "prompt_or_method_notes": "简介明确说完整提示要等点赞后才发到 Discord，因此公开文字不足以复述制作方法。本次没有加入 Discord，也不编造步骤。",
+  "result": "作者在简介中对结果给出正面评价。页面没有独立可下载链接，也没有费用或用时。",
+  "limitations": "公开文字很薄。没有字幕。本次没有观看完整成片，也没有拿到模组文件。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=1tkUCfOM9FE 。若简介所述点赞条件已满足，模组和提示可能出现在作者 Discord，但本次未核实。",
+  "who_its_for": "想看作者如何展示 Fable 5.2 做 Minecraft 模组的观众；目前公开文字不够当作操作教程。",
+  "source_notes": "依据 YouTube 标题、简介、章节和时长。未获取字幕，未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=1tkUCfOM9FE"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "使用的客户端、加载器或开发环境。",
+    "制作耗时、费用和是否多轮修改。",
+    "模组具体功能和下载地址。"
+  ],
+  "detail_level": "low"
+}

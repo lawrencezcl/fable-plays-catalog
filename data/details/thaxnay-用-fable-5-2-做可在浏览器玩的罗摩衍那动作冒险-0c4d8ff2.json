@@ -1,0 +1,43 @@
+{
+  "slug": "thaxnay-用-fable-5-2-做可在浏览器玩的罗摩衍那动作冒险-0c4d8ff2",
+  "title": "Thaxnay：用 Fable 5.2 做的罗摩衍那浏览器游戏，现可在 thaxnay.com 游玩",
+  "dek": "作者发帖称用 fable 5.2 做了罗摩衍那动作冒险，电脑和手机浏览器都能玩：扮演罗摩穿过开阔山谷，保护苦行者并发现秘密。游戏页标题是 The Sacred Fires，场景写的是 Dandaka 森林，并有 Jatayu 相关操作。",
+  "overview": "推文原文写作者用 fable 5.2 做了可立即游玩的浏览器游戏，并给出地址 https://thaxnay.com/ramayana/ 。打开游戏页后，标题是 Thaxnay’s Ramayana: The Sacred Fires。页面写：Play as Rama in the forest of Dandaka。另有一句：Every fire burns again, and Jatayu flies。页面提供开始、继续、操作说明和课程。",
+  "background": "推文没有写工期、提示或是否一人完成。游戏页列出桌面键位和触屏操作。桌面上 WASD 移动，鼠标观察，按住左键拉弓再松开，右键瞄准，Shift 奔跑，空格跳跃，E 翻滚，Q 用弓打击，F 在出现提示时行动。另有一套操控 Jatayu 的说明：转向、前进、俯冲、拍翅和加速。",
+  "what_was_built": "一款可在浏览器打开的动作冒险。公开玩法包括拉弓射击、三种特殊箭、神龛和指引标记。绳箭消耗 15 SP，射中后把罗摩拉过去；火箭 30 SP，伤害更高并能点燃可燃物；风箭 20 SP，朝自己脚下射出后把人抛向空中，时间变慢。蓝色光柱标出神龛，祈祷可恢复祝福和精神。迷路时，屏幕上的金色菱形旁会写出下一步。",
+  "tools_and_models": [
+    "推文中的 fable 5.2",
+    "浏览器游戏页 thaxnay.com/ramayana"
+  ],
+  "process_steps": [
+    "作者发帖宣布游戏可玩，并给出地址。",
+    "推文没有写出制作步骤。",
+    "玩家打开游戏页，阅读操作说明后开始。",
+    "游戏页写明会清除进度并重新开始的选项。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。游戏页页脚有 “Built by” 字样，但本次摘录没有读到制作者名字以外的模型说明。不能把更早版本或其他工具链补进这条推文。",
+  "result": "游戏页可以打开，并提供完整的操作说明。本次没有实际通关。推文把平台写成桌面和手机浏览器。",
+  "limitations": "制作过程几乎空白。推文没有说用了哪些三维或音频工具。本次没有核对游戏是否完全离线、有没有账号系统。",
+  "how_to_try": "打开 https://thaxnay.com/ramayana/ 。作者原帖是 https://x.com/Thaxnay/status/2124574054296219939 。",
+  "who_its_for": "想直接玩这部罗摩衍那浏览器游戏，或只核对作者如何公开描述它的读者。",
+  "source_notes": "依据打开的推文文本和游戏页。高清截图拍的是推文页。游戏页本次读取的是操作与剧情说明，没有完整游玩。",
+  "sources": [
+    {
+      "url": "https://x.com/Thaxnay/status/2124574054296219939",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://thaxnay.com/ramayana/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示、工期和费用。",
+    "Fable 5.2 之外还用了哪些工具。",
+    "游戏是否完全由模型写成。",
+    "手机上的实际表现。"
+  ],
+  "detail_level": "medium"
+}

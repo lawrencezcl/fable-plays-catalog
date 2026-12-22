@@ -1,0 +1,30 @@
+{
+  "slug": "fable-5-2-一下午做的-3d-游戏-感觉跟之前的差距没那么大-bc7f7fa3",
+  "title": "AIwhos：一下午用 Fable 5.2 做的 3D 游戏",
+  "dek": "UP 主称用一下午让 Fable 5.2 做了一个 3D 游戏，并说和上个版本差别不大，但审美没有问题。",
+  "overview": "视频于 2026-11-16 发布，作者 AIwhos，时长约 143 秒，画面 3840×2160。简介只有一句：和上个版本差别不大，但是审美是真的没问题。",
+  "background": "标题把重点放在代际观感：作者觉得和之前的差距没有想象中大。公开文字没有给出上一个版本的链接。",
+  "what_was_built": "作者称为一下午做出的 3D 游戏。页面没有写出引擎、关卡规则、操作或试玩地址。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者用一下午让 Fable 5.2 做 3D 游戏。",
+    "发布演示视频，并给出与上个版本的观感比较。"
+  ],
+  "prompt_or_method_notes": "公开页没有提示词、耗时明细或费用。",
+  "result": "作者自己的评价是代际差距不大，审美过关。这是观感判断。",
+  "limitations": "文字材料极短。没有字幕，也没有试玩链接。本次未观看完整视频。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1QmWf6mEKb 。",
+  "who_its_for": "想看普通作者下午级游戏实测、而不是只看海外爆款演示的人。",
+  "source_notes": "依据 B 站标题、简介和视频元数据。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1QmWf6mEKb"
+  ],
+  "unknowns": [
+    "游戏玩法、引擎和操作。",
+    "提示词、实际用时和费用。",
+    "上一个版本是什么。"
+  ],
+  "detail_level": "low"
+}

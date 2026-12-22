@@ -1,0 +1,30 @@
+{
+  "slug": "claude-fable-5-2-创意编程分析-程序化生成-多智能体协作与工程验收-d78cf05d",
+  "title": "CSDN 创意编程分析页：本次未能打开正文",
+  "dek": "目录条目的公开来源是 CSDN 文章。本次重新访问返回 HTTP 521 和安全验证页，没有读到正文。因此不能把目录摘要写成已经重新核对过的事实，只能记录打开失败和未知项。",
+  "overview": "来源地址是 https://blog.csdn.net/jakeycis123/article/details/170814915 。最初抓取返回 HTTP 521 和安全验证页。之后用浏览器打开同一地址，得到 403 和 WAF 拦截页。再次请求仍然是 HTTP 521。三次都没有读到文章正文。",
+  "background": "目录标题把这篇写成 Claude Fable 5.2 创意编程分析，涉及程序化生成、多智能体协作与工程验收。这些说法来自目录，不是本次打开的正文。",
+  "what_was_built": "因为正文没有打开，不能确认文章分析了哪些作品、作者是谁、有没有步骤或截图。",
+  "tools_and_models": "本次没有从正文确认工具和模型。目录标题提到 Claude Fable 5.2。",
+  "process_steps": [
+    "按目录来源打开 CSDN 文章。",
+    "第一次请求返回 HTTP 521 和安全验证页。",
+    "后来用浏览器打开，页面返回 403 Forbidden 和 WAF。",
+    "再次请求仍然返回 HTTP 521，没有读到文章正文。"
+  ],
+  "prompt_or_method_notes": "没有读到原文，因此不整理提示词或制作方法。也不用目录摘要补写步骤。",
+  "result": "本次公开来源访问失败。浏览器重试得到 403 WAF。没有保留不合格的替代截图，也没有伪造图片。",
+  "limitations": "CSDN 反爬拦截。Wayback Machine 没有这份地址的存档。目录的 source_urls 里没有替代来源。",
+  "how_to_try": "在普通浏览器里打开 https://blog.csdn.net/jakeycis123/article/details/170814915 。若仍出现验证，需要读者自己完成页面验证后阅读。",
+  "who_its_for": "适合想知道这条目录记录目前缺少可核对正文的读者。",
+  "source_notes": "本次只确认了 URL、HTTP 521、后来的 403 WAF，以及验证或拦截页。文章内容未读。",
+  "sources": [
+    "https://blog.csdn.net/jakeycis123/article/details/170814915"
+  ],
+  "unknowns": [
+    "文章正文、作者、日期和结论都没有读到。",
+    "文中是否给出作品链接、提示词或验收步骤，未知。",
+    "目录摘要不能当作本次重新打开的来源。"
+  ],
+  "detail_level": "source-thin"
+}

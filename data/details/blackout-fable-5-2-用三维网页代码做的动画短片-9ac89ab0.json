@@ -1,0 +1,31 @@
+{
+  "slug": "blackout-fable-5-2-用三维网页代码做的动画短片-9ac89ab0",
+  "title": "BLACKOUT：Fable 5.2 用三维网页代码做出 79 秒动画短片",
+  "dek": "仓库 README 写：这是一支 79 秒的动画短片，每一帧都由代码生成，没有视频模型、图像模型或手绘帧。成片是 1920×1080、每秒 24 帧、79.4 秒。制作使用 Claude Fable 5.2 和 Claude Code。故事按一场著名动画段落的镜头顺序重述，动作、调度和时长相同，国家和角色则全部重新设计。",
+  "overview": "仓库是 anstapnever/blackout。页面用 three.js 在浏览器里建出整个世界，再用一组全屏处理把画面画成赛璐璐加手绘背景的样子。",
+  "background": "README 写制作方式是一个导演会话，加上平行的代理小组，依据一份共享合同分工：世界、敌人、机器、角色、特效和声音。",
+  "what_was_built": "成片讲一个港口国家分区熄灯，把电力送进一门巨大的轨道炮。两道光束交错后都没有打中。炮重新充能时，一台铜色机体用盾挡住光束。第二发射穿核心。水獭男孩拉开燃烧的舱门，雪豹女孩第一次睁眼微笑，全国的灯重新亮起。",
+  "tools_and_models": "点名 Claude Fable 5.2、Claude Code 和 three.js。渲染还需要 Chrome、ffmpeg 和 Python。许可证是 MIT，部分引擎代码改编自 Leviathan。",
+  "process_steps": [
+    "README 称用一个导演会话和多个平行小组制作。",
+    "各小组按共享合同负责自己的文件和镜头，并先渲染静帧检查。",
+    "世界大约 570 万个三角面，镜头一共 34 个。",
+    "渲染前用检查脚本核对穿模、镜头抖动和中途出现或消失的物体。",
+    "配乐使用真实管弦乐采样，并由代码混合。成片共 1906 帧。"
+  ],
+  "prompt_or_method_notes": "README 没有贴导演提示。它把外观规则写成：光只在有可见原因时变化，角色动画按二格、特效按三格。",
+  "result": "公开结果是仓库里可下载的成片，以及可在本地打开的工作台。",
+  "limitations": "本次没有本地渲染 1906 帧。著名原作的名称 README 没有直接写出。",
+  "how_to_try": "阅读 https://github.com/anstapnever/blackout 。成片在仓库的 film/blackout.mp4。",
+  "who_its_for": "适合想看一次代码动画如何分工、检查和渲染的人。",
+  "source_notes": "事实来自重新打开的 README。没有粘贴制作合同全文。",
+  "sources": [
+    "https://github.com/anstapnever/blackout"
+  ],
+  "unknowns": [
+    "导演提示词和制作耗时没有写在 README 里。",
+    "本次没有本地重新渲染成片。",
+    "费用没有写。"
+  ],
+  "detail_level": "source-read"
+}

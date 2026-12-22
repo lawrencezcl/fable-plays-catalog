@@ -1,0 +1,37 @@
+{
+  "slug": "dan-shipper-记录-every-团队用-fable-5-2-做出-everycut-等作品-9ddf014f",
+  "title": "Every 团队发布日速写：Everycut、儿童游戏室赛车，以及研究纪录片",
+  "dek": "Dan Shipper 记录团队测试 Fable 5.2 的发布日观察：有人三天做出带代理的视频编辑器，有人把游戏室照片做成可玩赛车，还有人把研究做成纪录片。",
+  "overview": "X 帖 https://x.com/danshipper/status/2119869228207546638 ，接口时间 2026-11-09。作者称 Anthropic 刚发布 Claude Fable 5.2，若项目足够有野心，这是会改变做法的模型。Every 团队一直在测它。他看到团队里的创作爆发：人们在做自己的创作软件、给孩子的游戏，以及纪录片，而不是幻灯片。",
+  "background": "帖文把观察分成几块。编程方面，Kieran Klaassen 做出 Everycut，把他们常用的 Premiere、Descript 等工具功能放进一个带代理的应用；第一版三天就上线，并马上用于内部展示。游戏和设计方面，Jack Cheng 给了一张孩子乱糟糟游戏室的照片，模型把真实玩具变成可玩赛车，鞋子是障碍，吸管杯是道具。知识工作方面，hammer_mt 把研究做成纪录片：模型提出采访问题，他出镜回答，再由模型剪在一起；他称之为职业生涯里最高产的三周。",
+  "what_was_built": "帖文点名的三件团队作品：Everycut、游戏室赛车、研究纪录片。帖文没有给出这三件的公开链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "团队在早期权限期间测试 Fable 5.2。",
+    "Kieran 用三天做出 Everycut 第一版。",
+    "Jack 用一张游戏室照片生成可玩赛车。",
+    "另一位同事用模型提问、自己出镜、再由模型剪纪录片。",
+    "作者总结一种工作方式：给大任务，让它过夜或过周末跑，但要先说清什么叫完成。"
+  ],
+  "prompt_or_method_notes": "作者转述 Mike 的发现：它能做完成品，然后可能再花一两天测试。所以离开前要设好目标、预算和需要多少检查。",
+  "result": "作者的结论是，衡量新模型最好的办法，是它有没有让你去做以前不会尝试的事。他也写下代价：慢，而且很耗 token。他们的早期用量免费，这些项目若按 API 价会很贵。他说它比 Fable 5.1 便宜 20%，但日常写作、邮件或快速来回改代码，他通常会选别的。他还写，早期权限结束后，Tyler Nishida 宁可停掉一些项目，也不想换别的模型继续做。",
+  "limitations": "这是团队负责人的发布日观察，不是独立评测。作品链接、提示和账单都没给。帖末提到完整 vibe check，本次没有打开那篇长文。",
+  "how_to_try": "阅读原帖 https://x.com/danshipper/status/2119869228207546638 。",
+  "who_its_for": "想看一个内容团队如何在发布日使用 Fable 做内部工具、游戏和纪录片的读者。",
+  "source_notes": "依据 2026-12-21 读取的原帖文本。",
+  "sources": [
+    {
+      "url": "https://x.com/danshipper/status/2119869228207546638",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三件作品的公开地址。",
+    "完整 vibe check 长文内容。",
+    "各项目真实费用。"
+  ],
+  "detail_level": "medium"
+}

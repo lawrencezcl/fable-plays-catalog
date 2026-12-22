@@ -1,0 +1,30 @@
+{
+  "slug": "claude-fable-5-2-make-minecraft-counter-strike-mod-from-scratch-16b71534",
+  "title": "Andrew Vikuk 让 Fable 5.2 从零做 Minecraft 反恐精英模组",
+  "dek": "视频简介只写作者请 Claude Fable 5.2 从零做 Minecraft Counter Strike 模组，并说最后结果让他觉得很夸张。",
+  "overview": "Andrew Vikuk 的视频标题是 Claude Fable 5.2 Make Minecraft Counter Strike Mod From Scratch。简介重复了同一件事：他请模型从零做这个模组。章节只有开场、Fable 5.2、Minecraft 结果、反恐精英模组和结尾。",
+  "background": "作者写如果想试这个模式或拿到提示词，需要视频到 500 赞，他才会发到 Discord。也就是说，公开简介没有给出提示词或下载。",
+  "what_was_built": "能核对的只有：视频展示了 Minecraft 结果和反恐精英模组。具体地图、武器、回合规则，简介都没有写。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Minecraft"
+  ],
+  "process_steps": [
+    "公开来源没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "提示词被作者留到达到点赞门槛之后，公开页没有。",
+  "result": "视频已公开。模组和提示词是否已经放出，简介当时的说法是还要等点赞。",
+  "limitations": "简介极短。本次没有观看完整成片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=CKEJddxk59U 。",
+  "who_its_for": "想看这条 Minecraft 模组演示视频的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=CKEJddxk59U"
+  ],
+  "unknowns": [
+    "提示词。",
+    "模组具体玩法。",
+    "耗时、费用和是否可下载。"
+  ],
+  "detail_level": "low"
+}

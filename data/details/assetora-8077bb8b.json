@@ -1,0 +1,44 @@
+{
+  "slug": "assetora-8077bb8b",
+  "title": "Assetora：Marcel 称用 Fable 5.2 和两个设计 skill，约两天做出 Next.js 仪表盘",
+  "dek": "作者在 X 上写，他在大约两天里用 Next.js 做完整个仪表盘，借助 Claude Fable 5.2 以及 better-ui、emil-design-eng 两个 skill。线上地址是 assetora.vercel.app。站点本身是房产运营界面，页面上没有写模型名。",
+  "overview": "推文写：built the full dashboard in Next.js in around 2 days，并给出两个 skills.sh 链接和线上地址。这条推文引用了他更早的一张图，说明那是给房产应用设计的仪表盘。打开 assetora.vercel.app 后，侧栏有 Home、Payments、Maintenance、Inbox，数据区有 Properties、Tenants、Transactions、Finance、Commissions、Report，还有经纪人名单和置顶房产。总览页展示房产数、租户数、租金收入和总收入，以及销售报告和成交记录。",
+  "background": "页面上的数字是演示数据，例如总房产 284、租户 213，日期范围写 Sep 07 – Sep 21, 2023，成交记录里又出现 2025 与 2026 的日期。这些数字说明这是界面样例，不能当成真实经营数据。",
+  "what_was_built": "一个可打开的房产运营仪表盘。能看到导航结构、经纪人、置顶房产、导出和取消按钮、销售对比和成交列表。推文把它写成完整仪表盘，但没有说明后端是否接了真实数据库。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Next.js",
+    "skill：better-ui",
+    "skill：emil-design-eng"
+  ],
+  "process_steps": [
+    "作者以更早的房产应用仪表盘设计为参照。",
+    "用 Fable 5.2 和两个设计实现 skill，在大约两天里做成 Next.js 仪表盘。",
+    "把成品发布到 assetora.vercel.app。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。推文只说明用了哪两个 skill，没有写 skill 具体约束了哪些界面规则。",
+  "result": "线上仪表盘可以打开。作者给出的工期是大约两天。本次只浏览了页面结构，没有测试交互是否全部可用。",
+  "limitations": "制作过程只有一条短推文。站点没有说明数据来源。演示数字前后日期不完全一致。没有仓库链接。",
+  "how_to_try": "打开 https://assetora.vercel.app/ 。制作说明见推文 https://x.com/marcelkargul/status/2126119817849815490 。",
+  "who_its_for": "想看 Fable 5.2 加上现成设计 skill 做后台界面的读者。",
+  "source_notes": "依据打开的线上仪表盘，以及公开推文接口返回的文本。高清截图拍的是仪表盘页面。",
+  "sources": [
+    {
+      "url": "https://assetora.vercel.app/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://x.com/marcelkargul/status/2126119817849815490",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文和迭代次数。",
+    "是否有后端和真实数据。",
+    "两个 skill 各自改变了什么。",
+    "源码是否公开。"
+  ],
+  "detail_level": "medium"
+}

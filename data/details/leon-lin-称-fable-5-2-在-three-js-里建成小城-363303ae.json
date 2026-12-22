@@ -1,0 +1,38 @@
+{
+  "slug": "leon-lin-称-fable-5-2-在-three-js-里建成小城-363303ae",
+  "title": "Leon Lin：Fable 5.2 在 Three.js 里建成小城",
+  "dek": "作者发帖说，Claude Fable 5.2 在 threejs 里建了一座小城，颜色很强烈。除了声音，没有使用外部资产，一切都是代码。作者回复里写明了配乐和音效来源。",
+  "overview": "帖子 2026-11-15。正文写：Claude Fable 5.2 built a little city in threejs and the colors look INSANE；no assets were used, everything is code (except sound)。演示视频是透过车窗或房间窗户看到的黄昏街道，有楼房、树木和暖色灯光。抓取时约 35.4K 次浏览、764 个赞。作者在回复里写：music: \"EONA\" by Rockot (Pixabay)；sfx are from Mixkit and Freesound。没有可玩链接、仓库或提示。",
+  "background": "这是发布后常见的「零资产程序化场景」展示。作者把声音单独排除在「全是代码」之外，并在跟帖里补了素材来源。",
+  "what_was_built": "一座程序化小城演示。公开画面是透过窗户看到的黄昏街道。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Three.js",
+    "配乐 EONA by Rockot，来自 Pixabay，作者回复如此写",
+    "音效来自 Mixkit 和 Freesound，作者回复如此写"
+  ],
+  "process_steps": [
+    "作者发布演示，并说明除声音外没有使用外部资产。",
+    "作者在回复里写明配乐和音效来源。",
+    "公开文本没有制作步骤。"
+  ],
+  "prompt_or_method_notes": "提示未公开。",
+  "result": "公开结果是帖子、视频，以及作者对声音来源的说明。",
+  "limitations": "无法核对城市规模或交互。没有可玩链接。",
+  "how_to_try": "https://x.com/LexnLin/status/2121737343287828694",
+  "who_its_for": "关心程序化城市和零外部资产演示的人。",
+  "source_notes": "依据 2026-12-21 打开的 X 帖及其作者回复。高清截图拍的是该帖，画面里能看到演示视频和作者关于音乐、音效的回复。",
+  "sources": [
+    {
+      "url": "https://x.com/LexnLin/status/2121737343287828694",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示。",
+    "是否可交互。",
+    "声音是生成过程中自动接入，还是作者后来加上的。"
+  ],
+  "detail_level": "thin"
+}

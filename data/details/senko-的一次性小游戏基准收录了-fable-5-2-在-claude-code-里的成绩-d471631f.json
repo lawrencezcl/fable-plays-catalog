@@ -1,0 +1,38 @@
+{
+  "slug": "senko-的一次性小游戏基准收录了-fable-5-2-在-claude-code-里的成绩-d471631f",
+  "title": "Senko 基准：Fable 5.2 在 Claude Code 高档留下三条成绩",
+  "dek": "Vibecode Benchmarks 收集同一套五个小游戏的一次性实现：小型即时战略、扫雷、体素游戏、飞行模拟和仓库番。页面上能找到的 Fable 5.2 成绩有三条，日期都是 2026-11-09，环境是 Claude Code、high effort：飞行模拟 8.1 美元、22 分钟，体素 8.6 美元、24 分钟，即时战略 10.5 美元、27 分钟。",
+  "overview": "站点由 Senko Rašić 维护。每条记录可以试玩，也可以打开 gist 看源码。页面说明这是一份持续更新的编码代理基准。高清截图拍到的是更新列表顶部，当时最新记录已经到 2026-12-20，Fable 5.2 那三条要往下翻才能看到。",
+  "background": "五个游戏名称在页头写明。本次读取的页面里，Fable 5.2 没有出现扫雷或仓库番的成绩行。不能据此说模型没做这两款，只能说保存下来的列表里没有这两行。",
+  "what_was_built": "三条可试玩、可查看源码的一次性小游戏实现。页面没有解释评分标准，因为这不是打分榜，而是费用、时间和可运行结果的记录。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "high effort"
+  ],
+  "process_steps": [
+    "按站点规则，用同一套提示让模型一次性做出小游戏。",
+    "记录工具、推理强度、费用和用时。",
+    "把可玩结果和 gist 链到列表里。"
+  ],
+  "prompt_or_method_notes": "本次没有打开这三条 gist，因此提示原文不在本文里。费用和用时以页面显示为准。",
+  "result": "三条 Fable 5.2 记录都留下了美元数字和分钟数。本次没有点开试玩。",
+  "limitations": "截图没有拍到这三行。没有扫雷和仓库番的 Fable 5.2 记录。页面是持续更新的列表，之后可能还会增加条目。",
+  "how_to_try": "打开 https://senko.net/vibecode-bench/ ，在列表中查找 2026-11-09 的 Fable 5.2 记录，再进入试玩或 gist。",
+  "who_its_for": "想用同一套小游戏比较不同编码代理费用和用时的读者。",
+  "source_notes": "依据 Vibecode Benchmarks 页面正文。高清截图拍的是该页顶部，不是 Fable 5.2 那三行。",
+  "sources": [
+    {
+      "url": "https://senko.net/vibecode-bench/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三份提示原文。",
+    "扫雷和仓库番是否做过但未收录。",
+    "试玩完成度。",
+    "费用是订阅折算还是 API 账单。"
+  ],
+  "detail_level": "medium"
+}

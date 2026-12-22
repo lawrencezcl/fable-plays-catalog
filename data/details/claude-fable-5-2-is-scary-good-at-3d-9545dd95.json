@@ -1,0 +1,36 @@
+{
+  "slug": "claude-fable-5-2-is-scary-good-at-3d-9545dd95",
+  "title": "Stefan 3D AI 用同一提示把 Fable 5.2 放进十项 Blender 与 Three.js 测试",
+  "dek": "视频简介写每个模型拿到相同提示和文件，对照 Opus 5.5、GPT-6 Astra 和 Gemini 4 Argon，并展示耗时和按 API 价估算的费用。具体数字在视频或作者 Patreon，简介没有列出。",
+  "overview": "Stefan 3D AI 的视频标题是 Claude Fable 5.2 is Scary Good at 3D。简介写他把新模型放进各类 Blender 和 Three.js 测试，并与另外三个模型比较。",
+  "background": "完整报告、提示和 Blender 文件被放到作者的 Patreon。简介同时带有 Higgsfield 推广链接。",
+  "what_was_built": "章节列出十项测试：程序化生成兰博基尼 Countach、程序化生成 Tesla Roadster、电影感城堡环境渲染、利维坦海龙动画、罗马斗兽场程序化建造叙事、魔法法阵特效、卡通波浪小船模拟、涩谷十字路口 Three.js 场景、钟表机构装配动画，以及黑洞引力模拟。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "GPT-6 Astra",
+    "Gemini 4 Argon",
+    "Blender",
+    "Three.js"
+  ],
+  "process_steps": [
+    "每个模型使用相同提示和文件。",
+    "按章节依次完成十项三维测试。",
+    "最后汇总费用并给出结论。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。费用和排名要以视频或 Patreon 为准。",
+  "result": "视频已公开。本次没有观看完整成片，也没有打开 Patreon 报告。",
+  "limitations": "公开简介没有具体分数和费用。推广链接不能当成测试条件。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=HaFfexk1h84 。完整报告入口写在简介中。",
+  "who_its_for": "想看同一组三维任务上多个前沿模型对照的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=HaFfexk1h84"
+  ],
+  "unknowns": [
+    "各项耗时和费用。",
+    "最终排名。",
+    "提示词原文。"
+  ],
+  "detail_level": "medium"
+}

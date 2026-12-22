@@ -1,0 +1,28 @@
+{
+  "slug": "fable-5-2-测试作品-复刻塞尔达-8e294948",
+  "title": "塞尔达风格测试视频：页面几乎只有标题，简介是一条横线",
+  "dek": "德尔格_赛博精神虎发布约 104 秒视频。标题写地表最强模型 Fable 5.2 测试作品，并提到复刻塞尔达；简介没有提供任何制作说明。",
+  "overview": "视频发布于哔哩哔哩，查阅时播放约 2.25 万。分 P 标题写复刻塞尔达和拆迁，竟看不出一点破绽。标签包括塞尔达传说、演示和旷野之息。简介内容是“-”。",
+  "background": "这是一条展示向短视频。页面没有给出原作者、仓库、提示词或可玩地址。",
+  "what_was_built": "一支展示视频。从标题只能知道作者把它当作 Fable 5.2 的测试作品，并拿来和塞尔达比较。",
+  "tools_and_models": "标题点名 Fable 5.2。",
+  "process_steps": [
+    "公开页没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示词，也没有工具链说明。",
+  "result": "视频可看。是否真是复刻、是否由上传者本人制作，页面没有说明。",
+  "limitations": "来源极薄。本文不根据标题补写玩法或完成度。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1BvWP6MEcn 。",
+  "who_its_for": "只想找到这条展示视频入口的人。",
+  "source_notes": "依据哔哩哔哩标题、空简介、时长和标签。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1BvWP6MEcn"
+  ],
+  "unknowns": [
+    "原作者是谁",
+    "是否由上传者制作",
+    "使用的引擎和提示",
+    "是否可玩或开源"
+  ],
+  "detail_level": "thin-source"
+}

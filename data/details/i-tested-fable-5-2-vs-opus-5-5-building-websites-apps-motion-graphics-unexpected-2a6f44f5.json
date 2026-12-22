@@ -1,0 +1,35 @@
+{
+  "slug": "i-tested-fable-5-2-vs-opus-5-5-building-websites-apps-motion-graphics-unexpected-2a6f44f5",
+  "title": "Jason Lee 用同一提示对比 Fable 5.2 与 Opus 5.5",
+  "dek": "作者说在 Claude Code 里给两个模型完全相同的提示，分别做网站改版、能用的 Canva 仿制应用，以及动态图形产品发布视频，再比较质量、费用和耗时。",
+  "overview": "视频于 2026-11-13 发布，时长约 1147 秒。简介写清三项测试，并说结尾会说明何时值得为 Fable 多付钱，何时 Opus 5.5 更合适。",
+  "background": "章节还包括 Nested Sessions 和 Free Resets。简介里有 Hostinger 和 Higgsfield 推广。",
+  "what_was_built": "三项对照：完整网站改版、可运行的 Canva 仿制应用、动态图形产品发布片。简介没有写出哪一边胜出，也没有给出分数。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Claude Code"
+  ],
+  "process_steps": [
+    "给两个模型相同提示。",
+    "第一项做网站改版。",
+    "第二项做 Canva 仿制应用。",
+    "第三项做发布视频。",
+    "比较质量、费用和制作时间。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词原文，也没有数字结果。",
+  "result": "标题写结果出人意料。公开文字没有给出胜负、费用或耗时数字。",
+  "limitations": "没有字幕。没有公开仓库或可打开的三项成品链接。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=GdMnqbGPlyY 。",
+  "who_its_for": "想看同一作者用同一提示比较两档 Claude 模型做站、做应用和做发布片的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=GdMnqbGPlyY"
+  ],
+  "unknowns": [
+    "提示词原文。",
+    "三项测试的费用、时间和质量结论。",
+    "Nested Sessions 和 Free Resets 具体讲了什么。"
+  ],
+  "detail_level": "medium"
+}

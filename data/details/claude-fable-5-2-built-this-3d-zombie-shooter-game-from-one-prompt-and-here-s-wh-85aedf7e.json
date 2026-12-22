@@ -1,0 +1,46 @@
+{
+  "slug": "claude-fable-5-2-built-this-3d-zombie-shooter-game-from-one-prompt-and-here-s-wh-85aedf7e",
+  "title": "三条各一次提示：作品集网站、十五秒动态图形，以及带账单的僵尸射击",
+  "dek": "Pouya Eti 给 Fable 5.2 三个难题，每题一条提示。僵尸射击生成 99 张图，再经 Meshy、Blender 和 fal.ai 做成可玩作品。作者列出了图像、三维积分和声音费用。",
+  "overview": "YouTube 视频 6B5ivj6nKyo，作者 Pouya Eti，目录日期 2026-11-11。简介说他跳过基准，直接做真实工作：一是给建筑师做难忘的作品集网站，二是 15 秒动态图形集锦，三是可玩的三维僵尸射击。每项测试里，作者称 Fable 5.2 自己规划、自己做素材并检查结果。",
+  "background": "网站测试里，Fable 通过 MCP 打开作者自己的 Rangy，自己写图像提示，并用 GPT Image 2 生成照片、平面和草图。滚动时砖块会动，每个项目有独立页。动态图形约 30 分钟完成，作者称它渲染并检查每个镜头，再对上音乐。",
+  "what_was_built": "三件作品。射击游戏是第一人称，僵尸、小丑和怪物分波进攻；波次之间选升级卡、买武器、扔手雷，还能启动发电机打开新区。作者说这些都来自一条提示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Rangy MCP",
+    "GPT Image 2",
+    "Meshy",
+    "Blender",
+    "fal.ai",
+    "Claude Max"
+  ],
+  "process_steps": [
+    "网站：模型提出概念，经 MCP 打开 Rangy，自己写提示并出图。",
+    "动态图形：一条短提示，约 30 分钟，逐镜检查并对音乐。",
+    "射击：在 Rangy 生成 99 张图，包括角色各角度、枪、海报和纹理。",
+    "用 Meshy 把图转成三维模型，在 Blender 里绑骨和做动画。",
+    "经 fal.ai 加声音、音乐和旁白。",
+    "作者称它自己测试、找 bug 并修好，持续几个小时。",
+    "花钱前它先征求作者许可。"
+  ],
+  "prompt_or_method_notes": "简介说三条提示在置顶评论里，本次没有读取评论，因此不补写提示。",
+  "result": "作者列出的费用是：99 张图 4.43 美元，1,770 Meshy credits，fal.ai 约 3.45 美元。它还用掉作者 Claude Max 计划的很大一部分。作者写并不完美，有的枪声偏弱。",
+  "limitations": "Claude 用量没有折成美元。试玩地址简介没给。置顶评论里的提示本次未读。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=6B5ivj6nKyo 。",
+  "who_its_for": "想看一次提示如何串起出图、转三维、绑骨和做声音，并关心外部工具账单的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。费用按作者页面转述。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=6B5ivj6nKyo",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三条提示原文。",
+    "Claude Max 具体用了多少额度。",
+    "游戏是否可下载。",
+    "人工是否改过。"
+  ],
+  "detail_level": "high"
+}

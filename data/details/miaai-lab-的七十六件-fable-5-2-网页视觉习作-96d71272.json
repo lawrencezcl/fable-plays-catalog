@@ -1,0 +1,54 @@
+{
+  "slug": "miaai-lab-的七十六件-fable-5-2-网页视觉习作-96d71272",
+  "title": "MiaAI-Lab：76 件自包含网页习作，并公开原始提示",
+  "dek": "画廊页写这里有 76 件自包含视觉习作，覆盖生成艺术、物理、排版、界面和场景，由 Claude Fable 5.2 生成。每件都可以在新标签打开，或展开卡片阅读原始生成提示。README 写来源编号被保留，076 到 078 不在这批材料里，没有补做习作或提示。",
+  "overview": "画廊地址是 https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/ 。高清截图能看到标题、76 STUDIES、搜索框，以及第 001 件 Suminagashi — The Marbling Tray。卡片说明把它写成安静的大理石纹工作台：墨色水滴在深色木盘里荡开，碰到另一色就停住，再画下一圈。",
+  "background": "README 说明画廊布局沿用 Fable 5.1 的百件 HTML 画廊：可搜索列表、大图预览、打开习作和展开提示。截图由脚本生成。仓库还写了发布和 Pages 流程。",
+  "what_was_built": "76 个可单独打开的 HTML 习作，每件附带原始提示。公开说明没有逐件描述全部作品。本次只核对了画廊首页和 README。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "单文件 HTML",
+    "静态画廊"
+  ],
+  "process_steps": [
+    "收集这批 HTML 习作和对应提示。",
+    "按原编号做成可搜索画廊。",
+    "缺号的 076 到 078 保持空缺，不补内容。",
+    "用脚本截图并发布到 GitHub Pages。"
+  ],
+  "prompt_or_method_notes": "README 强调原始提示完整公开。本文不转贴这些提示。",
+  "result": "画廊可以打开，首页能看到习作卡片。本次没有逐件打开 76 个页面。",
+  "limitations": "没有制作日志，例如每件花了多久。目录标题写七十六件，与画廊自己的 76 件说法一致。",
+  "how_to_try": "打开 https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/ 。源码和说明在 https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files 。",
+  "who_its_for": "想逐件打开模型生成的网页习作，并对照原始提示的读者。",
+  "source_notes": "依据画廊首页高清截图、GitHub README，以及目录中的示例页地址。没有逐件阅读全部提示。",
+  "sources": [
+    {
+      "url": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/005-working-slide-rule.html",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50446547",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每件习作的制作耗时。",
+    "076 到 078 为何缺失。",
+    "HN 讨论里的具体评价，本次没有写入。",
+    "第 005 件计算尺页的完整内容。"
+  ],
+  "detail_level": "medium"
+}

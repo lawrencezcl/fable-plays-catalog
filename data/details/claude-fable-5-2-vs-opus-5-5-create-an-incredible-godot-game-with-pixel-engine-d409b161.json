@@ -1,0 +1,34 @@
+{
+  "slug": "claude-fable-5-2-vs-opus-5-5-create-an-incredible-godot-game-with-pixel-engine-d409b161",
+  "title": "Letta：Fable 5.2 与 Opus 5.5 用 Pixel Engine 做 Godot 游戏",
+  "dek": "视频标题写两个模型借助 Pixel Engine 做 Godot 游戏。公开简介主要是 Pixel Engine 链接和频道介绍，没有写出对照分数。",
+  "overview": "视频于 2026-11-12 发布，作者频道为 Letta Corporation，时长约 873 秒。简介给出 Pixel Engine 试用地址和 MCP 连接指南。",
+  "background": "频道由 Marco Paoletta 运营，内容是 Godot 与 AI 游戏开发。简介后半是课程推广。",
+  "what_was_built": "公开文字没有写出做成的游戏名称、玩法或哪一边更好。能确认的是标题把这次制作放在 Fable 5.2 对 Opus 5.5，并使用 Pixel Engine。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Godot",
+    "Pixel Engine",
+    "Pixel Engine MCP"
+  ],
+  "process_steps": [
+    "作者发布对照视频。",
+    "简介引导观众试用 Pixel Engine，并把 MCP 接到 AI 代理。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词、耗时或费用。课程广告里的 5 小时、4 小时和 11 小时是 Godot 课程时长，不是这次对照结果。",
+  "result": "视频已公开。文字页不足以判断两个模型的完成度差异。",
+  "limitations": "没有字幕。没有游戏链接或仓库。没有数字对照。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=MfDNjGfCzcc 。Pixel Engine 入口是 https://pixelengine.ai/ 。",
+  "who_its_for": "想看 Godot 加 Pixel Engine 工作流介绍的人；对照结论需要自己看片。",
+  "source_notes": "依据 YouTube 标题和简介。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=MfDNjGfCzcc"
+  ],
+  "unknowns": [
+    "做成的游戏是什么。",
+    "两个模型各自的结果。",
+    "提示词、时间和费用。"
+  ],
+  "detail_level": "low"
+}

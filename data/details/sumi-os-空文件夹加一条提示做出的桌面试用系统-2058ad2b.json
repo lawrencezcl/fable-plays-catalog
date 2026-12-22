@@ -1,0 +1,33 @@
+{
+  "slug": "sumi-os-空文件夹加一条提示做出的桌面试用系统-2058ad2b",
+  "title": "Sumi OS：空文件夹加一条提示，Fable 5.2 做出可启动的桌面试用系统",
+  "dek": "仓库写：制作方把空文件夹和一条课题发给 Claude Fable 5.2，让它做出能在 x86 电脑上用 QEMU 启动的桌面系统。工作被账号用量上限打断三次，合计 96 分钟。制作方在 QEMU 里核对了 9 项事先定下的检查，全部确认通过。这不是官方 1000 个代理、8 天做出操作系统的复现。",
+  "overview": "仓库是 hama-jp/sumi-os-claude-fable-5-2，来自 YouTube 频道「海外テックの『これマジ?』」。系统自己取名 Sumi OS 0.1。名称、外观和分工由模型决定。",
+  "background": "执行条件写明：Claude Code 2.1.321，effort high，标准工具，没有额外 MCP。人对模型的提问不回答，也不改代码。原计划是一个会话、5 小时内、无人介入。实际上限打断后，制作方只追加了一份中性的续写备忘。",
+  "what_was_built": "成果大约 9400 行 C 和 NASM，包括内核、驱动、文件系统、窗口系统和 9 个应用，以及安装程序。应用有终端、编辑器、文件管理、时钟、监视器、Ink、五子棋、关于和安装。登录账号在仓库里写成 guest / guest。",
+  "tools_and_models": "模型是 Claude Fable 5.2，环境是 Claude Code。运行检查使用 QEMU 10.2 和 OVMF，没有 KVM。构建需要 gcc、nasm、GRUB 等。",
+  "process_steps": [
+    "制作方事先固定课题、条件和 9 项完成定义。",
+    "模型从空文件夹开始写系统。",
+    "账号用量上限打断三次，时长分别是 31 分、20 分和 45 分。",
+    "三次合计启动了 12 个子代理。第三次仍在工作中途停下，没有模型自己的完成报告。",
+    "制作方复制当时的工作文件夹，不改代码，并在 QEMU 里逐项检查。"
+  ],
+  "prompt_or_method_notes": "课题文在 prompts/os.txt。续写只使用 prompts/resume-note.txt。公开时制作方只补了 README 里三处未写完的网络说明，并去掉残留的 .orig 文件。代码本身没有手改。",
+  "result": "9 项检查都确认通过。第 9 项 README 当时还留着两处未完成标记。接口标价合计约 89 美元。已知限制包括应用没有分开的内存空间，以及界面只支持 Latin-1。",
+  "limitations": "只做了一次。条件记录写明，原先“一个会话、5 小时做完”的形式没有被证实。网络说明在检查当时还不完整。",
+  "how_to_try": "阅读 https://github.com/hama-jp/sumi-os-claude-fable-5-2 。仓库写进入 sumi-os 后运行 ./build.sh 和 ./run.sh。",
+  "who_its_for": "适合想看一次有检查记录的“空文件夹做操作系统”实验，并分清它和官方长时程案例的人。",
+  "source_notes": "事实来自仓库 README、CONDITIONS.md 和 RESULTS.md。没有粘贴课题全文。",
+  "sources": [
+    "https://github.com/hama-jp/sumi-os-claude-fable-5-2",
+    "https://github.com/hama-jp/sumi-os-claude-fable-5-2/blob/main/RESULTS.md",
+    "https://github.com/hama-jp/sumi-os-claude-fable-5-2/blob/main/CONDITIONS.md"
+  ],
+  "unknowns": [
+    "对应的 YouTube 正片本次没有重新观看。",
+    "课题原文没有在本文展开。",
+    "读者在自己机器上能否同样构建，本次没有实际运行。"
+  ],
+  "detail_level": "source-read"
+}

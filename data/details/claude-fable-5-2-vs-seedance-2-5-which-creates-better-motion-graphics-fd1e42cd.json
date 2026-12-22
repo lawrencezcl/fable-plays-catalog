@@ -1,0 +1,39 @@
+{
+  "slug": "claude-fable-5-2-vs-seedance-2-5-which-creates-better-motion-graphics-fd1e42cd",
+  "title": "同一段口播素材：Fable 5.2 与 Seedance 2.5 的动态图形对照",
+  "dek": "视频简介写这次教程用同一段原始口播视频，比较 Claude Fable 5.2 和 Seedance 2.5 谁更能做出动态图形。目标是把普通素材变成带动画地图、动态字幕、插画和转场的 VOX 风格解说。提示放在 Google Drive，不在简介正文里。",
+  "overview": "YouTube 视频标题是《Claude Fable 5.2 vs Seedance 2.5 - Which Creates Better Motion Graphics?》，作者频道是 Creative Pad Media。章节依次是介绍、概述与准备、准备提示、执行动画、检查输出、与 Seedance 2.5 对照、费用和替代模型。",
+  "background": "这是一条对照教程。简介没有写出谁赢，也没有写出具体费用数字。它附有课程链接。",
+  "what_was_built": "按简介，两边都要把同一段口播改成解说片。公开文字列出的画面元素是动画地图、动态字幕、动态插画和平滑转场。本次没有观看成片，因此不能描述两边成品的差别。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Seedance 2.5",
+    "原始口播视频"
+  ],
+  "process_steps": [
+    "准备同一段口播素材。",
+    "准备提示。",
+    "执行动画并检查输出。",
+    "再与 Seedance 2.5 对照，并讨论费用和替代模型。"
+  ],
+  "prompt_or_method_notes": "简介说 Claude 用过的提示在网盘文件里。本次没有打开该文件，因此不转述提示内容。",
+  "result": "简介只提出比较问题，没有给出作者的最终判断。",
+  "limitations": "没有字幕。提示和费用结论都不在简介里。不能从标题推断哪边更好。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=X4-DBvb2udI 。简介中的提示链接是 https://drive.google.com/file/d/1ByoU7zZ-87yos3H78oirXwDg-7HKYxrA/view?usp=sharing 。",
+  "who_its_for": "想看口播素材如何被改成动态解说，并关心两个工具对照结构的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有打开提示文件，也没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=X4-DBvb2udI",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示全文。",
+    "两边成片的具体差别。",
+    "费用数字。",
+    "作者最后选了哪一边。"
+  ],
+  "detail_level": "low"
+}

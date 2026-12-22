@@ -1,0 +1,31 @@
+{
+  "slug": "balyasny-用-fable-5-2-追查一家机构如何测试核心系统集成-并指出提问本身可能误导-b6942c1e",
+  "title": "Balyasny：让 Fable 5.2 追查机构如何测试核心系统集成",
+  "dek": "Balyasny 的 AI 研究员 Ashish Malik 称，一次评测里他们让 Fable 5.2 调查某机构如何测试核心技术系统中的新集成。",
+  "overview": "评价写模型追到了正确来源，没有夸大证据所显示的内容，还指出提问本身的框法可能误导。Malik 认为，在投资研究里，这种克制能看清还有什么未知，以及市场可能错价的风险或机会。",
+  "background": "这段话同时出现在 Anthropic 产品页和 11 月 9 日发布页。发布页把它放在 Jump Trading 等多家研究机构评价之间。",
+  "what_was_built": "公开材料没有给出调查报告、来源清单或对话记录。能确认的是一次研究评测及其四点评价：找对来源、不夸大证据、指出提问框法、服务投资判断。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "评测方提出关于某机构如何测试新集成的问题。",
+    "模型追查来源并给出结论。",
+    "评价方记录它没有越出证据，并指出问题框法可能误导。"
+  ],
+  "prompt_or_method_notes": "页面没有原问题和模型回答。机构名称也没有公开。",
+  "result": "这是客户评价，不是可下载的研究报告。",
+  "limitations": "无法核对称职与否。没有对照其他模型的分数。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 和 https://www.anthropic.com/claude/fable 上的 Ashish Malik 评价。",
+  "who_its_for": "想核对厂商页面如何描述金融研究克制力的人。",
+  "source_notes": "依据 Anthropic 页面上的署名评价。没有找到评测全文。",
+  "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "被调查的机构是谁。",
+    "原问题怎么写。",
+    "模型引用了哪些公开来源。"
+  ],
+  "detail_level": "medium"
+}

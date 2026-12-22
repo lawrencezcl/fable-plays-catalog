@@ -1,0 +1,35 @@
+{
+  "slug": "15-games-built-solo-with-claude-fable-5-2-play-free-in-your-browser-5394ad14",
+  "title": "15 款由个人用 Claude Fable 5.2 做成、可在浏览器免费游玩的游戏",
+  "dek": "lucky happy game 用 75 秒短片汇总 15 个可玩场景，并给出 wasmarcade.org 入口。简介点名了其中 6 款，并说明游戏属于各自作者，作者们称自己用 Fable 5.2 做成。",
+  "overview": "这条 2026-12-04 的短视频不是单一作品记录，而是一份可玩清单。简介写：15 个游戏和可玩场景，都由单人借助 Claude Fable 5.2 做成，有的一天完成。例子包括单文件塔防、钢笔和彩铅风格的开放世界 RPG、可以走进去的油画，以及贴图和声音都由代码生成的太空地牢。全部在浏览器运行，免费、无需下载或注册。",
+  "background": "视频把试玩总入口放在 https://wasmarcade.org/claude-fable-games 。简介强调这些游戏属于原作者，每个游戏页会链到原帖和来源。本次条目的公开来源是视频页文字，没有逐个打开 15 个游戏页做通关。",
+  "what_was_built": "简介点名并给出单页地址的作品有：Cinderwatch，在五片土地上防守信标，也可让 AI 指挥官代打，作者记为 kevin_t_ngo；Brushwild，钢笔和彩铅风格的开放世界动作 RPG，同样记为 kevin_t_ngo；omw (Castle Valley)，在油画山谷里打哥布林，作者记为 __morse；Voidlight Depths，单文件太空地牢，作者记为 kevin_t_ngo；Little City，放下几块积木后一座手绘小镇活起来，由 sprezzyyy 分享；Red Clay Chase，在红土路上甩开警察，作者记为 noclipepe。其余 9 款只出现在“全部 15 款”这一章，公开简介没有逐一点名。",
+  "tools_and_models": [
+    "Claude Fable 5.2（按各原作者自述）",
+    "浏览器",
+    "wasmarcade.org 汇总页"
+  ],
+  "process_steps": [
+    "短片先展示三种画风的三款游戏。",
+    "随后介绍 Cinderwatch、Brushwild 和 omw。",
+    "再介绍 Voidlight Depths、Little City 和 Red Clay Chase。",
+    "最后给出 15 款游戏的免费浏览器入口。"
+  ],
+  "prompt_or_method_notes": "视频页没有给出这些游戏各自的提示词。它把制作归属写成原作者自称使用 Claude Fable 5.2，并要求到各游戏页核对原帖。",
+  "result": "公开可核对的结果是一份浏览器试玩清单，以及 6 个具名作品页。本次没有统计其余 9 款的名称，也没有实测帧率或完成度。",
+  "limitations": "这是汇编，不是作者本人从零制作的记录。简介只详细写出 6 款。观看次数在查阅时很少，但这不影响来源文字本身。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=VdEP_vmgxRE ，或直接打开 https://wasmarcade.org/claude-fable-games 。",
+  "who_its_for": "想一次找到多款 Fable 5.2 相关浏览器游戏、并按原作者页面核对来源的玩家。",
+  "source_notes": "依据 YouTube 简介中的说明、章节和游戏名单。未逐款通关。",
+  "sources": [
+    "https://www.youtube.com/watch?v=VdEP_vmgxRE",
+    "https://wasmarcade.org/claude-fable-games"
+  ],
+  "unknowns": [
+    "未点名的另外 9 款游戏名称和作者。",
+    "各游戏的原始提示词和制作时长，除“有的一天完成”外没有逐条写出。",
+    "汇总站是否完整托管了全部 15 款，本次没有逐页打开。"
+  ],
+  "detail_level": "medium"
+}

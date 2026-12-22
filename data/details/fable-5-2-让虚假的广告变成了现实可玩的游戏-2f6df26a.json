@@ -1,0 +1,37 @@
+{
+  "slug": "fable-5-2-让虚假的广告变成了现实可玩的游戏-2f6df26a",
+  "title": "B 站视频介绍：把并不存在的黑暗奇幻游戏广告做成可玩版本",
+  "dek": "技术探客的视频简介称，2025 年爆红但当时并不存在的游戏广告，后来被做成可玩作品，并给出试玩地址和 castle-valley 仓库。仓库 README 详述玩法，但没有写出 Fable 5.2。",
+  "overview": "B 站视频 BV1jxytzNE1G 时长约 417 秒，作者是技术探客。简介写：那支黑暗奇幻广告宣传的是根本不存在的游戏，结果被做了出来。体验地址是 https://omw-game.kimaki.dev/ ，源码是 https://github.com/remorses/castle-valley 。简介把这件事归到 Fable 5.2，但没有写清是本视频作者亲手制作，还是在介绍已有作品。",
+  "background": "仓库 README 写明，这是可玩的 three.js 游戏，并写它在复现一条像素风短片。玩家走出黑暗森林，手持火把和剑，走向城堡下的村庄，沿路与哥布林和巨魔战斗。README 给出操作、生物、声音和油画风渲染说明，也给出本地运行和 Cloudflare 部署命令。README 没有出现 Claude 或 Fable 字样。",
+  "what_was_built": "按仓库说明，游戏包含林地到城堡村庄的路线、成群哥布林和少量巨魔。生物大约 17 米外发现玩家，会冲过来举棒。剑的一次挥砍打到身前范围内的目标；哥布林要三下，巨魔要九下。玩家有五颗心，受伤时显示，一段时间未再挨打后恢复。倒下后从森林重新开始，所有生物回到原位。画面用大量笔触卡片绘制，手和心形是像素精灵。声音包括脚步、剑、棒和生物叫声，并有风声和底下的曲子。",
+  "tools_and_models": [
+    "视频简介点名的 Fable 5.2",
+    "three.js",
+    "仓库中的 pnpm / vite 静态站点",
+    "Cloudflare Workers 静态托管"
+  ],
+  "process_steps": [
+    "视频简介只说明广告中的游戏被做了出来，并给出试玩和仓库。",
+    "仓库 README 说明如何本地运行：pnpm install 后 pnpm dev。",
+    "桌面端用鼠标观察、WASD 或方向键行走、Shift 奔跑、空格跳跃、点击或 F/E 挥砍、M 静音。",
+    "README 没有描述当初如何提示模型，也没有把制作归属写进仓库。"
+  ],
+  "prompt_or_method_notes": "视频页没有公开提示词。仓库可核对的是成品结构和玩法，不是生成过程。模型归属目前主要来自 B 站简介。",
+  "result": "试玩页和仓库都可以作为公开入口。玩法、操作和画面做法以 README 为准。Fable 5.2 是否独立完成全部代码，仓库本身没有写明。",
+  "limitations": "中文视频没有提供字幕。本次没有通关。视频作者与仓库作者不是同一署名，因此不能写成中文作者从零复现的完整记录。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1jxytzNE1G ，试玩 https://omw-game.kimaki.dev/ ，阅读 https://github.com/remorses/castle-valley 。",
+  "who_its_for": "想打开这款油画风浏览器游戏，并核对视频简介与仓库说明是否一致的人。",
+  "source_notes": "视频信息来自 B 站接口和页面简介；玩法细节来自 castle-valley README。README 未点名 Fable 5.2。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1jxytzNE1G",
+    "https://omw-game.kimaki.dev/",
+    "https://github.com/remorses/castle-valley"
+  ],
+  "unknowns": [
+    "视频作者是否本人用 Fable 5.2 制作。",
+    "仓库作者如何使用模型，README 未写。",
+    "完整提示词和制作时长。"
+  ],
+  "detail_level": "medium"
+}

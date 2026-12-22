@@ -1,0 +1,38 @@
+{
+  "slug": "exodawn-a53bb565",
+  "title": "Exodawn：Jamference 上的人群解谜，Fable 5.2 负责关卡与 3D",
+  "dek": "Ian De Herdt 为 Jamference AI Game Jam Hack 4 做的浏览器解谜。人群会一直往前走，玩家把转向、跳跃、分流等指令铺在地上，把足够多人送到疏散井。",
+  "overview": "项目页把游戏写成 crowd puzzle。人流从废墟爬上屋顶，默认一直往前，踩到地上的指令才改变方向。公开玩法说明覆盖二十个城区关卡，并写有隐藏招财猫。页面状态是 In development，平台 HTML5，用 Unity 制作。",
+  "background": "Jamference 主题是 Solarpunk。页面把“废墟里的希望”落在回收太阳能板、裂缝里长出的绿色、随风的种子和靠太阳运转的信标上。作者自称负责设计与导演，并用 Claude Code 里分工不同的 Claude 模型协作。",
+  "what_was_built": "一款可在桌面和手机横屏游玩的人群解谜。每关先关门布置指令，虚线预览第一人的路线，再按 Release 放人。失败可 Retry 并保留指令。掉下的人不会扣分，计数只看有多少人到达疏散井。每关藏一只招财猫，带到井边可换一枚幸运币，用来多放一次指令；找齐全部猫会在最后一关后打开隐藏关。",
+  "tools_and_models": [
+    "Claude Fable 5.2：规划与设计文档、二十一个关卡、Blender 脚本生成的 3D、用 klad 脚本绘制的贴图",
+    "Claude Opus 5.5：人群模拟、求解器、渲染、界面、代码合成的声音与音乐、游戏与项目页文案、由截图做成的项目页美术",
+    "Claude Sonnet：构建与测试",
+    "Unity、Blender、klad",
+    "字体 Chakra Petch（SIL Open Font License）"
+  ],
+  "process_steps": [
+    "作者先定 solarpunk 灾难撤离的主题，并在项目页公开分工。",
+    "Fable 5.2 写规划与设计文档，完成二十一个关卡，并用求解器证明每关可解。",
+    "同一模型用 Blender 脚本写 3D 模型，并用 klad 脚本画贴图。",
+    "Opus 5.5 写人群模拟、求解、渲染、界面，以及代码合成的声音和音乐，同时写游戏内文字与项目页说明。",
+    "Sonnet 负责构建和测试跑。",
+    "作者把可玩版本放上 itch.io，页面标明未使用图像、声音或音乐生成器，也未取外部素材。"
+  ],
+  "prompt_or_method_notes": "项目页没有贴出完整提示词。它只公开了模型分工、关卡由求解器证明可解、以及声音和音乐全部代码合成。二十个城区与二十一个关卡的数字都出现在页面上：前者是城区介绍，后者是 Fable 交付的关卡数。",
+  "result": "项目页提供可玩嵌入，并说明声音和安静的环境音乐都由代码合成，可用扬声器按钮或 M 键静音。本次重写没有完整通关。",
+  "limitations": "页面状态仍是开发中。本次重开 itch 页时遇到 HTTP 429，正文依据此前成功打开的公开页面文字。没有独立核对求解器证明或关卡数量。",
+  "how_to_try": "打开 https://ianthedev.itch.io/exodawn 。电脑用鼠标放置指令，手机横屏点按地砖。拖动旋转镜头，滚轮或双指缩放。卡住时可在放过人群或等待半分钟后用 Hint。",
+  "who_its_for": "想看多人分工、并由 Fable 5.2 负责关卡与程序化美术的游戏 jam 案例。",
+  "source_notes": "依据此前成功打开的 itch 项目页。页面写了二十个城区和 Fable 的二十一个关卡。本次未复玩，也未打开 Wayback 存档。",
+  "sources": [
+    "https://ianthedev.itch.io/exodawn"
+  ],
+  "unknowns": [
+    "完整提示词和每轮迭代记录。",
+    "开发总耗时与费用。",
+    "隐藏关的具体玩法细节。"
+  ],
+  "detail_level": "high"
+}

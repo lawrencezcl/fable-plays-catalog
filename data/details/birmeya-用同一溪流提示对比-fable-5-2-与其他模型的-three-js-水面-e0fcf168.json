@@ -1,0 +1,34 @@
+{
+  "slug": "birmeya-用同一溪流提示对比-fable-5-2-与其他模型的-three-js-水面-e0fcf168",
+  "title": "birmeya 用同一条溪流提示对比 Fable 5.2、Astra 和 Gemini 4 Carbon 的 Three.js 水面",
+  "dek": "公开帖写三个模型用同一提示做溪流场景，并给出各自费用：Astra 4.7182 美元，Fable 5.1180 美元，Gemini 4 Carbon 0.8471 美元。",
+  "overview": "birmeya 在 2026-12-11 发帖，称 Claude Fable 5.2 结束了扁平的 Three.js 水面。帖子写这是一次提示：溪流从长满苔的石头上流过，岸边有草，蓝色蝴蝶在画面里飞。作者让三个结果一起播放，并按自己记录的费用比较。",
+  "background": "帖子把画面说成每一像素都是代码，并认为一次通过就已经超过多数手写 Three.js 自然场景。这些是作者判断，不是独立评测。",
+  "what_was_built": "作者对三个结果的描述是：Astra 以 4.7182 美元做出光滑卵石和干净沙子；Fable 以 5.1180 美元加上流动的水流、纵深和整群蝴蝶，两者相差 0.40 美元；Gemini 4 Carbon 以 0.8471 美元把石头做成扁平绿块、水面做成亮格子。作者还写 Fable 的费用是 Gemini 的 6.04 倍，并称 Gemini 大约做出八成效果、只花约一成七的价格。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "GPT Astra",
+    "Gemini 4 Carbon",
+    "Three.js"
+  ],
+  "process_steps": [
+    "用同一条溪流提示分别跑三个模型。",
+    "把三个结果并排播放。",
+    "按作者记录的单次费用比较画面差异。"
+  ],
+  "prompt_or_method_notes": "帖子说是 one prompt，但没有贴出完整提示词。引用的长文链接指向一篇 X article，本次没有打开全文。",
+  "result": "作者认为 Fable 在水流、纵深和蝴蝶群上更完整，同时承认它比另外两个更贵。这些比较来自作者自己的一次运行。",
+  "limitations": "没有公开完整提示、运行环境或复测。本次没有观看帖中视频，只依据帖文。",
+  "how_to_try": "打开 https://x.com/birmeya/status/2131373500174655999 查看作者帖和并排演示。",
+  "who_its_for": "关心同一视觉提示在不同模型上画面和费用差的人。",
+  "source_notes": "依据该 X 帖公开正文。未观看完整视频，也未打开引用的长文。",
+  "sources": [
+    "https://x.com/birmeya/status/2131373500174655999"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "费用如何计量。",
+    "三个结果的源码是否公开。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "i-built-a-game-with-claude-code-fable-5-2-then-put-myself-in-it-1b9c0de5",
+  "title": "三天做出 Greymourn，再把自己的脸和声音放到骑士身上",
+  "dek": "DesignCode 的视频简介写：用人工智能在三天里做出可玩的暗黑奇幻游戏 Greymourn，作者没有手写代码，也没有手工建模，随后用 Higgsfield Genjutsu 把自己放到骑士上。视频由 Higgsfield 赞助。",
+  "overview": "视频标题是 I Built a Game With Claude Code + Fable 5.2, Then Put Myself in It。简介说游戏叫 Greymourn。作者展示从一条提示和 Claude Code 技能开始，到一张图变成 Higgsfield 上的三维模型，再到让游戏去贴近一张渲染图的梦境循环，以及把自己放进游戏的过程。",
+  "background": "简介还谈到成本、这类演示如何变成订阅者、客户和赞助，以及作者建议起步用哪档 Higgsfield 计划。资源包括教程包、建造提示 markdown，以及作者的技能仓库。",
+  "what_was_built": "公开文字确认的是一款可玩的暗黑奇幻游戏，以及作者把自己的面孔和声音放到骑士上的后续步骤。章节覆盖一条提示如何变成可玩、给了哪些技能、如何同时跑多个代理、一张图如何变成三维模型、梦境循环、菜单和图标、短提示是否有效、如何把东西放在一处、花费、如何进入游戏、如何赚钱。",
+  "tools_and_models": "标题点名 Claude Code 和 Fable 5.2。简介还点名 Higgsfield、Higgsfield Genjutsu。技能仓库是 github.com/MengTo/Skills。",
+  "process_steps": [
+    "作者用 Claude Code 和 Fable 5.2，从一条提示和一组技能开始做 Greymourn。",
+    "作者称自己没有手写代码，也没有手工建模。",
+    "一张图在 Higgsfield 上变成三维模型。",
+    "用梦境循环让游戏去匹配一张渲染图。",
+    "制作菜单和图标，并把材料放在一处。",
+    "作者用 Higgsfield Genjutsu 把自己的脸和声音放到骑士上。"
+  ],
+  "prompt_or_method_notes": "简介把建造提示指向外部 markdown，本次没有打开该文件逐条收录。短提示是否有效被单独做成章节，简介没有写出结论。",
+  "result": "能确认的是一条制作过程视频，以及作者对三天完成、可玩、并把本人放进游戏的说法。具体花费数字没有写在简介正文里，只说会展示成本。",
+  "limitations": "没有观看成片。成本、技能名单和提示全文不在简介正文。赞助关系已标明。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=znEcf7Mxt7U 。建造提示见简介中的 greymourn-build-prompts.md。技能见 https://github.com/MengTo/Skills 。",
+  "who_its_for": "适合想看从提示到可玩游戏、再把真人放进角色的完整演示流程的人。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=znEcf7Mxt7U",
+    "https://github.com/MengTo/Skills"
+  ],
+  "unknowns": [
+    "总花费没有写在简介里。",
+    "建造提示全文本次没有打开。",
+    "游戏是否有公开试玩地址，简介没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-read"
+}

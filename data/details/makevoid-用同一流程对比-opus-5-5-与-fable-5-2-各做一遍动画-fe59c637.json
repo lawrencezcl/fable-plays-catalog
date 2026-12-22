@@ -1,0 +1,33 @@
+{
+  "slug": "makevoid-用同一流程对比-opus-5-5-与-fable-5-2-各做一遍动画-fe59c637",
+  "title": "makevoid：同一输入、同一流程，Opus 5.5 与 Fable 5.2 各做一遍动画",
+  "dek": "作者称 Fable 5.2 发布次日，用同一输入把同一部动画做了两遍：左边 Opus 5.5，右边 Fable 5.2，并称 Fable 成本约为两倍。",
+  "overview": "2026-11-10 的帖子附并排画面，请读者自己判断是否值两倍。回复写两边都用他的开源 Claude Code 插件：故事进去，成片出来，只换模型。",
+  "background": "这是作者自己的对照，不是官方评测。帖子没有给出美元数字或耗时。",
+  "what_was_built": "同一部动画的两个版本。公开文字没有写出故事内容或片长。",
+  "tools_and_models": [
+    "Claude Opus 5.5",
+    "Claude Fable 5.2",
+    "claude-make-an-anime 插件"
+  ],
+  "process_steps": [
+    "准备同一份输入。",
+    "用同一插件流程分别跑两个模型。",
+    "并排发布，并说明 Fable 成本约为两倍。"
+  ],
+  "prompt_or_method_notes": "作者没有贴输入故事。胜负交给观众。",
+  "result": "帖子和插件仓库链接公开。本次没有重跑，也没有裁定哪边更好。",
+  "limitations": "没有具体费用、提示词或评分标准。只有作者一句“costs 2x”。",
+  "how_to_try": "阅读 https://x.com/makevoid/status/2120170867678478402 。",
+  "who_its_for": "想看固定流水线里换模型会怎样改变成本和观感的人。",
+  "source_notes": "依据原帖和作者回复。未重跑插件。",
+  "sources": [
+    "https://x.com/makevoid/status/2120170867678478402"
+  ],
+  "unknowns": [
+    "两倍成本的具体金额。",
+    "输入故事原文。",
+    "观众投票结果。"
+  ],
+  "detail_level": "medium"
+}

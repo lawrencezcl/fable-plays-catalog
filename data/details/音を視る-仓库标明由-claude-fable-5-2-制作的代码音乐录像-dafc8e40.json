@@ -1,0 +1,37 @@
+{
+  "slug": "音を視る-仓库标明由-claude-fable-5-2-制作的代码音乐录像-dafc8e40",
+  "title": "音を視る：曲和画面都只从仓库代码生成",
+  "dek": "GitHub 简介写这是 Claude Fable 5.2 做的音乐录像。README 说 Claude 做了从「看见声音」到成曲的约三分钟片子，曲和影像都只从本仓库代码生成。",
+  "overview": "作品设定是：Claude 听不见声音。声音以数列到达，做成频谱图后变成线和面。这部 MV 跟着这种看见的方式，把曲子组装起来。曲子是 A 大调、120 BPM、92 小节。最先响起的 440 Hz 正弦波就是主音。",
+  "background": "仓库 Philmist/oto-wo-miru。代码、乐谱数据和文案以 CC0 公开。字体另按 SIL OFL。工具链要求免费开源软件：uv、带 libx264 的 ffmpeg，以及能跑 OpenGL 3.3 的 GPU。",
+  "what_was_built": "分章时间轴：0:00 无声；0:08 正弦与和音；0:24 脉冲变成鼓；0:40 和弦进行；0:56 旋律；1:12 上行；1:20 副歌；1:52 把「音を視る」四个字变成 3.5–15 kHz 的声音；2:08 第二遍副歌；2:40 回到一根 440 Hz 的线。桥段里看见的字不是画上去的，而是字图转成约 120 根正弦波混进曲子，再分析这些声音后重新看见的。",
+  "tools_and_models": [
+    "Claude Fable 5.2，仓库简介如此写",
+    "Python、numpy、scipy、matplotlib、Pillow、moderngl、ffmpeg"
+  ],
+  "process_steps": [
+    "uv run python -m mv.render_audio 合成曲子。",
+    "mv.features 分析曲子，供画面读取。",
+    "mv.video render 绘制并导出 MP4。",
+    "可用 analyze 和 still 命令检查频谱和单帧。"
+  ],
+  "prompt_or_method_notes": "约束写得很硬：声音全部由公式合成，不用采样、音色库或现成合成器预设；混响脉冲也由按频率衰减的噪声做成。画面素材只有合成音的分析结果和乐谱数据。",
+  "result": "一个可按 README 在本地渲染的代码音乐录像仓库。",
+  "limitations": "README 用「Claude」叙述制作动机，仓库名和简介才写 Fable 5.2。没有提示、用时或费用。",
+  "how_to_try": "https://github.com/Philmist/oto-wo-miru 。按 README 安装 uv 和 ffmpeg 后渲染。",
+  "who_its_for": "对程序化音乐、频谱可视化和无外部素材短片感兴趣的人。",
+  "source_notes": "依据 2026-12-21 打开的仓库 README。高清截图拍的是 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/Philmist/oto-wo-miru",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "给模型的原提示。",
+    "人改了多少。",
+    "渲染是否曾公开成片链接。"
+  ],
+  "detail_level": "high"
+}

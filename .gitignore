@@ -1,0 +1,7 @@
+.DS_Store
+dist/
+.env
+.env.*
+*.pem
+.wrangler/
+node_modules/

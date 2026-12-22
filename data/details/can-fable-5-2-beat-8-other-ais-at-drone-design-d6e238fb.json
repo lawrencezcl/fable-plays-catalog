@@ -1,0 +1,42 @@
+{
+  "slug": "can-fable-5-2-beat-8-other-ais-at-drone-design-d6e238fb",
+  "title": "九个模型设计运血无人机：简介写 Fable 5.2 的 Kestrel-B 获胜",
+  "dek": "视频简介写九个 AI 接到同一项任务：把血样从 Rosenheim 的医院屋顶送到阿尔卑斯的诊所，并用一块电池飞回来。四个设计根本完不成航程。获胜者是 Fable 5.2 的尾座式 Kestrel-B，比 Opus 的 QB-2 高一分半。九个设计都没有通过强度测试。",
+  "overview": "YouTube 视频标题是《Can Fable 5.2 Beat 8 Other AIs at Drone Design?》。简介声明没有做出实物，也没有真的飞行。每个设计都只是数字模型，距离来自标准海平面空气中的仿真。九个模型各自在所属实验室的代理程序里运行：Claude Opus 5.5、Fable 5.1 和 Fable 5.2 在 Claude Code，GPT-6 Astra 在 Codex，Gemini 4 Argon 在 Antigravity，Grok 4.7 在 Grok Build，Kimi K3.1 Pro 在 Kimi Code；DeepSeek V4 Pro 和 GLM 5.3 没有自家代理程序，所以跑在 OpenCode 里。",
+  "background": "作者写观众要求把上一期做成基准，并同时评判外观。每个模型拿到同一套真实零件：一块 777.6 Wh 电池、任意数量的电机、电子部件和八种材料。规则是总重不超过 12 公斤、必须装进边长两米的立方体、垂直起飞、顶着 6 m/s 逆风飞出去，回家时还剩五分之一电量。每个模型交出三维模型、电路板、报告和它自己预测的航程。",
+  "what_was_built": "九套数字无人机设计，外加一套由物理裁判运行的仿真评分。简介写每个 AI 都承诺了比物理结果更远的航程。片子还有三个只用 Opus 做的旁支问题：多思考是否换来更好的无人机、代理程序是否重要、结果里有多少运气。",
+  "tools_and_models": [
+    "Claude Fable 5.2，Claude Code",
+    "Claude Opus 5.5、Fable 5.1",
+    "GPT-6 Astra、Gemini 4 Argon、Grok 4.7、Kimi K3.1 Pro、DeepSeek V4 Pro、GLM 5.3",
+    "作者写的物理裁判",
+    "公开盲投外观评分"
+  ],
+  "process_steps": [
+    "在第一次计分运行前冻结任务说明。",
+    "九个模型在不能上网的条件下，按标价各 30 美元的预算运行；Opus 在高强度档跑了四次。",
+    "裁判做 CAD 检查，并仿真整段航程。",
+    "外观由公开盲投评判，简介写共有 375 票。",
+    "作者把公开 AI 排行榜和这次物理结果放在同一张图里。"
+  ],
+  "prompt_or_method_notes": "简介写裁判由 Claude 编写，而 Claude 也是参赛模型之一，所以裁判的每次改动都应用到全部设计并留下记录。评分权重大致是：空气四倍、决赛三倍、外观和强度两倍、电路板和费用一半，每次 CAD 检查失败扣四分。结果相差不到 5% 算平局。风洞阻力被写成对每个设计都大约偏高四分之一。",
+  "result": "简介给出的结果是四个设计完不成航程，Kestrel-B 获胜，没有任何设计通过强度测试，并且每个模型都高估了航程。本次没有观看成片，因此没有各队的完整分数。",
+  "limitations": "没有字幕。简介写明画面经过戏剧化处理。排行榜数值取 2026-11-11 的 Artificial Analysis Intelligence Index；Fable 5.1 的 47 是 11 月 8 日的值，因为 11 日已经不在榜上。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=FCt33JcPiA4 。简介把复现入口指向上一期关于终端设置的视频。",
+  "who_its_for": "想看模型在同一套物理约束下做硬件概念设计、并被仿真裁判打分的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=FCt33JcPiA4",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "各队的完整分数和航程。",
+    "任务说明全文。",
+    "Kestrel-B 的具体构型细节。",
+    "三个旁支问题在成片里的结论。"
+  ],
+  "detail_level": "medium"
+}

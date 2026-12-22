@@ -1,0 +1,55 @@
+{
+  "slug": "aravind-srinivas-展示-fable-5-2-调度-astra-子代理渲染北极小镇-992f9fce",
+  "title": "Fable 5.2 在 Perplexity 里调度 Astra 子代理，用代码渲染北极小镇",
+  "dek": "Aravind Srinivas 发帖称，这是一次让 Fable 5.2 调度 GPT 6.3 Astra（Max effort）子代理的探索：北极小镇纯代码成片，不用 Blender 或视频生成模型。",
+  "overview": "Perplexity 联合创始人兼 CEO Aravind Srinivas 于 2026 年 12 月 12 日（页面本地时间显示为 12 月 13 日凌晨）在 X 发帖。原文大意是：这是一次有趣的探索，在 Perplexity 里让 Fable 5.2 调度 GPT 6.3 Astra（Max effort）子代理；成片是北极一座小镇的纯代码渲染；不用 Blender，也不用视频生成模型；只用 Three.js 和 GLSL，在云 GPU 上渲染；音乐走 11labs API。作者最后判断视频生成模型很快会变得无关紧要。次日作者回复补了一条仓库链接，指向 GitHub 上的 trenbolone1122/nordlys。该仓库 README 把作品写成一部 60 秒北极村极光短片，用 three.js 和手写 GLSL 在浏览器里逐帧渲染，没有贴图、模型或其他素材文件，并给出 Linux + NVIDIA GPU、Chrome、Node.js 20+、ffmpeg 的渲染条件。主帖本身没有展开子代理如何分工，也没有给出提示词。",
+  "background": "这条记录把“主模型编排、子代理写代码、代码渲染成片”放在一起展示，而不是单模型直接生成视频。作者身份是 Perplexity 负责人，实验环境写的是 Perplexity。目录把它归到视频类，因为公开交付是成片，而不是可玩游戏。",
+  "what_was_built": "主帖描述的作品是北极小镇的纯代码渲染视频。作者回复指向的 Nordlys 仓库进一步说明：60 秒、1920×1080、60 fps，共 3600 帧；源码约 78 个模块、约 37800 行，其中约 17100 行是 GLSL；构建后得到单页 nordlys.html，内含 three.js 0.180.0；最终 MP4 为 H.264 且无音轨。主帖说音乐使用 11labs API，仓库渲染说明则写最终成片无音频，二者需要读者对照，不能自行合并成“成片一定带配乐”。",
+  "tools_and_models": [
+    "Claude Fable 5.2（主调度）",
+    "GPT 6.3 Astra，Max effort（子代理）",
+    "Perplexity",
+    "Three.js + GLSL",
+    "云 GPU",
+    "11labs API（主帖写用于音乐）",
+    "Nordlys 仓库还写到 playwright-core、Chrome headless、ffmpeg"
+  ],
+  "process_steps": [
+    "作者在 Perplexity 中让 Fable 5.2 调度 Astra 子代理。公开帖没有写出具体提示或轮次。",
+    "按主帖，画面由 Three.js 与 GLSL 代码生成，在云 GPU 上渲染，不使用 Blender 或视频生成模型。",
+    "主帖写音乐通过 11labs API 完成。",
+    "作者随后公开 Nordlys 仓库。README 说明先 npm ci，再运行构建脚本生成单页，最后用捕获脚本分段渲染并拼接 MP4。",
+    "README 要求 NVIDIA GPU 和 Vulkan，并写明捕获工具会拒绝软件渲染或非 NVIDIA GPU；成片曾在 RTX 4000 Ada（20 GB）上渲染。"
+  ],
+  "prompt_or_method_notes": "主帖没有贴提示词，也没有说明 Fable 与 Astra 如何切分镜头、着色器或音频任务。仓库 README 说明的是如何从已有源码渲染成片，不是模型对话记录。作者称这是 exploration，不是产品发布。",
+  "result": "公开结果是一条 X 帖、一段成片展示，以及作者后来补上的 Nordlys 源码仓库。主帖在本次查阅时显示约 6.39 万次浏览，该数字会变化。",
+  "limitations": "无法从主帖核对子代理数量、耗时、费用或人工修改幅度。仓库 README 没有在已读开头写明由哪个模型生成。主帖的配乐说法与仓库“无音频 MP4”需要分开记录。",
+  "how_to_try": "先打开 https://x.com/AravSrinivas/status/2131794295946686700 查看原帖。若要看作者随后给出的实现，打开 https://github.com/trenbolone1122/nordlys ，按 README 在符合要求的 NVIDIA Linux 环境渲染；不要把仓库渲染步骤误当成原帖已经写明的提示流程。",
+  "who_its_for": "关心多智能体编排、程序化三维成片，以及“代码渲染替代视频生成模型”这一路线的开发者和产品负责人。",
+  "source_notes": "主依据是 2026-12-21 打开的 X 原帖及作者回复。Nordlys README 作为作者回复指向的补充来源阅读，用来核对成片规格和渲染条件。高清截图拍的是 X 原帖页。",
+  "sources": [
+    {
+      "url": "https://x.com/AravSrinivas/status/2131794295946686700",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/trenbolone1122/nordlys",
+      "role": "author-followup-repo",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/trenbolone1122/nordlys/main/README.md",
+      "role": "repo-readme",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 与 Astra 的具体提示、分工和轮次。",
+    "制作耗时与费用。",
+    "成片是否最终混入了 11labs 音乐；主帖与仓库音频说明不一致。",
+    "仓库代码有多少由模型写出、有多少经人工修改。",
+    "Perplexity 内部具体用了哪些工具或子代理配置。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "fable-5-2-solved-all-software-f2729a30",
+  "title": "Matthew Berman 的长测：章节列出一串软件和游戏，简介没有给出做成什么样",
+  "dek": "视频标题是 Fable 5.2 solved all software。简介列出试玩 artifact、长章节和赞助，但没有写每项结果、耗时或费用数字。",
+  "overview": "YouTube 视频 0vNyVMDFdkg，作者 Matthew Berman，目录日期 2026-11-09。标题把话说得很满。简介先放赞助和通讯，再列出作者自己的测试链接：Photon Image Editor、Quadrille Spreadsheet、Bullet vs Water Balloon、Consciousness Proof Attempt、Forward Future Homepage Redesign。章节从战争机器式克隆、Excel、达芬奇、Fall Guys、水气球物理、三维打印塔、动态图形、大模型解说、Blender 房屋、特斯拉 Roadster 活动、欧洲小镇模拟、虚幻引擎里的东京、使命召唤风格游戏、安卓近战、Portal、Starlane、Tidekeeper、Dragon Rider，一直到基准、感想和定价。",
+  "background": "章节名称能说明他测了哪些方向，但不能说明每项成功还是失败。简介没有转述官方基准分数。",
+  "what_was_built": "一条长评测视频，外加若干可打开的 Claude artifact 链接。各 artifact 本次没有逐个打开。",
+  "tools_and_models": [
+    "标题中的 Fable 5.2"
+  ],
+  "process_steps": [
+    "作者按章节依次展示多项软件和游戏测试。",
+    "后段谈基准、感想和定价。",
+    "公开简介没有写出每项的制作步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示原文。",
+  "result": "简介没有给出各项成败。标题不能当作已经证实的结论。",
+  "limitations": "没有转写长视频。artifact 内容未知。定价段数字未知。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=0vNyVMDFdkg 。artifact 链接见视频简介。",
+  "who_its_for": "想先看到这场长测覆盖哪些题目的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。一次截图曾返回页面不存在，需在报告中单独记录截图结果。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=0vNyVMDFdkg",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每项测试做成什么样。",
+    "基准和定价段的具体数字。",
+    "各 artifact 是否仍可打开。"
+  ],
+  "detail_level": "thin"
+}

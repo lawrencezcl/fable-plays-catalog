@@ -1,0 +1,37 @@
+{
+  "slug": "takeoff-提交记录署名为-claude-fable-5-2-的写实飞行模拟-f22f36f4",
+  "title": "Takeoff：仓库简介写明 Fable 5.2 演示的浏览器飞行模拟",
+  "dek": "GitHub About 把仓库写成 Claude Fable 5.2 演示：完整飞行模拟，仿真真实飞机型号和物理。README 详述十二架飞机、六自由度飞模、美国西南部真实地形机场和空管。",
+  "overview": "README 标题是 Takeoff – Flight Simulator。它要求支持 WebGL 2 的桌面浏览器。页面写明仅供娱乐，不能用于真实导航或飞行训练。",
+  "background": "仓库贡献者可见 claude Claude 和 Jayden Leung。README 正文把制作写成 AI coding sessions，并要求每场结束更新用量；正文没有再写模型名。会话记录覆盖 2026 年 11 月 10 日至 11 日。",
+  "what_was_built": "十二架按公开尺寸生成的飞机：波音 737-800、747-8、777-300ER、787-9，空客 A320neo、A330-300、A350-900、A380-800，以及 F-16C、F/A-18E、F-22A、F-35A。作者写测得的长宽高与真机相差在 0.3% 以内。世界是约 1229×1056 公里的加州、内华达和亚利桑那，含 26 个真实机场。空管使用真实频率和 FAA 用语。可选 AI 空管需要用户自己的 Anthropic API key。",
+  "tools_and_models": [
+    "Claude Fable 5.2（仓库 About 与贡献者署名）",
+    "Vite",
+    "WebGL 2",
+    "Firebase Hosting"
+  ],
+  "process_steps": [
+    "按 INSTRUCTIONS.md 的规格推进。",
+    "第一场完成初始搭建，并重做界面、加上夜间停机坪灯光。",
+    "把地形和机场数据烘焙进 public/data。",
+    "记录 token、费用，以及估算的能耗和用水。",
+    "准备 Firebase 部署；README 写 live site once deployed。"
+  ],
+  "prompt_or_method_notes": "完整规格在 INSTRUCTIONS.md。可选 AI 空管把 key 留在浏览器本地存储，只发给 Anthropic API。",
+  "result": "作者公布第一场处理 50,894,381 token，按 API 标价 78.22 美元。其中输出 614,508，未缓存输入 2,311，写入缓存 2,758,141，缓存回读 47,519,421。从开始到该次提交约 30 小时，含长时间空等。能耗约 1.3 kWh、用水约 1.4 升是估算，不是实测。",
+  "limitations": "本次没有确认线上站点是否已部署成功。README 会话段没有模型名，模型名来自仓库 About。能耗数字作者自己写可能差出数倍。",
+  "how_to_try": "打开 https://github.com/jaydenaleung/takeoff-flight-sim 。README 给出的地址是 https://takeoff-flight-sim.web.app 。本地可 npm install 后 npm run dev。",
+  "who_its_for": "想看一次长会话如何留下可核对用量账的人。",
+  "source_notes": "依据仓库首页、About、README 功能说明和会话用量段。未实际飞行。",
+  "sources": [
+    "https://github.com/jaydenaleung/takeoff-flight-sim",
+    "https://github.com/jaydenaleung/takeoff-flight-sim/commits"
+  ],
+  "unknowns": [
+    "线上站点当前是否可飞。",
+    "30 小时里人工介入了多少。",
+    "INSTRUCTIONS.md 是否在会话开始前就已写完。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "comment-faire-du-motion-design-incroyable-avec-claude-fable-5-2-ef0ceeca",
+  "title": "法语教程：用 Fable 5.2 做动态图形，分三级，再和 Opus 5.5 对照",
+  "dek": "Antony Nonis 写自己测试 Fable 5.2 做专业动态图形，不用剪辑软件，从简单提示做到参考视频，并与 Opus 5.5 比较。简介列出仓库、技能和素材库，没有贴出成片步骤细节。",
+  "overview": "YouTube 视频 rX4f7I_ofF0，作者 Antony Nonis，目录日期 2026-11-20。简介说他测试刚发布的 Claude Fable 5.2，用来制作专业动态图形，不借助任何剪辑软件；测试分三个难度：从简单提示，到参考图，再到参考视频；并与 Opus 5.5 比较。章节是：Intro；Niveau 1 : Prompt；Niveau 2 : Images de référence；Niveau 3 : Vidéo et style de référence；Duel : Opus 5.5 vs Fable 5.2；Conclusion : combien vaut cette compétence sur le marché。",
+  "background": "简介提供四份 GitHub 仓库和作者的 SaaS 动画 skill 下载，以及 prompt-motion.com 素材库和 HyperFrames。这些是配套资源，简介没有逐条解释每份仓库做什么。",
+  "what_was_built": "这是教程和对照视频，不是单一生成作品。公开文字没有列出每一级做成的片子名称。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "HyperFrames",
+    "prompt-motion.com",
+    "作者提供的仓库与动画 skill"
+  ],
+  "process_steps": [
+    "第一级只用提示。",
+    "第二级加入参考图。",
+    "第三级加入参考视频和风格。",
+    "再用 Opus 5.5 与 Fable 5.2 对照。",
+    "结尾讨论这项技能在市场上值多少。"
+  ],
+  "prompt_or_method_notes": "简介说视频资源里有仓库和 skill，但本次没有下载那些文件，因此不能补写其中的提示。",
+  "result": "公开文字没有给出谁赢、各花多少钱。这些若出现，应在视频口播里，本次没有转写。",
+  "limitations": "只有法语简介和章节。对照结论、费用和具体提示未知。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=rX4f7I_ofF0 ，资源链接见视频简介。",
+  "who_its_for": "想按“提示、参考图、参考视频”三级学习用 Claude 做动态图形的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=rX4f7I_ofF0",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每一级的提示原文。",
+    "对照谁更好。",
+    "市场估价的具体数字。",
+    "四份仓库各自内容。"
+  ],
+  "detail_level": "medium"
+}

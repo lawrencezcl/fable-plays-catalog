@@ -1,0 +1,38 @@
+{
+  "slug": "claude-fable-5-2-in-unity-6-is-too-good-467ea8fd",
+  "title": "Unity 6 里接上 Fable 5.2：简介只列出三款做成的游戏",
+  "dek": "Viral Echoes 写自己把 Fable 5.2 接到 Unity 6 和 Blender，并做出 Granny 2、GTA 6 和 Hello Neighbor 1。简介没有步骤、提示或限制。",
+  "overview": "YouTube 视频 _cyZyS1dOPU，频道 Viral Echoes，目录日期 2026-11-18。简介只有几句：今天把新的 Claude Fable 5.2 接到 Unity 6 和 Blender，作者认为它已经很难被拦住。做成的游戏包括 Granny 2、GTA 6 和 Hello Neighbor 1。章节是 Intro，以及这三款游戏各自一段。",
+  "background": "标题和游戏名都指向知名商业游戏的再造。简介没有说明这是玩法原型、关卡片段，还是完整复刻，也没有谈授权。",
+  "what_was_built": "按简介，三款可在视频里看到的 Unity 游戏演示。没有仓库或试玩链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Unity 6",
+    "Blender"
+  ],
+  "process_steps": [
+    "作者称把 Fable 5.2 接到 Unity 6 和 Blender。",
+    "随后分别展示三款游戏。",
+    "公开简介没有中间步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示或分工说明。",
+  "result": "作者的评价是 TOO GOOD。这是标题和简介的语气，不是可核对的测试分数。",
+  "limitations": "简介极短。完成度、是否人工改、耗时都未知。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=_cyZyS1dOPU 。",
+  "who_its_for": "想先知道这条 Unity 演示展示了哪三款游戏的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=_cyZyS1dOPU",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每款游戏做到什么程度。",
+    "提示和耗时。",
+    "Blender 在流程中具体做什么。",
+    "是否可下载。"
+  ],
+  "detail_level": "thin"
+}

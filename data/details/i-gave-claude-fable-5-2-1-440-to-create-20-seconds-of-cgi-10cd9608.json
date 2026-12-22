@@ -1,0 +1,39 @@
+{
+  "slug": "i-gave-claude-fable-5-2-1-440-to-create-20-seconds-of-cgi-10cd9608",
+  "title": "同一段 20 秒 CGI：Fable 5.2 从 Low 到 Ultracode，再到 Seedance 混合流程",
+  "dek": "promptosaur 用同一段夜航暴风雨镜头测试五条路径。作者给出每条的时间、token 和 API 等价费用，并在配套仓库里总结：提高思考有帮助，但纯代码船模仍像代码做的船。",
+  "overview": "2026-11-27 的视频把同一条 20 秒三维动画做了多次。场景是夜里暴风雨中的帆船和悬崖上的灯塔，镜头一镜到底：从接近水面开始，靠近船、飞过甲板，最后落到宽画幅。作者先从 Low 做到 Ultracode，最后再试一条约 23 美元的 Seedance 2.5 替代路径。简介写明 Claude 各次都在订阅计划上跑，美元数字是按实际 token 折算的 API 等价估计，不是直接扣款。",
+  "background": "配套仓库 maskaads/promptosaur-3d 把这次测试写成 cgi-shot 技能的来源。仓库比较了五条路径，并认为思考加到 high 仍然划算，再往上的限制变成材料本身。",
+  "what_was_built": "五条成片：Low、High、Max 都让 Claude 用代码从零搭建；Ultracode 调动 55 个代理，在 Unreal Engine 和 Blender 里使用专业三维资产；最后一条是 Claude 低成本草稿再交给 Seedance 2.5。仓库对画面的概括是：Low 有一次不错的浪涌，但雨像一张幕、船体近乎全黑、缆绳只有一像素、没有阴影；High 能看清船，有亮窗、灯笼、索具和同步的闪电雷声，但窗户网格偏平、帆像木板；Max 增加船尾名字、船员和收起的帆，并自己做了八个帧检查器，船仍是代码做的；Ultracode 得到更真实的船和海；Seedance 路径看起来更像实拍，但结果是视频文件，换角度就要重新生成。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code Ultracode",
+    "Unreal Engine",
+    "Blender",
+    "Seedance 2.5",
+    "Higgsfield"
+  ],
+  "process_steps": [
+    "用同一条动画提示，分别在 Low、High、Max 让 Claude 用代码完成搭建、渲染、自查和返工。",
+    "Max 路径作者记录为约 1.29 亿 token、约 2 小时。",
+    "Ultracode 路径让 55 个代理在 Unreal 和 Blender 中工作，并引入专业资产，作者记录约 12 亿 token、13 小时。",
+    "另做一条 Low 草稿加 Seedance 2.5 的混合流程。",
+    "作者比较画面差异、自我审查，以及时间和费用。"
+  ],
+  "prompt_or_method_notes": "简介概括了提示：夜海风暴、灯塔、单镜头 20 秒、海浪雨雷风和泡沫、环境声，并要求搭建、渲染、检查、修改后再渲染。生产要求是先规划再制作。仓库进一步把方法收成技能文件，但本条以视频简介和仓库结论为准，不扩写成完整制片手册。",
+  "result": "作者给出的账单是：Low 约 7 美元、240 万 token、20 分钟；High 约 25 美元、1600 万 token、1 小时；Max 约 134 美元、1.29 亿 token、2 小时 10 分；Ultracode 约 1440 美元、12 亿 token、13 小时；Claude Low 加 Seedance 2.5 约 23 美元、不到 1 小时。作者的判断是：更多智能会改善代码三维，但专业资产和真实引擎改变的是整条制作链，而不只是 effort。",
+  "limitations": "美元是 API 等价估计。Ultracode 同时改变了引擎、资产和代理数量，不能只看成 effort 对照。没有字幕。本次没有逐帧比较五条成片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Lk12_G8j3js 。技能和测试结论见 https://github.com/maskaads/promptosaur-3d 。",
+  "who_its_for": "想知道把 Fable 5.2 的 effort 拉高、或改走引擎资产和视频模型，分别会换来什么画面和成本的人。",
+  "source_notes": "依据视频简介中的实验设计、账单和工具列表，以及配套仓库对五条路径画面问题的概括。未获取字幕。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Lk12_G8j3js",
+    "https://github.com/maskaads/promptosaur-3d"
+  ],
+  "unknowns": [
+    "完整动画提示原文比简介概括更长，本次没有整段照录。",
+    "五条成片的公开视频文件地址未在简介中单独列出。",
+    "Ultracode 使用的具体资产库名称未在简介中写明。"
+  ],
+  "detail_level": "high"
+}

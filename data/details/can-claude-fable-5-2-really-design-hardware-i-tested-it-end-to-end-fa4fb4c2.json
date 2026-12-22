@@ -1,0 +1,45 @@
+{
+  "slug": "can-claude-fable-5-2-really-design-hardware-i-tested-it-end-to-end-fa4fb4c2",
+  "title": "TechNED：用一段话让 Fable 5.2 端到端设计掌上虚拟宠物",
+  "dek": "作者拿 Anthropic「一段话做出可工作电子产品」的说法做测试。他选了圣诞向的掌上宠物，只给一段话、不手把手，1 小时 49 分钟后拿到规格、原理图、四层板、外壳和固件。",
+  "overview": "说明和章节把过程拆开：选零件、原理图、PCB、自己写的布线器、可打印外壳、固件和宠物游戏、充电器修正、向 JLCPCB 下单，以及后来由 Opus 抓到的五处贴装旋转错误。作者写板子尚未在视频发布时完成组装测试，文件要等测完再公开。",
+  "background": "视频引用 Anthropic 的电子设计研究页，以及一篇关于让 Claude 更擅长电气工程的文章。",
+  "what_was_built": "一套尚未在视频中完成整机组装验证的硬件设计包：对照 JLCPCB 现货的规格和物料，STM32L072、TI 电源路径充电器、1.14 英寸彩色 IPS；四页 KiCad 9 原理图，ERC 为 0；四层蛋形板，由模型自写布线器完成，DRC 为 0；两件式 3D 打印外壳，并做了干涉检查；14 个屏幕的固件，以及能跑一周虚拟宠物生活的电脑模拟器。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus，用于下单前检查贴装",
+    "KiCad 9",
+    "JLCPCB"
+  ],
+  "process_steps": [
+    "一段话需求，不逐步指导。",
+    "模型对照现货选零件。",
+    "出原理图。",
+    "布局，并自己写布线器。",
+    "做外壳并检查板和电池能否装下。",
+    "写固件和电脑模拟器。",
+    "Revision A 修充电器。",
+    "向 JLCPCB 下单。",
+    "Opus 发现五处零件旋转放错。",
+    "作者给出花费和结论，并预告打印、烧录和组装。"
+  ],
+  "prompt_or_method_notes": "一段话原文没有贴在说明里。花费在章节中出现，但说明正文没有写出数字。",
+  "result": "作者得到可下单的设计文件，并在投产前抓到贴装错误。成品是否工作，视频当时还没公布。",
+  "limitations": "这是单次个人测试。本文不提供电路或下单操作步骤。",
+  "how_to_try": "https://www.youtube.com/watch?v=7SxBT6oaaxc",
+  "who_its_for": "想看公开硬件声称能否被独立复述验证的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明和章节。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=7SxBT6oaaxc",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "具体花费。",
+    "组装后是否一次点亮。",
+    "设计文件何时公开。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,991 @@
+{
+  "slice": "06-chinese",
+  "queries": [
+    "Fable 5.2 游戏",
+    "Fable 5.2 视频",
+    "Claude Fable 5.2 首发实测",
+    "site:juejin.cn Fable 5.2",
+    "site:blog.csdn.net Fable 5.2",
+    "site:bilibili.com Fable 5.2",
+    "少数派 Fable 5.2",
+    "知乎 Fable 5.2",
+    "微博 Fable 5.2",
+    "小红书 Fable 5.2",
+    "即刻 Fable 5.2",
+    "微信公众号 Fable 5.2"
+  ],
+  "items": [
+    {
+      "title": "Claude Fable 5.2 首发实测，顶级的审美，蛋疼的价格",
+      "category": "coding",
+      "date": "2026-11-10",
+      "author": "程序员鱼皮",
+      "source_urls": [
+        "https://juejin.cn/post/7706399649741799467",
+        "https://www.bilibili.com/read/cv53849882"
+      ],
+      "summary_zh": "程序员鱼皮在发布次日用 Fable 5.2 同时跑了三个纯前端项目：把《AI 编程学习路线》做成可展开的上古卷轴网页、按旧提示词重做重庆 8D 城市生成器、用代码生成瑶琳溶洞并放入一只大黄狗。作者认为审美仍是顶级，但相对 Opus 5.5 的提升不明显，三个项目合计花了五百多块。",
+      "how_zh": "在 Cursor 里开三个子 Agent，每个目录独立交给 Fable 5.2，全程不人工干预。卷轴页由模型解析 Markdown，再用 SVG 画纸纹、锦纹、山水和印章，并按截图修了约六轮。城市生成器先检索面板结构、做参数冒烟测试，再按截图修发白、穿楼和标注重叠。溶洞项目限定不准用现成模型和贴图，模型先检索洞厅资料再排布三个洞厅。",
+      "why_zh": "用来检验发布后的前端审美、3D 场景和细节自检能力，并和此前同题测试对照。",
+      "evaluation_zh": "作者评价卷轴和溶洞观感出色，溶洞可给到很高分；城市生成器功能比此前 Opus 版本更完整，但立交细节一般。狗头写实度不足。速度仍慢，成本很高，作者建议非大型产品先别轻易上。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "被 1.4 MB 的射击游戏震撼后，我认真拆了一遍 Fable 的实现",
+      "category": "game",
+      "date": "2026-11-13",
+      "author": "浪浪山_大橙子",
+      "source_urls": [
+        "https://juejin.cn/post/7707205288390803466"
+      ],
+      "summary_zh": "作者从群里流传的《几猫》中文 HTML 追到 Saltline，说明中文版主要是改界面和介绍，技术亮点应归原作。文章把约 1.4 MB 浏览器射击游戏拆成建模、程序材质、雨港光照、后处理、武器反馈、机械犬步态、敌人寻路、程序音效和性能预算等实现要点，并交代自己用 GPT/Codex 做的《雾港》参考了雨港氛围和撤离玩法。",
+      "how_zh": "对照公开镜像与收到的中文 HTML，确认主体实现一致后逐项读源码。作者强调文件里包含 Three.js，体积小主要因为模型、纹理和声音用生成规则代替素材文件。随后用实机画面说明雨、湿地反射、持枪视角和战斗系统如何配合。",
+      "why_zh": "把爆火演示从“国产自研”传闻拉回可核对的实现，并说明小包体不等于运行也轻。",
+      "evaluation_zh": "作者认为震撼点在于这些图形与玩法系统被放进同一个可玩小场景，视觉方向统一。单凭一个作品，他不把它推广成所有模型、所有任务的排名。文中技术判断与另一篇称“禁用 Three.js”的文章不一致，应以作者实拆结果为准。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "如何看待 Fable 5.2 用纯代码生成 1.4MB 视觉作品",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "ENCI",
+      "source_urls": [
+        "https://juejin.cn/post/7706740769264566322"
+      ],
+      "summary_zh": "ENCI 把 Saltline 解释为 Claude Fable 5.2 生成的浏览器视觉作品：约 1.42 MB 单文件、无外部图片和音视频，纹理与模型由函数生成。文章用光追、水面、倒影、火光和 Web Audio 说明程序化生成，并附一段 Canvas 水面火光示例。",
+      "how_zh": "作者先纠正“Fable 是前端框架”的误解，再按素材类型对比函数与贴图体积，拆四种视觉效果的常见算法，最后给出可运行的简化代码。文中写明关键约束是禁用 Three.js，改用 HTML、CSS、JavaScript 和 WebGL2。",
+      "why_zh": "帮助读者看懂“纯代码零素材”演示到底新在哪里，并提醒 demo 与生产级产品的距离。",
+      "evaluation_zh": "作者认为值得学的是约束驱动和程序化生成，不应把一次演示神化成稳定交付。需要注意：该文称作品禁用 Three.js，与浪浪山拆源码后“HTML 包含 Three.js”的结论冲突，读者不宜只采信其中一种技术叙述。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "《黑神话》制作人都玩上头了，GitHub 上这 2 个开源项目有点东西",
+      "category": "mini-game",
+      "date": "2026-12-07",
+      "author": "逛逛GitHub",
+      "source_urls": [
+        "https://juejin.cn/post/7716495339984912419"
+      ],
+      "summary_zh": "作者转述冯骥试玩了一批 Fable 5.2 网页游戏，并自己试玩 Awesome Fable 5.2 清单里的作品：油画草地里放火球和黑洞的 Small Magic、在《星月夜》里骑车、跟随蝴蝶穿过六个小世界、彩铅风程序生成冒险，以及约 164 KB、无素材的地牢 HTML。后半篇介绍 OpenGame，作为用 Agent 做小游戏的模板工具，但没有把 OpenGame 本身写成 Fable 5.2 作品。",
+      "how_zh": "先指出清单项目收集了可试玩链接、部分源码和提示词，再按自己的录屏体验描述各游戏的玩法和画面。OpenGame 部分说明可把仓库说明交给 Claude Code 或同类工具安装技能并本地运行。",
+      "why_zh": "把海外散落的 Fable 5.2 小游戏收成中文读者能直接点开的试玩入口。",
+      "evaluation_zh": "作者称自己深玩后觉得爽、震撼，尤其蝴蝶旅程更像体验而非传统游戏。评价基于作者试玩，不是独立性能或成本复测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude 最新模型发布 1 周了，瞧瞧外网惊艳到震撼的玩法",
+      "category": "workflow",
+      "date": "2026-11-16",
+      "author": "逛逛GitHub",
+      "source_urls": [
+        "https://juejin.cn/post/7708591867138555939"
+      ],
+      "summary_zh": "发布约一周后，逛逛GitHub 盘点了十五个外网 Fable 5.2 玩法：芝诺悖论短片、七天 GTA 风格开放世界、3D 细胞讲解、模型自选题材视频、星月夜里骑车、Blender 4K 短片、从噪声长成的音乐、灯塔图形学动画、小船穿过八个梦境、可破坏且天气同步的镜像地球、可走进的油画树林、Pong 打着打着变成 3D、机械臂画星月夜、四百多个传送门世界，以及图书馆纸页聚成鸟的短片。作者的判断是 Coding 能力强到开始覆盖 3D、视频和绘画。",
+      "how_zh": "逐条给出作品在做什么、画面上能看到什么，并附原帖或试玩地址。文中把 Saltline 写成一条提示词、约 8 小时、约 550 美元的浏览器 FPS，把程序绘画写成约 70 万次模拟笔触。",
+      "why_zh": "给中文读者一份发布初期的玩法地图，覆盖游戏、视频、3D 讲解和程序艺术。",
+      "evaluation_zh": "作者多用“炫酷”“震撼”描述观感，没有给出自己的复现成本。条目依赖外网作者自述，适合当线索目录，不适合当统一评测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "用 Claude Fable 5.2 重构官网：85 分钟烧 52 美元，撞上配额上限中断",
+      "category": "coding",
+      "date": "2026-11-11",
+      "author": "孟健AI编程",
+      "source_urls": [
+        "https://juejin.cn/post/7706577325618921491",
+        "https://www.bilibili.com/read/cv53862191",
+        "https://blog.csdn.net/hhx_01/article/details/170739149"
+      ],
+      "summary_zh": "孟健在 Claude Code 里把 Fable 5.2 调到高思考档，只发一段提示词，让模型自主翻新 ShipSite 官网。模型跑了 85 分钟，先做夜航、图志、青绿三个首页方向，选定图志后改了 20 个文件、写下约 4320 行，花费 52.55 美元，最后撞上 5 小时配额中断。首页和定价页已落地，登录页部分手机宽度的边距和内页移动端自检没有做完。",
+      "how_zh": "先截旧版电脑端和手机端基准，再要求模型读品牌文档、参考获奖站、自己截图比选三个方向，并把方案铺到定价、案例和文档页。素材要求用仓库里的真实产品截图。作者建议把出方案和铺全站拆开，避免一次长任务撞配额。",
+      "why_zh": "记录真实产品官网翻新里，长任务编排、自检和配额中断会怎样影响交付。",
+      "evaluation_zh": "作者认为模型确实能扛复杂前端，但整站一次押上风险高。SEO 核对基本守住，手机端有页面加载慢了 0.1 到 0.3 秒。CSDN 上东离与糖宝 11 月 13 日的文章是同一实验的改写记录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 创意编程分析：程序化生成、多智能体协作与工程验收",
+      "category": "workflow",
+      "date": "2026-11-15",
+      "author": "羲云网络",
+      "source_urls": [
+        "https://blog.csdn.net/jakeycis123/article/details/170814915"
+      ],
+      "summary_zh": "作者整理 Saltline、Portals 和 Blender 短片三条公开记录，讨论长任务的交付边界。Saltline 约 8 小时、按 API 价约 550 美元；Portals 从二十小时 204 个世界扩到后续超过 450 个，但评审规则膨胀后反而变慢；Blender 案例是写代码搭场景、排 13 个镜头并调用云端 GPU 做 4K，而不是模型直接输出视频。",
+      "how_zh": "先按原作者披露引用耗时、费用和世界数量，再把经验收成四条建议：先做最小可运行作品，把功能检查和观感评审分开，给长任务设预算和停止条件，保留可回退的代码版本。作者写明后半部分是建议，不是自己复现了这些实验。",
+      "why_zh": "提醒读者：能连续做几个小时，不等于验收、成本和协作已经自动变简单。",
+      "evaluation_zh": "文章对“一条提示词”和“商业 3A”做了限制说明，也指出 5.75 美元只是渲染费口径，不能当成通用成片价格。适合当工程阅读笔记。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "用 Fable 5.2 做个网页 FPS，从一段音效到一个 HTML",
+      "category": "game",
+      "date": "2026-11-12",
+      "author": "请你喝杯 AI",
+      "source_urls": [
+        "https://blog.csdn.net/qq_51808107/article/details/170611694"
+      ],
+      "summary_zh": "作者根据 WquGuru 公开的提示词和用量，把复现 Saltline 类网页 FPS 拆成四步：先做 Web Audio 音效台，再做程序材质页，再做可旋转的 3D 模型查看器，最后在空目录里一次生成能开局、结算和重开的小关卡《SUBLEVEL 07》。完整关卡约 41 分钟、按 API 价 15.96 美元，四项合计约 39.6 美元。",
+      "how_zh": "读者可先确认 Claude Code 能用 Fable 5.2，再按仓库 wquguru/fable52-fps-repro 跑音效脚本。音效用离线渲染检查静音和削波；材质页只从 CDN 引入 Three.js；关卡允许 CDN 渲染库，场景、纹理和音效由代码生成，交付前检查开场和失败结算。文章还给出把场景换成高山气象站的改法。",
+      "why_zh": "把昂贵的一次长生成拆成普通人能跟着试的小步骤，并公开用量口径。",
+      "evaluation_zh": "作者写的是对公开复现记录的整理，不是自己从零做出 Saltline。目录名带 saltline 时，模型曾把这个词写进界面，所以完整关卡要换空目录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "看完 Claude Fable 5.2 的 11 个外网爆火作品",
+      "category": "other",
+      "date": "2026-11-12",
+      "author": "顾北AI",
+      "source_urls": [
+        "https://blog.csdn.net/m0_74837192/article/details/170651300"
+      ],
+      "summary_zh": "顾北从 X 上挑了 11 个 Fable 5.2 作品：8 小时浏览器 FPS、52 分钟 4K Blender 短片、达芬奇手稿变成可旋转 3D、体素引擎扩到地球尺度、2.5 小时布加迪整车、约 18 秒鹈鹕骑车动画、三轮提示做成可联机卡丁车、90 年代广告风代码短片、84 秒骑兵冲锋、同一冰山题从 High 到 Ultra 成本差约 26 倍，以及约 2 小时把手机变成体感网球拍。",
+      "how_zh": "每条写清作品内容、作者披露的时间和费用，并给出原帖。成本条用同一句提示词只改 effort 档位；卡丁车条强调后两轮只要手机可玩和最简单联机。",
+      "why_zh": "用成品而不是跑分，让中文读者看到游戏、建模、短片和体感交互分别能做到哪一步。",
+      "evaluation_zh": "作者提醒 5.75 美元是渲染费，达芬奇复原含推测，高档位不等于效果按同样倍数变好。多数数字来自外网作者，不是本文独立复测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 做的国产 3A 大作？汉化一下就敢叫自主研发？",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "美丫姐",
+      "source_urls": [
+        "https://www.bilibili.com/read/cv53866681"
+      ],
+      "summary_zh": "美丫姐核对微信群里传播的《几猫》1.4 MB 中文 FPS：界面写着 Fable 5.2 自主研发，但代码与 Felix Rieseberg 发布的 Saltline 几乎一致，所谓国产版只改了标题、菜单和一段项目介绍，货轮英文名都还在。原文还转述 Saltline 约 8 小时、约 550 美元、模型音效纹理由代码生成。",
+      "how_zh": "对照旧构建约 6200 行与中文版约 100 行差异，指出压缩后的变量名也相同，说明更像直接改成品 HTML，而不是重新生成。作者同时记录评论区对 one-shot 的质疑，以及有人复现时只做出更普通的小游戏。",
+      "why_zh": "澄清爆火中文文件的来源，避免把汉化演示当成新的国产玩法。",
+      "evaluation_zh": "作者认为玩法和光影本身完成度高，但把别人的成品改几个字再宣称自研并不成立。对 one-shot 能否被普通人复现，她采信了“上下文和测试条件不同”的解释，这是评论归纳，不是她自己的对照实验。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2：从游戏到视频，文本模型怎样串起创作链",
+      "category": "workflow",
+      "date": "2026-11-11",
+      "author": "beihuang",
+      "source_urls": [
+        "https://www.bilibili.com/read/cv53865985"
+      ],
+      "summary_zh": "文章用 Aiden's Revenge、Turbo Tails、SAPPER、Fenlight、巨石阵交互场景、Mirror Earth、Jake Eaton 的程序绘画和 Riley Brown 的 Blender 短片，说明 Fable 5.2 仍是文本模型：它写代码、调工具，把一句话推进成可玩版本或成片。作者特别纠正 one-shot 不等于后台只调用一次，也不等于一夜做出完整商业游戏。",
+      "how_zh": "逐个案例区分“先做出可玩版本再迭代”和作者自述的半小时、一小时演示，并标明耗时用量未经独立核验。视频案例被写成搭场景、排镜头、云端渲染再接音频，而不是直接生成画面帧。",
+      "why_zh": "帮助中文读者看懂发布初期演示的真实边界：连接创作流程，而不是替代整条制作工业。",
+      "evaluation_zh": "作者认为冲击在于默认制作路径被缩短，行业不会因此立刻消失。Mirror Earth 的车辆穿模被当作效果边界保留下来。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable5.2 画手柄很牛，小测 3 个例子",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "甲维斯",
+      "source_urls": [
+        "https://juejin.cn/post/7706384412187164710"
+      ],
+      "summary_zh": "甲维斯用 Fable 5.2 跑了赛博清明上河图、做到一半就耗尽配额的车库场景，以及一个能识别 PS 和 Xbox 手柄、处理幽灵插槽和四座位分配的网页。作者认为手柄页的配色、布局和设备匹配是这次最亮的结果，每个例子大约 7 美元。",
+      "how_zh": "模型一轮写出 SVG 手柄页，自己打开页面截图，再写仿真脚本检查接入两个和四个手柄的状态。页面把按键、扳机、摇杆和按下反馈做进手绘手柄，并在没接手柄时允许鼠标点按。",
+      "why_zh": "用具体网页作品看 Fable 5.2 的代码绘图和交互完成度，并记录配额很快见底。",
+      "evaluation_zh": "作者主观认为这题国产模型和当时的 GPT 做不到同等程度，Gemini 4 能做但页面更挤。他也写明最大问题是贵，两三个例子就可能用完额度。车库案例因配额中断，不能当成完整交付。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 有点离谱：一个 HTML，居然能做出完整的 3D FPS 游戏",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "程序员小袁",
+      "source_urls": [
+        "https://juejin.cn/post/7706472163180920858",
+        "https://blog.csdn.net/yuanmomoya/article/details/170519119"
+      ],
+      "summary_zh": "程序员小袁分析约 1.43 MB、约 6200 行的《几猫》HTML，指出它打包了 Three.js，用 WebGL2 渲染雨夜港口 FPS，并包含移动、武器、敌人、任务、程序材质和 Web Audio。文章后来更正：原始实现是 Saltline，《几猫》是基于该实现的中文改版，不是另一款原创游戏。",
+      "how_zh": "先交代 Felix 公开的一次提示、约 8 小时和约 550 美元，再按渲染、材质、后处理、游戏逻辑、音频和输入拆 HTML。作者强调 one-shot 指人只提一次需求，后台仍有大量工具调用和缓存输入。",
+      "why_zh": "把“一个 HTML 就是可玩 FPS”拆成可阅读的技术结构，并补上来源更正。",
+      "evaluation_zh": "作者认为变化在于模型能把多套实时系统组合成可交互作品。CSDN 同文保留了“几猫是抄袭/改版”的更正。与 ENCI 文不同，这里明确写了 Three.js。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "一个 HTML 文件，打开竟然是个射击游戏",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "Ian的数字生命",
+      "source_urls": [
+        "https://blog.csdn.net/m0_65725344/article/details/170518211"
+      ],
+      "summary_zh": "作者实际打开《几猫3A大作》HTML：WASD 移动、鼠标视角、开火换弹，任务是切断三处中继后登船撤离。文件约 1.43 MB，断网仍可进入。作者随后指出页面打包了 Three.js，小体积网页射击并不是 Fable 5.2 才出现，并说明自己没有完整开发记录，不能仅凭成品断定是一句话生成。",
+      "how_zh": "把收到的 HTML 存到本地用浏览器打开，点击开始行动。作者对照 2021 年约 13 KB 压缩包的 Q1K3，说明小体积 3D 网页游戏早已存在，比较时应区分 ZIP 与未压缩 HTML。",
+      "why_zh": "从可玩性和分发方式介绍这个文件，同时避免把“能玩”直接写成模型能力证明。",
+      "evaluation_zh": "作者确认文件能玩、画面和交互看得到，但对“Fable 5.2 太强所以一句话生成”保持保留。页面当时标注为开发体验版。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 代码创作能力实测：从视频、游戏到程序绘画",
+      "category": "coding",
+      "date": "2026-11-18",
+      "author": "菠萝机b",
+      "source_urls": [
+        "https://blog.csdn.net/2601_96207100/article/details/170986829"
+      ],
+      "summary_zh": "作者先梳理卡兹克长文里的庆生短片、灯塔渔港、Blender 动画、射击游戏和程序绘画，再于 11 月 18 日自己让 Fable 5.2 用代码画中国乡村。一次写完整 Canvas 页没有得到可用成品；改成 SVG 后画面偏简笔；再按天空、山、村、近景分段，并人工修正画布参数后，才得到能打开的程序插画。",
+      "how_zh": "要求离线绘制、不调用生图模型、不加载外部图片。作者建议先定画幅和远中近景，再分段生成，每段执行检查，最后放大看重复图形和光影。文中调用走的是第三方接口，正文没有把接口价格写成作品成本。",
+      "why_zh": "检验“代码创作”从转述案例落到普通题目时，一次生成是否仍然可用。",
+      "evaluation_zh": "作者认为分层要求和运行后反馈能改善结果，但最终乡村画的笔触和生活痕迹仍达不到原帖购物车作品。没有同题对比专业生图模型。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "花了 1 千多，横测完世界 3 大顶级模型",
+      "category": "workflow",
+      "date": "2026-11-23",
+      "author": "AI袋鼠帝",
+      "source_urls": [
+        "https://blog.csdn.net/m0_55861832/article/details/171217474"
+      ],
+      "summary_zh": "袋鼠帝用一千多元、两天多时间，把 Fable 5.2、GPT-6.2 Astra 和后来重跑的 Gemini 4 Carbon 放到视频剪辑、代码生成视频、类 3A 打 Boss、3D 海底网页和网页复刻等场景。作者称仓颉 Skill 那条视频是用 Fable 5.2 纯剪的，API 大约 20 美元；打 Boss 的 HTML 游戏上，Fable 跑了约 1 小时 10 分，龙的鳞片、音效和披风比另外两家更完整。",
+      "how_zh": "三家都开 High。剪辑题给出素材清单和分步要求；打 Boss 题要求做成 HTML 3D 游戏；海底题要求单文件 Three.js 场景。作者后来说第一版误把 Gemini 型号写成 Neon，删文后用 Carbon 重跑。",
+      "why_zh": "在同一组创作题里比较三家旗舰，而不是只看跑分。",
+      "evaluation_zh": "作者认为打 Boss 题一次生成里 Fable 5.2 更负责，会迭代到自己满意；另外两家更快但龙和音效更差。网页复刻题三家都还原了大半，题目可能还不够难。Fable 部分复用了作者先前折扣 API 文章里的结果。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "让 Claude 帮忙做了个打字游戏",
+      "category": "mini-game",
+      "date": "2026-11-13",
+      "author": "Kostya",
+      "source_urls": [
+        "https://sspai.com/search?q=Fable%205.2",
+        "https://sspai.com/t/5y1v7f67z1mt"
+      ],
+      "summary_zh": "少数派公开搜索结果里，Kostya 于 11 月 13 日发帖：Fable 5.2 发布后 Pro 套餐也能用，于是让 Claude 做了一个怀旧打字小游戏，灵感来自金山打字通的“生死时速”，可以和自己或朋友比。帖内写着“开始游戏吧”并附网页链接。",
+      "how_zh": "公开搜索页只展示了这段说明，没有展开提示词、耗时或实现细节。点进帖子页后跳到会员登录，正文和游戏地址未能继续读取。",
+      "why_zh": "这是少数派上目前能公开核对到的一条具体小游戏玩法，而不是接入教程。",
+      "evaluation_zh": "只能依据搜索摘要确认作者做了可分享的打字游戏。玩法手感、完成度和是否完全由 Fable 5.2 生成，帖子详情页被会员墙挡住，无法进一步评价。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 首发测评：我用 Fable 5.2 建了一座北京城",
+      "category": "other",
+      "date": "2026-11-10",
+      "author": "SmartDeng_",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1vDWM6CEz5"
+      ],
+      "summary_zh": "首发当天的实测视频，标题说明作者用 Fable 5.2 建了一座北京城。简介只有“首发实测，效果有点震撼”，页面没有给出提示词、耗时或可玩地址。",
+      "how_zh": "公开页面能确认的只有标题、作者、日期和这句简介。具体是三维城市场景还是可交互网页，简介没有写明。",
+      "why_zh": "记录发布当天中文作者立刻拿新模型做城市视觉作品。",
+      "evaluation_zh": "简介信息很少，不能据此评价完成度。只能确认作者把北京城作为首发演示题目。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1vDWM6CEz5"
+    },
+    {
+      "title": "Fable 5.2 一下午做的 3D 游戏，感觉跟之前的差距没那么大",
+      "category": "game",
+      "date": "2026-11-16",
+      "author": "AIwhos",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1QmWf6mEKb"
+      ],
+      "summary_zh": "作者用一下午让 Fable 5.2 做了一个 3D 游戏，并说和上个版本差别不大，但审美没有问题。",
+      "how_zh": "页面只说明这是一下午做出的 3D 游戏，没有公开引擎、关卡规则或试玩链接。",
+      "why_zh": "提供一条普通作者的下午级游戏实测，而不是只转述海外爆款。",
+      "evaluation_zh": "作者自己的评价是代际差距没想象中大，审美过关。这是观感判断，页面没有成本数据。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1QmWf6mEKb"
+    },
+    {
+      "title": "震惊瘫坐！Fable 5.2 用纯 Three.js 做出日式刀剑第一人称游戏",
+      "category": "game",
+      "date": "2026-11-13",
+      "author": "郡望昌黎__",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1r3Wz6rEbs"
+      ],
+      "summary_zh": "视频展示一个标注为 Fable 5.2、用 Three.js 做的日式刀剑第一人称游戏。简介给出外部帖子链接，并写明整个 HTML 不到 10 MB、无外部贴图或模型；同时注明体积和制作方式未经独立核实。",
+      "how_zh": "页面能看到的是演示标题和这段未经核实的说明，没有本视频作者自己的复现步骤。",
+      "why_zh": "中文站转述海外 Three.js 刀剑 FPS，方便对照浏览器游戏玩法。",
+      "evaluation_zh": "应按简介里的“未经独立核实”来看，不能把 10 MB 和无外部素材写成已验证事实。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1r3Wz6rEbs"
+    },
+    {
+      "title": "Fable 5.2 vs MiniMax M4 同做蘑菇邮差",
+      "category": "mini-game",
+      "date": "2026-12-05",
+      "author": "eddieliugd",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1WHkYzxEWK"
+      ],
+      "summary_zh": "同一句提示词、两边都开最高推理，各跑一次且没修代码。Fable 5.2 用 69 分钟写了 1294 行，约 11 美元，扔帽子时帽子会飞掉，角色会走过去戴回来。MiniMax M4 更快更便宜，但用力一扔后人坐进了自己的帽子。",
+      "how_zh": "对比条件写在简介里：同一提示、最高推理、单次生成、不改代码。作者标明来源是外部帖子，本视频是转述和演示。",
+      "why_zh": "用一个很具体的小游戏动作，看两个模型是否真的理解“帽子”。",
+      "evaluation_zh": "作者的结论很具体：蘑菇还是那个蘑菇，帽子的概念只有一个模型学会了。这是该次对比，不是全面排名。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1WHkYzxEWK"
+    },
+    {
+      "title": "Fable 5.2 纯代码写的视频，一只猫咪的视角",
+      "category": "video",
+      "date": "2026-11-17",
+      "author": "史诗级百姓",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1RosT6CEqn"
+      ],
+      "summary_zh": "标题写明这是 Fable 5.2 用纯代码写的视频，内容是一只猫咪的视角。简介为空，页面没有补充制作步骤。",
+      "how_zh": "只能确认作者把它作为纯代码视频展示。用了哪种动画库、是否经过人工修改，公开简介没有写。",
+      "why_zh": "记录中文作者用纯代码视频做猫咪视角短片。",
+      "evaluation_zh": "缺少简介，评价只能停在“作者认为值得展示的纯代码视频”。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1RosT6CEqn"
+    },
+    {
+      "title": "当我给 Fable 5.2 Max 无限额度自由发挥",
+      "category": "other",
+      "date": "2026-11-10",
+      "author": "地球创造会",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1sLW36NERj"
+      ],
+      "summary_zh": "作者把额度拉到最高，只要求在额度烧完前做个没人见过的东西。结果是一个由汉字构成的世界：输入诗句后，字会聚成山、河、船和天气，山是“山”字堆起来的，河是“水”字在流动，还能把字拖进画面改变地形和火焰。",
+      "how_zh": "提示词来自作者刷到的公开提示，方向交给模型自己想。交互包括输入句子生成对应景象，以及直接拖拽汉字改变场景。",
+      "why_zh": "展示不给具体产品目标时，Fable 5.2 会做出什么样的可交互文字世界。",
+      "evaluation_zh": "作者认为结果超出想象。这是单次自由发挥，简介没有给出费用和是否多轮修改。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1sLW36NERj"
+    },
+    {
+      "title": "Fable 5.2 纯靠代码制作动漫：着色器和 GLSL",
+      "category": "video",
+      "date": "2026-12-06",
+      "author": "全是喵事务所",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1GNCTzNEfF"
+      ],
+      "summary_zh": "转载视频，标题称 Fable 5.2 纯靠代码、着色器和 GLSL 数学运算做出这部动漫。简介只写来源 Chetaslua。",
+      "how_zh": "公开信息表明这是代码和着色器驱动的动画，不是视频生成模型直接出片。具体分镜和是否人工改代码，简介没有展开。",
+      "why_zh": "让中文观众看到着色器路线的代码动画。",
+      "evaluation_zh": "这是转载，评价应回到原作者作品，本页没有中文作者的复测。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1GNCTzNEfF"
+    },
+    {
+      "title": "Fable 5.2 让虚假的广告变成了现实可玩的游戏",
+      "category": "game",
+      "date": "2026-11-21",
+      "author": "技术探客",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1jxytzNE1G"
+      ],
+      "summary_zh": "视频介绍 2025 年外网爆红、但当时并不存在的黑暗奇幻游戏广告，后来被做成可玩版本。简介给出体验地址和 castle-valley 仓库。",
+      "how_zh": "作者把“广告里的假游戏”做成可玩页面，并公开试玩和源码入口。本页没有写清作者是否本人用 Fable 5.2 完成，还是展示已有作品。",
+      "why_zh": "把只有宣传片的概念游戏变成能打开玩的版本。",
+      "evaluation_zh": "页面确认有试玩地址和仓库。制作过程细节不足，不能写成中文作者从零复现的完整记录。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1jxytzNE1G"
+    },
+    {
+      "title": "Claude fable 5.2 做的小游戏，新增雷霆大斩",
+      "category": "mini-game",
+      "date": "2026-11-27",
+      "author": "麻辣腐竹",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1T81tzxEaD"
+      ],
+      "summary_zh": "视频展示 Fable 5.2 做出的小游戏，并提到新增“雷霆大斩”。简介给出原作者帖子和 Small Magic 试玩地址。",
+      "how_zh": "这是对外部小游戏的展示，试玩入口在 patch.gg。本页没有中文作者自己的开发记录。",
+      "why_zh": "给中文观众一个可直接点开的魔法小游戏样本。",
+      "evaluation_zh": "属于转述加试玩入口，不能当成 UP 主本人的开发评测。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1T81tzxEaD"
+    },
+    {
+      "title": "一个人用 Fable 5.2 加 Opus 5.5 做出无限立体书世界",
+      "category": "game",
+      "date": "2026-11-20",
+      "author": "eddieliugd",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1iLsa6UECF"
+      ],
+      "summary_zh": "视频介绍无限立体书世界：纸片人往前走，树、房子和山从书页上立起来，沙漠、雪地、花林和昼夜都在同一本童话书里。简介强调流程：需求写死纸张纤维、剪纸边缘和灯光，先出概念图，再用真实立体书照片拆色板。场景靠图集裁成纸片并加上铰链。试玩地址已给出。",
+      "how_zh": "制作上不是手工建模每个道具，而是把素材生成到图集再裁切。Fable 5.2 与 Opus 5.5 分工，并给流程配了美术总监式的改稿标准。附 prompt。",
+      "why_zh": "说明好看的浏览器世界往往靠写死的美术约束，而不只是一句“做得漂亮”。",
+      "evaluation_zh": "作者认为值钱的是这套流程。来源是外部帖子，本视频是中文转述。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1iLsa6UECF"
+    },
+    {
+      "title": "fable 5.2 动画测试",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "野鸽厄",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1eSWM65E4x"
+      ],
+      "summary_zh": "发布次日的动画测试视频。标题只写动画测试，简介为空。",
+      "how_zh": "公开页面没有说明动画题材、工具链或是否纯代码。",
+      "why_zh": "记录发布初期就有人用 Fable 5.2 做动画测试。",
+      "evaluation_zh": "信息不足，不能评价成片质量。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1eSWM65E4x"
+    },
+    {
+      "title": "Fable 5.2 仿刀剑神域 The Gleam Eyes",
+      "category": "game",
+      "date": "2026-11-15",
+      "author": "HexinWang",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1ZRsn6pEt3"
+      ],
+      "summary_zh": "标题表明这是用 Fable 5.2 做的刀剑神域风格作品，对应 The Gleam Eyes。页面简介是频道套话，没有制作说明。",
+      "how_zh": "只能根据标题确认题材是游戏向同人演示。引擎、是否可玩、是否多轮修改，公开简介都没写。",
+      "why_zh": "记录中文作者把热门游戏 Boss 战做成 Fable 5.2 演示。",
+      "evaluation_zh": "缺少制作信息，不能判断完成度。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1ZRsn6pEt3"
+    },
+    {
+      "title": "opus 5.5 + fable 5.2 + gpt 6.2/3 混合制作网页游戏",
+      "category": "game",
+      "date": "2026-12-20",
+      "author": "Zzz_leo123",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1rkUWzrEuW"
+      ],
+      "summary_zh": "作者说明这是多模型混合制作的非商业免费网页游戏。初版用了一周，打磨三周多，包体约 60 MB。",
+      "how_zh": "不是单模型一次生成，而是 Opus 5.5、Fable 5.2 和 GPT 系列一起做，再经过较长时间打磨。",
+      "why_zh": "提供一条更接近真实制作周期的中文网页游戏记录。",
+      "evaluation_zh": "作者强调免费和非商业。页面没有拆出 Fable 5.2 单独负责哪一段。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1rkUWzrEuW"
+    },
+    {
+      "title": "来玩啊！Fable 5.2 手搓的绝地求生已上传",
+      "category": "game",
+      "date": "2026-11-13",
+      "author": "甲维斯C",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV17BWB6NEzG"
+      ],
+      "summary_zh": "作者公开了可玩的“绝地求生”风格游戏，地址在简介中。地图能跑一圈，有卡车和摩托车，装备种类很多，作者还降低了 AI 准星方便新手。作者自己承认建模和渲染仍比较抽象。",
+      "how_zh": "上一版只展示了很小的区域，这版扩大到整图试玩。玩法包括搜刮武器防具、药品和投掷物，出生送背包。人物建模作者说下个版本再优化。",
+      "why_zh": "把大逃杀从演示推进到别人能打开玩的版本，并坦白程序建模的上限。",
+      "evaluation_zh": "作者认为玩法已经完整可玩，但建模渲染还没到精细。这是作者自述，不是独立评测。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV17BWB6NEzG"
+    },
+    {
+      "title": "从解包到新关卡：Fable 5.2 × GPT 复刻王国保卫战",
+      "category": "workflow",
+      "date": "2026-11-18",
+      "author": "Forgetthings",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1EZs16tEDB"
+      ],
+      "summary_zh": "学习向作品：把《王国保卫战》第一关迁到 Unreal Engine 5，再用 Fable 5.2 和 GPT 新做第二关“狼窝”。简介写明原作第一关是 C++ 宿主、原作 Lua 规则和 UMG 界面，新关包含打野、营地、骑兵和商店。",
+      "how_zh": "流程是先让 Fable 5.2 读解包数据和现有代码，再和 GPT 各出方案、互相挑错，由人拍板写进决定表。随后按任务卡分支开发，写代码的 Agent 不自己验收，每轮要过自动化测试和第一关回归，试玩问题进入打磨清单。作者也写明 UI 打磨不多。",
+      "why_zh": "给出一条可核对的多模型游戏复刻工作流，而不是只展示成片。",
+      "evaluation_zh": "作者称玩法逻辑已经能按需求推进，同时承认 UI 效率低、没有精修。这是学习向、非商业说明。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1EZs16tEDB"
+    },
+    {
+      "title": "Fable 5.2 不到 5MB 的摄影模拟器游戏",
+      "category": "game",
+      "date": "2026-11-15",
+      "author": "Jaych-Z",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1ums76hEc1"
+      ],
+      "summary_zh": "摄影模拟器让玩家走进雪山湖泊、湖心别墅和霓虹街头。光圈、快门、曝光、景深、噪点和焦距按真实相机规律计算，时间、天气、月相和地面干湿可调。猫、车和鸟会进入画面。项目已放到 GitHub，B 站也有直接玩的入口。",
+      "how_zh": "玩法核心是选地点、调相机参数、等动态物体走进画面再按快门。简介称包体不到 5 MB，并给出仓库和试玩页。",
+      "why_zh": "展示 Fable 5.2 可以做出规则明确、能直接玩的小型模拟游戏，而不只是射击演示。",
+      "evaluation_zh": "作者把真实摄影参数当作卖点。页面没有给出开发耗时和费用。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1ums76hEc1"
+    },
+    {
+      "title": "Fable 5.2 给我搓了一个 3D 美少女射击二游",
+      "category": "game",
+      "date": "2026-11-14",
+      "author": "Nenly同学",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1YBWC6zExp"
+      ],
+      "summary_zh": "受当时“国产 3A”讨论启发，作者用 Fable 5.2 做了 3D 美少女射击游戏，整个游戏打进约 33 MB 的 HTML。作者后来更新说跑姿已修好。建模和动作仍比较粗糙。",
+      "how_zh": "项目骨架由 Fable 完成，后续很多迭代改用更便宜的 Opus 5.5。作者明确说不是一句提示词做出来的，建模、美术、音乐和音效用了外部模型。",
+      "why_zh": "记录中文作者自己做射击游戏时的真实分工：贵模型做骨架，后续迭代换模型，美术再外包给其他工具。",
+      "evaluation_zh": "作者觉得效果惊艳，同时承认不会 3D 建模，所以模型和动作粗糙。这比“一句话出 3A”更接近实际制作。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1YBWC6zExp"
+    },
+    {
+      "title": "Fable 5.2 五个档位各写一个炸弹人 AI",
+      "category": "mini-game",
+      "date": "2026-11-22",
+      "author": "Jon-Guo",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1F4y3z8ENT"
+      ],
+      "summary_zh": "转载视频：让 Fable 5.2 开五个档位，各写一个炸弹人 AI，再互打 1200 局看积分榜。页面给出可亲自对战的地址。原视频作者是 Mia 码上 AI。",
+      "how_zh": "同一规则下只改思考档位，分别生成 AI，再放到经典炸弹人擂台里对打，最后比较值不值。",
+      "why_zh": "用可玩的小游戏比较档位，而不是只比较文案。",
+      "evaluation_zh": "视频本身提出“开 max 值不值”，结论要看积分和成本。本页是转载，中文 UP 主不是原实验作者。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1F4y3z8ENT"
+    },
+    {
+      "title": "Fable 5.2 测评报告！究竟有多能打？",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "AI产品狙击手",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1Q5WM6MEtD"
+      ],
+      "summary_zh": "首发测评，简介写花了 23 美元，从句子生成测到 3D 赛车游戏。",
+      "how_zh": "测评覆盖多个题目，其中包含 3D 赛车游戏。页面简介没有列出每题提示词和分数。",
+      "why_zh": "提供发布当天带游戏题的中文付费实测。",
+      "evaluation_zh": "简介只说每题又惊又喜，具体强弱要看视频，文字页不足以做细排名。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1Q5WM6MEtD"
+    },
+    {
+      "title": "使用 Fable 5.2 给 OpenMyau 加入液态玻璃视觉",
+      "category": "app",
+      "date": "2026-11-15",
+      "author": "FloorGod_充电站",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1Puss66Eeu"
+      ],
+      "summary_zh": "开发日志视频，这一轮主要改界面：双 Kawase 实时模糊、液态玻璃折射和色散、弹簧入场动画、顶部灵动岛，以及主菜单纯代码背景和运行时合成的界面音效。背包、箱子和暂停菜单换成统一玻璃皮肤。标题注明成片由 Opus 剪辑。",
+      "how_zh": "视觉效果按简介是代码实现，没有音频文件。作者把本轮范围限定在界面，而不是重做整个游戏。",
+      "why_zh": "展示 Fable 5.2 用在已有游戏客户端的界面改造，而不只是从零做 demo。",
+      "evaluation_zh": "简介是功能清单，没有给出耗时和是否一次生成。剪辑由另一个模型完成，说明成片流程是分开的。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1Puss66Eeu"
+    },
+    {
+      "title": "这居然是 Fable 5.2 用代码做出来的视频？怎么实现的？",
+      "category": "video",
+      "date": "2026-11-18",
+      "author": "轩辕的编程宇宙",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1VXsU6bEx3"
+      ],
+      "summary_zh": "视频讨论 Fable 5.2 用代码做视频是怎么实现的，简介给出动画制作网站。",
+      "how_zh": "页面把它作为代码做视频的讲解，而不是单纯转发展示。具体步骤在视频里，文字简介很短。",
+      "why_zh": "回应“代码视频到底怎么做”的中文讲解需求。",
+      "evaluation_zh": "文字页只能确认讲解主题，不能代替观看后的逐步评价。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1VXsU6bEx3"
+    },
+    {
+      "title": "Fable 5.2 纯代码炫技短片《万物》",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "等二月花开",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1BxWu6SESe"
+      ],
+      "summary_zh": "发布次日的纯代码短片《万物》，标题写明大约消耗 16 亿 token。",
+      "how_zh": "作者把它标成纯代码短片。简介没有写使用的渲染库或是否多轮修改。",
+      "why_zh": "记录发布初期中文作者用高 token 成本做炫技短片。",
+      "evaluation_zh": "标题强调的是规模和观感，页面没有给出成片之外的验收标准。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1BxWu6SESe"
+    },
+    {
+      "title": "Claude Fable 5.2 vs Astra 6.3：Three.js 加 Blender",
+      "category": "video",
+      "date": "2026-12-13",
+      "author": "eddieliugd",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1fLCkz5E6f"
+      ],
+      "summary_zh": "对比视频。简介说 Fable 5.2 用 Three.js 加 Blender 出片，Blender 部分比较干净，两者叠在一起的质感能让人想到高规格游戏画面。纯写代码这一项 Fable 略胜，整体上 Astra 6.3 已是硬对手。也提醒拿同一句提示词重跑，结果未必接近成片。",
+      "how_zh": "对比点是代码生成加三维工具链，而不是只看一张截图。作者提醒提示词可能还有没交代清楚的部分。",
+      "why_zh": "给中文读者看两个新模型在三维成片上的差距是否还在。",
+      "evaluation_zh": "作者的判断是纯代码 Fable 略胜，但整体对手已经很强。这是该次成片对比。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1fLCkz5E6f"
+    },
+    {
+      "title": "20 秒动态视频，Fable 5.2 VS 6.2 Astra",
+      "category": "video",
+      "date": "2026-11-17",
+      "author": "ZiRCON丨",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1WBsT6oEzn"
+      ],
+      "summary_zh": "用 20 秒动态视频对比 Fable 5.2 和当时仍在灰测的 6.2 Astra。Fable 5.2 通过 Claude Code 完成，Astra 用 Codex。作者认为 Fable 仍保持高质量，Astra 比前代进步，但前端动效仍不如 Fable。",
+      "how_zh": "对比同一类短动态视频。作者注明灰测不能代表最终品质，也不能据此推断模型蒸馏。",
+      "why_zh": "用短视频题看代码动效，而不是看长篇游戏。",
+      "evaluation_zh": "作者认为 Fable 在这类前端动效上仍领先，同时限制了结论范围。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1WBsT6oEzn"
+    },
+    {
+      "title": "Fable 5.2 对比 Opus 5.5 做同一个动画",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "Typedef-kai",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1D3WK6aERF"
+      ],
+      "summary_zh": "标题说明用 Fable 5.2 和 Opus 5.5 做同一个动画，作者认为 Fable 更强。简介为空。",
+      "how_zh": "公开文字只给出对比题目和作者结论，没有动画题材和提示词。",
+      "why_zh": "发布当天就有中文作者做同题动画对比。",
+      "evaluation_zh": "缺少简介，只能记录作者标题里的判断。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1D3WK6aERF"
+    },
+    {
+      "title": "我让 Fable 5.2 做一个视频介绍一下自己",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "LeaderAI",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1qbW36xEGo"
+      ],
+      "summary_zh": "作者让 Fable 5.2 做一段自我介绍视频。简介没有补充制作细节。",
+      "how_zh": "题目是让模型介绍自己。成片形式是代码动画还是剪辑，文字页没有说明。",
+      "why_zh": "记录发布当天的自我介绍短片玩法。",
+      "evaluation_zh": "信息很少，不能评价介绍是否准确或好看。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1qbW36xEGo"
+    },
+    {
+      "title": "让 Fable 5.2 做命运石之门",
+      "category": "video",
+      "date": "2026-11-11",
+      "author": "缪月蔷薇",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1dYW16DEyd"
+      ],
+      "summary_zh": "同人短片，简介把导演、动画和建模都标给 Fable 5.2，人物角色用图像模型，音乐是钢琴版主题曲。",
+      "how_zh": "分工写得很清楚：Fable 负责导演、动画和建模，角色图和音乐来自其他来源。",
+      "why_zh": "展示粉丝向短片里，代码模型可以承担导演和建模，角色立绘仍另找图像模型。",
+      "evaluation_zh": "作者用职员表方式标明分工，没有给出耗时和费用。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1dYW16DEyd"
+    },
+    {
+      "title": "千万别急着用 Fable 5.2 做动画",
+      "category": "video",
+      "date": "2026-11-12",
+      "author": "薛定谔船长",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1VoW96TE25"
+      ],
+      "summary_zh": "用同一条 30 秒动画题，让 Fable 5.2 和 Opus 5.5 都开高思考强度各跑一次，比较节奏、细节和配乐，并讨论额度消耗。",
+      "how_zh": "控制变量是同题、同为高思考、各跑一次。观众可以先猜哪条是 Fable，再看提升是否值得多花额度。",
+      "why_zh": "把“要不要升级做动画”落成可对比的成片和成本问题。",
+      "evaluation_zh": "标题已经提示额度容易跑穿。作者把值不值留给观众对照成片，而不是只给一句更强。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1VoW96TE25"
+    },
+    {
+      "title": "用 Fable 5.2 做的免费电吉他练习和扒谱软件",
+      "category": "app",
+      "date": "2026-11-15",
+      "author": "痛风老大爷",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV15esL6aEKU"
+      ],
+      "summary_zh": "作者用 Fable 5.2 做了免费的电吉他练习和扒谱软件，并按留言升级了新版本。简介说仍可在置顶评论自取，也欢迎提其他软件需求。",
+      "how_zh": "这是面向练习者的小工具，不是游戏或视频。公开页没有展开功能清单，只说明已按反馈升级。",
+      "why_zh": "记录 Fable 5.2 被用来做具体的音乐练习应用。",
+      "evaluation_zh": "作者把它作为可自取的免费工具发布。文字页不足以评价扒谱准确度。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV15esL6aEKU"
+    },
+    {
+      "title": "Claude Fable 5.2 硬表面机甲建模工作流",
+      "category": "workflow",
+      "date": "2026-11-17",
+      "author": "小狐狸和秃头怪",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1Prsr6XELd"
+      ],
+      "summary_zh": "从原型图到成片，机甲建模全部由 Claude 写代码完成。整台机甲七百多个零件，高度九十七厘米多一点，按毫米建，可拿去光固化打印，也能进虚幻 5。",
+      "how_zh": "工作流从原型图推进到可打印、可进引擎的硬表面模型。简介强调零件数量和真实尺寸，而不是只给一张渲染图。",
+      "why_zh": "展示代码建模进入可制造、可进游戏引擎的工作流。",
+      "evaluation_zh": "作者用零件数和尺寸说明完成度。页面没有给出耗时、失败次数和打印实测。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1Prsr6XELd"
+    },
+    {
+      "title": "得到神力的圣女，把力量还给了世间万物",
+      "category": "video",
+      "date": "2026-11-12",
+      "author": "真寻Mahiro",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1KYWd6aEQn"
+      ],
+      "summary_zh": "Claude 娘同人 MV。全片由 Fable 5.2 写代码逐帧渲染，使用 WebGL、1080p60，没有用视频生成模型。插画由图像模型生成，再由代码做视差、粒子和光效。作者觉得这支 MV 还没发挥出实力。",
+      "how_zh": "制作链是先出插画，再让代码负责运镜、粒子和光效。歌曲和人设来源写在简介里。",
+      "why_zh": "给出一条可核对的代码 MV 流程：图像模型出图，Fable 负责逐帧动画。",
+      "evaluation_zh": "作者自己并不满意，认为还没发挥真正实力。这比单纯晒成片更有参考价值。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1KYWd6aEQn"
+    },
+    {
+      "title": "【Fable 5.2】ココロ设计记录",
+      "category": "video",
+      "date": "2026-11-15",
+      "author": "压抑同盟",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1f3sn6QEc5"
+      ],
+      "summary_zh": "同人 PV，全片做成一本设计记录，歌词写在记录上，唱到哪个字哪个字才出现。Fable 5.2 通过 Claude Code 担任导演，页面和画图调度交给 Opus 子代理，最后一版也由 Opus 收尾。画面全部代码排版合成，没有用视频生成模型。作者改到第 12 版，并开源了代码、文档和提示词。",
+      "how_zh": "人负责方向、看片和挑问题，人物图逐张过目。动作是同一张母版画出的多张姿势。副歌拍点由作者自己听着打。",
+      "why_zh": "展示一条人机分工清楚、可开源复查的代码 PV 工作流。",
+      "evaluation_zh": "作者公开了版本次数和分工，也承认拍点可能不准。这是少见的把制作记录一起公开的中文案例。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1f3sn6QEc5"
+    },
+    {
+      "title": "fable 5.2 人类画了六千多年鹈鹕",
+      "category": "video",
+      "date": "2026-11-19",
+      "author": "悠哉之神",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1GBs46bEiy"
+      ],
+      "summary_zh": "短片《鹈鹕测试》：白鹈鹕骑自行车穿过二十幅不同时代的画风，最后在代码编辑器里由 SVG 画出。片中没有手绘图，也没有录音，画面和音乐由 p5.js、p5.brush 和 Web Audio 生成。作者给出开源仓库，并说明参考了另一份开源项目。",
+      "how_zh": "每过一道画框，世界和鹈鹕都换一种画法。作者把制作方法和创意来源写进简介，方便别人对照。",
+      "why_zh": "把经典鹈鹕题升级成可开源的代码动画，并标明参考来源。",
+      "evaluation_zh": "作者用“二十份答卷”做比喻，没有宣称超过专业动画。公开仓库让完成度可以被复查。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1GBs46bEiy"
+    },
+    {
+      "title": "Claude Fable 5.2 一句话生成铁路信号工汇报 PPT",
+      "category": "workflow",
+      "date": "2026-11-15",
+      "author": "酷睿-i5",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1k4sH6hEJv"
+      ],
+      "summary_zh": "作者用一句话让 Fable 5.2 生成给领导的铁路信号专业汇报 PPT。简介特别提到三维道岔模型还做了扳动动画，定位和反位各扳了一次。",
+      "how_zh": "输入是一句话汇报需求，产出是可视化演示文稿，并带三维道岔运动。作者关心的是三维元素怎样被做成动画。",
+      "why_zh": "记录 Fable 5.2 被用在专业汇报，而不只是游戏和短片。",
+      "evaluation_zh": "作者觉得美观、可视化、一目了然。页面没有给出是否人工改过数据和版式。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1k4sH6hEJv"
+    },
+    {
+      "title": "这回是真的了，Fable 5.2 一句话做 3A 射击游戏",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "坏娃实验室ChuckyLab",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV11hWM64ENJ"
+      ],
+      "summary_zh": "发布次日的演示视频，标题称 Fable 5.2 一句话做出 3A 射击游戏。简介只标注了外部作者账号。",
+      "how_zh": "页面能确认这是对海外射击演示的中文展示。本页没有中文作者自己的复现步骤。",
+      "why_zh": "记录发布初期中文站迅速传播一句话射击游戏。",
+      "evaluation_zh": "“3A”是标题说法。没有制作记录时，不宜把标题当成已验证的商业级完成度。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV11hWM64ENJ"
+    },
+    {
+      "title": "Fable 5.2 测试作品，复刻塞尔达？",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "德尔格_赛博精神虎",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1BvWP6MEcn"
+      ],
+      "summary_zh": "标题称这是 Fable 5.2 测试作品，并问是否完美复刻塞尔达。简介为空。",
+      "how_zh": "公开文字只能确认这是游戏向测试展示，不能确认是否可玩、用了什么引擎。",
+      "why_zh": "记录发布当天出现的塞尔达风格测试视频。",
+      "evaluation_zh": "标题带问号和夸张语气，缺少简介，不能据此判断复刻程度。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1BvWP6MEcn"
+    },
+    {
+      "title": "Fable 5.2 骑马与砍杀",
+      "category": "game",
+      "date": "2026-11-13",
+      "author": "HexinWang",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1ZLWq6cEh9"
+      ],
+      "summary_zh": "标题为 Fable 5.2 骑马与砍杀。简介主要在提供开发数据和源文件的合作信息，没有描述关卡或玩法。",
+      "how_zh": "只能确认作者把骑马与砍杀风格作品作为 Fable 5.2 演示发布。",
+      "why_zh": "补充中文站上的大规模战斗题材演示。",
+      "evaluation_zh": "缺少玩法说明，不能评价战场完成度。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1ZLWq6cEh9"
+    },
+    {
+      "title": "我用 fable 5.2 复刻了国外大神同款的射击游戏",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "Anthinr",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1buW16TEeK"
+      ],
+      "summary_zh": "作者自己用 Fable 5.2 复刻国外射击游戏，并承认成品没那么惊艳，自己玩也很容易死。游戏文件放在网盘。",
+      "how_zh": "这是中文作者的复刻尝试，不是只转发原作。作者把可玩文件另外提供下载。",
+      "why_zh": "对照“别人一句话很惊艳、自己复刻却差一截”的真实落差。",
+      "evaluation_zh": "作者自己的评价是没那么惊艳、难度偏高。这比只展示成功样本更有用。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1buW16TEeK"
+    },
+    {
+      "title": "妄想山海天愚讨伐，由 fable 5.2 制作",
+      "category": "video",
+      "date": "2026-11-14",
+      "author": "独角衙",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1jpWz6PEqi"
+      ],
+      "summary_zh": "这是游戏实机内容，作者说明脚本制作、录制和剪辑由 Fable 5.2 完成，总耗时 7 小时，仅个人学习使用。",
+      "how_zh": "Fable 在这里承担的是实机视频的脚本、录制和剪辑，不是从零生成游戏本身。",
+      "why_zh": "记录 Fable 5.2 被用在已有游戏的实机视频流程。",
+      "evaluation_zh": "作者限定为个人学习，并禁止搬运。页面没有给出成片质量的进一步自评。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1jpWz6PEqi"
+    },
+    {
+      "title": "Fable 5.2 指挥一堆 Opus 5.5，48 小时做出浏览器 FPS",
+      "category": "workflow",
+      "date": "2026-11-13",
+      "author": "eddieliugd",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1rWWo64EqF"
+      ],
+      "summary_zh": "转述一条多模型编排：Fable 5.2 指挥多个 Opus 5.5，每轮交给另外几个模型评审，48 小时、约 120 亿 token 后交出浏览器 FPS。作者指出评审消耗和真正写代码的比例没有被算清，三个评审容易互相挑刺，素材还被指与另一个 Fable FPS 撞脸。",
+      "how_zh": "编排重点是指挥、评审和回归，而不是单模型一次生成。简介还提到同样编排要拆到多台机器才扛得住。",
+      "why_zh": "说明把模型堆在一起做游戏时，评审成本和算力会先成为瓶颈。",
+      "evaluation_zh": "作者对这套流程保持怀疑：看起来很大，但评审占比和素材相似性都没有被交代清楚。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1rWWo64EqF"
+    },
+    {
+      "title": "封号前 1 分钟，fable 5.2 帮我做出能在 B 站玩的战舰游戏",
+      "category": "mini-game",
+      "date": "2026-11-14",
+      "author": "地图饼",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1vUW66NErW"
+      ],
+      "summary_zh": "作者说在账号受限前，用 Fable 5.2 做出了可在 B 站直接玩的战舰游戏，并给出试玩页。",
+      "how_zh": "交付物是可打开的小游戏页面，而不是只放演示视频。公开简介没有写规则和开发时长。",
+      "why_zh": "记录中文作者把小游戏直接放到站内可玩入口。",
+      "evaluation_zh": "页面确认有试玩链接。完成度和是否多轮修改，简介没有说明。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1vUW66NErW"
+    },
+    {
+      "title": "Fable 5.2 无外部素材手搓 FPS 游戏",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "青龙圣者",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1Z9WA6KEWU"
+      ],
+      "summary_zh": "发布次日的 FPS 演示，标题强调无外部素材。简介给出游玩地址，指向一份 Claude artifact。",
+      "how_zh": "作者把作品作为可玩 artifact 放出。页面没有说明是否就是 Saltline，还是另一次生成。",
+      "why_zh": "提供发布初期可直接打开的 FPS 试玩入口。",
+      "evaluation_zh": "标题声称无外部素材，但本页没有源码核对。试玩地址可以用来自行查看。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1Z9WA6KEWU"
+    },
+    {
+      "title": "GPT 6 Astra vs Opus 5.5 vs Fable 5.2：three.js 沙丘进浏览器",
+      "category": "other",
+      "date": "2026-11-17",
+      "author": "eddieliugd",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1kHsM64EtP"
+      ],
+      "summary_zh": "对比视频介绍浏览器里现算的沙丘场景，使用 three.js 和 WebGPU，Blender 步骤也走工具调用，没有现成资产。作者转述称 Opus 5.5 和 Fable 5.2 都够不着 Astra，但也说轮数一多这点差距未必守得住。试玩地址已给出。",
+      "how_zh": "作品本身是程序生成的三维沙丘，而不是传统建模资产堆出来的场景。对比结论来自外部作者的几轮尝试。",
+      "why_zh": "把三维场景生成题放到三个模型之间比较，并保留试玩入口。",
+      "evaluation_zh": "中文转述者同时写下了反方提醒：轮数增加后差距可能缩小，路由到哪个模型也有运气成分。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.bilibili.com/video/BV1kHsM64EtP"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "知乎搜索 Fable 5.2",
+      "reason": "打开知乎搜索页后出现登录框，结果区显示未搜索到相关内容，没有可核对的公开帖子，因此不收录知乎条目。"
+    },
+    {
+      "title": "微博搜索 Fable 5.2",
+      "reason": "微博搜索跳转到登录页，公开帖正文读不到，没有收录微博条目。"
+    },
+    {
+      "title": "小红书搜索 Fable 5.2",
+      "reason": "小红书搜索页要求登录后才能探索内容，没有看到可打开的公开笔记。"
+    },
+    {
+      "title": "即刻搜索 Fable 5.2",
+      "reason": "即刻网页搜索跳转到扫码登录页，公开动态读不到。"
+    },
+    {
+      "title": "微信公众号公开文章检索",
+      "reason": "搜狗微信搜索页返回空内容，没有检索到可打开的公众号文章。掘金和少数派页面虽提到公众号入口，但没有给出可打开的文章正文。"
+    },
+    {
+      "title": "Claude Fable 5.2 接到 Claude Code：适合干什么，怎么接",
+      "reason": "已打开 B 站专栏，内容是接入和网关配置，不是具体游戏、视频、应用或网站玩法。"
+    },
+    {
+      "title": "Fable 5.2 接到 Claude Desktop：最难的活适合它吗，怎么接",
+      "reason": "已打开，属于接入说明和型号选择，不是具体玩法。"
+    },
+    {
+      "title": "【搬运】免费用 Claude FABLE 5",
+      "reason": "已打开视频页，日期为 2026-06-11，讲的是 Fable 5 而不是 5.2。"
+    },
+    {
+      "title": "世纪大战！Fable5 决战 GPT5.6Sol 做拳皇",
+      "reason": "搜索结果日期为 7 月，标题是 Fable 5，早于 5.2 发布，不收录。"
+    },
+    {
+      "title": "普通人慎入！Fable5 原创游戏死线求生",
+      "reason": "掘金搜索显示约 5 个月前，属于 Fable 5 游戏文，不是 Fable 5.2。"
+    },
+    {
+      "title": "fable5.2",
+      "reason": "已打开 BV15VsN6KEGV，标题只有模型名，简介为空，看不出具体玩法。"
+    },
+    {
+      "title": "我让 Fable 5.2 自由发挥",
+      "reason": "已打开视频页，简介主要是播放数据和套话，没有说明做出了什么。"
+    },
+    {
+      "title": "少数派文章搜索 Fable 5.2",
+      "reason": "文章结果大量命中无关的 5.2 版本号，以及更早的 Fable 5 发布片解读，没有找到可打开的 Fable 5.2 玩法长文。"
+    },
+    {
+      "title": "B 站专栏打开失败",
+      "reason": "cv53836867、cv53901506、cv54168234 返回短错误页，正文没有读到，不收录。"
+    },
+    {
+      "title": "Fable 5.2 是假消息？拆解游戏版本号真伪识别方法",
+      "reason": "CSDN 搜索摘要显示这是在讨论某个游戏补丁版本号，不是 Claude Fable 5.2 玩法。未把它当作玩法来源。"
+    },
+    {
+      "title": "大模型页游开发实战横评：K3/GLM 5.2/Fable 5/Hy3",
+      "reason": "搜索标题是 Fable 5，不是 5.2。"
+    }
+  ],
+  "stopped_because": "中文公开玩法的可核对来源已经集中在掘金、CSDN 和 B 站。知乎搜索被登录墙挡住且结果为空，微博跳转登录，小红书要求登录，即刻跳转扫码登录，微信搜狗检索返回空页。少数派搜索页能读到，但社区帖详情要会员，文章搜索没有检出合格的 Fable 5.2 玩法长文。B 站搜索接口返回拦截页，改用搜索页和视频页读取。没有用无法打开的页面补条目。"
+}

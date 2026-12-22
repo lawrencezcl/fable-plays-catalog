@@ -1,0 +1,29 @@
+{
+  "slug": "randomai-演示用-fable-5-2-从主题做到纪录片成片-b8e7e801",
+  "title": "RandomAI：用 Fable 5.2 从主题做到纪录片成片",
+  "dek": "视频简介写：Fable 5.2 可以策划、撰写并动画化完整的纪录片风格视频。教程声称系统搭好后，只要给主题，模型就会做研究、脚本、分镜和动画，直到成片。简介没有给出具体片名、步骤细节或费用。",
+  "overview": "视频标题是 Claude Fable 5.2 Is INSANE at Making Documentary Videos (Full Tutorial)，作者 RandomAI。简介把片子称为完整教程，并说可以从一条提示做出纪录片。",
+  "background": "简介称这套系统适用于历史纪录片、悬疑和真实故事、讲解视频和教育内容。作者同时出售即插即用的纪录片动画套件，入口是 RandomAI 社群。",
+  "what_was_built": "能确认的是作者声称用 Fable 5.2 建立一套完整纪录片系统。具体成片主题、时长和画面，公开简介没有写。",
+  "tools_and_models": "简介点名 Claude Fable 5.2。没有点名剪辑软件、配音工具或图像模型。",
+  "process_steps": [
+    "作者称将逐步展示如何建立完整的纪录片系统。",
+    "作者称系统搭好后，只需把主题交给 Claude。",
+    "作者称模型会处理研究、脚本、场景和动画，直到得到完成的纪录片。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词，也没有列出系统配置步骤。更细的做法被放进付费或社群套件，本次没有打开。",
+  "result": "公开结果是一条教程视频和作者对能力的宣传性描述。成片质量要看视频。",
+  "limitations": "来源薄，且带销售入口。没有观看视频。不能把简介里的“处理研究、脚本、场景和动画”扩写成逐步操作手册。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=5IJ2M7BBalY 。公开简介没有给出成片下载地址。",
+  "who_its_for": "适合想确认这条公开教程把纪录片流程归到 Fable 5.2 的读者。它不够当作可复现的制作说明书。",
+  "source_notes": "事实来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=5IJ2M7BBalY"
+  ],
+  "unknowns": [
+    "具体主题、提示词和系统配置没有公开在简介里。",
+    "成片时长、费用和所用素材工具没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

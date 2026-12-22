@@ -1,0 +1,34 @@
+{
+  "slug": "crash-quota-9eb6ea36",
+  "title": "Crash Quota：一句话提示做成的浏览器载具战斗",
+  "dek": "仓库和 Smashi 页面写：Fable 5.2 在 Claude Code 里用 Max Ultracode，花 3 小时 29 分做出原创浏览器载具战斗 Crash Quota。提示原文是 Create demo version of the carmageddon game. 其后还有发布到 GitHub 和 Smashi 的说明。",
+  "overview": "作品名 Crash Quota。Smashi 把它放在 Carmageddon 这一游戏条目下，但仓库声明这是载具战斗类型里的原创游戏，没有使用现有游戏的名称、角色、美术、音乐、关卡或代码。玩法是：Bashwell 试验场上的自动驾驶原型失控，碰撞假人跑掉。玩家是最后一名人类试车员，班次时钟在走。",
+  "background": "Smashi 构建页写模型 Claude Fable 5.2，工具 Claude Code，努力程度 Max Ultracode，制作时间 3 小时 29 分，语言英语，构建时间 2026 年 11 月 20 日 21:30 UTC。同一游戏还有其他模型的对照构建，例如 GPT-6.2 Astra 的 Wreck District 和 Gemini 4 Neon 的 Chrome Carnage。",
+  "what_was_built": "时钟从 60 秒开始，撞毁东西可以续时。三种过关方式：按顺序穿过十个检查门跑完 3 圈；报销全部 5 台失控原型；撞飞全部 40 个逃跑的碰撞假人。时钟归零或自己的车报销则失败。检查门加 3.5 秒，完成一圈再加 6 秒；假人加 2.5 秒，3 秒内连续撞击可连击；报销原型加 15 秒；滞空 0.8 秒以上每秒加 1 秒。箱子里有五种强化。可选三辆车：Hornet、Bruiser、Mule。五台对手原型各有不同行为。",
+  "tools_and_models": "模型 Claude Fable 5.2，努力程度 Max Ultracode，工具 Claude Code。实现是纯 HTML、CSS 和 JavaScript ES 模块，无依赖、无构建步骤、无素材文件。模型在代码里生成，声音用 Web Audio 合成，渲染是为本游戏写的小型 WebGL2 引擎。",
+  "process_steps": [
+    "提示要求做 carmageddon 游戏的演示版，随后要求发布到 GitHub 和 Smashi Arcade。",
+    "README 写模型以首席工程师身份跑了多轮多代理工作流。",
+    "模型自己写共享基础、规则、车辆物理和集成层。",
+    "并行代理按契约制作渲染、音频、地图、车模、对手、假人、道具、效果和界面。",
+    "随后做八个视角的独立评审，得到 74 条发现，再修一轮后发布。",
+    "结果有 222 个自动化测试。"
+  ],
+  "prompt_or_method_notes": "公开提示很短。仓库把制作过程写成先定契约、再并行实现、再独立评审。本地可用 node tools/serve.mjs 运行，用 node --test 跑测试。",
+  "result": "公开结果是可在 Smashi 游玩的浏览器游戏，以及完整源码仓库。Smashi 写制作时间 3 小时 29 分；README 写 3 小时 29 分 45 秒。",
+  "limitations": "评审条数、测试数和工时是作者或平台记录，本次没有重跑。游戏不使用原作素材，但仍被放在 Carmageddon 对照条目下，容易让人误以为是复刻。",
+  "how_to_try": "游玩 https://smashi.app/arcade/crash-quota-fable/ 。构建说明见 https://smashi.app/games/carmageddon/crash-quota-fable/ 。源码见 https://github.com/Mythfinity/crash-quota-fable 。键盘用 A/D 或左右转向，W 加速，S 刹车，空格漂移，Shift 或 N 氮气。",
+  "who_its_for": "适合想直接玩一款由短提示生成、并公开了多代理制作记录的浏览器载具游戏的人。",
+  "source_notes": "玩法、提示、工时和制作过程来自仓库 README 与 Smashi 构建页。",
+  "sources": [
+    "https://smashi.app/games/carmageddon/crash-quota-fable/",
+    "https://smashi.app/arcade/crash-quota-fable/",
+    "https://github.com/Mythfinity/crash-quota-fable"
+  ],
+  "unknowns": [
+    "提示后半“发布到 GitHub 和 Smashi”的完整原文，README 只做了概括。",
+    "这次运行的 token 费用没有写。",
+    "本次没有实际游玩或重跑测试。"
+  ],
+  "detail_level": "source-read"
+}

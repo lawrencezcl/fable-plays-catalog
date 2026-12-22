@@ -1,0 +1,49 @@
+{
+  "slug": "claude-fable-5-2-做的小游戏-新增雷霆大斩-9f61392b",
+  "title": "B 站搬运：Fable 5.2 小游戏，并新增“雷霆大斩”",
+  "dek": "UP 主麻辣腐竹发布 75 秒视频。标题写这是 Claude fable5.2 做的小游戏，并新增雷霆大斩；简介只给出原作者帖子和 Small Magic 试玩地址。",
+  "overview": "B 站视频 BV1T81tzxEaD 的标题是 “Claude fable5.2做的小游戏，新增雷霆大斩”，作者麻辣腐竹，时长 75 秒。简介只有两行：作者帖子 https://x.com/BlendiByl/status/2121594536153718972 ，游戏地址 https://patch.gg/play/blendi/small-magic 。观看页没有展开玩法、提示或“雷霆大斩”如何加入。因此这条记录首先是一次短视频转载或展示，制作细节要回到被点名的原帖和游戏页，而这两处本次还没有读到可用正文。",
+  "background": "标题把作品归到 Claude Fable 5.2。游戏页路径含 small-magic，与标题中的小游戏对应，但页面简介没有解释 Small Magic 的规则。",
+  "what_was_built": "公开可见的是一段 75 秒展示视频，以及简介指向的可玩地址。新增招式的名称只出现在标题里。",
+  "tools_and_models": [
+    "标题写明的 Claude Fable 5.2",
+    "简介给出的 patch.gg 试玩页"
+  ],
+  "process_steps": [
+    "公开文字没有制作步骤。",
+    "UP 主把原作者帖子和游戏链接写进简介。"
+  ],
+  "prompt_or_method_notes": "没有提示词。也没有说明“新增雷霆大斩”是原作者后来改的，还是搬运者自己的概括。",
+  "result": "公开结果是一段很短的展示，以及可继续追查的原帖和试玩链接。",
+  "limitations": "B 站页面正文抓取不稳定。本次没有打开原 X 帖和 patch.gg 页面核对内容，因此不能转述游戏系统。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1T81tzxEaD 。若要核对原作，打开简介中的 X 状态和 https://patch.gg/play/blendi/small-magic 。",
+  "who_its_for": "需要从短视频追到原作链接的读者。",
+  "source_notes": "依据 2026-12-21 读到的 B 站接口标题、作者、时长和简介。没有把视频画面细节写成已核验。高清截图拍的是该 B 站页。",
+  "sources": [
+    {
+      "url": "https://www.bilibili.com/video/BV1T81tzxEaD",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://x.com/BlendiByl/status/2121594536153718972",
+      "role": "cited-original-post",
+      "accessed": "2026-12-21",
+      "note": "简介给出的原作者帖。本次没有读到该帖正文。"
+    },
+    {
+      "url": "https://patch.gg/play/blendi/small-magic",
+      "role": "cited-playable",
+      "accessed": "2026-12-21",
+      "note": "简介给出的试玩页。本次没有读到该页说明。"
+    }
+  ],
+  "unknowns": [
+    "原帖正文和提示词。",
+    "Small Magic 的玩法。",
+    "雷霆大斩如何加入、由谁改。",
+    "原作者是否公开制作过程。",
+    "视频画面中实际展示了什么。"
+  ],
+  "detail_level": "thin"
+}

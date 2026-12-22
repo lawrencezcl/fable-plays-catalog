@@ -1,0 +1,32 @@
+{
+  "slug": "cold-boot-28256b8c",
+  "title": "Cold Boot：受 Doom 3 启发的浏览器恐怖射击，仓库写由 Fable 5.2 和 Opus 5.5 自主做成",
+  "dek": "rossinek 的仓库把 Cold Boot 写成短篇浏览器 FPS 恐怖游戏，created autonomously by Fable 5.2 + Opus 5.5，并标明这是为了好玩的实验。",
+  "overview": "仓库创建于 2026-11-12，语言是 TypeScript。可玩地址是 https://rossinek.github.io/cold-boot/ 。打开试玩页时，可见文字几乎只有 COLD BOOT 和 initialising。README 很短：给出玩法入口、本地运行命令，以及两个人物头部素材的授权说明。",
+  "background": "作品定位是受《Doom 3》启发的短篇恐怖射击。后续提交大量处理手机性能、触控和手柄，提交说明带有 Claude Opus 5.5 的共同作者标记。这些后期提交日期到 2026-11-25，晚于仓库创建日。",
+  "what_was_built": "一款可在浏览器打开的短篇恐怖射击。README 没有列出关卡数量、武器或剧情。后期提交提到第 5、6 关、收音机、电话代码和手机音频缓存，说明后来至少做到多关卡和移动端适配。",
+  "tools_and_models": "Fable 5.2 和 Opus 5.5。实现是 TypeScript。人物头部使用了外部授权素材：Tomas 的头基于 Lee Perry-Smith 的 Infinite 3D Head Scan，许可 CC BY 3.0 并经过修改；Halvorsen 的头基于 MakeHuman 的 CC0 素材并经过修改。",
+  "process_steps": [
+    "仓库把初版写成由两个模型自主完成的实验。",
+    "公开 GitHub Pages 试玩页。",
+    "记录两个人物头部的素材来源和修改情况。",
+    "后续提交继续改手机加载、触控界面、手柄和音频缓存。"
+  ],
+  "prompt_or_method_notes": "README 没有提示词，也没有写两个模型如何分工。autonomously 是仓库自己的说法。",
+  "result": "仓库和试玩页可打开。本次没有进入游戏关卡。后期提交说明手机端做过加载时间和内存优化，这些数字来自提交说明，本次没有复测。",
+  "limitations": "公开制作说明很薄。没有提示、时长和费用。试玩页文字极少，无法从页面本身核对玩法。人物头部不是纯代码生成。",
+  "how_to_try": "玩 https://rossinek.github.io/cold-boot/ 。本地运行按 README 执行 npm install 和 npm run dev。仓库 https://github.com/rossinek/cold-boot 。",
+  "who_its_for": "想找一款公开的浏览器恐怖射击，并核对其模型署名和素材授权的人。",
+  "source_notes": "依据仓库 README、提交说明和试玩页。试玩页几乎没有说明文字。",
+  "sources": [
+    "https://rossinek.github.io/cold-boot/",
+    "https://github.com/rossinek/cold-boot"
+  ],
+  "unknowns": [
+    "提示词和两个模型的分工",
+    "制作时长和费用",
+    "初版包含哪些关卡",
+    "人工修改幅度"
+  ],
+  "detail_level": "source-read"
+}

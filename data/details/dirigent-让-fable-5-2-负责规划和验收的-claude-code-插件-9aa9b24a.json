@@ -1,0 +1,33 @@
+{
+  "slug": "dirigent-让-fable-5-2-负责规划和验收的-claude-code-插件-9aa9b24a",
+  "title": "dirigent：Opus 衡量任务大小，Fable 负责规划和验收",
+  "dek": "Kompas 的插件让当前 Opus 会话先判断任务大小。小任务自己做；大任务交给 Fable 5.2 规划和评审，较便宜的模型去执行，所有问题集中在开始时问一轮。作者公布了衡量测试和一次 8 个屏幕的真实运行。",
+  "overview": "仓库是 Kompas/dirigent。dirigent 是荷兰语里的指挥。README 写：你在任意会话里输入任务，第一行回复要么是 Small: I'll do it myself.，要么是 Large: Fable plans, workers build, Fable reviews. 判定为大任务后，只问一轮问题，然后不再追问。",
+  "background": "作者 Tim Hagebols 写：让 Fable 当领导、较便宜模型当工人，来自 Anthropic 对 Fable 5.2 的建议，他是从一条 AI LABS 视频里看到的。每个任务配一名评审的想法来自 ambition 技能。插件 MIT 许可。使用前需要能在 Claude Code 里访问 Fable 5.2 和 Opus 5.5。",
+  "what_was_built": "插件有两部分：负责指挥的技能，以及给每个新会话加上衡量规则的 session hook，因此不必改 CLAUDE.md。也可以只下载 SKILL.md，用 /dirigent 跑单个任务。模型分工表写：衡量、派工和检查每项结果由 Opus 会话负责；计划和最终评审由 Fable 负责；搜索、列文件、读日志用 Haiku；边界清楚的文档、重命名或规定行为的测试用 Sonnet；实现、调试和需要判断的工作用 Opus；Opus 连续两次检查失败后的最难部分再用 Fable。",
+  "tools_and_models": "需要 Claude Code，以及 Fable 5.2 与 Opus 5.5。安装命令是 claude plugin install dirigent --marketplace Kompas/ribbon，然后把默认模型设为 Opus。",
+  "process_steps": [
+    "会话先用衡量规则判断任务是小是大。",
+    "小任务由当前 Opus 会话自己完成。",
+    "大任务先问一轮问题，再让 Fable 写计划。",
+    "工人模型按计划建造，主会话检查结果。",
+    "新的 Fable 代理做最终评审，再安排修复、导出和文档。",
+    "部署、生产数据、合并和给人发消息要等用户同意。"
+  ],
+  "prompt_or_method_notes": "用户可以用 small、large 或 fable 一个词改判。计划在工人开始前可见，可以改。作者提醒：子代理会带上自己的完整上下文；在一个 CLAUDE.md 长达 143,084 字符的项目里，一个只回答问题、没用工具的子代理用了 107,584 token。",
+  "result": "RESULTS.md 写：荷兰语规则和英语规则在各 4 个任务上，作者都同意 4 次。一次真实的 8 屏设计任务里，开始问了 3 个问题，Fable 规划 9 步，7 个 Opus 工人建造，主会话修了 3 处屏幕不一致，新的 Fable 评审找出 12 处文字或数字互相矛盾，其中 2 处在规格里。随后 1 个 Opus 工人修这 12 点，1 个 Sonnet 工人做导出和文档。",
+  "limitations": "作者写明样本很小，规则和测试都是自己写的。有 1 项检查没有测成：移动端宽度检查工人说测不了，主会话却根据截图批准了，而技能要求指挥者自己跑这项检查。没有测量对用量限额的影响，没有测试 Haiku 工人，也没有第二次运行。作者自己写：1 run is 1 run。",
+  "how_to_try": "阅读 https://github.com/Kompas/dirigent 。安装后把默认模型设为 Opus，新开聊起一个任务。也可用仓库里的 test/weigh.sh 只测试衡量规则，不执行任务。",
+  "who_its_for": "适合想把贵模型留在规划和验收、把执行交给较便宜模型的 Claude Code 用户。",
+  "source_notes": "分工、安装、真实运行和未测项目来自 README 与 RESULTS.md。",
+  "sources": [
+    "https://github.com/Kompas/dirigent",
+    "https://raw.githubusercontent.com/Kompas/dirigent/main/RESULTS.md"
+  ],
+  "unknowns": [
+    "这次 8 屏任务的费用和总时长没有写。",
+    "与全程使用 Fable 相比能省多少用量，作者写明没有测。",
+    "本次没有安装插件复跑。"
+  ],
+  "detail_level": "source-read"
+}

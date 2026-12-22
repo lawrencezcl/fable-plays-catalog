@@ -1,0 +1,34 @@
+{
+  "slug": "fable-5-2-built-a-backrooms-game-that-actually-terrified-me-8e4bfc99",
+  "title": "Fable 5.2、虚幻 5 与 Higgsfield：做成可玩的后室恐怖游戏",
+  "dek": "Enigma 的视频简介写：先让 Claude Fable 5.2 做一款真正的后室游戏，作者觉得结果有意思，就在片子里做成完整游戏。工具是 Fable 5.2、Unreal Engine 5 和 Higgsfield MCP，整作大约花了 2000 点 Higgsfield 积分。",
+  "overview": "视频标题是 Fable 5.2 Built a Backrooms Game That Actually Terrified Me，作者 Enigma。简介写：最新的 Claude 模型只有一项任务，做一款真正的后室游戏。作者先随手试了一次，喜欢结果，于是在视频里做成完整游戏。他接入 Higgsfield MCP，让 Claude 自己做贴图、三维模型、声音、配音和视频，并让模型研究恐怖心理和恐怖游戏的做法。",
+  "background": "简介把作品标成粉丝向人工智能实验，不是官方后室游戏。视频有 Higgsfield 推广链接，以及作者出售的 Enigma Game Kit。章节从“能不能做出真正的后室游戏”开始，到第一关是否吓人、第二关制作，以及整作成本。",
+  "what_was_built": "简介描述了两关。第一关是空的黄色房间、持续的嗡鸣，以及会追捕玩家的东西。第二关是完全不同的地方，水里有东西在等。作者问的问题是：人工智能能不能做出真正吓人的恐怖游戏。",
+  "tools_and_models": "简介明确列出 Claude Fable 5.2、Unreal Engine 5、Higgsfield MCP。资产类型包括贴图、三维模型、声音、配音和视频，都写为由 Claude 通过该连接自行生成。",
+  "process_steps": [
+    "作者给 Claude Fable 5.2 的任务是做一款真正的后室游戏。",
+    "作者先试做一次，随后在视频里把它做成完整游戏。",
+    "接入 Higgsfield MCP，让模型自己制作贴图、模型、声音、配音和视频。",
+    "作者让模型研究恐怖心理和恐怖游戏的制作方式。",
+    "做出第一关：空黄房间、持续嗡鸣、会追捕的存在。",
+    "再做第二关：场景完全不同，水中有等待的东西。",
+    "简介称整作大约花费 2000 点 Higgsfield 积分。"
+  ],
+  "prompt_or_method_notes": "章节写 Giving Claude first prompt，但简介没有贴出提示词。也没有写出虚幻工程结构、关卡时长或操作方式。付费套件和积分价格不在公开简介里展开。",
+  "result": "公开文字确认做成了带两关的后室游戏，并给出积分成本。作者用标题表达自己被吓到，但这是作者感受，不是独立评测。",
+  "limitations": "没有观看成片。提示词、工程是否公开、游戏能否下载，简介都没有写。2000 积分是作者自报，本次没有核对账单。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=VwNxjdEaDG4 。公开试玩或源码地址简介没有给出。",
+  "who_its_for": "适合想看模型如何在虚幻引擎里、借助素材生成工具做恐怖游戏的人。它不是官方后室作品。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。观看页 429。",
+  "sources": [
+    "https://www.youtube.com/watch?v=VwNxjdEaDG4"
+  ],
+  "unknowns": [
+    "第一条提示词没有公开。",
+    "游戏是否可下载或公开游玩，简介没有写。",
+    "两关的时长、操作和失败重来方式没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-read"
+}

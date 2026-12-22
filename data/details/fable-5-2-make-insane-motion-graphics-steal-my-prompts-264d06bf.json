@@ -1,0 +1,34 @@
+{
+  "slug": "fable-5-2-make-insane-motion-graphics-steal-my-prompts-264d06bf",
+  "title": "Brandon Lerry 把 Fable 5.2 动态图形、成片特效和 Blender 广告拆成三层",
+  "dek": "视频简介写 Fable 5.2 能做动态图形、视效和完整三维广告。作者按从简到繁的三层来演示，并给出自己让渲染更像真广告的四层方法。",
+  "overview": "Brandon Lerry 的视频标题是 Fable 5.2: Make Insane Motion Graphics (Steal My Prompts)。简介写他展示三件事：用代码做动态图形，把这些图形叠到自己的实拍上做成视效，以及在从不打开 Blender 的情况下用它做完整饮料广告。",
+  "background": "视频由 Abacus AI 赞助。作者把免费的 Fable 5.2 skill 放到自己的页面，完整提示词也指向那里，本次没有打开付费或订阅后的文件。",
+  "what_was_built": "章节把三层写清楚：先是代码动态图形，再是风格帧和三维镜头运动，然后是叠到实拍上的视效，最后是 Blender 里的三维广告。片尾讲四层方法，并给出最终结果。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender",
+    "Abacus AI Agent"
+  ],
+  "process_steps": [
+    "第一层：用代码做动态图形。",
+    "第二层：把图形放到自己的 footage 上。",
+    "第三层：在 Blender 里做三维广告，作者称过程中不必自己打开 Blender。",
+    "再用四层方法处理写实感。"
+  ],
+  "prompt_or_method_notes": "标题说可以拿走提示词，但 YouTube 简介没有贴出这些提示。能核对的方法结构只有三层演示和四层方法这两个名字。",
+  "result": "作者把流程做成公开教程视频。具体提示词在他提供的 skill 页，本次未核对全文。",
+  "limitations": "没有完整观看成片。四层方法的具体内容不在简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=e8APw23_i_c 。提示词入口见简介中的作者页面。",
+  "who_its_for": "想按由简到繁的层次用 Fable 5.2 做动态图形和广告片的人。",
+  "source_notes": "依据 YouTube 简介和章节。未观看完整成片。",
+  "sources": [
+    "https://www.youtube.com/watch?v=e8APw23_i_c"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "四层方法的具体条目。",
+    "耗时和费用。"
+  ],
+  "detail_level": "medium"
+}

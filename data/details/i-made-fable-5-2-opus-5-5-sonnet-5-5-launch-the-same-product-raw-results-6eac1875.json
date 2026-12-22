@@ -1,0 +1,41 @@
+{
+  "slug": "i-made-fable-5-2-opus-5-5-sonnet-5-5-launch-the-same-product-raw-results-6eac1875",
+  "title": "Pat Simmons：三个 Claude 模型发布同一产品，每轮盲评并公布花费",
+  "dek": "视频简介写 Fable 5.2、Opus 5.5 和 Sonnet 5.5 都要做出同一产品并完成发布：三维汽车、发布海报、视频广告、UGC 广告、发布影片和发布网站。每轮盲评，并在每轮结束时展示各模型花费。简介没有写出谁赢、各轮花了多少。",
+  "overview": "YouTube 视频标题是《I Made Fable 5.2, Opus 5.5 & Sonnet 5.5 Launch the Same Product (RAW RESULTS)》。简介写作者想测试这些 Claude 模型在 AI 图像和视频生成上的表现，于是让三个模型在 Claude 里配合 Higgsfield MCP，完成同一套发布物料。简介开头有 Higgsfield 折扣链接。",
+  "background": "章节按六轮展开：三维汽车、发布海报、视频广告、UGC 广告、发布影片、发布网站。视频广告一轮里还有 Magi-2 与 Seedance 2.5 的对照章节。每轮之后都有“谁做了什么以及花费”的章节，最后是回顾和总花费。",
+  "what_was_built": "按简介，三个模型各自完成同一产品的六类发布资产。产品是什么、汽车是什么造型、网站长什么样，简介没有写。成品只存在于视频里。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Claude Sonnet 5.5",
+    "Higgsfield MCP",
+    "章节中的 Magi-2 与 Seedance 2.5"
+  ],
+  "process_steps": [
+    "先把 Higgsfield 接到 Claude。",
+    "六轮依次做汽车、海报、视频广告、UGC 广告、发布影片和网站。",
+    "每轮盲评，并展示各模型花费。",
+    "最后汇总总花费。"
+  ],
+  "prompt_or_method_notes": "简介没有公布提示原文，也没有写盲评规则细节。能确认的方法是：同一产品、三个模型、六轮、盲评、逐轮报花费。",
+  "result": "简介承诺给出原始结果和花费，但文字里没有数字，也没有宣布总冠军。本次没有观看成片，因此不转述视频中的胜负。",
+  "limitations": "没有字幕。花费和盲评结果都不在简介里。视频含赞助折扣信息。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=k4BYMjsMGHk 。简介没有给出这些发布物料的独立下载页。",
+  "who_its_for": "想知道这场三模型发布对照包含哪六轮、但需要自己看视频才能知道结果的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=k4BYMjsMGHk",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每轮盲评胜者和具体花费。",
+    "总花费。",
+    "被发布的产品是什么。",
+    "提示原文和人工介入程度。"
+  ],
+  "detail_level": "low"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "show-hn-lexis-world-a-word-game-for-kids-who-don-t-need-to-know-any-words-yet-81f7da9f",
+  "title": "Lexi's World：Fable 5.2 把儿童拼词星球从 Unity 迁到 JavaScript",
+  "dek": "作者 piwakawaka 在 HN 说，2018 年用四年做的儿童应用这次用 Fable 5.2 转成网页。他原先啃了几个月的向心引力，这次直接让模型做出来。词库也加多了。",
+  "overview": "HN 标题写作 Lexis World，作品站和作者正文用的名字是 Lexi's World。作者 Josh On 所在团队在网站署名 Pop Pop Pop。玩法是：小女孩 Lexi 独自住在小行星上，孩子在键盘上拼出动物、植物的名字，对应事物就会来到星球上。键盘只开放能组成游戏内真实词的字母，所以每次尝试都会发生一件事。作者说 2018 年那版花了四年，得到过包括美国图书馆相关机构在内的三个奖，但没有做成商业成功。三周前他让 Fable 5.2 把它转成 JavaScript。",
+  "background": "原版最大技术麻烦是星球世界的重力：物体不该落到屏幕底部，而应被拉向世界中心，动物才能贴在地表。Unity 时期他用插件把平面世界画成球，又花几个月做自定义重力，作者写到因此流泪。迁到 JavaScript 时，他只是要求 Fable 做一个把一切拉向世界中心的重力系统，模型做成了。原版另一个弱点是能拼出来的东西太少，孩子很快会穷尽。作者说现在加了很多，看起来像有无穷的动物、植物和海洋。",
+  "what_was_built": "网站现在是浏览器可玩的同一款游戏，也仍有应用。试玩 15 分钟，之后可买一周、一个月或永久，一次付款、不续订。页面写无广告、无金币、无奖励循环，也不收集孩子数据。网站列出 2019 年的 Early Learning Digital Media 荣誉、博洛尼亚相关提及和日本数字绘本奖二等奖。作者还让 Fable 翻译游戏，并用 ElevenLabs 给新词配音；他本人不会说其中大多数语言，因此不宣称这些语言已经可用。",
+  "tools_and_models": [
+    "Claude Fable 5.2，用于从 Unity 转到 JavaScript、向心引力和翻译",
+    "ElevenLabs，用于新词配音",
+    "原作曾用 Unity 和把平面世界画成球的插件"
+  ],
+  "process_steps": [
+    "先有 2018/2019 年的 Unity 儿童应用，词库偏少，重力靠插件和未完成的自定义系统。",
+    "约三周前用 Fable 5.2 转到 JavaScript，并直接要求向心引力。",
+    "随后扩充可拼出的事物，让孩子更不容易很快穷尽。",
+    "再用 Fable 做多语言翻译，并用 ElevenLabs 配新词。作者请母语者试玩并反馈。",
+    "HN 上发出 Show HN，希望有人玩并告诉他想法。帖子分数和评论数会变，抓取时是 2 分、1 条评论。"
+  ],
+  "prompt_or_method_notes": "作者没有贴出给 Fable 的原提示，只复述了「做一个把一切拉向世界中心的重力系统」这类要求。翻译质量他明确说自己无法判断。",
+  "result": "公开结果是 lexisworld.org 上的网页版，以及作者所说的重力问题被解决、词库被扩充。HN 评论里有人用西班牙语试了，觉得词典仍偏小，想试的 ball 不在列表里，并问物体是否互动、西班牙语重音和全大写模式如何处理。",
+  "limitations": "HN 标题和作品名不完全相同。作者担心这仍是屏幕时间，并说自己不知道如何推广。多语言尚未被作者确认可用。本次没有逐项核对词库大小，也没有试玩付费墙之后的内容。",
+  "how_to_try": "作品：https://lexisworld.org 。讨论：https://news.ycombinator.com/item?id=50605439 。",
+  "who_its_for": "做早期识字产品的人，以及关心把旧 Unity 儿童应用迁到网页、并补上长期物理问题的开发者。",
+  "source_notes": "依据 2026-12-21 打开的 HN 帖和作品站。高清截图拍的是 HN 主帖。",
+  "sources": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50605439",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://lexisworld.org",
+      "role": "product",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "给 Fable 的完整提示和会话记录。",
+    "移植花了多少时间和费用。",
+    "多语言词库的校对结果。",
+    "物体之间现在有哪些互动。"
+  ],
+  "detail_level": "high"
+}

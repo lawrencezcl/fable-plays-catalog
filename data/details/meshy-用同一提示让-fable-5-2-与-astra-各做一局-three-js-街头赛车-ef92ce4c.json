@@ -1,0 +1,39 @@
+{
+  "slug": "meshy-用同一提示让-fable-5-2-与-astra-各做一局-three-js-街头赛车-ef92ce4c",
+  "title": "Meshy：同一提示下 Fable 5.2 与 Astra 各做一局 Three.js 街头赛",
+  "dek": "Meshy 官方帖写，两个模型从同一提示各自用代码做街头赛车，共用 19 个 Meshy 三维模型。规则是各生成一次，不能搜索，也不能改代码。",
+  "overview": "帖子 2026-11-20 发布。资产是汽车、角色和场景件，一共 19 个。作者把它们比作同一批资产、不同的导演，并问读者会选哪一个。帖子带对比视频，画面里能看到街头、汽车和赛道起点一类场景。",
+  "background": "这是模型对照，不是开源游戏发布。帖子没有给出可玩链接。",
+  "what_was_built": "两段由不同模型写出的 Three.js 街头赛车演示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "GPT-6.2 Astra",
+    "Three.js",
+    "19 个 Meshy 3D 模型"
+  ],
+  "process_steps": [
+    "准备同一提示和同一批资产。",
+    "每个模型只生成一次。",
+    "禁止联网搜索，禁止事后改代码。",
+    "把两段结果并排给人看。"
+  ],
+  "prompt_or_method_notes": "原提示没有公开。",
+  "result": "公开结果是对照视频和规则说明。",
+  "limitations": "没有评分标准、用时或费用。截图右侧有登录提示，帖子正文仍可读。",
+  "how_to_try": "https://x.com/MeshyAI/status/2123687796154200495",
+  "who_its_for": "关心同一资产条件下不同模型如何「导演」三维场景的人。",
+  "source_notes": "依据 2026-12-21 打开的 X 帖。高清截图拍的是该帖。",
+  "sources": [
+    {
+      "url": "https://x.com/MeshyAI/status/2123687796154200495",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "原提示。",
+    "哪一边被更多人选择。",
+    "两段演示是否还能单独打开。"
+  ],
+  "detail_level": "thin"
+}

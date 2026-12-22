@@ -1,0 +1,43 @@
+{
+  "slug": "an-animated-lamb-in-blender-with-fable-5-2-workflow-costs-bcdaace7",
+  "title": "用 Fable 5.2 在 Blender 里做一只会动的写实小羊：流程与成本",
+  "dek": "Reddit 作者按常规三维流程让代理操作工具，做出一只写实小羊镜头。成片是 Blender 渲染，不是视频生成模型直接出片。作者称自己没有亲手打开 Blender。",
+  "overview": "用户 Delicious-Shower8401 在 r/ClaudeAI 发帖，说明这次要做的是看起来像完成三维镜头的写实小羊，而不是一眼就能看出是 AI 视频。作者没有新发明一条流水线，而是沿用自己平常做三维项目的步骤，让代理去操作工具。原帖和 Wayback 存档都写明：成片来自 Blender 渲染。作者根据预览反复提意见，并列出生成费用和模型额度消耗。",
+  "background": "原 Reddit 页在本次查阅时被网络安全拦截，公开内容主要来自目录中保存的 Wayback 存档 https://web.archive.org/web/20261129165106/ 。帖子标题标明 Workflow & Costs，并带有 Built with Claude 标记。",
+  "what_was_built": "最终镜头是一只写实小羊的三维动画。作者写到羊毛大约有 50 万/3 万根发丝或毛发股。代理还试过把较轻版本放进 Unreal Engine 做实时测试，但帖中展示的镜头是在 Blender 里渲染的。作者自己列出仍未解决的问题：小羊还不眨眼，躺下时腹部羊毛会穿地。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "Opus 5.5",
+    "Hermes（作者称为开源代理运行环境）",
+    "Tripo AI，低多边形模式，用于底模",
+    "AI AutoRig Hyper3D，用于骨骼和动画",
+    "Blender MCP，运行在 RTX 5080 上，用于清理、羊毛、动画、灯光和渲染",
+    "Unreal Engine，用于一次较轻的实时测试"
+  ],
+  "process_steps": [
+    "作者先写清想做的东西，让代理把研究、参考和概念放进同一个 HTML 页，方便比较后再选定模型。代理查找他人如何做三维羊、比较品种并生成概念图，再把这些图和参考放在一起。",
+    "选定概念后，用 Tripo P2 得到底模。头和尾巴按参考是扭转的，作者让代理在 Blender 里摆正并镜像身体。",
+    "代理写成 Blender Python 羊毛工具，能生成单根毛发和卷曲，并控制结毡、污渍和散毛。作者根据预览要求修改。",
+    "原来的嘴只是一条缝。代理重建了牙齿、舌头和可动下颌，让小羊能咀嚼。",
+    "Hyper3D 自动绑定给出骨骼，但默认走路会让蹄子滑动。作者让代理修正落蹄，再做张望、咀嚼和躺下。",
+    "根据预览继续改：眼睛在深色脸上不明显，于是改成较浅的口鼻和眼圈；喷漆编号看起来像染色毛线，代理把底下的羊毛压平。",
+    "作者从 Blender 预览里选定镜头，并要求焦点从耳标移到眼睛。灯光用两盏太阳灯，一盏照亮小羊，一盏在地面投下破碎光斑。"
+  ],
+  "prompt_or_method_notes": "作者强调视觉方向来自那张 HTML 参考页：每次看预览，选出有效部分，再告诉代理下一步试什么。帖子后半明确说，想要好结果，需要知道模型能做什么、它所控制的工具能做什么；作者把模型比作手，把人比作脑。完整提示词没有公开。",
+  "result": "作者认为得到了一段写实小羊镜头，并公开了成本和未解决问题。生成费用约 4.76 美元，用于概念图、参考视图和底模，另加一次自动绑定额度。Fable 5.2 用了两段五小时额度，Opus 5.5 用了一段；作者写的是 Max 订阅。评论里有人觉得效果不错，也有人开玩笑说幸好不是真的搅拌机里的羊。存档可见评论没有展开羊毛工具是否开源。",
+  "limitations": "原帖仍有眨眼缺失和躺下时腹部穿地。作者没有给出总耗时、Blender 工程文件或可下载成片地址。原 Reddit 页本次被拦截，细节依赖 2026-11-29 的存档。评论区在存档中可见部分较短。",
+  "how_to_try": "优先打开存档页阅读流程和成本：https://web.archive.org/web/20261129165106/https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/ 。原帖地址是 https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/ 。",
+  "who_its_for": "想按真实三维步骤、而不是直接用视频模型出片的人；关心代理操作 Blender、绑定和羊毛工具的创作者。",
+  "source_notes": "主要依据 Wayback 存档中的原帖正文。原 Reddit 页本次返回拦截页。费用、步骤和未解决问题均来自作者自述。未观看完整成片做独立评价。",
+  "sources": [
+    "https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/",
+    "https://web.archive.org/web/20261129165106/https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/"
+  ],
+  "unknowns": [
+    "成片的公开视频文件地址未在存档正文中给出。",
+    "完整提示词和 HTML 参考页未公开。",
+    "总制作小时数未写明。",
+    "羊毛工具是否另行开源，存档评论未给出结论。"
+  ],
+  "detail_level": "high"
+}

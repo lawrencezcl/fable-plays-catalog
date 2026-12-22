@@ -1,0 +1,36 @@
+{
+  "slug": "i-tried-making-a-viral-roblox-anime-game-with-claude-fable-5-2-78a3ac30",
+  "title": "LanceyPoo 用 Fable 5.2、Roblox Studio 和 ForgeGUI 逐步做动漫抽卡游戏",
+  "dek": "视频简介写作者从零做一款病毒式 Roblox 游戏，想法是 Fake an Egg，但换成动漫卡包，并按地图、角色、界面和打磨推进。",
+  "overview": "LanceyPoo 的视频标题是 I Tried Making a Viral Roblox Anime Game With Claude Fable 5.2。简介写他用 Fable 5.2、Roblox Studio 和 ForgeGUI 从零做游戏，并逐步展示想法、地图、角色、界面、打磨，最后自己玩成品。视频由 ForgeGUI 赞助。",
+  "background": "章节把过程写得很清楚，说明这不是只给结果的短片，而是制作记录。",
+  "what_was_built": "按章节，成品包含第一版地图和后来的手工改地图、两轮动漫角色、新旧界面和教程、偷取英雄、重生、图鉴和扫描器、传说与 hacked 卡包、大卡包，以及最终界面。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Roblox Studio",
+    "ForgeGUI"
+  ],
+  "process_steps": [
+    "先定想法：类似 Fake an Egg，但用动漫卡包。",
+    "做地图，先出第一版，再手工修改。",
+    "做动漫角色，并进入第二轮。",
+    "做界面，再换新界面并加教程。",
+    "加入偷取英雄，然后打磨。",
+    "补重生、图鉴和扫描器，再进入最终游戏、特殊卡包和扫描器演示。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。能核对的是作者按步骤推进，并且中途有手工改地图。",
+  "result": "作者把过程和最终游玩都放进公开视频。本次没有进入游戏实测。",
+  "limitations": "没有观看完整成片。游戏是否已公开上线，简介没有给出地址。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=NBhBZ3iK1hM 。",
+  "who_its_for": "想看 Roblox 游戏如何按地图、角色、界面分步做出来的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=NBhBZ3iK1hM"
+  ],
+  "unknowns": [
+    "提示词。",
+    "耗时和费用。",
+    "成品是否已公开发布。"
+  ],
+  "detail_level": "medium"
+}

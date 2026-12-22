@@ -1,0 +1,39 @@
+{
+  "slug": "claude-fable-5-2-builds-insane-websites-in-minutes-e48a6e4a",
+  "title": "网站教程：先看 Blip Console、茶店和 Nuvola Gelato，再接通 Higgsfield MCP 自己做一页",
+  "dek": "Zubair Trabzada 发布约 13 分钟视频，展示用 Claude Fable 5.2 做交互三维网站，随后用现成提示和 Higgsfield MCP 自己建站，并在 localhost 预览。",
+  "overview": "视频发布于 2026-11-13，时长 778 秒，查阅时播放约 7.0 万。简介写会走过从交互茶店到彩色三维冰淇淋网站的例子，包括 Blip Console、动画茶店和 Nuvola Gelato。视频标注由 Higgsfield 赞助。",
+  "background": "作者把重点放在动画、平滑滚动和三维交互。简介还提供免费网站提示包，以及作者的 JARVIS 助手社群入口。",
+  "what_was_built": "一条展示加实操的教程。作者自己做出的网站结果在 localhost 上展示。页面没有给出这些示例站的独立公开地址。",
+  "tools_and_models": "Claude Fable 5.2、Claude Code、Higgsfield MCP。",
+  "process_steps": [
+    "先展示若干网站。",
+    "说明为什么作者认为 Fable 5.2 改变了网页设计。",
+    "演示 Blip Console。",
+    "演示交互茶店。",
+    "演示 Nuvola Gelato 三维网站。",
+    "开始用 Claude Fable 5.2 建站。",
+    "介绍免费网站提示包。",
+    "演示 Jarvis AI。",
+    "给出网站提示。",
+    "安装 Higgsfield MCP。",
+    "在 localhost 查看结果。",
+    "总结下一步。"
+  ],
+  "prompt_or_method_notes": "简介写会给出一条可用提示，但提示正文不在 YouTube 页面上。免费提示包在作者的 Skool 社区。",
+  "result": "公开页确认完成了展示和一次自己的建站。本次没有下载提示包，也没有复现 localhost 结果。",
+  "limitations": "赞助视频。示例站作者归属和是否全部由 Fable 5.2 一次生成，简介没有逐条写清。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Qr3OMACe_6Y 。提示包入口在 https://www.skool.com/aiworkshop-lite 。",
+  "who_its_for": "想按教程把 Claude、提示和 Higgsfield MCP 接到建站流程里的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Qr3OMACe_6Y"
+  ],
+  "unknowns": [
+    "提示词原文",
+    "示例站是否都由作者本人制作",
+    "制作时长和费用",
+    "最终网站的公开地址"
+  ],
+  "detail_level": "source-read"
+}

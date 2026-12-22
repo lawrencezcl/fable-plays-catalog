@@ -1,0 +1,34 @@
+{
+  "slug": "fable-5-2-solo-五次单提示测试-含可玩小游戏-ce164a5e",
+  "title": "Fable 5.2 solo：五次单提示测试，作者给到 49 分",
+  "dek": "仓库让 Fable 5.2 在 Claude Code 里各自用一条提示完成五项作品，作者不给中途修正，总分 49/50，并公布每次的时间、token 和按 API 标价折算的费用。",
+  "overview": "GitHub 仓库 KostiKoNeuro/fable-5-2-solo 的 README 写：一个模型、五个测试、每次一条提示、不做修正。作者不给提示，Fable 5.2 在 Claude Code 里自己写、运行并检查。总分 49/50。除桌面宠物外，其余测试可在浏览器打开；宠物是一个 Windows 可执行文件。提示词放在 prompts 目录。仓库还链到俄语视频和 Telegram。",
+  "background": "这些测试是为「Ботанутый Костя」频道做的。作者写所有分数和意见都是他自己的。许可证保留所有权利：可以玩、可以读代码，但未经书面允许不能把游戏复制到其他站点或出售。",
+  "what_was_built": "五项分别是：戴眼镜的仓鼠把葵花籽当杠铃举的 SVG 动画，9 分；用真实物理叫醒睡着仓鼠的鲁布·戈德堡装置，10 分；模型自选动物并生成桌面宠物，10 分；根据三张手绘球洞再发明一个更好的洞并做成迷你高尔夫，10 分；Three.js 低多边形仓鼠栖息地，世代更替，10 分。桌面宠物最后做成戴围巾的橙色章鱼 Octo，会在任务栏行走、可抓起抛出、空闲睡觉，并按剪贴板内容换装。",
+  "tools_and_models": "README 点名 Fable 5.2 和 Claude Code。第二项使用 Planck.js。第五项使用 Three.js。宠物的 15 张精灵图是作者用自己订阅里的 Codex 应用画的，不是提示里允许的 kie.ai；作者估计若走 kie.ai，这 15 张图大约 0.45 美元。",
+  "process_steps": [
+    "为每项测试准备一条提示，作者中途不给修正。",
+    "让 Fable 5.2 在 Claude Code 中自行编写、运行和检查。",
+    "SVG 用 13 分钟，108K token，按 API 价约 3.48 美元。",
+    "戈德堡装置用 16 分钟，234K token，约 6.86 美元。",
+    "桌面宠物用 16 分钟，另有 21 分钟并行绘图，179K token，约 7.40 美元。",
+    "迷你高尔夫用 15 分钟，188K token，约 6.40 美元。",
+    "仓鼠栖息地用 9 分钟，111K token，约 3.36 美元。"
+  ],
+  "prompt_or_method_notes": "README 说提示在 prompts 目录，这次详稿没有逐份展开那些提示全文。作者强调没有中途暗示。费用按 Anthropic 标价折算，实际跑在 Max x5 订阅上，整轮用掉当周 Fable 额度的 10%。合计大约 1 小时 10 分钟、86 万 token，其中模型写出约 37 万，折合约 28 美元。",
+  "result": "作者验收时记下：SVG 是该频道目前最好的一张，但墙上海报仍看不出画的是什么，所以扣一分；戈德堡装置三次运行都走完 10 个阶段，从球到铃都是 14.7 秒；宠物认不出剪贴板里的电子邮箱，拖到第二屏松开后会瞬移回去；高尔夫传送门只能单向通过；仓鼠的腿有时会反着走，最长寿的一只活了 13 天，出现过三代。",
+  "limitations": "分数是作者自评。宠物不能在浏览器里直接玩，需要 Windows 10 或 11。部分缺陷已经写明，说明单次生成并非没有问题。",
+  "how_to_try": "打开仓库 https://github.com/KostiKoNeuro/fable-5-2-solo ，或到 https://kostikoneuro.github.io/fable-5-2-solo/ 试玩浏览器项目。宠物需下载 OctoPet.exe。",
+  "who_its_for": "适合想看同一模型在动画、物理、桌面应用和三维小游戏上各自一次生成能到什么程度的读者。",
+  "source_notes": "主来源是仓库 README。详稿转述了五项结果、计量和作者自己发现的问题。",
+  "sources": [
+    "https://github.com/KostiKoNeuro/fable-5-2-solo",
+    "https://kostikoneuro.github.io/fable-5-2-solo/"
+  ],
+  "unknowns": [
+    "五条提示的全文这次没有逐份核对。",
+    "俄语视频里是否补充了 README 没有的过程。",
+    "本次没有逐项玩完五个测试。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,1276 @@
+{
+  "slice": "04-x",
+  "queries": [
+    "Google: \"Fable 5.2\" site:x.com",
+    "Google: \"Fable 5.2\" built OR made OR created site:x.com",
+    "Google: \"Fable 5.2\" game OR demo OR app site:x.com",
+    "Google: \"Claude Code\" \"Fable 5.2\" site:x.com",
+    "Google: \"I built\" OR \"I made\" \"Fable 5.2\" site:x.com",
+    "Google: \"one shot\" OR oneshot OR \"one-shot\" \"Fable 5.2\" site:x.com",
+    "Google: \"using Fable 5.2\" OR \"with Fable 5.2\" site:x.com",
+    "Google: \"Fable 5.2\" three.js OR threejs OR webgl site:x.com",
+    "Google: \"claude-fable-5-2\" site:x.com",
+    "Google: \"Fable 5.2\" video OR remotion OR animation site:x.com",
+    "Google: \"Fable 5.2\" FPS OR metroidvania OR ghibli OR underwater site:x.com",
+    "Google: \"Fable 5.2\" \"play it\" OR playable site:x.com",
+    "Google: \"used Fable 5.2\" OR \"using Fable 5.2 to\" site:x.com",
+    "Public post text via api.fxtwitter.com and publish.x.com oembed",
+    "X search URLs redirected to login"
+  ],
+  "items": [
+    {
+      "title": "Felix Rieseberg 用 Fable 5.2 一次提示做出可玩射击游戏",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@felixrieseberg",
+      "source_urls": [
+        "https://x.com/felixrieseberg/status/2119925633564463609",
+        "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 做了无人反馈的一次提示测试：游戏的模型、声音、纹理全部从零生成，约 8 小时，并给出可玩链接。",
+      "how_zh": "一次提示、不给人工反馈；作者写明 API 计价约 550 美元、约 270 万输出 token 与 4.45 亿输入 token（大量缓存）。",
+      "why_zh": "用来检验 Fable 5.2 在无人纠错条件下能否独立做出完整游戏。",
+      "evaluation_zh": "帖文给出可玩产物、耗时和用量，属于可核对的具体构建，但“一次完成”的成色仍取决于后续是否另有修补；同作者另一条只说 Claude、未点名 Fable 5.2 的试玩帖未计入。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Kevin Ngo 发布 Fable 5.2 浏览器小船奇幻世界 demo",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@kevin_t_ngo",
+      "source_urls": [
+        "https://x.com/kevin_t_ngo/status/2119868968307695818"
+      ],
+      "summary_zh": "作者称 Claude Fable 5.2 做出可在浏览器游玩的游戏 demo：乘小船穿过 8 个梦境世界。",
+      "how_zh": "帖文只说明由 Fable 5.2 生成并可在浏览器玩，未展开提示词或技术栈。",
+      "why_zh": "作为发布当天的可玩浏览器游戏样本。",
+      "evaluation_zh": "原作者帖，明确点名 Fable 5.2 并给出具体玩法；转述帖不另计。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Kevin Ngo 发布 Gilt & Gutter 双角色第一人称射击 demo",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@kevin_t_ngo",
+      "source_urls": [
+        "https://x.com/kevin_t_ngo/status/2119900487688622171"
+      ],
+      "summary_zh": "作者称 Claude Fable 5.2 做出可在浏览器玩的 demo：Gilt & Gutter，1v1 第一人称射击，两名可玩角色。",
+      "how_zh": "帖文未写提示词细节，只标明作品名、类型和浏览器可玩。",
+      "why_zh": "展示 Fable 5.2 当天还能做出对战向射击 demo。",
+      "evaluation_zh": "原作者具名作品，信息具体。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Kevin Ngo 发布黑暗奇幻魂类 Boss 战 demo",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "@kevin_t_ngo",
+      "source_urls": [
+        "https://x.com/kevin_t_ngo/status/2120238844754923874"
+      ],
+      "summary_zh": "作者称 Claude Fable 5.2 做出可在浏览器玩的游戏 demo，内容是黑暗奇幻魂类 Boss 战。",
+      "how_zh": "帖文未给出代码仓库，只说明类型与浏览器可玩。",
+      "why_zh": "继续用同一套发布格式展示不同类型的可玩游戏。",
+      "evaluation_zh": "原作者帖，作品类型明确。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Kevin Ngo 发布纯代码画面的横版 RPG demo",
+      "category": "game",
+      "date": "2026-11-14",
+      "author": "@kevin_t_ngo",
+      "source_urls": [
+        "https://x.com/kevin_t_ngo/status/2121701020598415465"
+      ],
+      "summary_zh": "作者称 Claude Fable 5.2 做出可在浏览器玩的横版 RPG，全部视觉由代码绘制，未使用图像模型或现成美术资源。",
+      "how_zh": "代码绘制画面，明确排除图像模型和预制美术。",
+      "why_zh": "检验模型能否在不依赖外部美术的情况下做出可玩横版 RPG。",
+      "evaluation_zh": "原作者帖，制作约束写得很清楚。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Kevin Ngo 再次发布带音效与概念图的浏览器游戏 demo",
+      "category": "game",
+      "date": "2026-11-18",
+      "author": "@kevin_t_ngo",
+      "source_urls": [
+        "https://x.com/kevin_t_ngo/status/2122969346935017497"
+      ],
+      "summary_zh": "作者称 Fable 5.2 做出可在浏览器玩的游戏 demo，音效和概念图在 fal 上生成（ElevenLabs 音效、GPT Image 2.6）。",
+      "how_zh": "Fable 5.2 做游戏本体，音效与概念图走 fal 上的其他模型。",
+      "why_zh": "把游戏代码生成和外部素材生成拆开。",
+      "evaluation_zh": "原作者帖；玩法细节比前几条少，但仍是具名可玩 demo。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Kevin Ngo 用 Fable 5.2 做单文件程序化开放世界 RPG",
+      "category": "game",
+      "date": "2026-11-24",
+      "author": "@kevin_t_ngo",
+      "source_urls": [
+        "https://x.com/kevin_t_ngo/status/2125321244686029289",
+        "https://kevintngo.github.io/procedural-rpg/"
+      ],
+      "summary_zh": "作者称请 Fable 5.2 做可在浏览器玩的程序化开放世界 RPG，整作装进约 300kB 的单个 HTML，每个像素由着色器绘制。",
+      "how_zh": "单文件 HTML，着色器出图，并给出 GitHub Pages 试玩地址。",
+      "why_zh": "检验超小体积、纯着色器的开放世界 RPG。",
+      "evaluation_zh": "原作者帖，体积、绘制方式和试玩链接都可核对。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Anthropic 展示 Fable 5.2 从一段话设计三台可工作电子设备",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "@claudeai",
+      "source_urls": [
+        "https://x.com/claudeai/status/2119899459761131615"
+      ],
+      "summary_zh": "官方称预发布测试中，Fable 5.2 根据一段话设计了三台可工作的电子设备，其中包括家用语音助手中枢。",
+      "how_zh": "一段话提示后完成设备设计；更细的电路与外壳步骤见同日另一条官方帖。",
+      "why_zh": "展示 Fable 5.2 不只写软件，也能做硬件原型。",
+      "evaluation_zh": "官方演示帖，明确点名 Fable 5.2 和具体装置。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Anthropic 称 Fable 5.2 完成规格、四层板、外壳和软件",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "@claudeai",
+      "source_urls": [
+        "https://x.com/claudeai/status/2119899461983822264",
+        "https://www.anthropic.com/research/claude-electronics-design"
+      ],
+      "summary_zh": "官方称 Fable 5.2 自己写规格、选元件、布四层电路板、设计可 3D 打印外壳并编写软件；每块板不到一天可投产，三台设备无需改动即可工作。",
+      "how_zh": "从规格到 PCB、外壳和软件一条龙；官方另链研究页。",
+      "why_zh": "证明硬件 demo 达到可制造、可运行，而不是概念图。",
+      "evaluation_zh": "官方帖给出可制造和免修改运行的结果描述。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Anthropic 转发 Kevin Ngo 用代码逐个细胞器搭出的三维细胞",
+      "category": "research",
+      "date": "2026-11-10",
+      "author": "@claudeai",
+      "source_urls": [
+        "https://x.com/claudeai/status/2120174844822298730"
+      ],
+      "summary_zh": "官方早期实验串的第一条：由 @kevin_t_ngo 用 Fable 5.2 完全用代码、一个细胞器一个细胞器地建成细胞三维模型。",
+      "how_zh": "纯代码建模，按细胞器拆分构建。",
+      "why_zh": "展示科学可视化类具体产物。",
+      "evaluation_zh": "官方点名作者和做法；本条以细胞模型为准，同串其他实验未在本帖正文展开。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Tyler Nishida 用 Fable 5.2 做子代理工作可视化原型",
+      "category": "app",
+      "date": "2026-11-10",
+      "author": "@claudeai",
+      "source_urls": [
+        "https://x.com/claudeai/status/2120174853856821549"
+      ],
+      "summary_zh": "官方称这是由一个问题做出的原型：能否在 Claude 项目里看着子代理干活。作者为 @TylerNishida，使用 Fable 5.2。",
+      "how_zh": "从产品问题出发做可运行原型。",
+      "why_zh": "把智能体协作过程做成可观察界面。",
+      "evaluation_zh": "官方点名作者与模型，属于具体应用原型。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Anthropic 称一千个 Fable 5.2 代理 30 小时形式化费马大定理",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "@claudeai",
+      "source_urls": [
+        "https://x.com/claudeai/status/2119867129751056485"
+      ],
+      "summary_zh": "官方称 1000 个 Fable 5.2 代理用 30 小时把费马大定理证明完整形式化，译成计算机可逐步检查的语言；同样设置下 Opus 5.5 在 18 小时只完成 26%，30 小时后几乎不再推进。",
+      "how_zh": "多智能体长时间形式化证明。",
+      "why_zh": "展示长程科研协作，而不是单次对话。",
+      "evaluation_zh": "官方给出规模、时长和对照结果。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Riley Brown 直播中让 Fable 5.2 一次提示做出 Blender 房间动画成片",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "@rileybrown",
+      "source_urls": [
+        "https://x.com/rileybrown/status/2119902109709537708"
+      ],
+      "summary_zh": "作者称直播中只给 Claude 一条提示，Fable 5.2 写出在 Blender 里搭建整间房间的代码，并自行完成 13 个镜头、按键动画和从黄昏到日出的光线变化，再租 10 张 GPU 在 52 分钟内渲出 4K，总成本 5.75 美元，还做了调色、字幕和音效。",
+      "how_zh": "一次提示生成 Blender 场景与动画，RunPod 渲染，ElevenLabs 做音乐音效。",
+      "why_zh": "检验一次提示能否从建模走到可发布成片。",
+      "evaluation_zh": "原作者给出镜头数、渲染资源和费用，属于具体成片，不只是口头评价。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Matthew Berman 展示用 Fable 5.2 做的战争机器风格克隆等作品",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@MatthewBerman",
+      "source_urls": [
+        "https://x.com/MatthewBerman/status/2119871207206158459"
+      ],
+      "summary_zh": "作者在评测帖中写明自己用 Fable 5.2 做出战争机器风格克隆、功能对等的 Excel 克隆，以及虚幻引擎里的东京复制城，并称附上了战争机器克隆演示。",
+      "how_zh": "早期测试中直接让模型做完整克隆和城市模拟，作者称很少需要追问。",
+      "why_zh": "用完整作品而不是聊天观感来评价模型。",
+      "evaluation_zh": "帖文明确列出作者本人做出的具体作品；同作者另一条只说“demos 线程”的帖未单独成条。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Peter Yang 用 Fable 5.2 做可浏览器游玩的 Turbo Tails 卡丁车",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@petergyang",
+      "source_urls": [
+        "https://x.com/petergyang/status/2119901658394358005",
+        "https://turbo-tails.vercel.app",
+        "https://youtu.be/SsSKJA0EHD4"
+      ],
+      "summary_zh": "作者称用 Claude Fable 5.2 做了 3D 卡丁车游戏：浏览器直接运行，6 名车手，有漂移、坡道和道具，支持单人与多人，并给出免费试玩地址。",
+      "how_zh": "Fable 5.2 生成可玩网页游戏，并链到对比视频。",
+      "why_zh": "作为和 Opus 5.5 对照测试里的游戏样本。",
+      "evaluation_zh": "原作者帖，玩法、人数和试玩链接齐全。",
+      "evaluation_basis": "source",
+      "video_url": "https://youtu.be/SsSKJA0EHD4"
+    },
+    {
+      "title": "Peter Yang 用 Fable 5.2 对照测试旅行视频、卡丁车和网站改版",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "@petergyang",
+      "source_urls": [
+        "https://x.com/petergyang/status/2119870223562191289",
+        "https://youtu.be/SsSKJA0EHD4"
+      ],
+      "summary_zh": "作者称拿到早期权限后，把 Fable 5.2 与 Opus 5.5 在五个用例上对打，其中包括日本旅行视频、3D 卡丁车游戏和网站改版，并称 Fable 赢了 4 项。",
+      "how_zh": "同一作者按用例分别生成视频、游戏和改版页面，细节放在 YouTube。",
+      "why_zh": "用同一套任务比较两个模型的成品。",
+      "evaluation_zh": "帖文点名具体用例和视频链接；卡丁车成品另有独立试玩帖。",
+      "evaluation_basis": "source",
+      "video_url": "https://youtu.be/SsSKJA0EHD4"
+    },
+    {
+      "title": "Meng To 用 Three.js 和 Fable 5.2 三天做出魂类游戏",
+      "category": "game",
+      "date": "2026-11-15",
+      "author": "@MengTo",
+      "source_urls": [
+        "https://x.com/MengTo/status/2121896633848017145"
+      ],
+      "summary_zh": "作者称用 Three.js 和 Claude Fable 5.2 三天做出受黑暗之魂启发的游戏，浏览器运行，有光照、特效和声音，无需构建步骤。技术栈写明 Fable 5.2 + Opus 5.5（Claude Code）、Seedream 5.0 Pro、Tripo 3D。",
+      "how_zh": "Claude Code 里混用 Fable 5.2 与 Opus 5.5，再用图像和 3D 模型工具补资产；作者称工作流写在后续串里。",
+      "why_zh": "用多日迭代而不是一次提示做可玩动作游戏。",
+      "evaluation_zh": "原作者帖，周期、运行方式和工具链都写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Meng To 用 Claude Code 和 Fable 5.2 两天做出回合制 Three.js 游戏",
+      "category": "game",
+      "date": "2026-11-19",
+      "author": "@MengTo",
+      "source_urls": [
+        "https://x.com/MengTo/status/2123355714693521766"
+      ],
+      "summary_zh": "作者称 Fable 5.2 两天建成这个回合制 Three.js 游戏；角色方面，他把每个角色的图片和 Hi3D MCP 交给 Claude Code，模型自行做出四个 3D 模型。",
+      "how_zh": "Claude Code + Fable 5.2 做游戏，角色图经 Hi3D MCP 转成 3D 模型。",
+      "why_zh": "尝试让模型根据角色图自动出 3D 角色，而不是手模。",
+      "evaluation_zh": "原作者帖，周期和角色管线具体。同日回复帖补充了先生成假截图再迭代的做法。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Meng To 用 Fable 5.2 把 Three.js 公寓重建到 Blender",
+      "category": "other",
+      "date": "2026-11-11",
+      "author": "@MengTo",
+      "source_urls": [
+        "https://x.com/MengTo/status/2120316203738829180"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 把自己的 Three.js 公寓场景在 Blender 里重建出来。",
+      "how_zh": "以已有 Three.js 公寓为参照，转到 Blender。",
+      "why_zh": "检验模型跨工具还原同一空间的能力。",
+      "evaluation_zh": "原作者帖，任务边界清楚；被引用的原公寓场景是更早用 Opus 5.5 做的。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "xikhar 一天内用 Fable 5.2 和 fal MCP 做出像素银河城",
+      "category": "game",
+      "date": "2026-11-30",
+      "author": "@xikhar",
+      "source_urls": [
+        "https://x.com/xikhar/status/2127443467651747840"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 和 fal MCP 一天做出像素银河城，浏览器运行；不用游戏引擎、不用库、不用精灵图，全部程序化并用 WebGL2 实时画像素。",
+      "how_zh": "Fable 5.2 写程序化渲染与玩法，fal MCP 辅助，浏览器直接跑。",
+      "why_zh": "检验无引擎、无现成素材的独立游戏速度。",
+      "evaluation_zh": "原作者帖，约束条件写得很具体。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Leon Lin 两天用 Fable 5.2 做出无预制模型的 FPS",
+      "category": "game",
+      "date": "2026-11-15",
+      "author": "@LexnLin",
+      "source_urls": [
+        "https://x.com/LexnLin/status/2121934071429468543",
+        "https://valle-morta.vercel.app/"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 花两天做出这款 FPS，没有预制 3D 资源，画面全部由代码生成，并给出试玩地址。",
+      "how_zh": "代码生成全部可见内容，部署到 Vercel。",
+      "why_zh": "检验纯代码 FPS 的完成度。",
+      "evaluation_zh": "原作者帖，有试玩链接。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Leon Lin 用 Fable 5.2 在 Three.js 里做写实卧室",
+      "category": "other",
+      "date": "2026-11-12",
+      "author": "@LexnLin",
+      "source_urls": [
+        "https://x.com/LexnLin/status/2120910879361548565"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 在 Three.js 里做了写实卧室，画面全部是代码，没有预制 3D 资源或纹理。",
+      "how_zh": "Three.js 纯代码场景。",
+      "why_zh": "用室内写实场景检验代码建模。",
+      "evaluation_zh": "原作者帖，制作约束明确。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Leon Lin 用 Fable 5.2 做无资源开放世界 RPG demo",
+      "category": "game",
+      "date": "2026-11-13",
+      "author": "@LexnLin",
+      "source_urls": [
+        "https://x.com/LexnLin/status/2121253191748669705"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 做了开放世界 RPG 游戏 demo，没有使用素材，画面全部由代码生成。",
+      "how_zh": "纯代码生成开放世界 demo。",
+      "why_zh": "把纯代码约束用到更大的开放世界。",
+      "evaluation_zh": "原作者帖；试玩链接未出现在已取回正文中。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Leon Lin 称 Fable 5.2 在 Three.js 里建成小城",
+      "category": "other",
+      "date": "2026-11-14",
+      "author": "@LexnLin",
+      "source_urls": [
+        "https://x.com/LexnLin/status/2121737343287828694"
+      ],
+      "summary_zh": "作者称 Claude Fable 5.2 在 Three.js 里建了一座小城，除声音外没有使用素材，全部是代码。",
+      "how_zh": "Three.js 纯代码城市场景。",
+      "why_zh": "展示代码生成的城市场景色。",
+      "evaluation_zh": "原作者口吻的成品帖。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Blendi 用 Fable 5.2 一小时内做出手绘风游戏",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "@BlendiByl",
+      "source_urls": [
+        "https://x.com/BlendiByl/status/2120341251178594532"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 不到一小时做出“手绘”游戏：每帧约 150 万笔触，浏览器标签页里 200 fps，并且开源。",
+      "how_zh": "短时生成可在浏览器运行的手绘风游戏。",
+      "why_zh": "检验风格化实时渲染速度。",
+      "evaluation_zh": "原作者帖，帧率和开源声明具体；转述帖不另计。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Blendi 用 Fable 5.2 做可玩的拼布定格游戏切片",
+      "category": "game",
+      "date": "2026-11-12",
+      "author": "@BlendiByl",
+      "source_urls": [
+        "https://x.com/BlendiByl/status/2120746541636047347",
+        "https://patch.gg/blendi/patchwork-quilt"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 做了拼布/定格风格游戏切片，整张地图是代码，可玩且开源。",
+      "how_zh": "代码生成地图，发布到 patch.gg。",
+      "why_zh": "尝试更 whimsical 的独立游戏切片。",
+      "evaluation_zh": "原作者帖，有试玩链接。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Amir Mushich 用 Claude Code 和 Fable 5.2 做出纯代码游戏 worm-rider",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@AmirMushich",
+      "source_urls": [
+        "https://x.com/AmirMushich/status/2119937977426338283",
+        "https://github.com/amirmushichge/worm-rider"
+      ],
+      "summary_zh": "作者称 Claude Fable 5.2 做出这款完全用代码写的游戏：220kb、3400 行、10 次提示，所有模型都在 Claude Code 里从零建出，并给出 GitHub。",
+      "how_zh": "Claude Code 中多次提示，模型和代码都从零生成。",
+      "why_zh": "用很小的体积做出可展示的完整游戏。",
+      "evaluation_zh": "原作者帖，体积、行数、提示次数和仓库都可核对。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Izkimar 一天用 Fable 5.2 做出整座 MMO 世界",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@Izkimar",
+      "source_urls": [
+        "https://x.com/Izkimar/status/2119931740940640542"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 一天建成整座 MMO 世界，并认为模型擅长风格化美术；所见每个资源都由代码生成。",
+      "how_zh": "一天内用代码生成全部资源。",
+      "why_zh": "用风格化而不是超写实来检验新模型。",
+      "evaluation_zh": "原作者帖，时间和资源生成方式明确。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "August 用一句提示让 Fable 5.2 做出游戏 Infall",
+      "category": "game",
+      "date": "2026-11-13",
+      "author": "@AugustCastilIo",
+      "source_urls": [
+        "https://x.com/AugustCastilIo/status/2121350653037756557",
+        "https://infall-game.vercel.app"
+      ],
+      "summary_zh": "作者称只说了“放开做、让我吃惊”，Fable 5.2 就从想法做到代码，生成游戏 Infall，并给出试玩地址。",
+      "how_zh": "极短提示，一次从想法做到可玩代码。",
+      "why_zh": "看模型在几乎没有设计约束时会交出什么游戏。",
+      "evaluation_zh": "原作者帖，有试玩链接。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Grummz 按 Felix 的游戏挑战用 Fable 5.2 做 Kun-Zhi-Line",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "@Grummz",
+      "source_urls": [
+        "https://x.com/Grummz/status/2120255060957659498",
+        "http://KunZhiEngine.com"
+      ],
+      "summary_zh": "作者称跟进 Felix Rieseberg 的游戏挑战，用 Fable 5.2 在 Kun-Zhi 引擎里做 FPS，模型、纹理、声音、光照都由 Fable 生成；他写明用时 2.9 小时，分两阶段完成。",
+      "how_zh": "提示要求做名为 Kun-Zhi-Line 的 FPS；先高努力，再提高到 Extra 并要求更接近 3A 体积光。",
+      "why_zh": "复现他人挑战，并比较引擎与插件对时间和 token 的影响。",
+      "evaluation_zh": "原作者复现帖，耗时和阶段写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Ryan Sael 用 Fable 5.2 一夜做出可玩 demo Farewell Light",
+      "category": "game",
+      "date": "2026-11-12",
+      "author": "@RyanSael",
+      "source_urls": [
+        "https://x.com/RyanSael/status/2120695866684231998",
+        "https://sael.net/demo/farewell-light/"
+      ],
+      "summary_zh": "作者称 Fable 5.2 很擅长做电子游戏，并给出自己一夜做成的 gameplay demo 链接。",
+      "how_zh": "一夜做出可访问的 gameplay demo。",
+      "why_zh": "用可玩链接证明不是只发视频。",
+      "evaluation_zh": "原作者帖有试玩地址；玩法细节正文较少。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Thaxnay 用 Fable 5.2 做可在浏览器玩的罗摩衍那动作冒险",
+      "category": "game",
+      "date": "2026-11-22",
+      "author": "@Thaxnay",
+      "source_urls": [
+        "https://x.com/Thaxnay/status/2124574054296219939",
+        "https://thaxnay.com/ramayana/"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 做了罗摩衍那动作冒险，桌面和手机浏览器都能玩：扮演罗摩在开放山谷中保护苦行者并探索秘密。更早一条还写到在 Unity + Blender + Claude + GPT 中制作。",
+      "how_zh": "先做成角色动作游戏，再迭代为可公开试玩的开放山谷版本。",
+      "why_zh": "把印度史诗做成可传播的浏览器游戏。",
+      "evaluation_zh": "原作者帖，有试玩链接。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Matt Shumer 用 Fable 5.2 做可游玩、可破坏的镜像地球",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@mattshumer_",
+      "source_urls": [
+        "https://x.com/mattshumer_/status/2119877065701036047",
+        "https://www.spawn.co/@mattshumer/earth?room=local"
+      ],
+      "summary_zh": "作者称 Fable 5.2 把镜像地球做成游戏：可去任何地方、破坏任何东西，天气等与真实地球实时对应，并给出探索链接。",
+      "how_zh": "生成可探索的地球尺度游戏世界。",
+      "why_zh": "把真实地理做成可玩沙盒。",
+      "evaluation_zh": "原作者帖，有试玩链接。串首帖只写“我做的最疯狂的东西”，具体作品以本条为准。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Matt Shumer 称 Fable 5.2 一次完成一条视频",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "@mattshumer_",
+      "source_urls": [
+        "https://x.com/mattshumer_/status/2119884041331892403",
+        "https://www.youtube.com/watch?v=jeJdENEbXdo"
+      ],
+      "summary_zh": "作者称 Fable 5.2 一次做成这条视频，并给出完整视频的 YouTube 链接。",
+      "how_zh": "一次提示生成视频，成片放在 YouTube。",
+      "why_zh": "用成片而不是截图展示视频能力。",
+      "evaluation_zh": "原作者帖有成片链接；正文没有展开制作步骤。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=jeJdENEbXdo"
+    },
+    {
+      "title": "Matt Shumer 让 Fable 5.2 设计可在公寓里动手做的机器人",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "@mattshumer_",
+      "source_urls": [
+        "https://x.com/mattshumer_/status/2119889518564147409"
+      ],
+      "summary_zh": "作者称请 Fable 5.2 设计一台他能在自己公寓里实际做出来的机器人，并征求意见。",
+      "how_zh": "按可自制约束做机器人设计。",
+      "why_zh": "把生成结果对准可动手实现，而不是纯概念图。",
+      "evaluation_zh": "原作者帖；正文较短，没有给出零件清单。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Matt Shumer 称 Fable 5.2 十二小时做出涩谷复制场景",
+      "category": "other",
+      "date": "2026-11-19",
+      "author": "@mattshumer_",
+      "source_urls": [
+        "https://x.com/mattshumer_/status/2123538258265075804"
+      ],
+      "summary_zh": "作者称 Fable 5.2 用 12 小时做出涩谷精确复制，还生成了 NPC 并模拟其行为；全部在 iPhone 上通过 Higgsfield GPU Harness 调用 8 张 NVIDIA L40S 完成。他对比自己曼哈顿渲染用了一周，这次渲染两小时。",
+      "how_zh": "手机端调度多卡 GPU，模型负责场景与 NPC 行为。",
+      "why_zh": "展示移动端也能驱动大规模三维场景生成。",
+      "evaluation_zh": "原作者帖，时长和算力写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Matt Shumer 称 Fable 5.2 做出按真实尺度的 GTA 风格纽约",
+      "category": "game",
+      "date": "2026-11-18",
+      "author": "@mattshumer_",
+      "source_urls": [
+        "https://x.com/mattshumer_/status/2123134336891318350",
+        "https://nyc.somethingbig.ai"
+      ],
+      "summary_zh": "作者称 Fable 5.2 做了按真实尺度的 GTA 风格纽约游戏，并给出试玩地址，注明仍是半成品、模型还在迭代。",
+      "how_zh": "生成可玩城市游戏，公开征集反馈。",
+      "why_zh": "用可玩半成品而不是预告片展示城市游戏。",
+      "evaluation_zh": "原作者帖有试玩链接，并自己标明 WIP。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "M. Houser 称不会写代码仍用 Fable 5.2 等工具做出 Age of Dragon",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "@M__Houser",
+      "source_urls": [
+        "https://x.com/M__Houser/status/2120253236309569696"
+      ],
+      "summary_zh": "作者称自己不会写代码，却用几天从零做出这款游戏，体量约为 Skyrim 的两倍；工具包括 Fable 5.2、Opus 5.5、Tesana、Three.js、Tripo 和 Blender，所见所闻来自代码（210 亿+ token）和 3D 模型。作品名 AOD - Age of Dragon。",
+      "how_zh": "多模型与 3D 工具组合，几天做出大型 RPG。",
+      "why_zh": "检验非程序员能否靠这些工具做出大体量游戏。",
+      "evaluation_zh": "原作者帖；“两倍于 Skyrim”是作者自述，不是独立测量。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "mikenevermiss 用一条提示和 Fable 5.2 做出开放世界驾驶游戏",
+      "category": "game",
+      "date": "2026-11-15",
+      "author": "@mikenevermiss",
+      "source_urls": [
+        "https://x.com/mikenevermiss/status/2121900977959612500"
+      ],
+      "summary_zh": "作者称用一条提示和 Fable 5.2 做出开放世界驾驶游戏：可逛城市、在车流中加速、撞车并被警察追；汽车、建筑、纹理和声音都由代码生成，浏览器直接运行。",
+      "how_zh": "一条提示生成代码资产和可玩驾驶循环。",
+      "why_zh": "检验一次提示能否做出带追逐玩法的城市驾驶游戏。",
+      "evaluation_zh": "原作者帖，玩法和运行方式具体。同作者后续仓库清单帖是工具罗列，不另计。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Goncalo Canhoto 用 Fable 5.2 一次提示做出飞越里斯本的小游戏",
+      "category": "mini-game",
+      "date": "2026-11-09",
+      "author": "@goncalo_canhoto",
+      "source_urls": [
+        "https://x.com/goncalo_canhoto/status/2119932946346094690",
+        "https://cozylisbon.vercel.app"
+      ],
+      "summary_zh": "作者称这是自己第一次测试 Fable 5.2（xHigh）、一次提示：做一款小飞机飞越里斯本的温馨游戏，随后又让它做了介绍视频，并给出试玩地址。",
+      "how_zh": "一次提示出游戏，再追加提示出视频。",
+      "why_zh": "作为 LisbonEval 的第一手试玩。",
+      "evaluation_zh": "原作者帖有试玩链接。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Goncalo Canhoto 让 Fable 5.2 在已有作品上做出多人烹饪游戏 Cozy Bakery",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "@goncalo_canhoto",
+      "source_urls": [
+        "https://x.com/goncalo_canhoto/status/2120530199649432063",
+        "http://cozybakery.vercel.app"
+      ],
+      "summary_zh": "作者称只说要在现有作品上做一款 Overcooked 风格游戏，Fable 5.2 就做出可玩的多人葡萄牙风烹饪游戏，飞机当选关界面；最多 4 人、支持手机、浏览器运行，并给出试玩地址。",
+      "how_zh": "在已有里斯本飞行游戏上继续提示，扩展成多人烹饪。",
+      "why_zh": "看模型能否在已有项目上长出新玩法。",
+      "evaluation_zh": "原作者帖有试玩链接和人数说明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Rehan Sheikh 用 Fable 5.2 在 patch 上做命运风格开源 FPS",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "@rehan_shei",
+      "source_urls": [
+        "https://x.com/rehan_shei/status/2119994607291584962",
+        "https://patch.gg/games/rehan/ringfall"
+      ],
+      "summary_zh": "作者称小时候沉迷命运，于是用 Fable 5.2 在 patch 上做了受其启发的 FPS；游戏开源，别人可以改射击手感、跳跃、怪物再做成新游戏。",
+      "how_zh": "在 patch 平台上生成并发布可 remix 的 FPS。",
+      "why_zh": "把可玩 demo 做成可二次创作的开源游戏。",
+      "evaluation_zh": "原作者帖有试玩链接。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "vib3coded 用 Fable 5.2 做海岸赛车，再换上 Tripo 赛车模型",
+      "category": "game",
+      "date": "2026-12-05",
+      "author": "@vib3coded",
+      "source_urls": [
+        "https://x.com/vib3coded/status/2129178128782127250"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 做了海岸赛车游戏，再通过 Agentic Canvas 加入五辆 Tripo 3D 赛车，并对比替换前后的比赛画面。",
+      "how_zh": "先由 Fable 5.2 出游戏和原车，再替换外部 3D 车模。",
+      "why_zh": "比较代码生成载具和专用 3D 模型的观感。",
+      "evaluation_zh": "原作者对比帖，构建过程写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "promodenstudio 让 Fable 5.2 做格斗游戏 Courtyard Kings 再接入音效",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "@promodenstudio",
+      "source_urls": [
+        "https://x.com/promodenstudio/status/2120085977079107788"
+      ],
+      "summary_zh": "作者称请 Fable 5.2 做格斗游戏，再接入 ElevenLabs MCP；同一场打斗可现场切换声音，只有 Fable 时是蜂鸣，接上 MCP 后有播报、音乐和每一拳的音效。作品名 Courtyard Kings。",
+      "how_zh": "先生成可玩格斗，再外接音效 MCP 做 A/B。",
+      "why_zh": "检验游戏本体和声音层可以分开迭代。",
+      "evaluation_zh": "原作者帖，作品名和对照方式明确。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "pingouh 用 Fable 5.2 做可编程行为的双足机器人并迁到虚幻",
+      "category": "other",
+      "date": "2026-11-11",
+      "author": "@pingouh",
+      "source_urls": [
+        "https://x.com/pingouh/status/2120636604624560229"
+      ],
+      "summary_zh": "作者称先做了 Three.js 原型：一只完全由代码驱动的小型双足机器人，能走、跑、 gallop，脚能落地，头颈会张望；随后改到 Unreal 5.8 并做成可操控。没有预录动画，全部实时计算，两天完成。作者也写明音效差、世界比较随意。视频是他用 PS5 手柄在玩。",
+      "how_zh": "Three.js 原型验证步态，再迁到虚幻做手柄操控。",
+      "why_zh": "专门测试复杂生物运动，而不是只做静态场景。",
+      "evaluation_zh": "原作者帖，失败点和完成时间都写了，评价应据此而不是只看宣传语气。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "happycapyai 用一条提示让 Fable 5.2 做出水下寻宝游戏",
+      "category": "game",
+      "date": "2026-11-12",
+      "author": "@happycapyai",
+      "source_urls": [
+        "https://x.com/happycapyai/status/2120848983300169825"
+      ],
+      "summary_zh": "作者称给 Fable 5.2 一条简单提示，就得到可玩的 3D 水下寻宝，包含打捞、运输和鉴定；随后用 Three.js、自定义 GLSL 水面、焦散和 HDR 做了视觉重做。",
+      "how_zh": "先一次提示出可玩循环，再手工指定图形升级。",
+      "why_zh": "看单提示能否先交出完整玩法，再谈画面。",
+      "evaluation_zh": "账号发帖展示具体可玩游戏；未写更多作者身份。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Higgsfield 展示 Fable 5.2 生成的纯代码孟买集市 Three.js 短片",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "@higgsfield_ai",
+      "source_urls": [
+        "https://x.com/higgsfield_ai/status/2119918834841010320"
+      ],
+      "summary_zh": "作者称 Fable 5.2 能生成 Three.js 视频，这条孟买集市短片每个像素都是代码，共 6 个镜头、21.5 秒。",
+      "how_zh": "用代码而不是视频模型渲染短片。",
+      "why_zh": "从视频公司角度展示代码成片。",
+      "evaluation_zh": "帖文给出镜头数和时长；制作步骤写在“如下”的后续，本条以成片描述为准。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Higgsfield 称 Fable 5.2 做出连配音都是代码的 RPG",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "@higgsfield_ai",
+      "source_urls": [
+        "https://x.com/higgsfield_ai/status/2119997122896601269"
+      ],
+      "summary_zh": "作者称 Fable 5.2 做了一款连声音都是代码的 RPG：没有下载模型、纹理或音频，是可玩的黑暗奇幻世界，经 Higgsfield MCP 发布。",
+      "how_zh": "代码生成画面与声音，再通过 Higgsfield MCP 发布。",
+      "why_zh": "检验无外部资产的可玩 RPG。",
+      "evaluation_zh": "帖文给出作品类型和发布方式；工作流细节在后续。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "TheAlex 称 Fable 5.2 一次提示完成竖屏剪辑和动效",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "@The_Alex",
+      "source_urls": [
+        "https://x.com/The_Alex/status/2119867570669203554"
+      ],
+      "summary_zh": "作者称这条视频是一次提示完成的，提示要求按 9:16 剪辑并做他要的动画和动态图形，大约 20 分钟剪完。",
+      "how_zh": "一次提示做剪辑、动画和 mograph。",
+      "why_zh": "检验模型能否直接交出可用剪辑成片。",
+      "evaluation_zh": "原作者帖，画幅、耗时和提示内容写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "TheAlex 称自己用 Fable 5.2 做了会按请求作曲的 AI 原生 DAW",
+      "category": "app",
+      "date": "2026-11-09",
+      "author": "@The_Alex",
+      "source_urls": [
+        "https://x.com/The_Alex/status/2119917226769985785"
+      ],
+      "summary_zh": "作者称 Fable 5.2 做出的最夸张作品是一个 AI 原生 DAW：他让 Claude 做任何音乐时，它会打开这个 DAW 把曲子做出来。",
+      "how_zh": "先做出可被后续模型调用的作曲软件。",
+      "why_zh": "把一次性生成歌曲，变成可反复使用的创作工具。",
+      "evaluation_zh": "原作者帖，产品形态具体。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "TheAlex 展示早期权限期间用 Fable 5.2 做的作品，含塞尔达时之笛向内容",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "@The_Alex",
+      "source_urls": [
+        "https://x.com/The_Alex/status/2119867568253177920"
+      ],
+      "summary_zh": "作者称获得 Fable 5.2 早期权限后做了一些东西，已取回正文点名的第一项是 Ocarina of Time。",
+      "how_zh": "早期权限下连续做多件作品。",
+      "why_zh": "用一组自制品展示模型。",
+      "evaluation_zh": "正文只完整取回第一项标题，其余作品名未在已取回文本中展开，故只按已写明内容记录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Kieran Klaassen 用 Fable 5.2 约一周做出环境音乐 DAW",
+      "category": "app",
+      "date": "2026-11-09",
+      "author": "@kieranklaassen",
+      "source_urls": [
+        "https://x.com/kieranklaassen/status/2119868196773929160"
+      ],
+      "summary_zh": "作者称自己长期做音乐、当过电影配乐，夜里大约一周 vibe code 出梦想中的环境音乐 DAW：支持 Ableton Push、多麦克风、效果器、合成器，以及一起作曲的代理；他要 Lydian 调式的鸟鸣，模型就弹出了那样的鸟鸣。",
+      "how_zh": "夜间一周做出可演奏的音乐软件。",
+      "why_zh": "专业创作者按自己的工作方式做工具，而不是套通用 DAW。",
+      "evaluation_zh": "原作者帖，功能点具体。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Dan Shipper 记录 Every 团队用 Fable 5.2 做出 Everycut 等作品",
+      "category": "app",
+      "date": "2026-11-09",
+      "author": "@danshipper",
+      "source_urls": [
+        "https://x.com/danshipper/status/2119869228207546638"
+      ],
+      "summary_zh": "作者称 Every 团队在测 Fable 5.2：Kieran Klaassen 三天做出带代理的视频编辑器 Everycut，覆盖他们常用的 Premiere、Descript 功能；Jack Cheng 把孩子游戏室照片做成可玩赛车，玩具变成赛道，鞋子是障碍，吸管杯是道具；另有同事把研究做成纪录片。",
+      "how_zh": "团队把大任务交给模型连续跑，并事先约定何为完成。",
+      "why_zh": "记录真实团队在发布日前后做出的软件、游戏和片子。",
+      "evaluation_zh": "帖文点名作者和作品，属于可追溯的团队构建记录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Jack Cheng 称用 Fable 5.2 做了一批游戏",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "@jackcheng",
+      "source_urls": [
+        "https://x.com/jackcheng/status/2120270498206757070"
+      ],
+      "summary_zh": "作者称在 10 月早期权限和周末短暂再用期间，用 Fable 5.2 做了一批游戏，并称这是第一个让他觉得像真正创作合作者的模型。",
+      "how_zh": "早期测试中连续做游戏。",
+      "why_zh": "从创作者手感而不是跑分评价模型。",
+      "evaluation_zh": "原作者帖确认有多款游戏成品；已取回正文没有列出每款游戏的名字。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "garlotic 用 Fable 5.2 和 LottieFiles MCP 做可编辑的主视觉动画",
+      "category": "video",
+      "date": "2026-11-11",
+      "author": "@garlotic",
+      "source_urls": [
+        "https://x.com/garlotic/status/2120499546702717319"
+      ],
+      "summary_zh": "作者称接上 LottieFiles Creator MCP 后，描述一块漂在发光底座上的等距芯片，Fable 5.2 返回带可编辑图层和关键帧的 Lottie 场景；他只要圆环闪得更快，模型只改那一层，并导出为 dotLottie。",
+      "how_zh": "用 MCP 生成可编辑动效，而不是一次性视频。",
+      "why_zh": "强调成片之后还能改，而不是只能重来。",
+      "evaluation_zh": "原作者帖，修改方式和导出格式具体。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "cryptowluha 用 Claude Code 和 Fable 5.2 约 20 分钟做出代码卡通",
+      "category": "video",
+      "date": "2026-12-06",
+      "author": "@cryptowluha",
+      "source_urls": [
+        "https://x.com/cryptowluha/status/2129502273898156158"
+      ],
+      "summary_zh": "作者称用 Fable 5.2 大约 20 分钟做出动画卡通，每一帧是代码，音乐也是一个 Python 文件；做法是 Claude Code 加一组代理，角色、世界、动画、特效各管一个文件，另有只看帧并列出修改的评论代理，共 6 轮。",
+      "how_zh": "多代理分文件制作，评论代理驱动返工。",
+      "why_zh": "检验短时间内能否靠分工做出可看成片。",
+      "evaluation_zh": "原作者帖，分工和轮次写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "makevoid 用同一流程对比 Opus 5.5 与 Fable 5.2 各做一遍动画",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "@makevoid",
+      "source_urls": [
+        "https://x.com/makevoid/status/2120170867678478402"
+      ],
+      "summary_zh": "作者称 Fable 5.2 发布次日，用同一输入、同一流程把同一部动画做了两遍：左边 Opus 5.5，右边 Fable 5.2，并称 Fable 成本约为两倍。",
+      "how_zh": "控制输入和流程，只换模型。",
+      "why_zh": "比较两代模型做成片的差异，而不是只看宣传。",
+      "evaluation_zh": "原作者对照实验帖。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "0xMovez 展示 Fable 5.2 用纯代码一小时做出的 Three.js 打斗短片",
+      "category": "video",
+      "date": "2026-11-14",
+      "author": "@0xMovez",
+      "source_urls": [
+        "https://x.com/0xMovez/status/2121721290687983906"
+      ],
+      "summary_zh": "帖文称 Fable 5.2 用纯代码、无额外资产，一小时做出电影感打斗：纯 Three.js、不用视频模型，1 个世界、20 个镜头、5400 帧，由 Fable 5.2 当导演并调度 8 个并行代理，音乐和音效也在代码里合成。",
+      "how_zh": "多代理导演一部代码渲染短片。",
+      "why_zh": "展示代码成片的镜头量和时长。",
+      "evaluation_zh": "正文给出镜头、帧数和代理数量；是否为发帖人亲手制作，原文用的是“Fable 5.2 made this”，按已写明信息记录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Jake Eaton 让 Fable 5.2 画一幅尽量像照片的画",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "@jkeatn",
+      "source_urls": [
+        "https://x.com/jkeatn/status/2119874018706874601"
+      ],
+      "summary_zh": "作者称请 Fable 5.2 画一幅尽量无法与照片区分的画，大约 70 万模拟笔触。",
+      "how_zh": "让模型用大量模拟笔触逼近照片。",
+      "why_zh": "检验绘画式代码生成，而不是直接出图。",
+      "evaluation_zh": "原作者帖，笔触数量是作者给出的约数。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "techfren 记录 Fable 5.2 在 Claude Code 里无界面用 Blender 做骑车鹈鹕",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "@techfren",
+      "source_urls": [
+        "https://x.com/techfren/status/2119926681716834440"
+      ],
+      "summary_zh": "作者称 Fable 5.2 在不打开界面的情况下用 Blender 做出骑童车的鹈鹕，写了约 4800 行 Python，在其 RTX 5080 上用 56 分钟渲完 444 帧。栈包括 Claude Code、无头 Blender 5.2.3、Cycles/OptiX、NumPy/bmesh 代码网格、21 骨绑定和程序化材质。",
+      "how_zh": "Claude Code 驱动无头 Blender，全程代码建模和渲染。",
+      "why_zh": "展示不靠手工点选也能交出完整三维动画。",
+      "evaluation_zh": "帖文技术细节很具体，并写明是作者机器上的渲染结果。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "0xKenny1st 用 Fable 5.2 在 Blender 和虚幻里做河谷中世纪小镇",
+      "category": "other",
+      "date": "2026-12-05",
+      "author": "@0xKenny1st",
+      "source_urls": [
+        "https://x.com/0xKenny1st/status/2129325334570909866"
+      ],
+      "summary_zh": "作者称请模型做带山丘城堡的安静河谷，Fable 5.2 写了大部分 Blender 与虚幻内容：散布房屋、弯河、石桥、树木，并设置天空、光线和相机。他写明并非一次成功：河曾往上流，烟囱冒一样的烟，城堡高过山，体积光是他手调的；从空地形到成品用了几个晚上。",
+      "how_zh": "多轮修正，而不是一次提示奇迹。",
+      "why_zh": "用真实返工过程展示三维场景能做到哪一步。",
+      "evaluation_zh": "原作者帖，失败案例和人工修补都写了。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Hang Huang 让 Fable 5.2 用纯代码做开放世界城市游戏预告并 4K 渲染",
+      "category": "video",
+      "date": "2026-11-13",
+      "author": "@hanghuang_",
+      "source_urls": [
+        "https://x.com/hanghuang_/status/2121361932456427644"
+      ],
+      "summary_zh": "作者称请 Claude 做开放世界城市游戏预告，Fable 5.2 规划并写代码建成城市、角色和汽车，再租 7 张 GPU 渲成 4K；没有游戏引擎，纯代码。",
+      "how_zh": "代码建模后租 GPU 渲染预告片。",
+      "why_zh": "展示不进引擎也能交出城市预告。",
+      "evaluation_zh": "原作者帖，渲染规模写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "0xDeliriumm 展示 Fable 5.2 加 Three.js 与 Blender 的太阳朋克城市",
+      "category": "other",
+      "date": "2026-12-11",
+      "author": "@0xDeliriumm",
+      "source_urls": [
+        "https://x.com/0xDeliriumm/status/2131426489035894954"
+      ],
+      "summary_zh": "帖文称 Claude Fable 5.2 + Three.js + Blender 建成可飞越的太阳朋克城市：体积光、湿街反射、长进公路的植被、车流和人群；Fable 写场景逻辑、在 Blender 生成几何并处理灯光，token 成本不到 10 美元。",
+      "how_zh": "代码与 Blender 结合做可导航三维城。",
+      "why_zh": "用可飞越场景而不是概念图展示完成度。",
+      "evaluation_zh": "帖文描述具体，但行文偏转述；按已取回正文记录为展示该构建的公开帖。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Ananth7e 用一张参考图让 Fable 5.2 在 Three.js 里建成城堡世界",
+      "category": "other",
+      "date": "2026-11-14",
+      "author": "@Ananth7e",
+      "source_urls": [
+        "https://x.com/Ananth7e/status/2121662361845252230"
+      ],
+      "summary_zh": "作者称给了 Fable 5.2 一张参考图，模型在 Three.js 里建成整座城堡世界；没有使用素材，岩石、叶子、城墙和水面都由代码生成。",
+      "how_zh": "单张参考图驱动纯代码三维世界。",
+      "why_zh": "检验参考图约束下的代码建模。",
+      "evaluation_zh": "原作者帖，输入和约束明确。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Scott 用 Fable 5.2 在 Three.js 里做 Imperial Riviera",
+      "category": "other",
+      "date": "2026-12-03",
+      "author": "@scottstts",
+      "source_urls": [
+        "https://x.com/scottstts/status/2128550217502900642"
+      ],
+      "summary_zh": "作者称 Imperial Riviera 是在 Three.js 里用 Fable 5.2 做的，带一点超现实感。",
+      "how_zh": "Three.js 场景生成。",
+      "why_zh": "做风格化奇幻场景。",
+      "evaluation_zh": "原作者帖；玩法或是否可走未在正文展开。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Sourany Phomhome 用一条提示让 Fable 5.2 做出深海探索网站 ABYSS",
+      "category": "app",
+      "date": "2026-11-15",
+      "author": "@SouranyPhomhome",
+      "source_urls": [
+        "https://x.com/SouranyPhomhome/status/2122115654153097302"
+      ],
+      "summary_zh": "作者称只是好玩试 Fable 5.2，一条提示就做出 ABYSS：带水下栖息地、海洋生物和沉浸画面的电影感深海探索网站，并写明这只是第一版，还没开始精修。",
+      "how_zh": "单提示先出网站第一版。",
+      "why_zh": "看无复杂提示工程时的第一稿质量。",
+      "evaluation_zh": "原作者帖，并自己标明尚未打磨。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Aravind Srinivas 展示 Fable 5.2 调度 Astra 子代理渲染北极小镇",
+      "category": "video",
+      "date": "2026-12-12",
+      "author": "@AravSrinivas",
+      "source_urls": [
+        "https://x.com/AravSrinivas/status/2131794295946686700"
+      ],
+      "summary_zh": "作者称这是在 Perplexity 里让 Fable 5.2 调度 GPT 6.3 Astra（Max）子代理的探索：北极小镇纯代码渲染，不用 Blender 或视频生成模型，只用 Three.js + GLSL，在云 GPU 上渲染，音乐走 11labs API。",
+      "how_zh": "主模型调度子代理，代码渲染成片。",
+      "why_zh": "试验编排式三维成片，而不是单模型包办。",
+      "evaluation_zh": "原作者帖，分工和渲染方式写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Gavin Purcell 用同一提示对比 Fable 5.2 与 Astra 做代码办公室场景",
+      "category": "other",
+      "date": "2026-11-17",
+      "author": "@gavinpurcell",
+      "source_urls": [
+        "https://x.com/gavinpurcell/status/2122790881413763380"
+      ],
+      "summary_zh": "作者称做了 Astra 6.2 与 Fable 5.2 的第一次创意对比：同一条具体提示，要求只用代码建一个事情很多的复杂办公室，并让子代理自评后再给结果。他认为 Fable 5.2 的一次结果更好，两边都不到十分钟。",
+      "how_zh": "同一提示、代码场景、限时对照。",
+      "why_zh": "用同一任务比较两个模型的成品。",
+      "evaluation_zh": "原作者对照帖，提示词写在帖内。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "birmeya 用同一溪流提示对比 Fable 5.2 与其他模型的 Three.js 水面",
+      "category": "other",
+      "date": "2026-12-11",
+      "author": "@birmeya",
+      "source_urls": [
+        "https://x.com/birmeya/status/2131373500174655999"
+      ],
+      "summary_zh": "作者称一条提示做出 Three.js 溪流：青苔石头上的波纹、岸边草和飞过的蓝蝴蝶，每个像素都是代码；并给出三家成本与画面差异，Fable 标价 5.1180 美元。",
+      "how_zh": "单提示代码自然场景，并排比较。",
+      "why_zh": "用同一题看水面和植被谁更不像扁平贴图。",
+      "evaluation_zh": "帖文给出价格和画面差异，属于可核对的对照 demo。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Justin Schroeder 称 Fable 5.2 一次提示做出无外部资产的场景",
+      "category": "other",
+      "date": "2026-11-10",
+      "author": "@jpschroeder",
+      "source_urls": [
+        "https://x.com/jpschroeder/status/2120274979614851145"
+      ],
+      "summary_zh": "作者称 Fable 5.2 在不用 Blender、CAD、游戏引擎、音乐文件、模型或外部资产的情况下，凭一条提示做出这个场景，并认为禅意花园题材已经饱和。",
+      "how_zh": "单提示、零外部资产。",
+      "why_zh": "检验真正的一次完成，而不是后期堆资产。",
+      "evaluation_zh": "原作者帖；作品专名未在已取回正文中出现。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Ror_Fly 用 Fable 5.2、Three.js 和 Seedream 做可触摸交互场景",
+      "category": "other",
+      "date": "2026-12-01",
+      "author": "@Ror_Fly",
+      "source_urls": [
+        "https://x.com/Ror_Fly/status/2127862885896372367"
+      ],
+      "summary_zh": "作者称终于又能“摸到”东西：Fable 5.2 负责 Three.js 场景和操控，Three.js 负责透镜与场景搭建，Seedream 5.5 负责出图。",
+      "how_zh": "模型分工：场景代码、交互和图像生成分开。",
+      "why_zh": "从纯提示转向可直接触摸的三维交互。",
+      "evaluation_zh": "原作者帖，分工写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "RoundtableSpace 转述并给出 Abyssal Garden 试玩：97KB 水下世界",
+      "category": "other",
+      "date": "2026-11-14",
+      "author": "@RoundtableSpace",
+      "source_urls": [
+        "https://x.com/RoundtableSpace/status/2121736181729677352",
+        "https://noniv.github.io/abyssal-garden"
+      ],
+      "summary_zh": "帖文称 Claude Fable 5.2 做出可在浏览器里游泳的 Abyssal Garden：单个约 97KB HTML，没有图片、3D 模型、声音文件或库；海带林、沉船、蝠鲼和水面光都由代码在加载时生成，走 WebGPU，并给出试玩地址。",
+      "how_zh": "单文件 WebGPU 程序化水下世界。",
+      "why_zh": "用极小体积做出可游的三维环境。",
+      "evaluation_zh": "已取回正文是转述帖，但给出具体作品名和试玩链接；原始开发者的 X 帖未在本次检索中打开，故只收录这条已核实文本。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "RoundtableSpace 转述 Kitbash：Fable 5.2 一次做出手机 Roguelike 初版",
+      "category": "mini-game",
+      "date": "2026-11-15",
+      "author": "@RoundtableSpace",
+      "source_urls": [
+        "https://x.com/RoundtableSpace/status/2121819228642721856",
+        "http://kitbash.phoenixstrategies.ai/",
+        "https://www.reddit.com/r/ClaudeAI/comments/1xw7lnk/"
+      ],
+      "summary_zh": "帖文称 Claude Fable 5.2 根据提示和手机游戏文件夹截图，一次做出 Kitbash 初版：免费手机 Roguelike，把玩家喜欢的游戏揉在一起；竖屏单手操作，混合打砖块和弹弓三消；没有图片、声音或字体文件。打磨一天后有 48 回合、12 个 Boss，并用机器人实机测平衡。",
+      "how_zh": "提示加截图生成初版，再花一天打磨和自动试玩。",
+      "why_zh": "看模型能否从玩家现有游戏库长出新的混搭玩法。",
+      "evaluation_zh": "转述帖，但作品名、玩法、试玩和 Reddit 链接都在已取回正文中。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "kimmonismus 转述 Fable 5.2 用一千多个子代理八天做出可启动操作系统",
+      "category": "coding",
+      "date": "2026-11-09",
+      "author": "@kimmonismus",
+      "source_urls": [
+        "https://x.com/kimmonismus/status/2119870808143298647"
+      ],
+      "summary_zh": "帖文称一名 Anthropic 工程师让 Claude Fable 5.2 从空文件夹做操作系统；据 Anthropic，模型协调一千多个子代理，八天写、测、审代码，得到能在笔记本上启动的原型，含内核、磁盘/键盘/网络驱动、持久存储、窗口、登录界面、安装程序和内置 Claude 功能。",
+      "how_zh": "空目录起步，大规模子代理长程协作。",
+      "why_zh": "展示超长程软件工程，而不是单页 demo。",
+      "evaluation_zh": "转述官方说法，细节完整；本次未打开对应的 Anthropic 工程师原帖，故收录这条已核实转述。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "hakimieiqbal 转述用 Fable 5.2 做的 ASCII 水下屏保 ASCII Reef",
+      "category": "app",
+      "date": "2026-12-04",
+      "author": "@hakimieiqbal",
+      "source_urls": [
+        "https://x.com/hakimieiqbal/status/2128823418686497172"
+      ],
+      "summary_zh": "帖文称 Claude Fable 5.2 做出完全由 ASCII 字符构成的活水下世界 ASCII Reef：免费 macOS 屏保，鱼的路径不重复，海葵会动，环境音乐也由代码生成。技术栈为 Swift、Metal、程序化模拟和程序化配乐；流程是描述场景、渲一帧、看结果、提修改、重复。",
+      "how_zh": "多轮看图返工，而不是一次出片。",
+      "why_zh": "把生成结果做成可安装的桌面屏保。",
+      "evaluation_zh": "转述帖，技术栈和流程具体；原作者 X 帖未在本次打开。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "lumenxbt 展示用 Fable 5.2 和 Blender 做的蜂鸟主观镜头短片流程",
+      "category": "video",
+      "date": "2026-11-28",
+      "author": "@lumenxbt",
+      "source_urls": [
+        "https://x.com/lumenxbt/status/2126825222330310803"
+      ],
+      "summary_zh": "帖文称用 Fable 5.2、无头 Blender 和 NumPy 做写实蜂鸟主观镜头：一条提示、零下载资产，树、声音和振翅都是代码；同一套数据同时驱动镜头和声音。",
+      "how_zh": "Python 驱动无头 Blender 建山谷，NumPy 做飞行和配乐。",
+      "why_zh": "展示代码同时生成画面和声音的短片。",
+      "evaluation_zh": "帖文按步骤写出成品规格；行文是“做法”而不是第一人称“我做了”，按已写明内容收录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Meshy 用同一提示让 Fable 5.2 与 Astra 各做一局 Three.js 街头赛车",
+      "category": "game",
+      "date": "2026-11-20",
+      "author": "@MeshyAI",
+      "source_urls": [
+        "https://x.com/MeshyAI/status/2123687796154200495"
+      ],
+      "summary_zh": "作者称 Claude Fable 5.2 和 GPT-6.2 Astra 用同一提示各自在 Three.js 里写了一局街头赛车；资产是 19 个 Meshy 3D 模型，规则是各生成一次、不搜网、不改代码。",
+      "how_zh": "固定资产和提示，只换模型当导演。",
+      "why_zh": "比较两个模型在相同素材下的游戏成品。",
+      "evaluation_zh": "官方账号发布的对照构建，规则写明。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "zer0point 展示 Fable 5.2 一条提示做出的 Three.js 圣诞小星球游戏",
+      "category": "mini-game",
+      "date": "2026-11-20",
+      "author": "@zer0point_eth",
+      "source_urls": [
+        "https://x.com/zer0point_eth/status/2123830641510785293"
+      ],
+      "summary_zh": "帖文称 Fable 5.2 从一条提示一次做出完整 3D 圣诞游戏：纯 Three.js 渲染球形小行星，玩家扮演幽灵挂彩灯，机制包括画光圈、吓走 Humbugs 和接流星，并带 UI 和计分。",
+      "how_zh": "单提示生成完整街机循环。",
+      "why_zh": "展示极短指令下的可玩游戏原型。",
+      "evaluation_zh": "正文描述了具体玩法；未写明是否为发帖人本人开发。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "0xKense1 给出用 Claude Code 和 Fable 5.2 把 Tripo 网格做成可进游戏角色的完整提示",
+      "category": "workflow",
+      "date": "2026-12-05",
+      "author": "@0xKense1",
+      "source_urls": [
+        "https://x.com/0xKense1/status/2129221195480355047"
+      ],
+      "summary_zh": "作者贴出完整提示：让 Claude Fable 5.2 在本轮自己写 Python，把原始 Tripo glb 清理、烘焙贴图、绑定、加剑盾、做待机和挥剑，并导出 fbx 再导入检查。",
+      "how_zh": "Claude Code + Blender，按测量和拉伸测试验收。",
+      "why_zh": "把“生成角色”收成可检查的绑定与导出流程。",
+      "evaluation_zh": "这是可执行提示和验收标准，属于具体制作流程，不是空泛安利。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Claude / Anthropic 发布会主帖",
+      "reason": "只宣布 Fable 5.2 发布，没有展示某一次具体游戏、应用或成片构建。"
+    },
+    {
+      "title": "Felix 较早的游戏试玩帖 2119867839033352596",
+      "reason": "已取回正文只说 Claude 做了游戏，没有明确写出 Fable 5.2 / Claude Code Fable / claude-fable-5-2。"
+    },
+    {
+      "title": "各类“10 个案例”盘点串",
+      "reason": "如 minchoi、coreyganim、EricBuess、alsamahi、InvestingVisual 等，正文是目录或转述，具体作品以原作者帖收录。"
+    },
+    {
+      "title": "Abyssal Garden / Saltline / 手绘游戏的二次转发",
+      "reason": "与已收录原帖或带试玩链接的核实帖重复。"
+    },
+    {
+      "title": "跑分、定价、接入公告、使用额度体验",
+      "reason": "没有展示一次具体构建。"
+    },
+    {
+      "title": "只有文章链接、正文几乎无构建细节的导读帖",
+      "reason": "无法从已打开的帖文核对具体做了什么。"
+    },
+    {
+      "title": "pankajkumar_dev 的 Fable 5.2 印象帖",
+      "reason": "日期为 2026-09-20，早于 2026-11-09 窗口。"
+    },
+    {
+      "title": "vibelancer 对 painted valley 的拆解",
+      "reason": "作者写明作品是别人做的，自己只是拆方法；被引帖取回后是 Seedance 打斗广告，不是该 Three.js 山谷原帖。"
+    },
+    {
+      "title": "lumenxbt / rewind02 的多数步骤教程帖",
+      "reason": "正文主要是可复现工作流清单，且部分标明别人是开发者；仅保留描述了具体成片或可玩结果、并点名 Fable 5.2 的条目。"
+    },
+    {
+      "title": "安全测试/交易策略/SEO 指南帖",
+      "reason": "不是游戏、应用、视频或演示向的具体构建，或正文只指向站外长文。"
+    },
+    {
+      "title": "X 站内搜索页",
+      "reason": "未登录时被重定向到登录墙，无法用站内搜索核对帖文。"
+    }
+  ],
+  "stopped_because": "X 站内搜索未登录被拦到登录墙，X 插件也不可用；改用 Google 收录到的公开帖，并用公开接口取回正文后筛选。候选已核对约两百条，收录的是能打开正文、明确点名 Fable 5.2、且描述了具体游戏/应用/视频/演示的帖子。这不是 X 全站穷尽检索。日期按帖文 UTC 日期写入，窗口为 2026-11-09 至 2026-12-20。"
+}

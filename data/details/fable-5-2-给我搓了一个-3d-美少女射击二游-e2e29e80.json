@@ -1,0 +1,32 @@
+{
+  "slug": "fable-5-2-给我搓了一个-3d-美少女射击二游-e2e29e80",
+  "title": "Nenly：Fable 5.2 搭骨架的 3D 射击演示，后续改由 Opus 迭代",
+  "dek": "B 站简介写：受最近的国产 3A 说法启发，作者用 Claude 试做了一个 3D 射击游戏。整个游戏打进一个 33MB 的 HTML。主要项目骨架是 Fable 做的，但太贵，后续很多迭代交给 Opus 5.5。不是一句提示词做出来的。",
+  "overview": "视频标题是 Fable 5.2 给我搓了一个3D美少女射击二游，瘫坐了，作者 Nenly同学，时长 355 秒，分集名是少女召唤 录屏演示 FINAL。平台提示含人工智能生成内容。动态文字写：感觉单人手搓原神在未来好像也不无可能。",
+  "background": "简介更新一行：雷霆跑姿修好了。作者写模型和动作还比较粗糙，因为自己不会 3D 建模。",
+  "what_was_built": "公开文字确认的是一个打进单个 HTML 的 3D 射击演示，理论上点开即玩。角色召唤、关卡和操作要看视频，简介没有逐步写。",
+  "tools_and_models": "骨架由 Fable 5.2 做，后续很多迭代由 Opus 5.5 做。建模、美术、音乐和音效用了 GPT、Suno、Tripo 等外部模型。",
+  "process_steps": [
+    "作者受近期说法启发，用 Claude 试做。",
+    "作者称主要项目骨架由 Fable 完成。",
+    "作者称因为太贵，后续很多迭代交给 Opus 5.5。",
+    "作者称不是一句提示词完成，做了很多迭代。",
+    "作者称建模、美术、音乐和音效找了外部模型。",
+    "作者后来更新说跑姿已经修好。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。它明确否定“一句提示词做出来”。",
+  "result": "公开结果是一条演示视频和作者对分工、体积和外部模型的说明。没有给出可下载的 HTML 地址。",
+  "limitations": "没有观看视频。没有费用数字。HTML 没有公开链接。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1YBWC6zExp 。简介没有给出试玩地址。",
+  "who_its_for": "适合想了解这条演示里 Fable、Opus 和外部模型如何分工的人。",
+  "source_notes": "事实来自 B 站接口返回的标题、简介、动态和时长。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1YBWC6zExp"
+  ],
+  "unknowns": [
+    "提示词、费用和 HTML 下载地址没有写。",
+    "Fable 具体完成了哪些文件，简介没有拆开。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

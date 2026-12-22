@@ -1,0 +1,33 @@
+{
+  "slug": "gpt-6-astra-vs-opus-5-5-vs-fable-5-2-three-js-沙丘进浏览器-e56558a4",
+  "title": "沙丘进浏览器：转述里 Astra、Opus 与 Fable 的对照",
+  "dek": "B 站视频简介写：沙丘在浏览器里现算，用 three.js 加 WebGPU，Blender 那步走 blender mcp，没有现成资产可躲。简介转述原作者的判断：Opus 5.5 和 Fable 5.2 都够不着 Astra，但又说轮数一多差距未必守得住，并提到幽灵路由。",
+  "overview": "视频是 eddieliugd 发布的 36 秒短片，标题为 GPT 6 Astra vs Opus 5.5 vs Fable 5.2：three.js 沙丘进浏览器，后两个够不着（带试玩地址）。试玩地址写为 https://3ditions.drop3.app 。简介标明来源是 X 用户 @chetanankola，本视频是转载整理，不是原作者频道。",
+  "background": "简介把难点写成：场景在浏览器里现算，没有现成资产可以回避。平台提示该视频含人工智能生成内容。",
+  "what_was_built": "公开文字确认的是一个可在浏览器打开的沙丘场景，以及三个模型的对照说法。场景操作、完成度和各模型具体画面，简介没有展开。",
+  "tools_and_models": "简介点名 GPT 6 Astra、Opus 5.5、Fable 5.2，以及 three.js、WebGPU、Blender MCP。",
+  "process_steps": [
+    "简介称沙丘整个在浏览器里现算。",
+    "简介称使用 three.js 加 WebGPU，Blender 步骤通过 blender mcp 完成。",
+    "简介称没有现成资产可躲。",
+    "简介转述原作者认为 Opus 5.5 和 Fable 5.2 都够不着 Astra。",
+    "简介同时写：跑了几轮没有人交代，轮数一多这点差距未必守得住，并把它说成幽灵路由。",
+    "简介建议若要省钱，可让 Astra 把会话写成 SKILL.md，再交给更便宜的模型跑。"
+  ],
+  "prompt_or_method_notes": "这是转述，不是原帖全文。本次没有另外打开 @chetanankola 的原帖。提示词和各模型轮次没有写。",
+  "result": "能确认的是试玩地址、技术栈，以及转述中的对照判断和保留意见。谁更好要看短片和试玩，简介自己也留下了不确定。",
+  "limitations": "36 秒转载视频，信息短。原作者原话本次没有直接打开核对。试玩页本次没有实际操作。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1kHsM64EtP 。试玩 https://3ditions.drop3.app 。",
+  "who_its_for": "适合想打开一个浏览器沙丘场景，并看到这条转述如何评价三个模型的人。",
+  "source_notes": "事实来自 B 站接口返回的标题、简介和时长。没有把转述扩写成原作者未核对的实验记录。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1kHsM64EtP",
+    "https://3ditions.drop3.app"
+  ],
+  "unknowns": [
+    "原帖全文和提示词本次没有直接打开。",
+    "三个模型各自跑了几轮、费用多少，简介没有写。",
+    "本次没有实际打开试玩页操作。"
+  ],
+  "detail_level": "source-thin"
+}

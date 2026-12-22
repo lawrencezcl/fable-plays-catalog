@@ -1,0 +1,51 @@
+{
+  "slug": "dustfall-8cc67cf1",
+  "title": "Dustfall：为测试 Fable 5.2 而做的浏览器开放世界西部游戏",
+  "dek": "README 写 Dustfall 是为了测试 Claude Fable 5.2 而做的。从故事到着色器，整款游戏都由模型在 Claude Code 里根据聊天提示写成。玩法是在 Sorrel Basin 骑马、狩猎、钓鱼、打牌，并了结旧怨。",
+  "overview": "仓库 webKing021/dustfall 的描述是原创浏览器开放世界西部游戏，使用 Three.js 和 Vite。目录来源还包括试玩站 https://dustfalls.netlify.app/ 。高清截图拍到试玩站的标题画面：1887，骑马、狩猎、侦察，并有 New Game、Continue 和 Controls。",
+  "background": "README 列出城镇、两处牧场、铁路货站、匪帮营地、河流和桥，以及昼夜、雨、风暴和沙尘。玩家可以驯服野马、给它起名，再骑行、疾驰、吹口哨、喂食和抚摸。战斗有左轮、步枪和无声弓，以及慢动作 Focus 和拔枪对决。犯罪需要目击者，悬赏会引来民团，荣誉会改变价格和结局。",
+  "what_was_built": "一款可保存进度的开放世界游戏。故事有六章，之后可以自由活动，并接重复悬赏和偶遇。进度自动保存在浏览器里，也可以按 F5。引擎是 Three.js 加原生 JavaScript 模块，由 Vite 打包，没有游戏框架。音效和音乐都用 Web Audio 合成，没有音频文件。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Three.js",
+    "Vite",
+    "Web Audio API"
+  ],
+  "process_steps": [
+    "作者把项目写成对 Fable 5.2 的测试。",
+    "README 声明整款游戏由模型根据聊天提示写成。",
+    "使用者可按 README 克隆仓库，安装依赖并运行 npm run dev，或打开线上试玩站。",
+    "进入游戏后点击画面以捕获鼠标。"
+  ],
+  "prompt_or_method_notes": "没有公布提示原文。README 同时写明第三方美术是 CC0：模型和动画来自 Quaternius，地面和木材贴图来自 Poly Haven。这与“模型写了整个游戏”同时存在，本文按 README 并列记录。",
+  "result": "公开结果是可打开的试玩站和完整说明。本次没有实际游玩六章故事。",
+  "limitations": "没有工期、费用或人工修改说明。GitHub 页徽章写 Three.js 0.187。试玩截图只覆盖标题画面。",
+  "how_to_try": "打开 https://dustfalls.netlify.app/ ，或按 https://github.com/webKing021/dustfall 的 README 在本地运行。需要 Node.js 20 或更新。",
+  "who_its_for": "想玩一款浏览器西部游戏，或核对 README 如何说明模型写完整游戏的读者。",
+  "source_notes": "依据 GitHub README、仓库描述和试玩站高清截图。",
+  "sources": [
+    {
+      "url": "https://github.com/webKing021/dustfall",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://dustfalls.netlify.app/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/webKing021/dustfall/main/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "聊天提示原文和轮次。",
+    "耗时和费用。",
+    "CC0 素材是模型选用还是人事先放入。",
+    "六章故事的实际完成度。"
+  ],
+  "detail_level": "high"
+}

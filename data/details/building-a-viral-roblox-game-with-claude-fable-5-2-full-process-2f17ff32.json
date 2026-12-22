@@ -1,0 +1,35 @@
+{
+  "slug": "building-a-viral-roblox-game-with-claude-fable-5-2-full-process-2f17ff32",
+  "title": "用 Claude Fable 5.2 做一款想走红的 Roblox 游戏（完整过程）",
+  "dek": "LanceyPoo 公开了一段完整过程视频：用 Claude Fable 5.2、Roblox Studio 和 ForgeGUI，把流行玩法改成自己的《Throw a Knife into Space》，并写明先试玩、对照原作、把修改送回模型，最后发布到 Roblox。",
+  "overview": "视频标题是《Building a Viral Roblox Game with Claude Fable 5.2 [FULL PROCESS]》。观看页简介写明，作者用 Claude Fable 5.2 配合 Roblox Studio 和 ForgeGUI，把当时流行的 Throw an Egg into Space 做成自己的游戏 Throw a Knife into Space。作者列出的过程是：展示提示、试玩第一版、对照原作找出对方更好的地方、把这些反馈送回 Claude、继续试玩每一版直到完成，然后发布到 Roblox。本次读到了标题、完整简介、章节和观看页上的部分评论，没有把视频对白整段转写。自动字幕轨存在，但这次没有成功取回字幕正文。",
+  "background": "频道 LanceyPoo 发布该视频。抓取时页面显示约 9 万次观看、约 1.1 千个赞，片长 814 秒。简介明确写着本视频由 ForgeGUI 赞助，并给出游戏地址和作者的技能社群链接。评论里有人询问用的是哪档 Claude 或 ForgeGUI 套餐，也有人直接问：是不是接上 ForgeGUI 的 MCP 之后就会自己做完。这些评论说明观众关心工具链和赞助关系，但评论本身不是制作日志。",
+  "what_was_built": "公开成品是一款 Roblox 游戏，名称在简介中写作 Throw a Knife into Space，玩法来源被作者写成流行游戏 Throw an Egg into Space。简介给出可玩地址 https://www.roblox.com/games/70892237818673 。视频后半从第 8 分 49 秒进入完成版展示，第 13 分 04 秒进入发布环节。页面没有在简介里写出最终游玩数据、收入或同时在线人数。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Roblox Studio 和 ForgeGUI。赞助说明再次指向 ForgeGUI。作者没有在简介里写 Claude Code、具体订阅档位或 ForgeGUI 套餐。评论区有人追问这些问题，页面可见文字没有给出作者答复。",
+  "process_steps": [
+    "作者先做开场介绍，说明要用 Claude Fable 5.2、Roblox Studio 和 ForgeGUI 改做一款 Roblox 游戏。",
+    "第 44 秒左右展示提示。简介只说会展示 prompt，没有把提示词全文写在观看页上。",
+    "随后试玩第一版，这一段从大约 1 分 06 秒持续到对照原作之前。",
+    "作者打开原作 Throw an Egg into Space，对照它做得更好的地方。",
+    "把对照后得到的修改送回 Claude。",
+    "试玩第二版，并在之后给出最后一次提示。",
+    "展示完成版，再把游戏发布到 Roblox。"
+  ],
+  "prompt_or_method_notes": "作者把方法写成多轮，而不是只生成一次就结束：先看第一版，再拿原作当参照，把差距送回模型，然后继续试玩。公开页没有贴出第一版提示和最后一次提示的全文。因为视频接受赞助，复做时需要把 ForgeGUI 同时看作工具和赞助方，而不能只把它理解成中立插件。",
+  "result": "作者称过程以发布到 Roblox 结束，并给出可玩链接。观看页能确认这是一次有章节记录的完整过程视频。本次没有进入 Roblox 实际游玩，也没有核对游戏当前是否仍可打开。评论里有玩家表示玩了几分钟觉得有趣，但这只是单条观众反馈。",
+  "limitations": "提示词全文、费用、耗时和人工改动量都没有写在简介中。字幕这次没有取回，因此第一版具体缺了什么、对照原作列出了哪些差距，公开文字页无法补全。视频有赞助，结果不能直接当成无赞助条件下的独立测评。本次没有独立复做。",
+  "how_to_try": "可打开 https://www.youtube.com/watch?v=WdnUwPqpESM 按章节观看。若要试玩作者给出的成品，使用简介中的 Roblox 地址。若要自己走同一工具链，公开材料只写到 Claude Fable 5.2、Roblox Studio 和 ForgeGUI，没有提供可复制的完整提示。",
+  "who_its_for": "适合想看 Roblox 游戏如何经过提示、试玩、对照和再修改才发布的创作者。它更像过程记录加赞助展示，不是一份已经公开全部提示词和费用的实验报告。",
+  "source_notes": "主来源是 YouTube 观看页。详稿依据标题、简介、章节、片长、观看页可见数据和部分评论。没有观看后把对白写成逐步操作清单。游戏链接按简介记录，本次未打开核验。",
+  "sources": [
+    "https://www.youtube.com/watch?v=WdnUwPqpESM"
+  ],
+  "unknowns": [
+    "第一版提示和最后一次提示的全文没有出现在简介里。",
+    "没有公开费用、所用 Claude 套餐或 ForgeGUI 套餐。",
+    "对照原作时具体列出了哪些差距，简介没有写。",
+    "字幕正文这次没有成功取回。",
+    "本次没有试玩已发布的 Roblox 游戏，也不知道当前是否仍可进入。"
+  ],
+  "detail_level": "source-read"
+}

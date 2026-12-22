@@ -1,0 +1,32 @@
+{
+  "slug": "fable-5-2-animates-a-formula-1-race-in-a-single-html-file-c094f7d0",
+  "title": "单文件一级方程式动画：画面和声音都由 WebGL 与代码生成",
+  "dek": "The Digital Republic 发布约 3 分 18 秒视频，简介写这是 Fable 5.2 做的一级方程式比赛动画，放在单个 HTML 文件里，从画面到音效都由代码生成。",
+  "overview": "视频发布于 2026-11-09，时长 198 秒，查阅时播放约 504。章节按比赛进程排列：发车格、灯灭、第 14 圈、第 31 圈、第 44 圈、回放与赛后、最后一圈、方格旗。",
+  "background": "这是一条展示视频。简介没有给出 HTML 文件地址、提示词或制作时长。",
+  "what_was_built": "一段单文件网页动画，内容是一场方程式比赛的多个时间点，并带有回放。",
+  "tools_and_models": "Fable 5.2、WebGL。标签还写到程序化音频和单文件 HTML。",
+  "process_steps": [
+    "从发车格开始。",
+    "灯灭后起步。",
+    "展示第 14、31、44 圈。",
+    "加入回放和赛后。",
+    "进入最后一圈和方格旗。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词，也没有写是否一次生成。",
+  "result": "视频可看。没有公开可运行的 HTML 地址。",
+  "limitations": "来源较短。本文没有看完正片，因此不补写赛道、车队或物理细节。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=bLHBTKuWkuI 。",
+  "who_its_for": "想看单文件网页能否做出带声音的比赛动画的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=bLHBTKuWkuI"
+  ],
+  "unknowns": [
+    "HTML 文件是否公开",
+    "提示词",
+    "制作时长和费用",
+    "是否有人工修改"
+  ],
+  "detail_level": "source-read"
+}

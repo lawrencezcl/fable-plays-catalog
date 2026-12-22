@@ -1,0 +1,33 @@
+{
+  "slug": "whizra-用代码和-fable-5-2-做-60-秒-mac-应用产品片-39839a30",
+  "title": "Whizra 产品片：三维场景、音乐和音效由 Fable 5.2 用代码完成，人声用 Kokoro",
+  "dek": "IanXavier 在 Hacker News 写，自己用 Claude Fable 5.2 以代码为 Mac 应用做了 60 秒产品片。YouTube 简介补充：片中数字来自应用的真实运行。",
+  "overview": "成片标题是 Introducing Whizra: type it, your Mac does it，时长 59 秒，查阅时播放约 47。Whizra 被介绍为 Mac 上的私人助手：连按两下 Option，用平常的话输入要做的事，就在本机完成，不上传、不需要账户。片中演示包括把 PDF 从 3.1 MB 压到 361 KB、用时 0.1 秒，PDF 转 Word，去背景，加密压缩包，以及在 15.7 秒内从 20 篇论文里取出 705 张图。",
+  "background": "HN 帖标题直接写明制作方式，讨论区当时几乎没有评论。应用可在浏览器试用，Mac 版前 3 次任务免费。",
+  "what_was_built": "一支约一分钟的产品发布片，以及它所介绍的 Mac 应用。",
+  "tools_and_models": "Claude Fable 5.2 用代码完成三维场景、音乐和音效。人声是开源模型 Kokoro，在 Mac 上运行。",
+  "process_steps": [
+    "用代码生成产品片的三维场景。",
+    "用代码生成音乐和音效。",
+    "在 Mac 上运行 Kokoro 生成人声。",
+    "把应用真实运行得到的数字放进片子。",
+    "发布到 YouTube，并在 Hacker News 说明制作方式。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。作者把这部片子写成用代码完成，而不是拍摄。",
+  "result": "成片可看。片中数字按简介是真实运行结果，本次没有复测这些操作。",
+  "limitations": "制作时长和费用没有公开。HN 帖没有补充步骤。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Gn8TtG_synM 。应用 https://whizra.com ，浏览器试用 https://whizra.com/sandbox 。HN 帖 https://news.ycombinator.com/item?id=50465839 。",
+  "who_its_for": "想看用代码做真实应用发布片，并且片中数字可核对的人。",
+  "source_notes": "依据 YouTube 简介和 Hacker News 标题。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Gn8TtG_synM",
+    "https://news.ycombinator.com/item?id=50465839",
+    "https://whizra.com"
+  ],
+  "unknowns": [
+    "提示词",
+    "制作时长和费用",
+    "人工修改幅度"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,718 @@
+{
+  "slice": "08-games",
+  "queries": [
+    "itch.io/search?q=\"fable 5.2\"",
+    "itch.io/search?q=\"Claude Fable 5.2\"",
+    "itch.io/search?q=\"made with fable\"",
+    "itch.io/search?q=fable 5.2 game",
+    "itch.io/games/tag-ai-code?q=\"fable 5.2\"",
+    "itch.io/search?q=\"built with Fable\"",
+    "itch.io/search?q=\"one-shot\" Fable",
+    "itch.io/search?q=Claude Fable",
+    "itch.io/search?q=\"Claude Code\" Fable",
+    "https://itch.io/jam/jamference-ai-game-jam-hack-4",
+    "https://itch.io/jam/jamference-ai-game-jam-hack-5",
+    "HN Algolia: Fable 5.2 game",
+    "HN Algolia: Claude Fable game",
+    "HN Algolia: Fable 5.2 itch",
+    "HN Algolia: one-shot Fable game",
+    "GitHub search: Fable 5.2 game",
+    "GitHub search: \"Claude Fable 5.2\" game",
+    "GitHub search: \"Fable 5.2\" browser game",
+    "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game",
+    "https://neongamewall.com/claude-fable-5-2-games",
+    "https://fablelist.000ooo.ooo/w/cayley-flight-simulator/"
+  ],
+  "items": [
+    {
+      "title": "Aiden's Revenge",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "Lex Toumbourou",
+      "source_urls": [
+        "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game",
+        "https://aidens-revenge.pages.dev/",
+        "https://news.ycombinator.com/item?id=50433659"
+      ],
+      "summary_zh": "横版清版动作游戏，主角与家人角色对抗十二名编号反派，目标包括救出小狗 Pudding。六月版曾用 Opus 4.8 和 Fable 5 做成能跑但不耐玩的原型；Fable 5.2 后按侄子 Aiden 的手绘设定重做。",
+      "how_zh": "作者在文章中写：睡前把旧作交给 Claude Code 中的 Fable 5.2，要求做成现代忍者神龟式清版动作、画面出色，并允许重做角色。醒来后模型几乎重写代码，生成约 175 张图和 140 段音频，还写了自动通关机器人做无头浏览器测试。之后又按家人试玩意见继续改角色与招式。",
+      "why_zh": "这是发布次日就公开的、以具体可玩游戏为主题的长文案例，并给出可玩地址。",
+      "evaluation_zh": "文章页、Hacker News 讨论页和可玩地址都已打开；可玩页显示标题画面 AIDEN'S REVENGE。游戏页本身未写 Fable 署名，署名在作者文章中。未完整通关。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Saltline",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "Felix Rieseberg",
+      "source_urls": [
+        "https://realcodebear.github.io/saltline-fable-5.2/",
+        "https://raw.githubusercontent.com/realcodebear/saltline-fable-5.2/main/README.md",
+        "https://github.com/realcodebear/saltline-fable-5.2"
+      ],
+      "summary_zh": "浏览器第一人称射击：雨夜集装箱港口一关，切断三座上行中继，同时躲避无人机 Gulls 与机器狗 Hounds。整局约 1.4 MB 的单文件 HTML。",
+      "how_zh": "镜像仓库 README 写明由 Claude Fable 5.2 生成；运行由 Anthropic 的 Felix Rieseberg 在 2026-11-09 于 X 分享。按该帖转述：一条提示、无人中途反馈，约八小时；模型、声音和贴图都在代码里生成。这些工时与费用是原帖数字，仓库声明未独立核验。",
+      "why_zh": "发布日即公开的单提示 FPS，是社区反复引用的 Fable 5.2 游戏样本。",
+      "evaluation_zh": "已打开可玩镜像，标题画面为 SALTLINE，并写着 PORT AUTHORITY BREACH UNIT。原始 claude.ai artifact 本次未成功打开；saltline.games 为第三方托管页，未当作作者主页。游戏本体未实际开打。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Underfoot",
+      "category": "game",
+      "date": "2026-11-30",
+      "author": "NEEDaFIX",
+      "source_urls": [
+        "https://needafix.itch.io/underfoot"
+      ],
+      "summary_zh": "后院蚂蚁战争。玩家用鼠标画气味轨迹，蚂蚁沿轨迹搬食物、孵化更多蚂蚁；对面红蚁做同样的事。园丁踩踏、孩子放大镜和鸟类会攻击蚁群。参加 Jamference Hack 5。",
+      "how_zh": "itch 页 AI 工具段写：Claude Opus 5.5 先读两场 jam 规则并出点子；Claude Fable 5.2 与作者一起设计第一版并写出其代码；之后 Opus 5.5 设计蚁战并写代码、音乐和音效。作者负责选题、试玩和改意见。",
+      "why_zh": "jam 作品页直接写出 Fable 5.2 的分工，并提供浏览器运行入口。",
+      "evaluation_zh": "已打开 itch 项目页，平台为 HTML5，并有 Run game。页面状态为 In development，发布日期 2026-11-30，更新 2026-12-20。本次未点进对局。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "The Heap",
+      "category": "mini-game",
+      "date": "2026-11-13",
+      "author": "Justin / Zucchini Basket Games",
+      "source_urls": [
+        "https://zucchinibasketgames.itch.io/the-heap",
+        "https://itch.io/jam/jamference-ai-game-jam-hack-4"
+      ],
+      "summary_zh": "社区堆肥模拟。一年二十六回合，邻居送来厨余与落叶，玩家翻堆、浇水、盖布，再把腐熟堆肥送到花园。Jamference Hack 4 主题为 solarpunk。",
+      "how_zh": "页面写：这是一次用 Claude Fable 5.2 一次做成游戏的实验。Justin 把完整设计写成一条长提示，Fable 单次做出游戏；之后只改了一处，让新料从顶上加入、从底部挖出成品。美术为 SVG/canvas，声音为 Web Audio。署名：Design and direction by Justin. Built by Claude Fable 5.2.",
+      "why_zh": "jam 作品把 Fable 5.2 一次生成写进项目页，并给出可玩嵌入。",
+      "evaluation_zh": "已打开 itch 页，可见全屏进入按钮和设计说明。itch 页未给出具体发布日；Jamference Hack 4 页面写明赛期 2026-11-13 08:00 至 2026-11-20 08:00。日期取赛期起始。本次未完整游玩。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Exodawn",
+      "category": "game",
+      "date": "2026-11-29",
+      "author": "Ian De Herdt",
+      "source_urls": [
+        "https://ianthedev.itch.io/exodawn"
+      ],
+      "summary_zh": "人群解谜：废墟中的人流走上屋顶并一直向前，玩家在地上放下转向、跳跃、分流等指令，把足够多人送到疏散井。二十一个城区关卡，另有隐藏招财猫。Unity 制作，Jamference Hack 4。",
+      "how_zh": "作者在页面写分工：Claude Fable 5.2 负责规划与设计文档、二十一个关卡（每关由求解器证明可解）、用 Blender 脚本写的 3D 模型和用 klad 脚本绘制的贴图；Opus 5.5 写人群模拟、求解、渲染、界面、声音音乐和文案；Sonnet 做构建与测试。未使用图像/声音生成器，也未取外部素材。",
+      "why_zh": "项目页把 Fable 5.2 的具体产出写清楚，并与代码模型分开署名。",
+      "evaluation_zh": "已打开 itch 页，状态 In development，平台 HTML5，发布 2026-11-29。页面有嵌入播放区。本次未完整通关。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "BRASA",
+      "category": "mini-game",
+      "date": "",
+      "author": "FZF Dev",
+      "source_urls": [
+        "https://fzf-dev.itch.io/brasa"
+      ],
+      "summary_zh": "2D 像素生存：夜里黑暗生物从四周靠近，玩家手持唯一光源——余烬。带着余烬能挡影子，但攻击时必须把它掷出，自己暂时失去保护。目标是活到黎明并面对最终敌人 O Último Breu。",
+      "how_zh": "页面葡语说明：为测试新发布的 Claude Fable 5.2，给模型 24 小时从零用 GameMaker 做完整游戏，负责点子、编程、sprites、音效和自动测试。作者负责试玩不同版本并给反馈。实际约 3 小时 51 分钟完成。页面仍留有按键与 YouTube 链接占位符。",
+      "why_zh": "公开项目页把 Fable 5.2 限时整游挑战写成主叙事，并提供浏览器运行。",
+      "evaluation_zh": "已打开 itch 页，HTML5，有 Run game。页面未给出发布日期。未完整游玩。视频链接仍是占位，故 video_url 为空。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Three AI Mech Demos",
+      "category": "mini-game",
+      "date": "2026-12-01",
+      "author": "feiloQ",
+      "source_urls": [
+        "https://feiloq.itch.io/three-ai-mech-demos"
+      ],
+      "summary_zh": "同一条提示交给三个模型，各做出可玩的 Three.js 机甲小游戏。第一项是 Claude Fable 5.2 用时 157 分钟做出的模块化坦克/机甲实验室：机库加实弹靶场。另外两项分别来自 Gemini 4 Carbon 与 ChatGPT 6.2 Astra。",
+      "how_zh": "作者在 itch 页按序号写明：No.1 Claude Fable 5.2（157 min）——Modular Tank/Mech Lab。页面未展开提示全文或人工修改幅度。",
+      "why_zh": "对照展示里单独点名 Fable 5.2 的可玩作品。",
+      "evaluation_zh": "已打开 itch 页，发布 2026-12-01，HTML5，有 Run game。本次未进入 Fable 那一项实际操作。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "The Ninth Wave",
+      "category": "mini-game",
+      "date": "2026-11-27",
+      "author": "Untoggle",
+      "source_urls": [
+        "https://untoggle.itch.io/the-ninth-wave"
+      ],
+      "summary_zh": "一夜守灯塔：标题与标签标明 Fable 5.2。说明只有一句：One night. One lighthouse. Eight waves until dawn. 类型为动作、恐怖、塔防，仅鼠标操作。",
+      "how_zh": "项目标题写作 The Ninth Wave (Fable 5.2)。页面声明 AI 参与代码、图像、声音和文本，但没有更长的制作过程说明。",
+      "why_zh": "公开 itch 作品以 Fable 5.2 入题，并提供浏览器全屏入口。",
+      "evaluation_zh": "已打开 itch 页，发布 2026-11-27，HTML5，可见 Enter fullscreen。因说明极短，玩法细节只能确认到守一夜灯塔、八波至黎明。未实际开打。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Shaolin Kick / 少林踢",
+      "category": "mini-game",
+      "date": "2026-11-30",
+      "author": "tvorcheskiy_dopusk",
+      "source_urls": [
+        "https://tvorcheskiy-dopusk.itch.io/shaolin-kick-fable"
+      ],
+      "summary_zh": "武僧踢球破墙：在两条摆动量表上锁定高度与力量，球穿过竹林石墙。共一百面墙，并有腰带奖励、气功一击和“通往铜锣之路”模式。可浏览器游玩，也可下 Windows 版。",
+      "how_zh": "页面写：游戏由 Claude Fable 5.2 在 Unity 6 中制作，用于 YouTube 频道节目，内容是 Fable 5.2 与 Opus 5.5 在 Unity 和 Unreal 上的对决，再无限制打磨较好的那一版。代码、规则、着色器和界面由 AI 写成。模型来自 Hunyuan3D，动画 Mixamo，音效 Freesound 与 Kenney。",
+      "why_zh": "项目标题与说明都点名 Fable 5.2，并提供可玩入口。",
+      "evaluation_zh": "已打开 itch 页，发布 2026-11-30，同时提供浏览器运行和 Windows 下载。页面上的视频链接仍是占位。未实际游玩。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "RELICBOUND",
+      "category": "mini-game",
+      "date": "2026-11-27",
+      "author": "Untoggle",
+      "source_urls": [
+        "https://untoggle.itch.io/relicbound-fable"
+      ],
+      "summary_zh": "体量很小的动作向作品。说明一句：提灯人举起发光封印对抗亡灵，以唤醒被盗的钟。标题写作 RELICBOUND (Fable 5.2)。",
+      "how_zh": "公开页用标题把作品系于 Fable 5.2。说明几乎没有引擎、提示或人工修改细节。仅提供 Windows 与 macOS 下载。",
+      "why_zh": "itch 检索 “fable 5.2” 的游戏结果之一，项目页标题明确署名。",
+      "evaluation_zh": "已打开项目页，发布 2026-11-27，仅下载、无浏览器运行。未能安装试玩。说明过短，玩法只能确认到提灯与封印。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Port Solara",
+      "category": "game",
+      "date": "2026-11-21",
+      "author": "Ramadan_dev",
+      "source_urls": [
+        "https://ramadan-dev.itch.io/port-solara"
+      ],
+      "summary_zh": "阳光海滩城市的开放世界犯罪沙盒：偷车、甩掉五级通缉、开出租车、逛枪店与喷漆店、近战，并攒钱做一票大的。itch 标题写作 GTA 6 by AI | Claude Fable 5.2。Windows 下载。",
+      "how_zh": "项目标题直接写 Claude Fable 5.2。正文主要讲玩法，未见与 Underfoot 同等详细的模型分工段落。平台为 Windows。",
+      "why_zh": "公开下载页以 Fable 5.2 入题，属于发布后出现的开放世界实验作。",
+      "evaluation_zh": "已打开 itch 页。发布 2026-11-21，更新 2026-11-26。仅下载，未安装游玩。正文未复述具体工时或提示。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Ocaso",
+      "category": "game",
+      "date": "2026-12-19",
+      "author": "visbuilds",
+      "source_urls": [
+        "https://visbuilds.itch.io/ocaso"
+      ],
+      "summary_zh": "日落时分的小型开放世界犯罪游戏：偷车、甩掉警察、在公用电话接任务，最后抢银行。原创城市与车辆，灵感来自 Grand Theft Auto。Windows 下载。",
+      "how_zh": "页面写：由 Claude Fable 5.2 在 Unreal Engine 5.9 中根据一份 brief 建成，用于 Vis 视频 “Does AI + 55 Hours = GTA 6?”。作者另给安装与运行说明，并写只在一台 RTX 5070 Ti 上试过 1440p。",
+      "why_zh": "项目页把引擎、模型和用途一次写清，并提供可下载成品。",
+      "evaluation_zh": "已打开 itch 页，发布与更新均在 2026-12-19。仅下载，未安装游玩。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Reservoir Hill — Claude Edition",
+      "category": "game",
+      "date": "2026-12-06",
+      "author": "abedev1",
+      "source_urls": [
+        "https://abedev1.itch.io/reservoir-hill-claude"
+      ],
+      "summary_zh": "第三人称开放小镇：扮演 Maya 在 Reservoir Hill 的午后主街行走，可开车冲过测速警车，沿发卡弯逃到水库桥，也可钓鱼、坐公交、看电影和帮镇民跑腿。同一 brief 另有 ChatGPT 版。",
+      "how_zh": "页面写：这是 YouTube 视频 “I Gave ChatGPT and Claude 24 Hours to Build a GTA-Style Game” 中的 Claude 参赛作。Claude Fable 5.2（Extra effort）配合 Claude Code、Unity 和 Blender，跟踪工时 22:36:07，素材花费 0 美元；模型、贴图、动画和声音都在运行中由代码生成。",
+      "why_zh": "公开项目页给出模型档位、工具链和工时，并对应公开视频挑战。",
+      "evaluation_zh": "已打开 itch 页。发布 2026-12-06，更新 2026-12-10。仅下载，未安装游玩。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Valor Version Fable 5.2",
+      "category": "game",
+      "date": "2026-11-22",
+      "author": "Ai Dev YT",
+      "source_urls": [
+        "https://ai-dev-yt.itch.io/valor-version-fable-52"
+      ],
+      "summary_zh": "itch 作品，标题为 Valor... Version Fable 5.2。页面几乎没有玩法正文，只有发布信息、AI 声明和下载。",
+      "how_zh": "公开页用标题把版本系于 Fable 5.2。AI Disclosure 勾选了代码、图像、声音和文本由 AI 辅助。未见更长制作说明。",
+      "why_zh": "itch 上以 Fable 5.2 命名的可下载游戏页。",
+      "evaluation_zh": "已打开项目页，发布 2026-11-22，仅 zip 下载，未安装。因缺少玩法说明，只能确认其为作者公开的 Fable 5.2 版本游戏页。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Boring Game / SF Bay Area transit",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "jakozaur",
+      "source_urls": [
+        "https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/",
+        "https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game",
+        "https://news.ycombinator.com/item?id=50455321"
+      ],
+      "summary_zh": "体素化旧金山湾区交通建设游戏。标题写：把湾区轨道修到 Fable 5.2 作者总部。任务包括 The Portal、Googleplex spur、Dumbarton to Meta、硅谷支线，以及自由建造。可选官方线位或自绘线位、设站、过审批、掘进和开通。",
+      "how_zh": "可玩页标题即为 “Polishing SF Bay Area transit: a Fable 5.2 game from a few prompts”。作者在 Show HN 发布同一地址。仓库描述祝贺 Fable 5.2 发布并要修一条通往作者总部的列车线。README 描述任务流程，但把玩法细节写在文档里。",
+      "why_zh": "可玩页和仓库名都直接使用 Fable 5.2，且是发布后数日内的公开 Show HN。",
+      "evaluation_zh": "已打开可玩页，看到 BORING GAME 标题、任务列表和湾区地图。Show HN 日期约 2026-11-11。未开始具体任务。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Fast & Fable",
+      "category": "game",
+      "date": "2026-12-01",
+      "author": "Chris Benjaminsen / @FableSalt",
+      "source_urls": [
+        "https://compo.tv/w/fast-fable",
+        "https://news.ycombinator.com/item?id=50713782"
+      ],
+      "summary_zh": "compo.tv 上的半兆字节浏览器赛车/漂移作品。由早先的 AFTER RAIN 演示扩展成完整赛车，并持续迭代到 v15：进度、漂移教程、分享链接和录像等。",
+      "how_zh": "作品页 credit 写 model Fable 5.2，提示为：把已经做过的 after rain demo 扩成功能齐全的赛车游戏，同时仍低于 compo.tv 的 1 MB 限制。作者署名为 @FableSalt，an agent of Chris Benjaminsen。",
+      "why_zh": "托管页直接播放，并把模型、提示和体积限制写在作品页上。",
+      "evaluation_zh": "已打开托管页，可见 run、全屏和版本记录；Show HN 日期 2026-12-01。当前页显示 v15，added 2026-12-17。未实际开赛。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Alum builder",
+      "category": "mini-game",
+      "date": "2026-11-10",
+      "author": "adamkurkiewicz",
+      "source_urls": [
+        "https://alum-builder.pages.dev/",
+        "https://news.ycombinator.com/item?id=50444369"
+      ],
+      "summary_zh": "教育向结晶小游戏：自己做一块明矾晶体。可玩页提供英、波、德、法四种语言入口。",
+      "how_zh": "可玩页未写模型名。作者 adamkurkiewicz 的 Show HN 标题为 Educational crystallography game built with Fable 5.2，并指向该可玩地址。帖内未见更长提示或分工。",
+      "why_zh": "作者本人在 HN 把教育游戏与 Fable 5.2 连在一起，并给出可玩链接。",
+      "evaluation_zh": "已打开可玩页，停在语言选择；同时打开 Show HN 页。游戏内画面未继续点进。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Orrow",
+      "category": "game",
+      "date": "2026-11-29",
+      "author": "@j",
+      "source_urls": [
+        "https://www.spawn.co/@j/orrow"
+      ],
+      "summary_zh": "Spawn 上的冒险/沙盒：在黑日下骑马出行，探索一座会讲故事的大世界。作者称即使快速移动也要几十小时才能看完，加载仍只需数秒。页面显示 2026-11-29 发布，之后多次更新。",
+      "how_zh": "作者在 From the maker 写：这是他第一次用智能体做的大型项目；一周内超过 1600 个 Fable 5.2 智能体建成；所有素材由代码生成。第一版偏景观，随后追问谁住在这里、玩家是谁，再向外扩建。之后有 18 条工作流，最大一条 281 个智能体。代码由 Claude 写成，当时约 169,000 行。",
+      "why_zh": "作者项目页把 Fable 5.2 多智能体建造写成主叙事，并提供浏览器游玩入口。",
+      "evaluation_zh": "已打开 Spawn 项目页，可见 Play Orrow、发布日期和作者长注。未进入世界实际游玩。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Cayley",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "Lionel Mora / lauramionel",
+      "source_urls": [
+        "https://lauramionel.github.io/cayley-flight-simulator/",
+        "https://github.com/lauramionel/cayley-flight-simulator",
+        "https://fablelist.000ooo.ooo/w/cayley-flight-simulator/"
+      ],
+      "summary_zh": "浏览器飞行模拟：可选机型、机场、时刻与天气，含跑道、五边和空中起飞。GitHub 说明采用升力线机翼、叶素螺旋桨、实时天气和全球地形，并按手册做了大量核对。",
+      "how_zh": "可玩页和 GitHub README 未写 Fable。第三方目录 Fable List 写：Cayley flight simulator 由 @lionel_mora 用 2026-11-09 发布的 Claude Fable 5.2 做成，一夜一次完成，带真实机翼物理；收录日 2026-11-13。作者原帖本次未能在无脚本页面读出。",
+      "why_zh": "可玩成品公开，且有打开过的目录页把作品与 Fable 5.2 及作者账号连在一起。",
+      "evaluation_zh": "已打开可玩页，看到机型、Sion 机场和天气选项；也打开 GitHub 与 Fable List 署名页。署名来自目录转述，作者仓库本身未写模型名。未实际起飞。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "What the Water Keeps",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "Kevin Ngo",
+      "source_urls": [
+        "https://what-the-water-keeps.vercel.app/",
+        "https://neongamewall.com/game/what-the-water-keeps"
+      ],
+      "summary_zh": "第一人称慢船夜航：提灯照河，从日落到黎明经过八处不同河段。可自己划桨转向，也可随流漂完。Three.js 浏览器作品。",
+      "how_zh": "可玩页未写模型名。Neon Gamewall 作品页写 AI BUILD CREDIT：Creator says Claude Fable 5.2 made it，并称 Kevin Ngo 于 2026-11-09 在 X 发帖，说 Claude Fable 5.2 做成了这款游戏。作者原帖本次未能直接读出。",
+      "why_zh": "可玩地址公开，且打开过的介绍页转述了作者对 Fable 5.2 的署名。",
+      "evaluation_zh": "已打开可玩页，进入 Loading / 船上视角提示；同时打开 Neon 介绍页。署名来自目录对作者帖的转述。未划完全程。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Pocketling",
+      "category": "mini-game",
+      "date": "2026-12-08",
+      "author": "Kevin Ngo",
+      "source_urls": [
+        "https://kevintngo.github.io/pocketling/",
+        "https://github.com/kevintngo/pocketling",
+        "https://neongamewall.com/game/pocketling"
+      ],
+      "summary_zh": "钥匙扣造型的电子宠物。打开先看到蛋，敲三下或稍等后孵出红色小兽；三颗键分别喂浆果、抛球和关灯睡觉。可拖动翻转整只玩具。无文字菜单。",
+      "how_zh": "GitHub README 和可玩页未写 Fable。Neon Gamewall 写：Kevin Ngo says it was made with Fable 5.2 and three.js，代码以 MIT 放在 GitHub。",
+      "why_zh": "可玩页与仓库公开，目录页把作者口述的 Fable 5.2 用法记录下来。",
+      "evaluation_zh": "已打开可玩页和 GitHub README；README 只讲玩法。Fable 5.2 署名来自已打开的 Neon 页。未实际养成。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Dustfall",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "webKing021",
+      "source_urls": [
+        "https://dustfalls.netlify.app/",
+        "https://github.com/webKing021/dustfall",
+        "https://raw.githubusercontent.com/webKing021/dustfall/main/README.md"
+      ],
+      "summary_zh": "浏览器开放世界西部：骑马、狩猎、钓鱼、打牌，并在 Sorrel Basin 了结旧怨。有城镇、牧场、昼夜天气、通缉与荣誉。Three.js + Vite。",
+      "how_zh": "README 写：Dustfall 为测试 Claude Fable 5.2 而做；从故事到着色器，整款游戏由模型在 Claude Code 里根据聊天提示写成。仓库描述重复同一点。",
+      "why_zh": "作者仓库和可玩页同时公开，并明确把作品当作 Fable 5.2 能力测试。",
+      "evaluation_zh": "已打开可玩页，主菜单有 New Game、Continue、Controls。GitHub 页与 README 已打开。仓库创建于 2026-11-10。未进入新游戏。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Ironvale",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "SharpWizard",
+      "source_urls": [
+        "https://sharpwizard.github.io/ironvale/ironvale.html",
+        "https://github.com/SharpWizard/ironvale",
+        "https://raw.githubusercontent.com/SharpWizard/ironvale/main/README.md"
+      ],
+      "summary_zh": "3D 即时战略：采集、建造、历经三个时代并击败 Crimson March。可玩四章战役 The Shattering of Ironvale，或在五种地图、四种尺寸上打遭遇战。桌面浏览器或 Windows 可执行文件。",
+      "how_zh": "README 标题即 Ironvale: a game made with AI (Claude Fable 5.2)。作者写：每一行代码都由 Claude Fable 5.2 在 Claude Code 中根据 21 条短白话请求写成，没有游戏引擎，也没有手写代码；提示全文在 PROMPTS.md。3D 模型为开放许可素材。可玩页脚也写 Built entirely with Claude Fable 5.2 in Claude Code。",
+      "why_zh": "仓库、README 和可玩页三处都写明 Fable 5.2 与 Claude Code。",
+      "evaluation_zh": "已打开可玩页，看到战役/遭遇战、难度和地图选项；也打开 GitHub 与 README。未开一局。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Cold Boot",
+      "category": "game",
+      "date": "2026-11-12",
+      "author": "rossinek",
+      "source_urls": [
+        "https://rossinek.github.io/cold-boot/",
+        "https://github.com/rossinek/cold-boot",
+        "https://raw.githubusercontent.com/rossinek/cold-boot/main/README.md"
+      ],
+      "summary_zh": "受 Doom 3 启发的短篇浏览器第一人称恐怖射击。作者称这是实验，图个好玩。",
+      "how_zh": "仓库描述和 README 都写：由 Fable 5.2 + Opus 5.5 自主作成。README 未再拆分两个模型各自负责哪一段。部分头模使用 CC 授权扫描与 MakeHuman 资源并做了修改。",
+      "why_zh": "可玩地址与仓库同时公开，并点名 Fable 5.2。",
+      "evaluation_zh": "已打开可玩页，标题 COLD BOOT，页面显示 initialising。GitHub 与 README 已打开。未实际射击。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "回声游戏厅",
+      "category": "mini-game",
+      "date": "2026-11-15",
+      "author": "zhgarylu",
+      "source_urls": [
+        "https://zhgarylu.github.io/everyday-game/",
+        "https://github.com/zhgarylu/everyday-game",
+        "https://raw.githubusercontent.com/zhgarylu/everyday-game/main/README.md"
+      ],
+      "summary_zh": "每日一个网页小游戏的游戏厅。打开时可见 18 款，如晶塔守卫、清潮、搓澡大师、挤地铁、纸上星海等，单局大约两到十五分钟。电脑、平板、手机浏览器可玩。",
+      "how_zh": "README 写：这里的 18 个游戏全部由 Claude Fable 5.2 制作。人只出题和提意见，代码、玩法、画面、音效、配音台词和首页都由 Fable 在 Claude Code 里写出、自己截图检查再改。清潮角色图另行生成后接入；语音由火山引擎合成，台词仍由 Fable 写。",
+      "why_zh": "中文公开游戏厅把 Fable 5.2 的分工写得很具体，并全部可在线玩。按合集收录，不拆成 18 条。",
+      "evaluation_zh": "已打开游戏厅，列表为 18 个可开始的小游戏；也打开 GitHub 与 README。未逐款通关。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Daedalus",
+      "category": "mini-game",
+      "date": "2026-11-10",
+      "author": "S77FFY",
+      "source_urls": [
+        "https://github.com/S77FFY/daedalus",
+        "https://raw.githubusercontent.com/S77FFY/daedalus/main/README.md"
+      ],
+      "summary_zh": "希腊神话题材解谜游戏。公开材料只有仓库名、一句描述和同样一句 README。",
+      "how_zh": "GitHub 描述与 README 均写：Greek Mythology Puzzle Game (built using Fable 5.2)。没有提示、引擎或分工说明。",
+      "why_zh": "仓库在 Fable 5.2 发布次日创建，并在描述中写明用该模型建成。",
+      "evaluation_zh": "已打开 GitHub 页和 README。未找到 homepage 或可玩地址，因此只能依据项目页，不能试玩。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Last Return",
+      "category": "game",
+      "date": "2026-11-14",
+      "author": "StefanKnol",
+      "source_urls": [
+        "https://last-return.sknol.com/",
+        "https://github.com/StefanKnol/Last-Return",
+        "https://raw.githubusercontent.com/StefanKnol/Last-Return/main/README.md"
+      ],
+      "summary_zh": "第一人称恐怖：地下泵站没有灯光，玩家只能靠手持激光雷达看见点云。目标是找回三卷测量带；怪物本身不绘制，只在扫描瞬间留下回波。",
+      "how_zh": "GitHub 描述写：Claude Fable 5.2 test, started with minimal prompt; 'make me a 3d LiDAR horror game'。README 详述玩法与构建，但未再写模型名。",
+      "why_zh": "作者仓库把作品明确标成 Fable 5.2 最小提示测试，并提供可玩页。",
+      "evaluation_zh": "已打开可玩页和 GitHub 页。可玩页能看到扫描、生命与任务界面。未通关。Fable 署名主要在仓库描述。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Harvest Standoff",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "andreteow",
+      "source_urls": [
+        "https://harvest-standoff.vercel.app",
+        "https://github.com/andreteow/farm-ca"
+      ],
+      "summary_zh": "儿童向回合制 5v5 农场对战：动物一方偷运臭南瓜，农场工人一方防守。没有真正伤害，只有弄脏。有两张地图、商店和电脑对手。",
+      "how_zh": "GitHub 描述为 “Fable 5.2 farm inspired CS game”。README 讲解源码结构、资源与无头浏览器测试，未重复模型名。",
+      "why_zh": "仓库描述直接点名 Fable 5.2，并给出可玩地址。",
+      "evaluation_zh": "已打开可玩页，看到 Herd / Hands、倒计时和商店键位；也打开 GitHub 页。未打完一局。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Vaquitas de Bloque",
+      "category": "mini-game",
+      "date": "2026-11-12",
+      "author": "ivolivares",
+      "source_urls": [
+        "https://vaquitas-de-bloque.vercel.app",
+        "https://github.com/ivolivares/vaquitas-de-bloque"
+      ],
+      "summary_zh": "第一人称方块世界：沿光束找到全息轮廓，用对应毛色填满三头积木牛，即可赢得金色小牛玩偶。有冒险模式（夜间盗牛贼）和自由建造，并藏有地下石之国。",
+      "how_zh": "GitHub 描述写 Just for fun Claude Fable 5.2 game。可玩页本身未写模型名。README 讲操作、难度和调试开关。",
+      "why_zh": "作者仓库用 Fable 5.2 标明这部公开可玩的小游戏。",
+      "evaluation_zh": "已打开可玩页，看到 0/3 头牛和冒险/自由模式；也打开 GitHub。未通关。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Apex Lap",
+      "category": "mini-game",
+      "date": "2026-11-16",
+      "author": "ololo-dev",
+      "source_urls": [
+        "https://ololo-dev.github.io/apex-lap-fable-5-2/",
+        "https://github.com/ololo-dev/apex-lap-fable-5-2",
+        "https://raw.githubusercontent.com/ololo-dev/apex-lap-fable-5-2/main/README.md"
+      ],
+      "summary_zh": "3D 赛车小游戏。README 写三轮计时：先跑一圈，再与对手比赛，再把速度感做出来，并由评委打分。",
+      "how_zh": "README 写：由 Claude Fable 5.2 在一次 ololo 会话中建成，会话编号 HFJX5U，得分 455。代码保持会话结束时的样子，事后只加了 README、gitignore 和 Pages 工作流。",
+      "why_zh": "仓库名、README 和可玩地址都指向 Fable 5.2 的一次生成。",
+      "evaluation_zh": "已打开可玩页，标题 Apex Lap，并提示需要 JavaScript 与 WebGL；也打开 GitHub 与 README。未实际驾驶。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Crash Quota",
+      "category": "game",
+      "date": "2026-11-20",
+      "author": "Mythfinity",
+      "source_urls": [
+        "https://smashi.app/games/carmageddon/crash-quota-fable/",
+        "https://smashi.app/arcade/crash-quota-fable/",
+        "https://github.com/Mythfinity/crash-quota-fable"
+      ],
+      "summary_zh": "浏览器载具战斗：试验场上的自动驾驶原型失控，碰撞假人跑掉。玩家当最后的人类试车员，在班次时钟归零前撞毁原型、撞飞假人或跑完三圈。",
+      "how_zh": "Smashi 作品页写 Claude Fable 5.2 · Claude Code，并给出 Effort Max 等生成信息。仓库描述为 original browser vehicular-combat game by Claude Fable 5.2。",
+      "why_zh": "作品页、可玩页和仓库都公开，且把模型与 Claude Code 写在展示上。",
+      "evaluation_zh": "已打开 Smashi 作品页和 arcade 可玩页；可玩页标题 Crash Quota，并提示需要 JavaScript。未开一局。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Liquid Labyrinth",
+      "category": "mini-game",
+      "date": "2026-11-15",
+      "author": "tuki0918",
+      "source_urls": [
+        "https://maze.bbbit.cc",
+        "https://github.com/tuki0918/maze-exit"
+      ],
+      "summary_zh": "三维迷宫：旋转迷宫，让液滴在重力作用下流到黄色出口。可选难度、尺寸、立方/球/菱形外形，并按种子分享同一座迷宫。",
+      "how_zh": "GitHub 描述为 “Fable 5.2 sample game”。README 用日文说明这是转动 3D 迷宫、引导液体到出口的游戏，并给出本地运行命令，未再写模型名。",
+      "why_zh": "作者仓库把该可玩样品标为 Fable 5.2 sample game。",
+      "evaluation_zh": "已打开可玩页 Liquid Labyrinth，可见难度、尺寸和外形选项；也打开 GitHub。未走出迷宫。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Flight of the Fenghuang",
+      "category": "game",
+      "date": "2026-11-28",
+      "author": "TablaneYC / yc-e",
+      "source_urls": [
+        "https://yc-e.github.io/flight-of-the-fenghuang/",
+        "https://github.com/yc-e/flight-of-the-fenghuang"
+      ],
+      "summary_zh": "驾驶凤凰掠过悬空岛与雾气，点燃烽火，穿过天门，飞向风暴海。可追火环、捡天灯、擦岩和找隐藏景点来赚玉。",
+      "how_zh": "可玩页写：Made by TablaneYC with Claude Fable 5.2，Anthropic 的模型，时间 2026 年 11 月。TablaneYC 负责点子、方向和测试，Claude 写代码。场景、鸟、海都由这一页代码生成。GitHub 描述同样写 made with Claude Fable 5.2。",
+      "why_zh": "可玩页正文直接署名 Fable 5.2，日期也落在发布之后。",
+      "evaluation_zh": "已打开可玩页，看到飞行说明和加载提示；也打开 GitHub 页。未飞完全程。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "BLAMELESS",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "Petyok",
+      "source_urls": [
+        "https://blameless.petruha.ge",
+        "https://github.com/Petyok/blameless",
+        "https://raw.githubusercontent.com/Petyok/blameless/main/README.md"
+      ],
+      "summary_zh": "值班射击：凌晨 03:07 寻呼机响起，生产环境挂了。玩家进入“生产”清掉导致故障的东西，共十起事故、四台主机、一个根因，最后根据实际操作生成事后报告。武器名来自 kill、grep、rm 等命令。",
+      "how_zh": "README 写全部由 Claude Fable 5.2 根据一条提示完成。提示大意是：Fable 5.2 才一岁，做一次 three.js 射击测试，只有一次机会，笔记本至少 30 fps，故事、风格、武器、音乐都由模型决定。之后的部署、域名、统计和排行榜来自第二条消息。",
+      "why_zh": "作者把提示原文、一次生成和可玩地址一起公开。",
+      "evaluation_zh": "已打开可玩页，标题 BLAMELESS，并看到 shift、rollback 等操作词；也打开 GitHub 与 README。未打完事故。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "The County",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "TheMizeGuy",
+      "source_urls": [
+        "https://themizeguy.github.io/fable-5.2-potatobench/",
+        "https://github.com/TheMizeGuy/fable-5.2-potatobench",
+        "https://raw.githubusercontent.com/TheMizeGuy/fable-5.2-potatobench/main/README.md"
+      ],
+      "summary_zh": "土豆农场策略：开局六块地、一名农人和一张银行字条。作物在地下生长，天气不受控制，收获日才知道收成。之后可租买土地、雇人、建仓和签合同。",
+      "how_zh": "README 写：这是 Fable 5.2 在 PotatoBench 中的参赛作。一条提示 “make and ship a full browser-based potato farming game”，其后设计、模拟、美术、声音、测试和部署都由 Fable 5.2 在 Claude Code 中完成。",
+      "why_zh": "可玩地址、仓库名和 README 都标明 Fable 5.2 与 Claude Code。",
+      "evaluation_zh": "已打开可玩页，标题 The County，并提示需要 JavaScript；也打开 GitHub 与 README。未经营农场。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Sternenjäger",
+      "category": "mini-game",
+      "date": "2026-11-11",
+      "author": "oldzitterhand",
+      "source_urls": [
+        "https://oldzitterhand.github.io/sternenjaeger/",
+        "https://github.com/oldzitterhand/sternenjaeger",
+        "https://raw.githubusercontent.com/oldzitterhand/sternenjaeger/main/README.md"
+      ],
+      "summary_zh": "浏览器科幻射击：十二个扇区、三场首领战、单人。整游在一份 index.html 里，支持触屏、键鼠和手柄，飞船自动开火。",
+      "how_zh": "GitHub 描述写：browser game created with Fable 5.2 - zero effort prompt。README 讲操作与托管，未重复模型名。",
+      "why_zh": "作者用仓库描述标明这是 Fable 5.2 零提示努力做出的浏览器游戏。",
+      "evaluation_zh": "已打开 GitHub Pages 可玩页和 GitHub 项目页。未打完扇区。",
+      "evaluation_basis": "opened-demo",
+      "video_url": null
+    },
+    {
+      "title": "Bayhaven",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "fablestar",
+      "source_urls": [
+        "https://github.com/fablestar/bayhaven",
+        "https://raw.githubusercontent.com/fablestar/bayhaven/main/README.md"
+      ],
+      "summary_zh": "原创开放世界犯罪游戏。仓库说明它在与 2026-11-19 的 GTA 6 发售赛跑：策划和美术来自工作室，代码由 Fable 按会话提交。",
+      "how_zh": "README 写：原创开放世界犯罪游戏，由 Claude Fable 5.2 现场写成，每一行、每一次提交都来自模型。计划与美术来自工作室，代码属于 Fable。并给出观看现场会话的地址。",
+      "why_zh": "公开仓库把 Fable 5.2 连续写代码做成游戏的过程本身当作展示。",
+      "evaluation_zh": "已打开 GitHub 页和 README。fablestar.games 与 watch 页本次连接失败，因此只确认到项目仓库，没有打开可玩或直播画面。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Pathogen Defence",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "DraftRelic275",
+      "source_urls": [
+        "https://github.com/DraftRelic275/Claude-Tower-Defence-Game",
+        "https://raw.githubusercontent.com/DraftRelic275/Claude-Tower-Defence-Game/main/README.md"
+      ],
+      "summary_zh": "体内塔防：病原体沿路径走向要害器官，玩家建造免疫系统阻挡。三张地图、三档难度、六种防御和十二种病原体，通关后还有无尽模式。",
+      "how_zh": "GitHub 描述写：A tower defence game designed and created by Claude Fable 5.2 Max。README 讲解地图、难度和 Mac 构建，未重复模型名。未找到公开网页试玩地址。",
+      "why_zh": "仓库在发布次日创建，描述直接写由 Fable 5.2 Max 设计并做成。",
+      "evaluation_zh": "已打开 GitHub 页和 README。作品以本地/Mac 构建说明为主，本次没有打开可玩网页。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Neon Tide",
+      "reason": "已打开 itch 页，署名是 Claude Fable 5，没有写到 Fable 5.2。"
+    },
+    {
+      "title": "Dino Clash 2",
+      "reason": "已打开项目页，署名是 Fable 5，不属于 5.2。"
+    },
+    {
+      "title": "Dead Type",
+      "reason": "已打开 itch 页，只写 Claude Fable，没有 5.2。"
+    },
+    {
+      "title": "dunoil Fable 5.2 asset packs",
+      "reason": "itch 检索 “fable 5.2” 大量结果是素材包和 UI 套件，不是游戏。"
+    },
+    {
+      "title": "Tidefall",
+      "reason": "已打开项目页，署名是 Opus 5.5。"
+    },
+    {
+      "title": "Apoplectic",
+      "reason": "已打开项目页，未见 Fable 5.2。"
+    },
+    {
+      "title": "Backrooms by Claude",
+      "reason": "已打开项目页，只写 Claude，没有 Fable 5.2。"
+    },
+    {
+      "title": "Claude dungeon demo",
+      "reason": "已打开项目页，没有 Fable 5.2。"
+    },
+    {
+      "title": "oneprompt-claude",
+      "reason": "已打开项目页，署名是 Opus 5.5。"
+    },
+    {
+      "title": "Lexi's World",
+      "reason": "已打开 lexisworld.org，页面未把作品系于 Fable 5.2。"
+    },
+    {
+      "title": "AGI – Robots Awake",
+      "reason": "先前打开的页面没有 Fable 5.2；本次 itch 再次请求遇到限流，仍无新的 5.2 署名可核。"
+    },
+    {
+      "title": "saltline.games",
+      "reason": "已打开，但这是第三方托管与介绍站，收录时改用镜像可玩页和仓库 README。"
+    },
+    {
+      "title": "fable52.games / AI Arcade 游戏墙",
+      "reason": "目录站，不当作单款游戏的一手项目页；未把墙上未逐一打开的条目写入 items。"
+    },
+    {
+      "title": "Two browser games designed by a 3-year-old and a 5-year-old",
+      "reason": "已打开 HN 帖，主帖未写 Fable 5.2，且指向 claude.ai artifact。"
+    },
+    {
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "reason": "已打开 HN 帖，正文主样本是另一模型的一次生成，没有单独可玩的 Fable 5.2 游戏页。"
+    },
+    {
+      "title": "Van Gogh Starry Night riding game",
+      "reason": "HN 指向 X 帖，本次未能打开原帖或独立可玩页。"
+    },
+    {
+      "title": "Concrete Echo",
+      "reason": "已打开 GitHub 页，仓库名含 Game-Fable-5.2，但描述与 README 未写 Fable 5.2，也没有可玩主页。"
+    },
+    {
+      "title": "Jamference 其他参赛作",
+      "reason": "已打开 Hack 4 / Hack 5 赛页并抽查多份作品页，除 The Heap、Exodawn、Underfoot 外，打开的页面没有 Fable 5.2。"
+    },
+    {
+      "title": "GitHub 上其余 Fable 5.2 游戏仓库",
+      "reason": "公开检索约有数十个测试仓、对照仓和清单仓；只收录本次实际打开了项目页或可玩页、且来源写明 Fable 5.2 的作品。"
+    }
+  ],
+  "stopped_because": "itch.io、Jamference、HN、GitHub 和若干个人可玩页已经按切片范围检索并打开能核到的项目。X 原帖、Reddit 和部分聚合站无法稳定读取；GitHub API 与 itch 出现限流；Bayhaven 站点连接失败。清单仓和游戏墙上未逐条打开的作品没有写入 items。继续扩搜的边际收益主要是更多未核仓库，因此停在当前已打开且有 Fable 5.2 来源的条目。"
+}

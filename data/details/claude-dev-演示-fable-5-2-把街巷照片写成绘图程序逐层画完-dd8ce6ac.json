@@ -1,0 +1,35 @@
+{
+  "slug": "claude-dev-演示-fable-5-2-把街巷照片写成绘图程序逐层画完-dd8ce6ac",
+  "title": "claude.dev：四个模型把同一张街巷照片写成绘图程序，从第一层画到成品",
+  "dek": "Addy Osmani 的模型选择文章用这组并排结果做演示。图注写每张图都是模型自己写的 Python 程序，调用它自己写的绘图引擎。演示作者是 Lance Martin。",
+  "overview": "claude.dev 在 2026-11-09 发布《Which Claude model should you build with?》。文章开头用一张街巷照片，让 Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2 各自用代码重画。图注写这些图从第一层展示到完成。",
+  "background": "这篇文章的主题是按任务选模型，不是单独发布某个绘图产品。街巷重画被放在开篇，用来并排比较四个模型。",
+  "what_was_built": "能从文章确认的是四组代码绘图结果。页面截图里能看到街巷照片被画成带灯光和招牌的夜景缩略图。文章没有公开这四份程序的源码，也没有写出提示词。",
+  "tools_and_models": [
+    "Claude Haiku 5.5",
+    "Claude Sonnet 5.5",
+    "Claude Opus 5.5",
+    "Claude Fable 5.2",
+    "各模型自己写出的 Python 绘图程序和绘图引擎"
+  ],
+  "process_steps": [
+    "演示给四个模型同一张街巷照片。",
+    "每个模型写出调用自写绘图引擎的 Python 程序。",
+    "结果从第一层画到成品，并排展示。"
+  ],
+  "prompt_or_method_notes": "文章没有贴这次演示的提示词。后文关于选模型和 effort 的建议，是整篇文章的主题，不是这次绘图任务的逐步记录。",
+  "result": "演示被用来说明不同模型在同一视觉重建任务上的产出。文章没有给这次演示打分。",
+  "limitations": "没有源码、耗时和费用。不能从缩略图判断哪一个最接近原照片。",
+  "how_to_try": "阅读 https://claude.dev/blog/which-claude-model-should-you-build-with/ 开篇图注。",
+  "who_its_for": "想看官方如何用同一张照片比较四个 Claude 模型代码绘图的人。",
+  "source_notes": "依据 claude.dev 文章图注和页面可见演示。",
+  "sources": [
+    "https://claude.dev/blog/which-claude-model-should-you-build-with/"
+  ],
+  "unknowns": [
+    "提示词原文。",
+    "四份程序是否公开。",
+    "每个模型用了哪一档 effort。"
+  ],
+  "detail_level": "medium"
+}

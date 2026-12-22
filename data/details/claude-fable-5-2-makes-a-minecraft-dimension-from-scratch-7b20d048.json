@@ -1,0 +1,37 @@
+{
+  "slug": "claude-fable-5-2-makes-a-minecraft-dimension-from-scratch-7b20d048",
+  "title": "一条提示做出 Minecraft 维度 Inkveil：八个生物群系和四场首领战",
+  "dek": "视频简介写作者给 Claude Fable 5.2 一条提示，让它从零设计和建造整个 Minecraft 维度，然后自己进去探索。Fable 5.2 做出的维度叫 Inkveil，是一幅未完成画作里的国度。",
+  "overview": "YouTube 视频标题是《Claude Fable 5.2 Makes A Minecraft Dimension From Scratch》，作者 YEHO，时长 1300 秒。简介列出八个生物群系、18 处结构、26 种生物、新武器和盔甲、可骑的纸鹤，以及四场首领战：Unfinished Dragon、The Likeness、The Grand Seal 和 The Spill。",
+  "background": "章节把制作写成“Fable 5.2 做出一个 Minecraft 维度”，并单列“Fable 5.2 在 11 小时里建了什么”。后面是进入 Inkveil、看生物、触发事件、骑纸鹤、试武器和四场首领战。",
+  "what_was_built": "一个可进入的自定义维度。公开文字没有说明这是数据包、模组还是别的形式。本次没有观看成片。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Minecraft"
+  ],
+  "process_steps": [
+    "作者给出一条提示。",
+    "让 Fable 5.2 独自设计和建造维度。",
+    "作者进入游戏，检查生物群系、生物、武器和首领。"
+  ],
+  "prompt_or_method_notes": "简介强调一条提示，但没有贴出提示原文。11 小时出现在章节标题里，简介正文没有再解释它是否含作者检查。",
+  "result": "作者称维度已经可探索，并列出内容清单。本次没有进入游戏核对。",
+  "limitations": "没有字幕。没有安装说明或下载地址。不能从清单推断每一处结构都能正常游玩。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=OE4LOUYhluA 。简介没有给出模组或世界存档的下载地址。",
+  "who_its_for": "想看一条提示能让模型在 Minecraft 里铺开多大一个维度的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=OE4LOUYhluA",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "使用的 Minecraft 版本和加载方式。",
+    "11 小时是否包含人工测试。",
+    "费用。"
+  ],
+  "detail_level": "medium"
+}

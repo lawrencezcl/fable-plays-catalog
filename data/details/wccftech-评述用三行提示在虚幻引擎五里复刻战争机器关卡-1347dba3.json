@@ -1,0 +1,39 @@
+{
+  "slug": "wccftech-评述用三行提示在虚幻引擎五里复刻战争机器关卡-1347dba3",
+  "title": "Wccftech：三行提示做出可玩的战争机器风格关卡，估算费用接近 1.5 万美元",
+  "dek": "Wccftech 在 2026-11-10 报道，Matthew Berman 展示了一款在虚幻引擎 5 里做成、受《战争机器：E-Day》启发的可玩射击游戏，起始提示只有三行。报道写项目消耗约 85 亿 token，按 API 等价估算接近 1.5 万美元；Decrypt 给出的更细数字是 43 小时 48 分、86.3 亿 token、约 14,710 美元。",
+  "overview": "文章作者 Sebastian Castellanos。报道转述 Berman 11 月 9 日的视频：角色可以冲刺、找掩体、探身射击，并做主动装填。敌人有战斗 AI，友军可以在倒地后把玩家救起来。环境和材质被写成由模型完成。Berman 打开 Ultra Code 模式，让 AI 自己往下做，而不是一直手把手指导。",
+  "background": "报道强调这些费用是估算的 API 价格，不一定是 Berman 实际支付的钱。三行提示也不等于一次生成，后面还有很长的自动开发。报道还提到动画别扭，尤其是翻越掩体时，而且画面只有一个可玩关卡，不是完整商业游戏。",
+  "what_was_built": "一个可玩的第三人称掩体射击关卡。报道写初始要求是尽量接近原作的画面、玩法和角色，在虚幻引擎 5 里复现 E-Day 的一个关卡。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Unreal Engine 5",
+    "报道中的 Ultra Code 模式"
+  ],
+  "process_steps": [
+    "Berman 用三行提示要求在虚幻引擎 5 里复现一个关卡。",
+    "打开 Ultra Code，让模型自主开发数日。",
+    "他自己试玩，并指出翻越掩体等动画问题。",
+    "媒体按 token 和 API 价格估算费用。"
+  ],
+  "prompt_or_method_notes": "报道转述了提示大意，但本文不把转述当成三行原文。费用有两套数字，分别来自报道概括和它引用的 Decrypt。",
+  "result": "报道认为从很少的起始说明做出可玩的虚幻射击关卡，已经超出几年前的预期，同时明确它还不能代替专业游戏开发。性能、稳定性和长期可维护性没有被独立评估。",
+  "limitations": "这是二手报道。本次没有打开 Berman 的原视频或报告。报道还讨论了 Anthropic 是否限制复刻现成游戏，并写明这不能证明同样规则是否适用于他当时的提前测试配置。",
+  "how_to_try": "阅读 https://wccftech.com/claude-fable-5-2-builds-playable-gears-of-war-e-day-clone-from-three-line-prompt-but-estimated-cost-reaches-15000/ 。报道的新闻来源是 Matthew Berman 的 YouTube 演示。",
+  "who_its_for": "想通过科技媒体了解这次长时虚幻复刻、以及费用估算口径的读者。",
+  "source_notes": "依据 2026-12-21 读取的 Wccftech 报道正文。高清截图拍的是该报道页。",
+  "sources": [
+    {
+      "url": "https://wccftech.com/claude-fable-5-2-builds-playable-gears-of-war-e-day-clone-from-three-line-prompt-but-estimated-cost-reaches-15000/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三行提示原文。",
+    "Berman 原报告里的完整账单。",
+    "关卡是否仍可下载游玩。",
+    "实际支付金额。"
+  ],
+  "detail_level": "medium"
+}

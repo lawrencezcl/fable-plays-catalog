@@ -1,0 +1,29 @@
+{
+  "slug": "i-asked-fable-5-2-to-build-the-same-app-at-every-effort-level-8ee820f2",
+  "title": "同一应用、不同努力程度：页面目前只确认标题和作者",
+  "dek": "Christian Peverelli 的视频标题是 I Asked Fable 5.2 to Build the Same App at Every Effort Level。本次能读到的公开文字几乎只有标题、作者和时长。",
+  "overview": "视频编号 IjHdgHDYCvI，作者 Christian Peverelli，时长 958 秒，查阅时播放约 23.4 万。简介可见部分只有免费 Fable 5.2 Cheat Sheet 的社群链接，没有写出应用是什么、测了哪些努力程度，也没有费用或结论。",
+  "background": "目录把这条收成应用类测试。标题本身支持的事实是：作者让 Fable 5.2 在每一种努力程度上构建同一个应用。",
+  "what_was_built": "一条对照视频。应用名称和各档结果没有出现在本次读到的简介里。",
+  "tools_and_models": "标题点名 Fable 5.2。",
+  "process_steps": [
+    "作者让 Fable 5.2 按不同努力程度构建同一个应用。更细的步骤没有出现在可读简介中。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词，也没有列出努力程度名称。",
+  "result": "视频可打开。结论需要看正片。",
+  "limitations": "来源文字很薄。本文没有看完正片，因此不补写哪一档更好。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=IjHdgHDYCvI 。",
+  "who_its_for": "想看努力程度如何影响同一应用构建结果的人。",
+  "source_notes": "依据 YouTube 标题、作者、时长和能读到的简短简介。完整简介和章节本次没有取回。",
+  "sources": [
+    "https://www.youtube.com/watch?v=IjHdgHDYCvI"
+  ],
+  "unknowns": [
+    "应用是什么",
+    "测试了哪些努力程度",
+    "提示词",
+    "各档耗时和费用",
+    "最终结论"
+  ],
+  "detail_level": "thin-source"
+}

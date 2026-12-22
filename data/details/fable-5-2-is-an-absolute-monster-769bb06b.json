@@ -1,0 +1,34 @@
+{
+  "slug": "fable-5-2-is-an-absolute-monster-769bb06b",
+  "title": "三项固定测试：Blender 发条钟、Godot 霓虹方块射击和 Godot 方程式赛车",
+  "dek": "Can It Code? 用和此前 Opus 5.5、GPT、Kimi 相同的文字说明，测试 Fable 5.2。简介给出 API 价格：发条钟 36 美元，Neon Cube 140 美元，Formula 180 美元。",
+  "overview": "视频时长 433 秒，查阅时播放约 4.4 万。简介写 Anthropic 在 5.1 之后十周发布 Fable 5.2，并且便宜 20%。测试没有参考图，只有文字。Fable 运行在 extra high effort，最多使用 3 个辅助代理。所有美元数字都按 API 价格、根据模型自己的日志计算。",
+  "background": "这是频道的固定测试。简介链接了更早的 Clockwork、Neon Cube 和 Formula 对照视频。测试文件放在 Patreon，不在公开页面上。",
+  "what_was_built": "三个测试成品的视频记录：能讲故事、齿轮真正工作的 Blender 发条工坊；巨型立方体里的射击游戏 Neon Cube；以及方程式赛车 Formula。",
+  "tools_and_models": "Claude Fable 5.2、Blender、Godot。Neon Cube 的敌人模型用 Tripo 生成。动作捕捉数据来自 mocap.cs.cmu.edu。",
+  "process_steps": [
+    "介绍模型发布、价格和基准。",
+    "用同一份文字说明做 Blender 发条钟。",
+    "检查时钟是否真的工作，并计算价格。",
+    "做到 100 美元时查看 Neon Cube，写下修改意见，再看最终游戏。",
+    "把它的贴图和城市与 Opus 5.5 对照。",
+    "做到 100 美元时查看 Formula；作者当时没有任何修改意见。",
+    "记录模型自己加上的 DRS、带电视摄像机的比赛回放，以及方向盘上的实时差距。",
+    "给出结论，并汇总三项测试的总费用。"
+  ],
+  "prompt_or_method_notes": "简介写测试说明和此前各模型逐字相同。提示全文在 Patreon，不在 YouTube 页面上。",
+  "result": "作者给出的阶段价格是：发条钟 36 美元，而 Fable 5.1 需要 125 美元；Neon Cube 游戏本身到 100 美元时作者写了意见；Formula 到 100 美元时没有意见。最终三项分别是 36、140 和 180 美元。本次没有复核日志。",
+  "limitations": "完整文件不公开。本文没有看完正片，因此不转述最终排名措辞。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=OpqQAXRr0t0 。测试文件入口在简介中的 Patreon 链接。",
+  "who_its_for": "想按同一套文字说明比较模型，并且关心 API 花费的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=OpqQAXRr0t0"
+  ],
+  "unknowns": [
+    "三份测试说明的全文",
+    "最终结论的具体措辞",
+    "总花费是否等于三项之和"
+  ],
+  "detail_level": "source-read"
+}

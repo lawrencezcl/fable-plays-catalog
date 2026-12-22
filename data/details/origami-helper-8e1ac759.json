@@ -1,0 +1,32 @@
+{
+  "slug": "origami-helper-8e1ac759",
+  "title": "Origami Helper：一天做出的三维折纸教程，站点后来写成 31 个作品",
+  "dek": "作者りょうま发帖说，他用刚发布的 Claude Fable 5.2 从零做了 Origami Helper，只用一天，并在 11 月 11 日折纸日发布。应用可以用三维从任意角度看折法，支持触摸、AR，以及折好的作品所在的小世界。免费，不用注册。站点本身没有写 Fable。",
+  "overview": "中文站点把产品写成边看边折的三维折纸教程。本次打开时，页面写千纸鹤、忍者飞镖、纸飞机等共 31 个作品，7 种语言。作者发布当天的回复写的是 18 个作品、7 种语言。",
+  "background": "作者前一天还发帖说，以前一直做不成的折纸，Fable 5.2 现在能做了。发布帖说制作方法写在回复里。",
+  "what_was_built": "站点列出的功能包括：逐步折纸、旋转查看、用长方形纸裁出正方形、打印折痕图、步骤一览、折好后部分作品会动。作者回复还写了 AR 和小世界。",
+  "tools_and_models": "作者回复写技术栈是 three.js、React、TypeScript，部署在 Cloudflare Workers，实现几乎都由 Claude Fable 5.2 完成。介绍视频用 AKARI Video 制作，配乐和音效由程序合成。",
+  "process_steps": [
+    "作者称用 Fable 5.2 从零制作，一天完成。",
+    "作者在折纸日发布，并给出网站。",
+    "作者在回复里写出技术栈和折纸算法思路。",
+    "站点后来显示的作品数量多于发布当天回复里的数量。"
+  ],
+  "prompt_or_method_notes": "作者回复写：把纸当成硬板的集合，用式子求解折叠；圆角用纸不被拉伸的曲面表示；纸的拉伸和穿透用 1000 多项测试检查。这是作者说明，本次没有审计代码。",
+  "result": "公开结果是一个可打开的免费网页应用。作品数量以当前站点的 31 和发布回复的 18 同时记录。",
+  "limitations": "站点页面不提 Fable。一天完成是作者说法。本次没有实际折完一个作品。",
+  "how_to_try": "打开 https://origamihelper.com/zh/ ，并查看 https://x.com/ryoma_nakajima/status/2120472383241011323 及其制作说明回复。",
+  "who_its_for": "适合想试用这个折纸教程，并分清发布说明和当前站点数字的人。",
+  "source_notes": "事实来自站点中文页、作者发布帖和制作说明回复。",
+  "sources": [
+    "https://origamihelper.com/zh/",
+    "https://x.com/ryoma_nakajima/status/2120472383241011323",
+    "https://x.com/ryoma_nakajima/status/2120472386772632001"
+  ],
+  "unknowns": [
+    "提示词和费用没有写。",
+    "从 18 个作品增加到 31 个是否仍由 Fable 完成，来源没有说明。",
+    "本次没有在手机上实际折纸。"
+  ],
+  "detail_level": "source-read"
+}

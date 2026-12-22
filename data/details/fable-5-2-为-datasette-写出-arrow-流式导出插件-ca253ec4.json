@@ -1,0 +1,34 @@
+{
+  "slug": "fable-5-2-为-datasette-写出-arrow-流式导出插件-ca253ec4",
+  "title": "Simon Willison 记下 Fable 5.2 几乎一次做成 Datasette 的 Arrow 流式导出插件",
+  "dek": "作者发布 datasette-arrows 0.1a0。他写 Claude Fable 5.2 建议用 Apache Arrow 流式格式，并几乎一次做出这个插件。",
+  "overview": "2026-11-18 的博文发布 datasette-arrows 0.1a0，用途是用 Arrow IPC 给 Datasette 做流式导出。Datasette 1.0a43 起，插件可以实现流式导出格式；核心本身已支持流式 CSV 和 TSV，不必把整表读进内存。",
+  "background": "作者写自己从不在没有配套插件的情况下发布新功能。这次他需要一个真正用上新导出接口的插件。",
+  "what_was_built": "安装 datasette-arrows 后，导出对话框会多出 Arrow 选项。博文配图来自 Datasette 主分支，并说明当时的正式版还没把 Arrow 和 CSV、TSV 一起归到“本表全部行”一组，要等下一版 alpha。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Datasette",
+    "Apache Arrow IPC"
+  ],
+  "process_steps": [
+    "Datasette 先具备插件实现流式导出的能力。",
+    "Fable 5.2 建议用 Arrow 作为流式格式。",
+    "模型几乎一次做出插件。",
+    "作者发布 0.1a0，并写明安装方式。"
+  ],
+  "prompt_or_method_notes": "博文没有贴提示词，也没有写耗时。能核对的是：格式建议和插件实现都归到 Fable 5.2，且作者用 almost a single shot 形容完成度。",
+  "result": "插件已公开发布。作者把它当作新导出接口的配套示例。",
+  "limitations": "博文很短，没有完整实现细节。本次没有安装插件实测。",
+  "how_to_try": "阅读 https://simonwillison.net/2026/Nov/18/datasette-arrows/ ，并按文中方式安装 datasette-arrows。",
+  "who_its_for": "使用 Datasette、需要流式导出大数据表的人。",
+  "source_notes": "依据 Simon Willison 博文。",
+  "sources": [
+    "https://simonwillison.net/2026/Nov/18/datasette-arrows/"
+  ],
+  "unknowns": [
+    "提示词。",
+    "是否完全无需人工修改。",
+    "导出性能数字。"
+  ],
+  "detail_level": "medium"
+}

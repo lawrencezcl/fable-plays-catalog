@@ -1,0 +1,30 @@
+{
+  "slug": "godot-claude-fable-5-2-vs-star-who-builds-the-better-3d-dolphin-game-3435d1be",
+  "title": "用 Godot 和 Fable 5.2 重做海豚游戏 The Deep，并与 Star 对照",
+  "dek": "Letta Corporation 的公开视频写明：作者用 Claude Fable 5.2 在 Godot 里重做了 Star 的三维海豚游戏 The Deep，再把两个版本并排比较。简介没有给出胜负、耗时或提示词。",
+  "overview": "视频标题是 Godot + Claude Fable 5.2 vs Star: Who Builds the Better 3D Dolphin Game?，作者频道为 Letta Corporation。YouTube 观看页本次返回 429，正文来自播放器接口里的标题、作者和简介。简介写：作者在 Godot 里用 Claude Fable 5.2 重做 Star 的三维海豚游戏 The Deep，然后把两个版本并排看。",
+  "background": "简介把 The Deep 写成 Star 里可玩的游戏，并给出试玩地址 buildwithstar.com/g/the-deep。频道介绍写作者是 Letta 创始人 Marco Paoletta，频道内容是用 Godot 做游戏，以及用人工智能工具加快游戏开发。简介还推广 Star、Star 的 MCP 连接，以及付费社群。",
+  "what_was_built": "公开文字确认的作品是：一份用 Godot 和 Fable 5.2 重做的 The Deep，以及与 Star 原版的并排比较。简介没有描述关卡、操作、美术来源或代码结构。",
+  "tools_and_models": "简介点名的模型和工具是 Claude Fable 5.2 与 Godot。对照对象是 Star 做出的 The Deep。目录旧摘要里的 Unity，以及“5 hours、4 hours、11 hour”，没有出现在这次取到的简介里，不能当成已核实事实。",
+  "process_steps": [
+    "作者称自己用 Claude Fable 5.2 在 Godot 中重建 Star 的三维海豚游戏 The Deep。",
+    "作者称随后把 Godot 版与 Star 版并排比较。",
+    "简介给出 Star 版试玩地址，以及 Star 的产品页和 MCP 连接页。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出提示词、迭代次数、失败点或比较标准。观看页打不开，本次也没有看完整视频，因此不能补写画面里出现过的步骤。",
+  "result": "能确认的结果是一条公开视频，以及简介里的重建和并排比较说法。谁更好、花了多久、用了哪些提示，公开文字都没有写。",
+  "limitations": "YouTube 观看页返回 429。没有完整字幕或逐字稿。比较结论只能来自视频本身，本次没有观看成片。简介后半是课程和赞助信息，与这次实验无关。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=iakEx43H33E 。Star 版试玩见简介中的 https://buildwithstar.com/g/the-deep 。Godot 重做版的源码或可玩地址，简介没有给出。",
+  "who_its_for": "适合想看同一款海豚游戏在专用游戏工具 Star 与 Godot 加 Fable 5.2 之间如何对照的人。公开文字不够用来复现制作过程。",
+  "source_notes": "标题、作者和简介来自 YouTube 播放器接口。观看页本身被限流。没有把目录旧摘要里的时间和 Unity 写进正文。",
+  "sources": [
+    "https://www.youtube.com/watch?v=iakEx43H33E"
+  ],
+  "unknowns": [
+    "并排比较的结论没有写在简介里。",
+    "重建用了哪些提示、多久、花了多少钱，公开文字没有写。",
+    "Godot 项目是否公开、能否试玩，简介没有写。",
+    "本次没有观看视频画面。"
+  ],
+  "detail_level": "source-thin"
+}

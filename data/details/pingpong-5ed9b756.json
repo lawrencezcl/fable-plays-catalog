@@ -1,0 +1,36 @@
+{
+  "slug": "pingpong-5ed9b756",
+  "title": "pingpong：给自己几台电脑用的编码代理指挥台",
+  "dek": "WaywardSkylark 的 Rust 项目 pingpong，把 SSH 终端、传文件、共享任务聊天、看板和手机页放进一个窗口，面向 Windows 和 Linux。仓库写明用 Claude Fable 5.2 和 Opus 5.5 做成。",
+  "overview": "GitHub 仓库 WaywardSkylark/pingpong 的简介写：这是分散在自己电脑上的编码代理团队的任务台，包含 SSH 终端、文件传输、带任务的共享聊天、看板和手机页，支持 Windows 和 Linux，Made using Claude Fable 5.2 and Opus 5.5。README 称它是给作者自己环境用的业余项目。主语言是 Rust，许可证 GPL-2.0。仓库创建于 2026-12-18。",
+  "background": "作者要解决的是多台自有电脑上同时跑编码代理时，终端、文件和任务分散的问题。聊天里通过点名把工作交给 Claude Code 或其他程序。文档反复强调这是个人机器上的工具，不是面向公网的多租户服务。",
+  "what_was_built": "一个桌面窗口：SSH 客户端、各机器实时视图、文件传输，以及所有机器共享的聊天。聊天里可以启动代理、布置任务、看看板，另有手机页和只读访客页。Windows 需要同时放下 pingpong.exe 和 pp.exe；Linux 把二进制放到 PATH 后运行 pingpong。",
+  "tools_and_models": "实现语言是 Rust。仓库简介写使用 Claude Fable 5.2 和 Opus 5.5。可见提交里，0.16.0 和若干文档、安全页、发布流程提交带有 Co-Authored-By: Claude Fable 5.2；2026-12-20 的 README 收缩提交带有 Co-Authored-By: Claude Opus 5.5。代理侧默认可启动 Claude Code，也可换成 aider、codex 等使用 API key 的程序，或用 pingpong-api 直接接模型接口。",
+  "process_steps": [
+    "从 latest release 下载对应系统的程序。Linux 将 pingpong-linux-x86_64 存为 pingpong 并 chmod +x；Windows 把 pingpong-windows-x86_64.exe 存为 pingpong.exe，把 pp-windows-x86_64.exe 存为 pp.exe。",
+    "在每台要加入聊天的电脑上安装，并在 Settings 的 Chat and agents 里给机器起短名。",
+    "跑代理的机器需要 tmux、代理程序，以及 PATH 上的 pingpong。Windows 上这些要放在 WSL 的 Linux 里。",
+    "首次可用聊天里的 Start an agent，在本机家目录启动默认的 Claude Code。",
+    "用 @名字 给代理派任务，例如让它跑测试并回报失败项。",
+    "第二台机器装好并命名后，用 SSH 连上即可同步聊天；一个方向的连接就够。",
+    "启动代理前先读安全页：代理以当前用户身份运行命令。"
+  ],
+  "prompt_or_method_notes": "仓库没有公开当初怎么提示 Fable 5.2 或 Opus 5.5。能核对的是提交说明里的模型署名，以及用户文档里的启动命令。Claude Code 首次启动会询问权限检查是绕过还是每次询问；文档写绕过只适合自己的机器和可改动的目录。",
+  "result": "公开结果是一个可下载的 0.16.0 一线版本、完整用户文档和安全说明。作者把它定位成自用多机指挥台，而不是演示页。本次没有在 Windows 或 Linux 上实际安装运行。",
+  "limitations": "没有写清 Fable 5.2 与 Opus 5.5 的分工比例。安全页写明代理能读写当前用户能碰的一切，包括 SSH 密钥和设置；规则约束的是守规矩的代理，挡不住被骗后的代理。手机页默认关闭。",
+  "how_to_try": "打开 https://github.com/WaywardSkylark/pingpong ，按 README 下载发行版。入门步骤在 docs/getting-started.md，安全说明在 docs/security.md。自行编译见 docs/developers.md。",
+  "who_its_for": "已经在多台自己的 Windows 或 Linux 机器上跑 Claude Code 或其他终端代理、需要一个窗口看终端和派活的人。",
+  "source_notes": "依据仓库页、README、getting-started 与 security 文档，以及公开提交记录。发行版接口本次遇到 GitHub 速率限制，没有核对安装包哈希。",
+  "sources": [
+    "https://github.com/WaywardSkylark/pingpong",
+    "https://github.com/WaywardSkylark/pingpong/commits/main",
+    "https://raw.githubusercontent.com/WaywardSkylark/pingpong/main/docs/getting-started.md",
+    "https://raw.githubusercontent.com/WaywardSkylark/pingpong/main/docs/security.md"
+  ],
+  "unknowns": [
+    "Fable 5.2 与 Opus 5.5 各自完成了哪些模块",
+    "作者本机实际接入了几台电脑",
+    "发行包的校验和与签名情况"
+  ],
+  "detail_level": "source-read"
+}

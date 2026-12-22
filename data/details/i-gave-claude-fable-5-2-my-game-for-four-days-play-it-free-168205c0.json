@@ -1,0 +1,37 @@
+{
+  "slug": "i-gave-claude-fable-5-2-my-game-for-four-days-play-it-free-168205c0",
+  "title": "Hussam 把游戏交给 Fable 5.2 四天，并公开可玩地址和用量账单",
+  "dek": "视频简介写作者把自己的游戏交给 Claude Fable 5.2 四天，并给出浏览器试玩地址。账单是 21.3 亿 token、6713 次调用，按 API 标价约 1047.76 美元。",
+  "overview": "Hussam 的视频标题是 I Gave Claude Fable 5.2 My Game for Four Days。简介给出电脑浏览器免费试玩地址 https://dubshot.ca/play/ 。作者说要展示它建成了什么、这些工作值多少，以及 AI 仍然不足的地方。",
+  "background": "作者写自己用的是包月套餐，1047.76 美元是按 API 标价折算的价值，不是他实付。视频未赞助。",
+  "what_was_built": "章节把四天拆开：第一二天先换新外观，再加新任务；第三天做任务，并做出能打过该任务的机器人；第四天之后作者自己上镜游玩。随后他讲 AI 仍不足的地方，以及账单和结论。简介还写：代码由 Claude 写；汽车和补给箱是 AI 生成的三维模型，来自 Google Flow 和腾讯混元 3D；声音是真实录音。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Google Flow",
+    "腾讯混元 3D",
+    "浏览器游戏 Dubshot"
+  ],
+  "process_steps": [
+    "作者把已有游戏交给 Fable 5.2。",
+    "前两天改外观并加入新任务。",
+    "第三天完成任务，并做出会打过任务的机器人。",
+    "第四天后作者自己游玩并录像。",
+    "最后给出用量、折算费用和仍不足的地方。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。作者列出大量 CC BY 素材来源，说明游戏并非全部从零生成。",
+  "result": "游戏可公开试玩。作者公开了 token、调用次数和 API 折算价值。",
+  "limitations": "本次没有游玩，也没有观看完整成片。AI 仍不足的具体点要看视频。",
+  "how_to_try": "打开 https://dubshot.ca/play/ 。视频见 https://www.youtube.com/watch?v=CN6fPblnbE0 。",
+  "who_its_for": "想看把已有游戏交给模型连做几天、并核对账单的人。",
+  "source_notes": "依据 YouTube 简介和章节。未游玩。",
+  "sources": [
+    "https://www.youtube.com/watch?v=CN6fPblnbE0",
+    "https://dubshot.ca/play/"
+  ],
+  "unknowns": [
+    "完整提示和每天的具体改动清单。",
+    "作者认为仍不足的全部条目。",
+    "原游戏在交给模型之前已经有什么。"
+  ],
+  "detail_level": "medium"
+}

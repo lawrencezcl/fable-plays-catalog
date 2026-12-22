@@ -1,0 +1,31 @@
+{
+  "slug": "oracle-用-fable-5-2-生成能算出正确国家债务汇总的企业-sql-9ce8cb4c",
+  "title": "Oracle 称 Fable 5.2 生成的企业 SQL 能算出正确的国家债务汇总",
+  "dek": "Anthropic 发布页引用 Oracle 的 Liyu Gong：在一次结合国家债务汇总、还款历史和地区基准的测试里，Fable 5.2 生成的 SQL 返回了预期结果；另外两个模型的 SQL 能运行，但把国家级汇总加总错了，结果是预期值的 5 到 8 倍。",
+  "overview": "同一份 2026 年 11 月 9 日的 Anthropic 发布页，在客户评价中收录 Oracle 机器学习高级经理 Liyu Gong 的话。测试把国家债务汇总、还款历史和地区基准放在一起。Claude Fable 5.2 生成的 SQL 返回了预期结果。另外两个模型生成的 SQL 也能成功运行，但错误地加总了国家级汇总金额，得到的数值是预期的 5 到 8 倍。引语最后说，正是因为这些业务计算必须算对，他们才看到用 Fable 5.2 做企业 SQL 生成的价值。",
+  "background": "这段话出现在早期测试者评价区，前面还有其他公司员工谈编码协作。它是单次测试的客户陈述，不是公开的 SQL 题库。",
+  "what_was_built": "公开材料描述的是一次企业 SQL 生成测试及其对错结果。页面没有贴出 SQL、表结构、预期数字或另外两个模型的名字。",
+  "tools_and_models": "引语点名 Claude Fable 5.2。另外两个模型只被称为 two other models。",
+  "process_steps": [
+    "准备一道结合债务汇总、还款历史和地区基准的业务查询。",
+    "让 Fable 5.2 生成 SQL 并执行。",
+    "对照预期结果。",
+    "再用另外两个模型做同样生成，发现它们的查询能跑通但加总错误。"
+  ],
+  "prompt_or_method_notes": "发布页没有给出提示词、数据库方言或是否允许模型查看样例行。能确定的方法信息只有测试组合了三类业务数据，以及评价标准是结果是否符合预期。",
+  "result": "Oracle 给出的结果是：Fable 5.2 算对了，另外两个模型算错且偏差达到 5 到 8 倍。",
+  "limitations": "这是单段引语。没有原始查询、数据样例或重复次数。不能据此推断所有企业 SQL 任务都会同样分化。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 中 Oracle 的那段评价。公开页没有提供可复跑的数据库。",
+  "who_its_for": "适合关心模型生成的 SQL 是否只是能运行、还是业务加总也正确的读者。",
+  "source_notes": "主来源是 Anthropic 发布页上的 Oracle 引语。详稿按原文转述测试组合和误差倍数。",
+  "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "另外两个模型是谁。",
+    "具体 SQL、表结构和预期数值。",
+    "测试重复了多少次。",
+    "提示词和是否提供了 schema。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "fable-5-2-made-this-video-in-blender-in-one-prompt-details-in-description-657452bf",
+  "title": "rileybrown2 称 Fable 5.2 用一条提示在 Blender 里做出这段视频",
+  "dek": "视频简介只留下一句：全部细节见一个 Claude artifact 链接。打开该链接时，页面只显示这是用户生成内容，没有读到制作说明正文。",
+  "overview": "rileybrown2 的视频标题是 Fable 5.2 Made this video in Blender in one prompt (details in description)。简介只有 All details can be found here，后面是 https://claude.ai/artifact/BkA6dzdGMx796WymCFpRyZ 。片长约 139 秒。",
+  "background": "标题把制作方式说成一条提示、在 Blender 里完成。细节被放到外部 artifact，而不是写在 YouTube 简介里。",
+  "what_was_built": "能核对的是这段公开视频本身。artifact 页本次没有给出可引用的正文。",
+  "tools_and_models": [
+    "标题点名 Fable 5.2",
+    "标题点名 Blender"
+  ],
+  "process_steps": [
+    "公开简介把步骤指向 artifact，但该页没有返回可读说明。"
+  ],
+  "prompt_or_method_notes": "一条提示是标题说法。提示词正文本次没有读到。",
+  "result": "视频已公开。制作细节未能从简介或 artifact 页核对。",
+  "limitations": "artifact 需要进一步打开才能看到内容。本次没有观看完整成片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Bvb4DxB35MM ，并尝试打开简介中的 artifact 链接。",
+  "who_its_for": "想看这段 Blender 成片的人。",
+  "source_notes": "依据 YouTube 标题、简介，以及 artifact 页当时返回的提示文字。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Bvb4DxB35MM",
+    "https://claude.ai/artifact/BkA6dzdGMx796WymCFpRyZ"
+  ],
+  "unknowns": [
+    "提示词。",
+    "artifact 里的完整制作说明。",
+    "耗时和费用。"
+  ],
+  "detail_level": "low"
+}

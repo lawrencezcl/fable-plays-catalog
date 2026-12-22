@@ -1,0 +1,39 @@
+{
+  "slug": "claude-fable-5-2-built-this-three-js-driving-game-in-2-hours-36f7e7ab",
+  "title": "Mergestorm：约两小时做出的 Three.js 夜间雨城赛车 Rainline",
+  "dek": "作者让 Fable 5.2 在 extra effort 下做浏览器驾驶游戏，要求有漂移和好看的地图。大约两小时后得到 Rainline：夜城、雨、在 Blender 里做的车，以及偏 Need for Speed 的感觉。",
+  "overview": "频道 Mergestorm AI 在 2026 年 11 月 9 日发布约 3 分 33 秒的视频。说明写：他请 Claude Fable 5.2（extra effort）做一款浏览器里的 three.js 驾驶游戏，要有漂移和好看的地图；大约两小时后得到 Rainline，一款夜城赛车，有雨、一辆在 Blender 里建模的车，以及 Need for Speed 的感觉。然后很快看他们正在做的大逃杀，已到第 6 天，Fable 帮忙做了优化和首领。全部在 Claude Code 和 Mergestorm 里完成。没有章节，也没有可玩链接。本次没有字幕。",
+  "background": "这是短演示视频。发布日期与模型发布同一天。",
+  "what_was_built": "Rainline 驾驶游戏，以及作者项目里的辅助工作。",
+  "tools_and_models": [
+    "Claude Fable 5.2 extra effort",
+    "Claude Code",
+    "Three.js",
+    "Blender",
+    "Mergestorm"
+  ],
+  "process_steps": [
+    "提出带漂移和地图要求的驾驶游戏。",
+    "约两小时后得到可展示的 Rainline。",
+    "作者再顺带展示自己项目里模型做过的优化和首领。"
+  ],
+  "prompt_or_method_notes": "完整提示未贴出。extra effort 是说明里的档位写法。",
+  "result": "公开结果是演示视频。",
+  "limitations": "没有字幕。两小时是作者说法。没有试玩地址。",
+  "how_to_try": "https://www.youtube.com/watch?v=UiKVPTNm3oA",
+  "who_its_for": "想看短时间浏览器赛车演示的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题和说明。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=UiKVPTNm3oA",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "可玩地址。",
+    "Blender 车辆是模型做的还是人事先准备的。",
+    "大逃杀项目的名称。"
+  ],
+  "detail_level": "medium"
+}

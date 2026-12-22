@@ -1,0 +1,39 @@
+{
+  "slug": "xda-报道-fable-5-2-用约七小时做出单文件三维赛车游戏-ced530e9",
+  "title": "XDA：约七小时做出 603 KB 的单文件三维赛车",
+  "dek": "XDA 在 2026-11-17 报道，Viktorkav 用 Claude Fable 5.2 做了一款可在浏览器驾驶的三维赛车，主角是车顶绑着梯子的 Fiat Uno。报道写运行略多于七小时，经过八轮批评式修改，文件 603 KB，若走 API 大约 348 美元。",
+  "overview": "文章标题是《Someone used Claude to make a 3D racing game that fits in an HTML file》，作者 Simon Batt。文中写作者受到 Abyssal Garden 启发：那是一个用 Fable 5.2 做成、塞进 97 KB HTML 的三维游泳模拟。Viktorkav 于是写了自己的提示，描述一辆 1996 年的 Fiat Uno Mille EP，两门、浅蓝色，车顶绑着铝梯。报道转述说，在巴西，“带梯子的 Uno”是一种玩笑：破旧的工作车却总能在公路上超过别人，所以给了它自己的赛道。",
+  "background": "XDA 把这件事放进“HTML 游戏”的新趋势里叙述。报道指向 ClaudeAI 子版块上的原帖，并说源码和提示在项目的 GitHub 页，试玩在作者自己的网站。本次重做打开的是 XDA 报道本身。",
+  "what_was_built": "一个 603 KB 的单文件三维浏览器赛车游戏，可驾驶那辆车顶有梯子的 Fiat Uno。报道写游戏后来又加了菜单和操作等元素。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "报道提到的 Claude Code 使用背景",
+    "单文件 HTML"
+  ],
+  "process_steps": [
+    "作者受 Abyssal Garden 启发，写下包含车辆外形和巴西玩笑背景的提示。",
+    "让 Fable 5.2 运行略多于七小时，并用八轮批评式修改把引擎做起来。",
+    "再用第二条提示加入菜单和操作等游戏元素。",
+    "得到 603 KB 的单文件，并公开源码、提示和试玩。"
+  ],
+  "prompt_or_method_notes": "XDA 转述了第一条提示的大意，但本文不把转述当成提示全文。报道明确区分了先做引擎、再加游戏元素的两步。",
+  "result": "报道给出的结果是可驾驶的单文件赛车，以及七小时、八轮修改、603 KB、约 348 美元这些数字。这些数字来自报道对原作者说法的转述，本次没有独立核验，也没有打开试玩。",
+  "limitations": "这是二手报道。原 Reddit 帖、GitHub 和试玩站不在本次已打开并写入细节的来源列表里，因此不补充报道没写的实现细节。348 美元被写成如果走 API 的费用，不一定是作者实际支付的金额。",
+  "how_to_try": "阅读 https://www.xda-developers.com/someone-used-claude-to-make-a-3d-racing-game-that-fits-in-an-html-file/ 。报道说可到项目 GitHub 看源码和提示，并到作者网站试驾，但本次没有把那些页面作为已核对来源。",
+  "who_its_for": "想先通过科技媒体报道了解这款单文件赛车、以及它和 Abyssal Garden 之间关系的读者。",
+  "source_notes": "依据 2026-12-21 读取的 XDA 报道正文。高清截图拍的是该报道页。",
+  "sources": [
+    {
+      "url": "https://www.xda-developers.com/someone-used-claude-to-make-a-3d-racing-game-that-fits-in-an-html-file/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "原帖和提示全文。",
+    "试玩地址和仓库地址的本次核对。",
+    "348 美元是作者估算还是实际账单。",
+    "八轮批评具体改了什么。"
+  ],
+  "detail_level": "medium"
+}

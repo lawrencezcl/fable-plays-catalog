@@ -1,0 +1,41 @@
+{
+  "slug": "mikenevermiss-用一条提示和-fable-5-2-做出开放世界驾驶游戏-6ed613de",
+  "title": "mikenevermiss：一条提示做出浏览器开放世界驾驶游戏",
+  "dek": "作者发帖说，他用 Fable 5.2 和一条提示做出整个开放世界驾驶游戏。可以在城里逛、加速、撞车，并被警察追。车、建筑、贴图和声音都在代码里生成。跟帖给出了试玩地址，演示标题是 MIDNIGHT GRID。",
+  "overview": "帖子 2026-11-15。作者写：他用 Fable 5.2 和一条提示做出整个开放世界驾驶游戏；可以在城里探索、在车流里加速、撞车，并被警察追；每辆车、建筑、贴图和声音都由代码生成；游戏直接在浏览器运行，不用下载安装。帖子带演示画面，标题卡写 MIDNIGHT GRID 和 START ENGINE，旁边是低多边形城市和速度表。抓取时约 4,635 次浏览、28 个赞。作者在回复里写 play it here，并给出 mikenemiss.github.io/midnight-grid/。2026-12-21 再打开该地址时，GitHub Pages 返回 Site not found，仓库路径 github.com/mikenemiss/midnight-grid 也是 404。",
+  "background": "这是作者自述的一次生成结果。主帖没有附仓库，可玩地址出现在作者自己的回复里。试玩页在本次核对时已经打不开。",
+  "what_was_built": "一个开放世界驾驶演示：探索、车流、碰撞和追逐。公开演示标题是 MIDNIGHT GRID。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者用一条提示让 Fable 5.2 生成游戏。",
+    "把结果做成可在浏览器运行的演示并发布视频。",
+    "作者在回复里给出 GitHub Pages 试玩地址。"
+  ],
+  "prompt_or_method_notes": "原提示未公开。",
+  "result": "公开结果是帖子、演示视频，以及一条后来失效的试玩链接。",
+  "limitations": "2026-12-21 试玩地址返回 404，本次无法试玩。没有用时和费用。作者说是一条提示完成，公开材料没有展示生成过程。",
+  "how_to_try": "先看 https://x.com/mikenevermiss/status/2121900977959612500 。作者回复里的试玩地址是 https://mikenemiss.github.io/midnight-grid/ ，2026-12-21 打开时已是 GitHub Pages 的 Site not found。",
+  "who_its_for": "想看单次提示能做出多大驾驶场景的人。",
+  "source_notes": "依据 2026-12-21 打开的 X 帖及其作者回复。高清截图拍的是该帖，画面里能看到 MIDNIGHT GRID 标题卡和试玩链接。试玩页本身已无法打开，没有另做站点截图。",
+  "sources": [
+    {
+      "url": "https://x.com/mikenevermiss/status/2121900977959612500",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://mikenemiss.github.io/midnight-grid/",
+      "role": "author-linked-play-url",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "是否真是一次生成、没有后续修补。",
+    "试玩页何时下线，以及是否还有其他镜像。",
+    "完整操作说明。演示标题卡上的按键说明在截图里无法逐条读清。"
+  ],
+  "detail_level": "thin"
+}

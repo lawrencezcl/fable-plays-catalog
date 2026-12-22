@@ -1,0 +1,40 @@
+{
+  "slug": "claude-fable-5-2-正面对决-opus-5-5-刚登顶全球第一的ai新王-连测9场做动画造游戏到底强多少-607f825b",
+  "title": "九场同题：阿陈用动画和游戏对照 Fable 5.2 与 Opus 5.5，简介只给了茶摊省约四成",
+  "dek": "进化中的阿陈写 Fable 刚在 Artificial Analysis 综合榜登顶，单价比 Opus 5.5 贵一倍，于是连做九场同题实测。简介列出题目和素材来源，结论数字几乎只点到茶摊。",
+  "overview": "YouTube 视频 lirHldCp0XQ，作者进化中的阿陈，目录日期 2026-11-10。简介中文段说：Anthropic 新旗舰 Claude Fable 5.2 刚登顶 Artificial Analysis 综合榜全球第一，单价比自家主力 Opus 5.5 贵出一倍；落到作品里到底强在哪、能赢多少，本期连刷 9 场同题实测。开局盲测同一段 49 秒配音，纯写代码做“70艘战船翻山”二维动画；接着做沙漠电影片头、水下潜艇、三维和室与经营茶摊网页游戏，并附跨代对照及迎战 Gemini 4 Argon 的横评。",
+  "background": "简介前半是 Edimakor 推广和作者工具箱，部分链接有返利。素材来源逐条列出，包括 Tensaikun 的战船盲测、多位 X 作者的动画和游戏，以及 Artificial Analysis 榜单和 Anthropic 定价页。章节包括盲测、揭晓和制作账单、同题不同分镜、先预览还是导出、三组动画、潜艇和三维场景、跨代与对外横评、两场游戏，以及“茶摊省约四成”和“Fable赢多少”。",
+  "what_was_built": "这是对照评测视频，引用了多件他人公开作品，也包含作者组织的同题测试。简介没有给出每场成片链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Gemini 4 Argon",
+    "Artificial Analysis 榜单"
+  ],
+  "process_steps": [
+    "先做 49 秒配音下的战船动画盲测。",
+    "再做沙漠片头、潜艇、三维和室和茶摊游戏等题目。",
+    "加入跨代对照和与 Gemini 4 Argon 的横评。",
+    "用两场游戏收尾，并讨论茶摊成本和 Fable 赢多少。"
+  ],
+  "prompt_or_method_notes": "简介没有贴各场提示。它把榜首和双倍单价当作背景，不是本片自己测出的分数。",
+  "result": "文字里能直接读到的结果句是章节“茶摊省约四成”。谁在其余场次赢、账单多少，要看视频，本次没有转写。",
+  "limitations": "没有转写口播。九场是否都由作者当场生成，还是部分引用他人成片，简介同时写了同题实测和素材来源，需要看片才能拆开。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=lirHldCp0XQ 。",
+  "who_its_for": "想看中文作者如何组织 Fable 与 Opus 的动画和游戏对照的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介、素材来源和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=lirHldCp0XQ",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "各场提示和账单。",
+    "九场里哪些是作者当场跑的。",
+    "茶摊省约四成的计算口径。",
+    "最终 Fable 赢多少。"
+  ],
+  "detail_level": "medium"
+}

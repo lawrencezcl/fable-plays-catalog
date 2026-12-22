@@ -1,0 +1,35 @@
+{
+  "slug": "roundtablespace-转述-kitbash-fable-5-2-一次做出手机-roguelike-初版-36322979",
+  "title": "Kitbash：作者称 Fable 5.2 根据手机游戏截图一次做出可玩初版",
+  "dek": "原作者 thegreatredbeard 在 Reddit 写，自己让 Fable 5.2 把手机里最爱的 roguelike 揉成一款新游戏。一次生成的版本几乎原样保留，之后又打磨大约一天。",
+  "overview": "Reddit 直播页本次被拦截，正文来自公开存档接口。作者问读者能看出哪些游戏影响。他说明：一次做出的版本除了改名、加载页和安装按钮外没有改动，是 9 回合弹射跑图、16 个零件、有商店和每日种子，玩法接近打砖块加弹弓式三消，专为竖屏单手操作。打磨后变成 48 回合、8 套共 51 个零件、12 个首领，并有机器人用真实游戏代码做平衡测试。",
+  "background": "RoundtableSpace 的转述帖重复了一次生成、零素材、一天打磨后 48 回合 12 首领等说法，并给出试玩和 Reddit 链接。应以作者原帖为准。",
+  "what_was_built": "免费网页游戏 Kitbash。作者写没有任何图像、声音或字体文件，全部由代码绘制和合成。下载体积 0.14 MB。试玩站可打开。",
+  "tools_and_models": "作者帖写 I asked Fable 5.2。没有写客户端。转述帖写 Claude Fable 5.2。",
+  "process_steps": [
+    "作者提供手机游戏文件夹里四页应用图标截图。",
+    "提示要求把截图中的作品揉成一款新游戏，可多可少，但应从大多数获得启发。",
+    "游戏必须不用教程也能懂，视觉上不能直接指向任何一款参考作。",
+    "零素材，界面和世界用着色器和代码生成，并且要马上觉得好玩。",
+    "面向触控和手机，但初版必须能在网页上顺利玩。",
+    "一次生成后，作者只改了名称、加载页和安装按钮。",
+    "随后大约一天继续扩充回合、零件、首领，并加入机器人平衡测试。"
+  ],
+  "prompt_or_method_notes": "作者把提示全文贴在 Reddit 上，并写明这是故意含糊的任务。本文概述要求，不整段复制。",
+  "result": "一次生成版和打磨版都可在 kitbash.phoenixstrategies.ai 免费玩，无需登录。站点会按本地记录在完整版和 oneshot 版之间跳转。",
+  "limitations": "Reddit 原页本次无法直接打开。没有制作时长和费用。转述帖把“手机游戏文件夹截图”写成来源，与作者提供四页图标截图一致，但转述不是第一手记录。",
+  "how_to_try": "打开 https://kitbash.phoenixstrategies.ai/ 。原讨论：https://www.reddit.com/r/ClaudeAI/comments/1xw7lnk/ 。",
+  "who_its_for": "想看“截图加一条提示”能否做出可玩竖屏 roguelike，以及后续人工打磨改变了多少的人。",
+  "source_notes": "Reddit 原页返回拦截。作者帖文来自 arctic-shift 保存的公开内容。另读了转述帖和试玩页。",
+  "sources": [
+    "https://www.reddit.com/r/ClaudeAI/comments/1xw7lnk/",
+    "https://kitbash.phoenixstrategies.ai/",
+    "https://x.com/RoundtableSpace/status/2121819228642721856"
+  ],
+  "unknowns": [
+    "所用客户端和努力程度",
+    "一次生成的实际耗时和费用",
+    "打磨阶段是否继续使用 Fable 5.2"
+  ],
+  "detail_level": "source-read"
+}

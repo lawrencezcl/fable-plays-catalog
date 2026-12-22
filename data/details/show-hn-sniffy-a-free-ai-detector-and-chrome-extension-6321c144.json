@@ -1,0 +1,36 @@
+{
+  "slug": "show-hn-sniffy-a-free-ai-detector-and-chrome-extension-6321c144",
+  "title": "Show HN：Sniffy，作者称指挥 Fable 5.2 微调模型后做成免费检测站和扩展",
+  "dek": "作者 vood 想做完全免费的检测替代品，并写明自己指挥 Fable 5.2 微调 RoBERTa 一类模型。网站和 Chrome 扩展可免费试用，作者承认仍会误判。",
+  "overview": "Hacker News 帖只有作者自己的说明：他想复制一个完全免费的 pangram.com 替代品，于是指挥 Fable 5.2 去微调模型。当时仍会出错，准确度不及对照产品，作者打算在更多人提供数据后继续改进。产品站 getsniffy.com 提供免费文本检测，并宣传 Chrome 扩展会在信息流帖子旁标出 AI、Mixed 或 Human。",
+  "background": "帖子发布时约 1 分，页面上没有评论。作者把对照对象写成 pangram.com。HN 原文把模型写成 RoBert，网站没有在首页重复微调细节。",
+  "what_was_built": "一个无需注册的网页检测器，以及可在 Chrome、Edge、Brave 和 Arc 使用的扩展。扩展在帖子进入视野时检查，并在作者名旁显示标记：红色表示偏 AI 写作，琥珀色表示部分，绿色表示没有明显 AI 迹象。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "作者称为 RoBert / RoBERTa 的微调模型",
+    "getsniffy.com",
+    "Chrome 扩展"
+  ],
+  "process_steps": [
+    "作者确定目标：做完全免费的检测替代品。",
+    "指挥 Fable 5.2 微调检测模型。HN 帖没有写出数据规模、训练时长或提示词。",
+    "把检测能力接到免费网页和浏览器扩展。",
+    "作者公开承认误判，并计划靠更多数据改进。"
+  ],
+  "prompt_or_method_notes": "公开材料没有给出微调脚本、数据集或评估集。网站说明的是产品用法，不是训练流程。",
+  "result": "产品可以公开打开。作者自己的评价是会犯错，且不如 pangram.com 准确。本次没有用标注样本复测准确率。",
+  "limitations": "训练细节几乎空白。AI 检测本身容易误伤，作者也承认这一点。HN 无评论可供交叉核对。",
+  "how_to_try": "阅读 https://news.ycombinator.com/item?id=50586349 ，并打开 https://getsniffy.com/ 粘贴文本试用。",
+  "who_its_for": "想看 Fable 5.2 被用于模型微调和小型产品化的人；不应把该工具的单次判断当成定论。",
+  "source_notes": "依据 HN 原帖和 Sniffy 首页公开说明。未下载扩展做本地测试。",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50586349",
+    "https://getsniffy.com/"
+  ],
+  "unknowns": [
+    "训练数据、时长和评估方法。",
+    "Fable 5.2 具体写了哪些训练代码。",
+    "扩展是否已上架到作者所说的商店页面，本次只打开了官网。"
+  ],
+  "detail_level": "medium"
+}

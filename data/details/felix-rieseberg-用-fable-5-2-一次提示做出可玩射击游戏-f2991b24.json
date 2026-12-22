@@ -1,0 +1,34 @@
+{
+  "slug": "felix-rieseberg-用-fable-5-2-一次提示做出可玩射击游戏-f2991b24",
+  "title": "Felix Rieseberg 用一次提示让 Fable 5.2 做出射击游戏 Saltline",
+  "dek": "作者说他想在没有人工反馈的情况下测试一次提示的质量。游戏的模型、声音和纹理都从头生成，按 API 标价大约 550 美元，输出约 270 万 token，输入约 4.45 亿且大量走缓存，耗时 8 小时。",
+  "overview": "Felix Rieseberg 在 2026 年 11 月 9 日发帖：他想在一次提示、不加人工反馈的条件下测试 Fable 5.2 的质量。他写游戏里的一切都从头做：模型、声音、纹理。按 API 计价大约 550 美元，大约 270 万输出 token 和 4.45 亿输入 token，并且大量使用缓存，耗时 8 小时。帖文给出试玩地址。随后一条跟帖说，他逐渐觉得提示工程的时代基本结束了，并贴出那条很短的任务要求：再做一个第一人称射击，质量要细，画面看起来能跟上 3A，范围要小，比如很小的关卡，但其余部分要有令人印象深刻的写实图形。",
+  "background": "Hacker News 讨论里，有人指出主帖链接到的页面并不是一次生成版本，页面上自己也这么写；另有人给出一次生成版本的地址。Simon Willison 在讨论中写，游戏使用 Three.js，物理、模型、音频和程序纹理都没有再用其他库。还有评论转述作者后来说明：550 美元是 API 标价折算，作者本人用的是包月计划。这些讨论能补充背景，但费用和耗时的原始出处是作者自己的帖子。",
+  "what_was_built": "公开作品是可在 Claude artifact 中打开的第一人称射击 Saltline。作者把它定位成小范围、重视觉质量的一次生成测试。讨论中有人区分了后续修改版和一次生成版。",
+  "tools_and_models": "作者点名 Fable 5.2。讨论中的技术说明是 Three.js 加自写的物理、模型和音频。试玩页本次打开后主要看到作品名和登录或复制入口，没有读到完整游戏说明。",
+  "process_steps": [
+    "作者用一条短提示要求做小范围但画面精细的第一人称射击。",
+    "在不加人工反馈的条件下让模型一次做完。",
+    "记录费用、token 和 8 小时耗时。",
+    "把可玩版本放到公开 artifact 地址。"
+  ],
+  "prompt_or_method_notes": "作者后来公开的任务要求很短，重点是质量、小范围和写实画面，而不是长篇规格。他用这件事说明自己对提示工程的看法。详稿转述要求，不把跟帖整段当作必须照抄的操作手册。",
+  "result": "作者给出的结果是一款可玩射击，以及 8 小时、约 550 美元 API 等价费用的记录。HN 讨论提醒读者区分一次生成版和后来的链接版本。",
+  "limitations": "试玩 artifact 页对未登录访问展示有限。一次生成版和后续版本容易被混在一起。作者写的费用是标价折算。本次没有实际进入游戏射击。",
+  "how_to_try": "原帖试玩地址是 https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp 。讨论中另有一次生成版地址 https://claude.ai/artifact/2UXyB49DrVHFfhTMdNDFTA 。原帖见 https://x.com/felixrieseberg/status/2119925633564463609 。",
+  "who_its_for": "适合想核对一次短提示射击游戏的作者自述、费用和版本争议的读者。",
+  "source_notes": "主来源是 Felix 的两条帖子；补充阅读了 HN 讨论和试玩页。详稿把作者自述和评论区的版本提醒分开写。",
+  "sources": [
+    "https://x.com/felixrieseberg/status/2119925633564463609",
+    "https://x.com/felixrieseberg/status/2119927483994907024",
+    "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+    "https://news.ycombinator.com/item?id=50444850"
+  ],
+  "unknowns": [
+    "主帖链接版本相对一次生成版具体改了什么。",
+    "未登录时能否完整游玩。",
+    "关卡流程和武器细节，公开帖没有列出。",
+    "本次没有实际游玩。"
+  ],
+  "detail_level": "source-read"
+}

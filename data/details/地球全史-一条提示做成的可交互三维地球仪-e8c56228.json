@@ -1,0 +1,57 @@
+{
+  "slug": "地球全史-一条提示做成的可交互三维地球仪-e8c56228",
+  "title": "地球全史：一份规格书、一次会话，做成可拨动的三维地球",
+  "dek": "仓库 FINAL.md 写：Claude Fable 5.2 独自在一次工作会话里，按 SPEC.md 做成从大爆炸到今天的地球站点。GitHub 描述还写 unsupervised、11 小时。",
+  "overview": "GitHub 仓库 arpitpatel25/earth-whole-story 的 README 介绍 EARTH: The Whole Story：一个地球、一座时钟，时间可从大爆炸拨到今天。MODEL.txt 只有一行：Claude Fable 5.2。FINAL.md 写：由 Claude Fable 5.2 建成，独自、一次工作会话，依据 SPEC.md。GitHub 仓库描述此前读到的句子是：Built by Claude Fable 5.2 from one prompt, unsupervised, in 11 hours。SPEC.md 本身是完整任务书，要求先读完全文再写代码，未指定处按一流产品团队做决定并记入 DECISIONS.md。",
+  "background": "规格书把任务写成：做一个可托管的交互三维网站，让人在一个地球上探索宇宙、地球和人类历史。它必须像 Google Earth、Vox 解说和百科的结合，用户始终能停下。不可谈判的想法是一个地球、一座时钟。规格承认单次做不完全部历史，因此定义 Required Slice：完整时间线与地球、两条旗舰故事、印度深度、其余国家的基线时间线。",
+  "what_was_built": "按 FINAL.md，成品是 site/ 里的静态站。底座包括 138 亿年时间线、112 条命名时代带；按日期正确的地球，大陆用 Merdith 2021 板块模型回溯到十亿年前，还有冰期冰盖与海平面、公元前 123000 年到今天的边界、当代卫星影像。事件层有 67,721 条带日期和地点的事件，以及 4,810 处随板块移动的化石发现。两条旗舰故事是 How We Became Human（42 场）和 World War II（48 场）。另有 14 条较短故事、12 条步道、印度 22 个时代乘 15 个镜头、258 个国家和地区的基线时间线、23 个可探索三维场景。站点不从其他源加载，没有追踪、账号或密钥。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "SPEC.md",
+    "vanilla ES modules",
+    "three.js",
+    "Node 构建与测试脚本"
+  ],
+  "process_steps": [
+    "规格要求先写 PLAN.md，再端到端做完，不能停在原型。",
+    "FINAL.md 写没有使用子代理：规格允许委派，但这台机器的常驻指令要求先获批准，当时无人可批。",
+    "工作在一次会话里完成；父仓库里那套面向另一项社交回复任务的代理说明没有被遵循。",
+    "2026 年 11 月 10 日对最终构建跑了 27 项测试，浏览器测试在无头 Chromium。",
+    "截图审查看了 186 个视图、16 张接触印样，并修了若干真实错误。",
+    "事实审计先抽 200 条，机械检查失败 10 条后再人工阅读；随后扫了 4,510 条策展主张。"
+  ],
+  "prompt_or_method_notes": "“一条提示”来自仓库描述；SPEC.md 本身是长规格，不是一句口号。FINAL.md 写模型是唯一工程师、设计师、研究员、作者和测试者，没有人会回答问题。",
+  "result": "FINAL.md 记录 27 项测试均为 pass，并单列已知限制和未验证项。桌面帧率在构建机无头 Chromium 上中位 60.2 fps。站点体积写 209 MB、8,546 个文件。",
+  "limitations": "FINAL.md 自己列出：来源多为维基和 Wikidata；约六分之一自动事件缺导语；1886 年前的边界是快照混合；深时是重建；45 个国家时间线稀薄；三维场景是简化体；儿童模式只覆盖策展内容；事实检查是机械加阅读。未验证项包括真机与其他浏览器、用耳朵听声音、真实托管、读屏、长期会话。",
+  "how_to_try": "读仓库 https://github.com/arpitpatel25/earth-whole-story 。本地可 node pipeline/serve.mjs 4173，或直接静态托管 site/。",
+  "who_its_for": "想看一份长规格如何被一次无人值守会话做成可浏览历史地球的人。",
+  "source_notes": "依据 2026-12-21 读取的仓库 README、MODEL.txt、SPEC.md 和 FINAL.md。11 小时和 unsupervised 按仓库描述转述。",
+  "sources": [
+    {
+      "url": "https://github.com/arpitpatel25/earth-whole-story",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/arpitpatel25/earth-whole-story/main/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/arpitpatel25/earth-whole-story/main/FINAL.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/arpitpatel25/earth-whole-story/main/SPEC.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "11 小时是否含数据下载等待。",
+    "一次会话是否中途因额度暂停。",
+    "真机和 Safari/Firefox 上的表现。"
+  ],
+  "detail_level": "high"
+}

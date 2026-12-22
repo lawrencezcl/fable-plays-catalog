@@ -1,0 +1,33 @@
+{
+  "slug": "you-called-my-ai-game-slop-so-i-let-fable-5-2-fix-it-9a5bbd6e",
+  "title": "Web Dev Cody：别人说他的 AI 游戏粗糙，他让 Fable 5.2 来改",
+  "dek": "视频标题写观众把他的 AI 游戏叫成 slop，于是他让 Fable 5.2 去修。简介只给出游戏地址和 Box Yard 仓库。",
+  "overview": "视频于 2026-11-11 发布，作者 Web Dev Cody，时长约 670 秒。简介链接是 https://survivethenightgame.com/ 和 https://github.com/agentSystemLabs/box-yard 。",
+  "background": "标题暗示先有一版被批评的作品，再用 Fable 5.2 改进。公开简介没有写出批评内容或修改清单。",
+  "what_was_built": "可打开的游戏页，以及名为 Box Yard 的仓库。公开文字没有说明两者各自在这次修改里的角色。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "已有一版被观众批评的 AI 游戏。",
+    "作者让 Fable 5.2 去修。",
+    "发布演示，并给出游戏地址和仓库。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词、修改前后对比或费用。",
+  "result": "视频和两个链接都公开。本次没有试玩游戏，也没有打开仓库核对改动。",
+  "limitations": "没有字幕。YouTube 页面本次抓取曾遇到 429，文字依据先前保存的简介。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Yt-BajRoXaU ，游戏 https://survivethenightgame.com/ 。",
+  "who_its_for": "想看作者如何回应“AI 游戏很粗糙”这类批评的人。",
+  "source_notes": "依据 YouTube 标题和简介中的两个链接。未试玩。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Yt-BajRoXaU",
+    "https://survivethenightgame.com/",
+    "https://github.com/agentSystemLabs/box-yard"
+  ],
+  "unknowns": [
+    "修改前后差在哪里。",
+    "提示词、时间和费用。",
+    "Box Yard 在流程中的作用。"
+  ],
+  "detail_level": "low"
+}

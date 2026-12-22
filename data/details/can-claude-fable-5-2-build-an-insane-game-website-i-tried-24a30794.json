@@ -1,0 +1,35 @@
+{
+  "slug": "can-claude-fable-5-2-build-an-insane-game-website-i-tried-24a30794",
+  "title": "Emberfall：能走进去的暗黑奇幻游戏网站",
+  "dek": "DesignCode 的视频简介写：不用打开任何三维软件，做出可以走进去的实时三维暗黑奇幻游戏网站。站点在 threeui.com/emberfall。75 条提示按顺序公开。职业大厅的梦境循环分数从 3.1 升到 6.5。",
+  "overview": "视频标题是 Can Claude Fable 5.2 Build an Insane Game Website? I Tried，作者 DesignCode。简介说这是可以在实时三维里走进去的暗黑奇幻游戏网站，并且没有打开任何一个三维应用。视频由 Mobbin 赞助。",
+  "background": "简介把流程写成：在 Mobbin 上找游戏参考、用一条提示开工、决定何时用图片、分层抠图或真三维，以及把职业大厅从 3.1 分打磨到 6.5 分的梦境循环。之后是用 Fil 画布上的 Tripo 把图片变成带绑定的三维模型、在火把光下阅读的图鉴，以及让网站能在手机上运行的性能工作。结尾作者要回答 Fable 5.2 能否做出 3A 级网站。",
+  "what_was_built": "公开站点是 https://threeui.com/emberfall 。简介给出的提示示例把站点写成 EMBERFALL：灰调哥特标志，余烬粒子上升；滚动推进 Realm、Classes、Bestiary、Relic 四章；每章是火把闪烁的视差分层三维场景；跟随光标的光会显出雕刻细节。主按钮是黑底红字的 Begin the Hunt。作者还列出五类画面：远处用人工智能图片，图鉴用五层绘画，按钮菜单用 CSS 和 SVG，可走入的门、桥、大厅用 Three.js，近看的英雄和王冠多用 Tripo 模型。",
+  "tools_and_models": "视频标题点名 Claude Fable 5.2。简介还点名 Mobbin 及其 MCP、Fil 及其 MCP、Tripo，以及 Anshu Chimala 的 dream-loop 技能。安装命令写成 claude mcp add --transport http mobbin https://api.mobbin.com/mcp ，以及 npx skills add achimala/dream-loop。",
+  "process_steps": [
+    "作者在 Mobbin 上寻找游戏和角色扮演站点参考。",
+    "用一条主提示开工，要求高级奖项站点、独特动画和滚动驱动体验。",
+    "按距离选择图片、分层绘画、CSS/SVG、Three.js 或 Tripo 模型。",
+    "梦境循环：先做一张理想网站图作为目标，Claude 用代码建场景并截图，再由没见过作品的新评审按目标打十分，然后修最大问题再试。",
+    "职业大厅分数依次为 3.1、4.1、4.6，大厅改成绘画背景加真三维英雄后到 6 和 6.5。",
+    "用 Tripo 把图片变成三维模型，并做手机性能优化。"
+  ],
+  "prompt_or_method_notes": "简介贴出 75 条中的 8 条，并注明按当时输入原样保留拼写。完整提示在外部 markdown 文件。梦境循环的目标分在示例提示里一度写成 9/10 和 8/10，而大厅实际停在 6.5。作者把“能否做出 3A 网站”留作视频章节，简介没有写出最终答案。",
+  "result": "公开结果是可打开的 Emberfall 网站，以及作者给出的性能数字：每帧三角形从 860 万降到 160 万；手机贴图从大约 1 GB 降到大约 600 MB；在 10 Mbit 连接上，开始按钮从桌面 32 秒降到 18 秒，手机设定从 29 秒降到 14 秒；四名英雄合计大约 8 MB。",
+  "limitations": "这些数字是作者自报，本次没有重测。大厅最终 6.5 分，低于提示里写过的 8 或 9 分目标。3A 结论要看视频结尾。赞助关系已在简介中标明。",
+  "how_to_try": "打开 https://threeui.com/emberfall 。观看 https://www.youtube.com/watch?v=1TVq4MMySik 。全部提示见简介中的 emberfall-prompts.md 链接。",
+  "who_its_for": "适合想做游戏宣传站、并愿意把参考搜集、画面分层和截图评审串起来的人。",
+  "source_notes": "流程、提示摘录、五类画面、梦境循环分数和性能数字都来自视频简介。没有观看成片核对每一章。",
+  "sources": [
+    "https://www.youtube.com/watch?v=1TVq4MMySik",
+    "https://threeui.com/emberfall",
+    "https://fil.design/d/935c43fe-80d2-4d3b-9314-8e23ac898638/emberfall-prompts.md"
+  ],
+  "unknowns": [
+    "作者对“能否做出 3A 网站”的最终回答没有写在简介里。",
+    "总费用和总时长没有写。",
+    "本次没有重测性能数字。",
+    "完整 75 条提示本次没有逐条打开。"
+  ],
+  "detail_level": "source-read"
+}

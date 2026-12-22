@@ -1,0 +1,34 @@
+{
+  "slug": "城堡影片-fable-5-2-一条提示生成的代码短片-e90c1385",
+  "title": "城堡影片：一条德语提示做成的 45 秒 4K 代码短片",
+  "dek": "仓库写：一部 45 秒、4K 的哥特悬崖城堡日落短片。每一帧都由 Python 在 Blender 里生成，没有下载模型和贴图。一条德语提示和参考图交给 Claude Fable 5.2，并要求它自己做完、不要提问。子代理分别用 Fable 5.2 和 Opus 5.5。声音不是模型自己生成的。",
+  "overview": "项目是 Leonxlnx/castle-cinematic。README 把作品写成悬崖上的哥特城堡日落短片。场景大约 950 万三角面、78 种程序材质，由大约 9000 行 Python 生成。成片 1080 帧，分辨率 3840×2160，用 EEVEE 在带集成 Radeon 780M 的笔记本上渲染。",
+  "background": "PROMPT.md 保存了原始德语提示和仓库作者给出的英文译文。提示要求注意 CPU、GPU 和内存，笔记本不能崩溃；用量不要超过大约 5 小时限额的 99%；自己加子代理，不要用会很快耗尽额度的重工作流。作者希望大约 45 秒、第二天晚上完成，并说自己去睡觉，模型不要提问。提示还要求音乐和音效从网上找免费、专业的素材，不要自己生成声音。",
+  "what_was_built": "公开文件确认成片有 7 个镜头：建立镜头、瀑布上升、泳池滑行、火塘休息、尖塔对太阳、台阶与大窗、英雄远景。README 列出城堡、露台、地形、天空、植被、水、道具、鸟、相机和后期等模块。画面是代码；声音来自免费音乐和音效。",
+  "tools_and_models": "主会话是 Claude Fable 5.2，在 Claude Code 里运行。子代理分工写明：景观、天空和植被由 Fable 5.2 做；水、火和道具由 Opus 5.5 做；另有一个 Opus 5.5 代理在网上找免费音乐和音效。渲染用 Blender 5.2 和 EEVEE。音乐是 Scott Buckley 的 Aphelion，CC-BY 4.0；音效来自 Mixkit 和 Freesound。",
+  "process_steps": [
+    "作者发送一条德语提示，附上两张参考图，并要求模型自行完成、不要提问。",
+    "Fable 5.2 写框架、城堡、露台、相机、调色和渲染管线。",
+    "子代理并行制作景观、天空、植被、水、火和道具，并搜索免费音频。",
+    "运行中作者又发了四条跟进：继续并注意硬件、还有别的 Claude 任务、细节不够、有一盏灯太亮。",
+    "笔记本夜里休眠，大约从凌晨 4 点到上午 10:30，工作因此中断。",
+    "最终在约晚上 10 点得到成片。单帧 16 到 20 秒，整片大约 5.5 小时。"
+  ],
+  "prompt_or_method_notes": "仓库写：没有任何东西是手工建模的，塔看起来不对就改 Python 文件里的数字。参考图不放进仓库，因为作者没有授权。STATUS.md 记录了休眠、过亮灯光导致重渲，以及湖面太阳反光在第 1、5 镜另行重渲。仓库里的代码包含这些设置，所以重新渲染会和原片在另外五个镜头上略有不同。",
+  "result": "公开结果是可按 README 自己构建的短片工程，以及 4K 和 1080p 成片说明。STATUS.md 写明成片 45 秒、24 fps，带音乐和音效。",
+  "limitations": "渲染数字和工时是仓库记录，本次没有重渲。 Cycles 被写成太慢。第一次完整渲染在 121 帧后因灯光过亮停下。休眠大约浪费 6 小时。",
+  "how_to_try": "阅读 https://github.com/Leonxlnx/castle-cinematic 。本地构建需要 Windows、Blender 5.2、PowerShell 7 和 ffmpeg。音频要用仓库里的下载脚本获取，因为部分音效不能随仓库再分发。",
+  "who_its_for": "适合想看一条长提示如何被写成全代码三维短片，并核对子代理分工、渲染限制和音频来源的人。",
+  "source_notes": "制作过程、提示、跟进消息、镜头表和已知问题来自 README、PROMPT.md 和 STATUS.md。没有粘贴提示全文。",
+  "sources": [
+    "https://github.com/Leonxlnx/castle-cinematic",
+    "https://raw.githubusercontent.com/Leonxlnx/castle-cinematic/main/PROMPT.md",
+    "https://raw.githubusercontent.com/Leonxlnx/castle-cinematic/main/docs/STATUS.md"
+  ],
+  "unknowns": [
+    "两张参考图没有公开在仓库里。",
+    "本次没有播放成片或本地渲染。",
+    "作者是否在成片后再改过镜头，仓库只写了重渲记录。"
+  ],
+  "detail_level": "source-read"
+}

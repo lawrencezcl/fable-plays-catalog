@@ -1,0 +1,47 @@
+{
+  "slug": "日常默认用-opus-大任务才让-fable-5-2-做计划和复查-291df99c",
+  "title": "Tim Hagebols：日常默认 Opus，大任务才让 Fable 做计划和复查",
+  "dek": "博文写作者平时开着七八个 Claude Code 标签。他把默认改回 Opus，让它判断任务大小；大任务由名为 dirigent 的技能拉起 Fable 做计划和复查，工人模型负责建造。",
+  "overview": "2026-11-16 的五分钟博文。作者看了 AI LABS 的视频后，曾把默认设成 Fable，再问 Claude 该怎么安排一天。模型建议把默认改回 Opus。理由是全程用 Fable 很耗 token，他的多数工作用高努力的 Opus 5.5 也能完成。他想把更强的智力用在两处：大任务的计划和结果复查。",
+  "background": "他转述视频：Fable 每 token 价格是 Opus 的两倍；两边做同一功能，质量相当，Fable 贵约 58%。视频里的方案是一个 Fable 会话领导、把建造交给更便宜的模型，但小功能上大约是单用 Opus 的 1.7 倍。作者希望系统自己判断大小，同时仍能插入领域知识。他问过能不能在任务变大时自动切到 Fable，当时做不到，/model 只能他自己敲。",
+  "what_was_built": "一套插件化工作流：每个新会话由 hook 加入 18 行判断规则。小任务 Opus 自己做。大任务加载 dirigent，先由 Opus 读代码和文档，再问最多 4 个问题，最后一问永远是有没有没写下来、但应该知道的事。之后不再提问。Fable 把计划写成表，每项有通过/失败检查和将要使用的模型。",
+  "tools_and_models": [
+    "Claude Opus 5.5",
+    "Claude Fable 5.2",
+    "Claude Sonnet",
+    "Claude Haiku",
+    "Claude Code skill dirigent",
+    "插件市场 Kompas/ribbon"
+  ],
+  "process_steps": [
+    "主会话先用一句话说明判断：Small 自己做，Large 则 Fable 计划、工人建造、Fable 复查。",
+    "模型分工表：搜索和读日志用 haiku；清楚有界的文档、重命名、指定行为的测试用 sonnet；默认实现和调试用 opus；只有 Opus 连续两次没过评审的最难部分才用 fable。",
+    "Opus 自己跑每项检查；一个从没见过计划的新 Fable 代理复查结果。部署、生产数据和给人发消息仍等作者点头。",
+    "作者用自己的 4 个任务测试判断，全部同意。同一天另一个项目的普通会话也主动给出一行判断。",
+    "第一次真实运行是设计任务：Opus 问了 3 个问题，Fable 排出 9 步，7 个 Opus 工人做界面，其中 6 个并行，随后 Sonnet 做导出和文档。",
+    "因为每个工人只看见自己的屏幕，是 Opus 抓住 3 处屏幕之间不一致。随后新的 Fable 复查 8 个屏幕，建造本身没发现问题，但找到 12 处文字或数字互相矛盾，其中 2 处就在规格里。"
+  ],
+  "prompt_or_method_notes": "若判断错了，作者用一个词就能改成 small、large 或 fable。不讨好的两点：移动端宽度检查没测到，工人说测不了，Opus 仍凭截图通过；子代理很贵，一次只回答是否、没用工具，也用了 107,584 token，因为该项目 CLAUDE.md 长达 143,084 字符，每个子代理都要先读它。",
+  "result": "工作流已做成插件。安装后先 /model opus，开新会话再给任务。",
+  "limitations": "这是单人工作流记录，不是对照基准。HN 转帖当时 3 分，没有讨论。费用数字部分转引自另一视频，作者没有附自己的完整账单。",
+  "how_to_try": "https://blog.hagebols.com/posts/fable-plans-and-reviews-opus-builds-cheaper/ 。安装命令见原文：claude plugin install dirigent --marketplace Kompas/ribbon 。",
+  "who_its_for": "每天开很多 Claude Code 会话、想把贵模型留给计划和复查的开发者。",
+  "source_notes": "依据 2026-12-21 打开的博文和 HN 页。高清截图拍的是博文。",
+  "sources": [
+    {
+      "url": "https://blog.hagebols.com/posts/fable-plans-and-reviews-opus-builds-cheaper/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50517801",
+      "role": "discussion",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者自己项目上的长期费用。",
+    "插件后来的版本变化。"
+  ],
+  "detail_level": "high"
+}

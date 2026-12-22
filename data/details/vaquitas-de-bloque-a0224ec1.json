@@ -1,0 +1,33 @@
+{
+  "slug": "vaquitas-de-bloque-a0224ec1",
+  "title": "Vaquitas de Bloque：Iván Olivares 用 Fable 5.2 做的积木奶牛浏览器游戏",
+  "dek": "试玩页写明用 Fable 5.2 制作。玩家要给三座全息奶牛填上正确毛色，冒险模式夜里还有人来偷牛。",
+  "overview": "仓库把这款游戏写成桌面浏览器里的第一人称三维游戏：探索小型积木世界，用正确毛色填满三座全息图，让三头牛活过来，并得到收藏毛绒玩具 Ternerito Dorado。页面页脚写 Built using Fable 5.2 by Iván Olivares。",
+  "background": "试玩页还有一句：因为作者在 Minecraft Experience Santiago 里没有奶牛，所以做了这个。仓库说明是为了好玩。",
+  "what_was_built": "代码按模块放在 src/，用 Vite 打包，Three.js 0.160.0 打进构建，不走 CDN。有键盘鼠标和触控。两种模式：冒险模式夜里有人来偷牛，自由模式没有偷牛者。冒险有三档难度。容易档积木无限、每夜最多两个偷牛者；困难档积木有数、夜更长、偷牛者更多，还有会拆篱笆的；传奇档另外要求更大的牛、没有提示，畜栏还会变远。仓库写传奇档的牛是 23 块。秘密内容是起点下方有一座埋着的房子，里面的钥匙打开石头王国，那里住着组装另外三头牛之后才解锁的王牛。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Three.js 0.160.0",
+    "Vite",
+    "可选的 PostHog 匿名事件"
+  ],
+  "process_steps": [
+    "公开来源没有写出提示词或制作轮次。",
+    "仓库列出地形、物理、全息校验、冒险昼夜、奖励场景、传送门和 chiptune 音乐等模块，说明成品已经拆成这些部分。"
+  ],
+  "prompt_or_method_notes": "页面和仓库都没有提示词。能核对的是玩法规则、难度和秘密地图。",
+  "result": "游戏可在 https://vaquitas-de-bloque.vercel.app 打开。仓库公开源码和本地运行方法。",
+  "limitations": "没有制作过程、耗时或费用。本次没有实际通关。",
+  "how_to_try": "打开 https://vaquitas-de-bloque.vercel.app 。源码见 https://github.com/ivolivares/vaquitas-de-bloque 。",
+  "who_its_for": "想玩或阅读这款积木奶牛游戏源码的人。",
+  "source_notes": "依据试玩页文字和 GitHub README。",
+  "sources": [
+    "https://vaquitas-de-bloque.vercel.app",
+    "https://github.com/ivolivares/vaquitas-de-bloque"
+  ],
+  "unknowns": [
+    "提示词和制作时长。",
+    "作者如何验收模型生成的玩法。"
+  ],
+  "detail_level": "high"
+}

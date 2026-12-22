@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-built-me-a-website-for-a-local-business-08f6b073",
+  "title": "Andy Tries Coding 用一次对话给本地理发店做网站",
+  "dek": "作者写自己在一次 Claude 对话里，用 Fable 5.2 和 Higgsfield MCP，参照一个网站为本地理发店做出可交互站点，并再改主视觉、做成 Instagram 短视频。",
+  "overview": "视频《Claude Fable 5.2 Built Me a Website for a Local Business》由 Andy Tries Coding 发布。简介说，他在一次 Claude 对话里，用 Claude Fable 5.2 和 Higgsfield MCP，为一家本地理发店做出完整的可交互网站。他给 Claude 一个参考站，Fable 5.2 研究每个区块和动画，按理发店重做并写出全部代码；Higgsfield 生成全部照片和视频，Supercomputer 负责上线。之后他用一条消息更换主视觉视频，并把同一批素材做成店里的 Instagram reel。作者把这定位成完整的 Claude MCP 工作流，面向想给本地商家做着陆页的人。抓取时片长 491 秒，约 3989 次观看，发布日期为 2026-11-13。简介带有 Higgsfield 试用链接。",
+  "background": "公开文字没有给出理发店真名、参考站地址或成品网址。作者同时推广自己的编程与卖应用课程。",
+  "what_was_built": "简介描述的产出是：一个给本地理发店的可交互网站、一次主视觉视频替换，以及一条用同一素材做成的 Instagram 短视频。页面结构、预约功能或是否真的交给店家使用，简介没有写。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Higgsfield MCP、Higgsfield AI 和 Supercomputer。",
+  "process_steps": [
+    "给 Claude 一个参考网站。",
+    "让 Fable 5.2 研究参考站的区块和动画，并改写成理发店版本和全部代码。",
+    "用 Higgsfield 生成照片和视频。",
+    "用 Supercomputer 把网站上线。",
+    "再用一条消息更换主视觉，并把素材做成 Instagram reel。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出完整提示，只说明输入包括一个参考站。作者强调一次对话完成建站，后续改主视觉也是一条消息。",
+  "result": "公开结果是一条建站过程视频。简介没有给出上线地址、费用或店家是否采用。",
+  "limitations": "字幕抓取为 0 字。没有成品链接，本次无法打开网站核对。试用和课程推广需要和流程说明分开看。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=HS-vMVIqzlY 。公开简介没有给出理发店网站地址。",
+  "who_its_for": "适合想看参考站加生成素材如何做成地方商家页面的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿只写简介明确说出的步骤和工具。",
+  "sources": [
+    "https://www.youtube.com/watch?v=HS-vMVIqzlY"
+  ],
+  "unknowns": [
+    "参考站和成品站的地址。",
+    "完整提示词。",
+    "制作费用和是否交付给真实商家。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

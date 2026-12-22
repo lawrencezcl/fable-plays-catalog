@@ -1,0 +1,48 @@
+{
+  "slug": "动画开头曲的纯代码逐帧重制流程-358e0681",
+  "title": "用 Python 逐帧重画一段动画开头，再交给 FFmpeg 成片",
+  "dek": "仓库 Deathnote-OP-Fable-5.2 把一段 80.15 秒、4809 帧的动画开头写成纯 Python 绘制流程。README 详细说明镜头和渲染，但正文没有写出模型名。",
+  "overview": "GitHub 仓库 trebell16/Deathnote-OP-Fable-5.2 的简介写：Death Note opening（“the WORLD”）用纯 Python 代码（Skia + NumPy + SciPy）逐帧重制，再用 FFmpeg 编译。README 标题为 Death Note Opening (“the WORLD”) in Pure Code，说明这是对第一部《死亡笔记》动画开头的完整重制：80.15 秒、4809 帧、1920×1080、60 fps，全部由 Python 的 skia-python、numpy、Pillow、scipy 绘制和动画，再用 ffmpeg 合成视频。仓库提供预览 GIF、1080p60 成片下载，以及从源码渲染的命令。2026 年 12 月 10 日的提交说明是 “Death Note opening recreation in pure Python + FFmpeg”，随后又把构建费用汇总截图加进 README。README 正文和已读提交标题都没有出现 Fable 或 Claude。与 Fable 5.2 的关联，目前主要来自仓库名。",
+  "background": "这是一条完整的代码视频流程：不是调用视频生成模型，而是把镜头拆成 Python 模块，按帧画完再编码。因为重制的是现有动画片头，使用和再分发需要读者自行考虑版权。目录收录它，是因为创建时间在 Fable 5.2 发布之后，且仓库名直接带有该模型名。",
+  "what_was_built": "交付物包括最终 1080p60 视频、预览 GIF、费用截图、核心二维引擎目录 dn/、按镜头划分的 shots/ 模块、校验脚本 verify.py，以及 docs/SHOTS.md 镜头时间表。README 把画面拆成四层：39 个镜头加 3 次交叉溶解，用贝塞尔曲线、锥形墨线和分层混合绘制；按帧索引的二维摄像机和补间，并把 24 fps 镜头节奏处理到 60 fps；程序化光晕、运动模糊、噪声云、胶片颗粒、雨、碎玻璃和光线；最后由 make_film.py 把 RGB24 帧直接管道送给 ffmpeg，使用 libx264、YUV420p、BT.709。",
+  "tools_and_models": [
+    "Python 3.9–3.13，README 写构建时用 3.11",
+    "skia-python、numpy、Pillow、scipy",
+    "FFmpeg / FFprobe",
+    "仓库名中的 Fable 5.2（README 正文未点名）"
+  ],
+  "process_steps": [
+    "按 README，先安装 Python 依赖，并保证 PATH 中有 FFmpeg；也可用 DN_FFMPEG 指定路径。Linux 上 skia-python 可能还要系统图形库。",
+    "用 python make_film.py 出 480p 预览；加 --final 出 1080p 成片；再加 --single-pass 可把 4809 帧直接流式送给 ffmpeg。",
+    "若要配乐，把 deathnote_intro_song.mp3 放到项目根目录，或用 --audio 指定路径。仓库没有说明这段音频的权利来源。",
+    "可用 dn.render 导出单帧、片段或接触印样，便于检查某一镜头。",
+    "用 verify.py 做静态检查、抽样编译，以及和成片对比；--all-shots 与 --compare 分别扩大检查范围。",
+    "README 用 cost.png 展示生成这套代码的会话总费用和计算时间。本次没有读取该截图里的具体数字，因此不转述未核对的金额。"
+  ],
+  "prompt_or_method_notes": "README 说明的是渲染和校验方法，不是模型提示。由于正文不提模型，不能把这套镜头流程直接写成“Fable 5.2 已公开承认的步骤”。能确定的是：重制方式是代码逐帧绘制，而不是导入原片逐帧描摹的现成工程说明。",
+  "result": "仓库公开了可下载成片和完整渲染命令。作者还单独提交了费用汇总截图，说明这次生成至少留下了成本记录，但模型身份仍未被 README 正文写明。",
+  "limitations": "模型归属证据弱于那些在 README 里直接写 Built with Claude Fable 5.2 的仓库。涉及现有动画和可能的原曲音频。本次没有播放完整成片，也没有实际跑渲染。费用截图未读取。",
+  "how_to_try": "打开 https://github.com/trebell16/Deathnote-OP-Fable-5.2 阅读 README，按其中命令在本地渲染。先看仓库名和 README 的差异：前者点名 Fable 5.2，后者只描述纯代码流程。",
+  "who_its_for": "想看“代码生成整段二维动画”技术路径的开发者。若关心模型归属，需要额外证据，不能只看仓库名。",
+  "source_notes": "依据 2026-12-21 打开的仓库简介、README 和提交标题。明确记录 README 未点名模型。高清截图拍的是该 GitHub 仓库页。",
+  "sources": [
+    {
+      "url": "https://github.com/trebell16/Deathnote-OP-Fable-5.2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/trebell16/Deathnote-OP-Fable-5.2/commits",
+      "role": "commit-history",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "README 为何不写模型名，以及 Fable 5.2 是否确实生成了这些代码。",
+    "cost.png 上的具体金额和时长。",
+    "提示词、轮次和人工修改幅度。",
+    "成片与原开头的逐镜差异。",
+    "音频文件是否随仓库提供，以及其权利状态。"
+  ],
+  "detail_level": "high"
+}

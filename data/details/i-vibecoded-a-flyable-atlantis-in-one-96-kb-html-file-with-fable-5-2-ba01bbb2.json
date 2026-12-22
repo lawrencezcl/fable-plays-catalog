@@ -1,0 +1,45 @@
+{
+  "slug": "i-vibecoded-a-flyable-atlantis-in-one-96-kb-html-file-with-fable-5-2-ba01bbb2",
+  "title": "一块 96 KB 的 HTML：可在浏览器里飞过的亚特兰蒂斯",
+  "dek": "归档帖写这是一座可飞行的花园城市，加载时全部由代码生成，因此整个项目是一个 96 KB 的 HTML 文件，没有图片、三维模型、声音文件或库。作者写 brief，Claude Code 里的 Fable 5.2 写完全部代码。",
+  "overview": "原帖直接打开时 Reddit 返回 403。2026-11-21 的 Wayback 快照能看到帖子。发帖用户是 Any-Repainted8118。标题是《I vibecoded a flyable Atlantis in one 96 KB HTML file with Fable 5.2》。正文前有“在浏览器里试”和“GitHub 上的源码”链接，并写明最好用 Chrome，可免费试玩，以 MIT 许可开源。",
+  "background": "作者描述这座城：绿松石色运河环绕阶梯平台，一座 105 米高的水晶从水晶莲花中升起，还有螺旋塔、玻璃穹顶、半掩在花树中的别墅，背后是农田和石灰岩山。外观依据人们在回归催眠中对亚特兰蒂斯的描述。作者强调加载时全部由代码生成。",
+  "what_was_built": "一个单文件 Web 体验。可见正文写作者把 brief 和两份输入公开：prompt.txt，以及 artstyle.md。后者是艺术圣经，包含城市平面、材质和光照；另外还有八张作者用 ChatGPT 做的概念图，作为视觉参考。提示规定了约束：WebGPU、不用引擎、全部程序化生成，并为作者的电脑设了帧时间目标。",
+  "tools_and_models": [
+    "Claude Code 中的 Fable 5.2",
+    "WebGPU",
+    "ChatGPT 概念图，作为视觉参考",
+    "WebGL 着色器与 Web Audio"
+  ],
+  "process_steps": [
+    "作者写下 brief，并准备 artstyle.md 和八张概念图。",
+    "Claude Code 中的 Fable 5.2 写出全部代码。",
+    "提示要求模型自检：一个只能看到艺术圣经、概念图和渲染结果的子代理报告视觉缺陷，同时用 GPU 计时测量 60 秒飞越。",
+    "成品公开为单文件 HTML，并提供试玩和源码入口。"
+  ],
+  "prompt_or_method_notes": "帖子概括了提示里的约束和自检方法，但没有在可见截图里贴出 prompt.txt 全文。作者写 Claude 写了天空、水晶折射、水面反射与焦散等着色器，以及每栋建筑和每棵树的生成器、碰撞，还有用 Web Audio 做的芯片音乐。",
+  "result": "公开结果是可在浏览器试玩的单文件作品，体积 96 KB，MIT 开源。高清截图上的视频区域仍在加载。本次没有打开试玩页核对帧率。",
+  "limitations": "原站 403。归档截图没有覆盖帖子后半和评论。试玩链接和仓库地址在截图上是文字链接，本文不补写未单独打开核对的完整 URL 以外的实现细节。最好使用支持 WebGPU 的 Chrome。",
+  "how_to_try": "先看归档帖 https://web.archive.org/web/20261121232633/https://www.reddit.com/r/ClaudeAI/comments/1y1yve8/i_vibecoded_a_flyable_atlantis_in_one_96_kb_html/ 。帖子写明可在浏览器试玩，源码在 GitHub，并建议使用 Chrome。",
+  "who_its_for": "关心单文件、无外部资产、带自检循环的浏览器三维作品的读者。",
+  "source_notes": "Reddit 原文 403。事实来自 Wayback 快照及其高清截图上可读的标题、试玩说明和开头正文。截图上方有 Internet Archive 捐赠条。",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20261121232633/https://www.reddit.com/r/ClaudeAI/comments/1y1yve8/i_vibecoded_a_flyable_atlantis_in_one_96_kb_html/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1y1yve8/i_vibecoded_a_flyable_atlantis_in_one_96_kb_html/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "帖子后半和评论。",
+    "prompt.txt 全文。",
+    "实际帧率和作者电脑配置。",
+    "试玩链接与仓库的完整地址，截图上只看到入口文字。"
+  ],
+  "detail_level": "medium"
+}

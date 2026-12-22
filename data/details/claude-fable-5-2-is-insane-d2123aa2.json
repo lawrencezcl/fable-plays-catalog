@@ -1,0 +1,39 @@
+{
+  "slug": "claude-fable-5-2-is-insane-d2123aa2",
+  "title": "一条提示过夜：Tech With Tim 称醒来看到三个做完的应用",
+  "dek": "Tech With Tim 写自己给了 Fable 5.2 一条提示就去睡觉，早上看到三款完成的应用。简介给出代码量和 token 规模，并说没有后续消息。",
+  "overview": "YouTube 视频 xKlUf-dw_Lw，作者 Tech With Tim，目录日期 2026-11-12。简介说他给了 Claude Fable 5.2 一条提示，去睡觉，醒来看到三个做完的应用。到早上，它做出：用原生 WebGL2 的三维滑翔游戏、一门带自己的 WebAssembly 编译器和 IDE 的编程语言，以及一个带自定义同步引擎、零 npm 包的多人白板。代码接近 14,000 行，不到 4 小时，期间作者没有再发消息。作者会逐个走过三款应用，拆开 6000 万 token 花在哪里，并给出 Fable 5.2 值不值得的判断。",
+  "background": "章节包括提示、夜里的数字、三款应用、token 去向和结论。应用名分别是 Emberwake、Nocturne 和 The whiteboard。",
+  "what_was_built": "三款过夜生成的应用。简介没有给出仓库或试玩链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "WebGL2",
+    "WebAssembly"
+  ],
+  "process_steps": [
+    "作者给出一条提示后离开。",
+    "模型在无人追加消息的情况下继续做。",
+    "早上得到三款应用。",
+    "作者再回头拆 token 和结论。"
+  ],
+  "prompt_or_method_notes": "简介说视频里会展示完整提示，但简介正文没有贴出提示。",
+  "result": "简介数字是近 1.4 万行、不到 4 小时、约 6000 万 token。是否值得，要看视频结论，文字没有写出。",
+  "limitations": "没有转写口播。费用金额简介没写。本次没有运行这三款应用。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=xKlUf-dw_Lw 。",
+  "who_its_for": "想看一次无人值守过夜生成、并关心 token 去向的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=xKlUf-dw_Lw",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "费用。",
+    "作者最终是否认为值得。",
+    "三款应用的下载地址。"
+  ],
+  "detail_level": "medium"
+}

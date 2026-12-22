@@ -1,0 +1,30 @@
+{
+  "slug": "show-hn-fable-5-2-made-a-fun-claude-castaway-clone-1460e3ee",
+  "title": "Stranded with Claude：三条提示、一个像素荒岛，页面自己算出约 16.97 美元",
+  "dek": "nzach 在 Show HN 放出作品。成品页写明：这是和 Claude 的一次对话，模型是 Claude Fable 5.2，三条提示，没有任何图像文件。",
+  "overview": "成品页标题是 Stranded with Claude。设定是：会计 Norman 已经漂流 1,274 天，仍然打着领带；他的助手又小又橙，并且热心得过分。页面有 17 个场景，可以一直开着，也可以从列表里挑选。HN 帖本身几乎只有标题和链接。",
+  "background": "作者把作品写成对九十年代 Windows 荒岛屏保的原创致敬，并声明与 Anthropic 无隶属。第一条提示要求做一个 HTML 文件，动画风格接近那类屏保。Claude 保留了小岛、一棵棕榈、一个孤独的人和随机出现的笑点，但没有复制原角色，而是发明了戴领带、带公文包、挂着外出告示的会计 Norman。",
+  "what_was_built": "一个单页像素屏保。舞台上的一切都由代码在 320×180 画布上绘制，典型一帧大约 1,200 个矩形。没有精灵、没有图像文件、没有库。字母是作者写成 0 和 1 的 3×5 像素字体。每个场景是一小段脚本，告诉 Norman 和 Claude 走到哪里、说什么。",
+  "tools_and_models": "Claude Fable 5.2、Claude Code。成品是一个含引擎的 HTML 文件，1,836 行，98 KB。",
+  "process_steps": [
+    "第一条提示要求按九十年代荒岛屏保的风格做带动画的 HTML 文件。",
+    "第二条提示把 Norman 的螃蟹换成 Claude 形象，并要求每个笑点都关于 Claude 和 Anthropic。",
+    "第三条提示要求部署、加上控制，并把数字显示在页面上。",
+    "页面从会话记录中读出提示次数、耗时、调用次数、token 和按公开标价估算的费用。"
+  ],
+  "prompt_or_method_notes": "页面概述了三条提示的任务，没有把完整提示当作长文贴出。第二条之后出现的笑点包括金门沙堡、钨立方快递、会做提示注入的鲨鱼，以及用量见底的笔记本电脑。",
+  "result": "页面记录：提示 3 条；从第一条提示到这次构建 56 分钟，其中 Claude 工作 51 分钟，其余时间在等待下一条提示；模型调用 54 次；工具调用 78 次，其中 shell 45、读文件 20、写文件 4、其他 9。Claude 写出的 token 为 225,903，其中思考部分 115,220 且不展示；缓存读取 1,220 万，缓存写入 549,456，未缓存输入 118。按标价估算：输出 9.04 美元，缓存写入 5.49 美元，缓存读取 2.43 美元，合计 16.97 美元。快照时间是 2026-11-09 21:32 UTC，部署前最后几分钟没有计入。",
+  "limitations": "费用是按公开单价估算，订阅账单会不同。HN 帖没有补充讨论。本次打开了成品页，没有逐个看完 17 个场景。",
+  "how_to_try": "打开 https://claude-castaway.zachy.dev/ 。HN 帖 https://news.ycombinator.com/item?id=50432836 。",
+  "who_its_for": "想看三条提示如何做出完整小作品，并且页面自己公开用量和费用估算的人。",
+  "source_notes": "依据成品页 About 与会话统计，以及 HN 标题。",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50432836",
+    "https://claude-castaway.zachy.dev/"
+  ],
+  "unknowns": [
+    "三条提示的完整原文",
+    "人工是否改过代码"
+  ],
+  "detail_level": "source-read"
+}

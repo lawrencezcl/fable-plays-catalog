@@ -1,0 +1,37 @@
+{
+  "slug": "ananth7e-用一张参考图让-fable-5-2-在-three-js-里建成城堡世界-6eea91ca",
+  "title": "Ananth7e：一张参考图，让 Fable 5.2 用代码建成城堡世界",
+  "dek": "作者发帖说，Fable 5.2 在 threejs 里建成整个城堡世界。他给了一张参考图，没有使用外部资产，岩石、树叶、城墙和水都由代码生成。",
+  "overview": "帖子 2026-11-14，带演示视频。文本很短，但把输入和约束说清楚了：一张参考图，零资产。",
+  "background": "这与同期许多「全代码三维场景」帖同类。",
+  "what_was_built": "一个城堡世界演示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Three.js",
+    "一张参考图"
+  ],
+  "process_steps": [
+    "作者提供一张参考图。",
+    "模型用代码生成场景中的主要物体。",
+    "作者发布演示。"
+  ],
+  "prompt_or_method_notes": "除「一张参考图、零资产」外，没有提示全文。",
+  "result": "公开结果是帖子和视频。",
+  "limitations": "没有可玩链接，也无法核对参考图内容。",
+  "how_to_try": "https://x.com/Ananth7e/status/2121662361845252230",
+  "who_its_for": "想看参考图加代码生成三维场景的人。",
+  "source_notes": "依据 2026-12-21 打开的 X 帖。高清截图拍的是该帖。",
+  "sources": [
+    {
+      "url": "https://x.com/Ananth7e/status/2121662361845252230",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "参考图本身。",
+    "是否可交互。",
+    "用时。"
+  ],
+  "detail_level": "thin"
+}

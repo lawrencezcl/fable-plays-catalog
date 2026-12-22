@@ -1,0 +1,38 @@
+{
+  "slug": "claude-fable-5-2-es-una-locura-creando-videojuegos-16e96b3c",
+  "title": "jhampo：用 Fable 5.2 重做三款游戏，三维模型和界面交给 Higgsfield",
+  "dek": "西班牙语简介写作者用 Fable 5.2 重做 Angry Birds 3D、进击的巨人向游戏和恐龙游戏，并演示如何把 Higgsfield MCP 接到 Claude。",
+  "overview": "YouTube 视频 v56CQA9CWWo，作者 jhampo，目录日期 2026-11-17。简介说作者用新模型 Claude Fable 5.2 重做了三款游戏：Angry Birds 3D、一款 Attack on Titan 游戏和一款恐龙游戏。教程演示如何把 Higgsfield MCP 接到 Claude，以及如何用 Higgsfield AI 生成游戏的三维模型、图像和界面。作者称之为看 AI 做游戏走到哪一步的实验。三款试玩地址分别是 gitgamers.com 上的 gatos-ninja、cazagigantes 和 hell-creek。",
+  "background": "简介带 Higgsfield 促销。章节是介绍、三款游戏和收尾结果。",
+  "what_was_built": "三款可打开的网页游戏入口。简介没有描述每款的操作和完成度。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Higgsfield MCP",
+    "Higgsfield AI"
+  ],
+  "process_steps": [
+    "连接 Higgsfield MCP 到 Claude。",
+    "用 Higgsfield 生成三维模型、图像和界面。",
+    "分别重做三款游戏。",
+    "在收尾段谈结果。"
+  ],
+  "prompt_or_method_notes": "没有提示原文。MCP 连接步骤以视频演示为准。",
+  "result": "作者把结果留到收尾章节。简介本身没有给出评价细节。",
+  "limitations": "没有转写口播。试玩页本次没有逐款打开核验。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=v56CQA9CWWo 。试玩：https://gitgamers.com/games/gatos-ninja 、https://gitgamers.com/games/cazagigantes 、https://gitgamers.com/games/hell-creek 。",
+  "who_its_for": "想看 Fable 加 Higgsfield 做游戏素材和可玩页面的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=v56CQA9CWWo",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每款游戏的提示。",
+    "哪些部分由 Claude 写代码、哪些由 Higgsfield 出图。",
+    "收尾结论。"
+  ],
+  "detail_level": "medium"
+}

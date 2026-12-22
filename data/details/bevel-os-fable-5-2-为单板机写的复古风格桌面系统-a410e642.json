@@ -1,0 +1,35 @@
+{
+  "slug": "bevel-os-fable-5-2-为单板机写的复古风格桌面系统-a410e642",
+  "title": "Bevel OS：Fable 5.2 为单块 ESP32-S3 写出带窗口的桌面系统",
+  "dek": "仓库说明这是给一块 ESP32-S3、通过六只电阻驱动 VGA 的小型桌面系统，由 Claude Fable 5.2 在 Claude Code 中写成。人只做接线、插拔和 3D 打印，并把每次人工动作记在 INTERVENTIONS.md。",
+  "overview": "仓库创建于 2026-11-14。系统在 640×480、64 色的 VGA 画面上提供重叠窗口、任务栏、文件管理、文本编辑、图片查看、终端，以及带文本浏览器的 Wi-Fi。应用以单独的 ELF 文件从自带磁盘加载，其中包括 Snake 和 Doom。操作系统本身约 11,000 行 C 和少量汇编；可见部分从零写成。启动链、USB 主机、FAT、Wi-Fi/TLS 和调度来自 ESP-IDF 5.5.3 与 FreeRTOS。",
+  "background": "更早的硬件点亮，包括颜色测试、USB 输入、3D 打印外壳和操作系统说明，也是和 Claude 在更早一次会话里完成的。README 写明：操作系统由 Claude Fable 5.2 写成。截图是串口导出的帧缓冲，不是照片。",
+  "what_was_built": "一套可在真实开发板上运行的桌面。启动到桌面 0.7 秒。窗口可移动、缩放、最小化、最大化和关闭。内置程序包括 Files、Text Editor、Picture Viewer、Terminal、Settings、System Information、Tasks、Help、Benchmark、Widget Gallery、Network 和 Browser。应用崩溃会弹出错误框，桌面继续运行。",
+  "tools_and_models": "Claude Fable 5.2、Claude Code。硬件是带 16 MB 闪存和 8 MB 八线 PSRAM 的 ESP32-S3 N16R8。显示是电阻 DAC 加 VGA。输入走 GPIO19/20 的 USB 主机。",
+  "process_steps": [
+    "人先焊好电阻 DAC、VGA 线和转换器。",
+    "在更早会话里完成颜色测试、USB 输入和外壳。",
+    "人决定不用 SD 卡，存储改到芯片内部闪存里的 12 MB FAT 分区。",
+    "2026-11-12 开始操作系统会话时，JetKVM 的键鼠接线已经就位。",
+    "Fable 5.2 编写窗口系统、合成器、输入、存储、应用加载和文本浏览器。",
+    "代理通过 2 Mbaud 串口导出帧缓冲、注入键鼠并做基准测试，以此看见屏幕。",
+    "人批准下载 doomgeneric 和共享软件 WAD 后，Doom 作为可加载应用接入。",
+    "每次人工动作按编号记录，从接线一直到 USB 集线器试验。"
+  ],
+  "prompt_or_method_notes": "仓库没有公开完整提示词。方法上的硬约束写在 README：代理看不见模拟画面时，要靠人描述显示器；后来改用 JetKVM 和串口截屏。人做过的三次改线都先获得批准。",
+  "result": "README 给出板上测量：鼠标指针 60 FPS；拖动 488×357 窗口 68 FPS；全屏重绘 76 FPS；Doom E1M1 大约 32 FPS。纯键盘测试 34 步全部通过。写文件过程中复位 12 次，12 次启动后磁盘都完好。查阅时约 163 星。",
+  "limitations": "同时接两个 USB 设备没有成功。浏览器只有文本，不能跑 Google 搜索。Wi-Fi 密码以明文存在磁盘上。没有实时时钟。应用若在系统调用里出错，仍会重启整机。仓库写许可证字段为 NOASSERTION。本次没有在硬件上运行。",
+  "how_to_try": "打开 https://github.com/andrisgauracs/bevel-os 。构建需要 ESP-IDF v5.5.3，目标 esp32s3。不要运行 idf.py set-target。串口工具是 tools/bv.py。",
+  "who_its_for": "想看模型在极受限硬件上写桌面系统，并且能核对人工介入日志的人。",
+  "source_notes": "依据仓库 README、INTERVENTIONS.md 和提交说明。",
+  "sources": [
+    "https://github.com/andrisgauracs/bevel-os",
+    "https://raw.githubusercontent.com/andrisgauracs/bevel-os/HEAD/INTERVENTIONS.md"
+  ],
+  "unknowns": [
+    "操作系统会话的提示词",
+    "制作总时长和费用",
+    "USB 集线器问题后来是否修好"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "eric-mono-用-fable-5-2-重做-deepseek-super-agent-架构讲解片-e721cff6",
+  "title": "Eric Mono 用 Fable 5.2 重做 DeepSeek Super-agent 架构讲解片",
+  "dek": "2 分 48 秒讲解片说明 DeepSeek Harness 提出的 Super-agent 架构。作者写前两版分别过简和过繁，最终改用 Fable 5.2，画面、配乐都由代码完成。",
+  "overview": "YouTube 视频《Who Routes the Agents? | DSH Super-agent Architecture Explanation》由 Eric Mono 发布。简介说，多代理并行时，总得有人管理任务、上下文和进度，而这个人通常是你。片子用 2 分 48 秒讲解 DeepSeek Harness 团队提出的 Super-agent 架构：一个长期存在的 Router 协调彼此独立的 Worker，并配合事件过滤、任务订阅、批处理和上下文管理。它也覆盖作者的实验结果、取舍，以及仍属提议或尚未解决的部分，并写明这是架构探索，不是成品。抓取时片长 168 秒，约 82 次观看，发布日期为 2026-11-17。Hacker News 上有一条指向该视频的提交，标题写 Fable 5.2 做了这部讲解片，抓取时 2 分，没有正文评论。",
+  "background": "简介写这部片子本身迭代了三次。第一版过于简单，主要是平面二维图。作者请 Opus 5.5 提高画面质量后，第二版走向另一端：三维物体过多、细节过多、构图拥挤。最终版改用 Fable 5.2，并给出更清楚的视觉参考，把重点放在层级、连贯和叙事，而不是复杂度。作者声明这是独立教育工作，与 DeepSeek 无隶属或背书关系，架构依据对方已发表的研究和原型。",
+  "what_was_built": "成片是一部代码生成的讲解动画：WebGL 渲染帧、程序化配乐，没有旁白，也没有生成式视频模型。配套仓库 earthwalker17/AI-videos 把每支影片放在共享引擎上。README 写 Who Routes the Agents? 是第 4 支已发布影片，使用 web 引擎、60 fps。仓库还写画面全部由代码完成，并有确定性渲染、质检和发布清单。",
+  "tools_and_models": "简介点名 Fable 5.2 和此前尝试过的 Opus 5.5。仓库 README 写引擎包括浏览器里的 three.js、WebGL 或 WebGPU，以及 Remotion。本次讲解片被仓库标为 web 引擎。简介还链到 DeepSeek 原文、研究原型和视频源码仓库。",
+  "process_steps": [
+    "先做出以平面二维图为主的第一版。",
+    "请 Opus 5.5 提高画面质量，得到更复杂但更拥挤的第二版。",
+    "改用 Fable 5.2，补充更清楚的视觉参考，并强调层级、连贯和叙事。",
+    "用代码渲染 WebGL 帧并生成配乐，不做旁白和生成式视频。",
+    "把源码和生产框架放到 AI-videos 仓库。"
+  ],
+  "prompt_or_method_notes": "作者公开了迭代判断和最终取向，没有贴出完整提示词或视觉参考图清单。仓库说明每帧是时间索引的纯函数，渲染可分块续跑，交付前要检查色彩、响度和黑帧。这些是仓库的通用流程，简介没有逐条说这部片子用了其中哪几项。",
+  "result": "公开结果是一部已发布的短讲解片，以及可打开的源码仓库。作者认为最终版更干净、更连贯。简介没有给出渲染耗时、费用或逐镜评分。",
+  "limitations": "字幕抓取为 0 字，本次没有逐帧核对片子是否讲完简介列出的架构要点。HN 帖没有补充过程。仓库 README 描述的是整套出片流水线，不等于这部片子的逐步制作日志。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=-b7g5XIgEn0 。源码和流水线在 https://github.com/earthwalker17/AI-videos 。架构原文和研究原型链接写在视频简介里。",
+  "who_its_for": "适合想看代码出片怎样反复改视觉层级，以及讲解片如何对应一个公开仓库的读者。复做时仍需自己打开仓库里的 brief、treatment 和源码。",
+  "source_notes": "主来源是 YouTube 简介和 AI-videos 仓库 README。HN 页只提供标题。详稿没有把 DeepSeek 原文的架构细节写成作者没有转述的内容。",
+  "sources": [
+    "https://www.youtube.com/watch?v=-b7g5XIgEn0",
+    "https://github.com/earthwalker17/AI-videos",
+    "https://news.ycombinator.com/item?id=50550078"
+  ],
+  "unknowns": [
+    "完整提示词和视觉参考没有出现在简介里。",
+    "三次迭代各自的耗时和费用没有写出。",
+    "本次没有观看完整视频，字幕未能抓到。",
+    "仓库通用质检步骤是否全部用于这支片子，简介没有逐项确认。"
+  ],
+  "detail_level": "source-read"
+}

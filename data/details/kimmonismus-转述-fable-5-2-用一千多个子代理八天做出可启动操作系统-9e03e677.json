@@ -1,0 +1,44 @@
+{
+  "slug": "kimmonismus-转述-fable-5-2-用一千多个子代理八天做出可启动操作系统-9e03e677",
+  "title": "从空文件夹到可启动原型：发布页与转述帖里的操作系统实验",
+  "dek": "kimmonismus 转述 Anthropic 的说法：一位工程师让 Fable 5.2 从空文件夹做操作系统，模型协调一千多个子代理，连续八天写、测、审代码，得到能在笔记本上启动的原型。",
+  "overview": "转述帖于 2026 年 11 月 9 日发出，作者 kimmonismus，抓取时约 18.6 万次浏览。帖子写：一位 Anthropic 工程师让 Claude Fable 5.2 从空文件夹做操作系统；按 Anthropic 的说法，模型协调超过 1000 个子代理，连续八天昼夜写、测、审代码；结果是能在笔记本上启动的工作原型，有自己的 kernel、磁盘/键盘/网络驱动、持久文件存储、窗口、登录界面、安装程序和内置 Claude 功能。帖末是作者自己的评价。该帖还引用了另一条发布摘要。对照 2026 年 12 月 21 日核对过的发布页：作为实验，一位 Anthropic 工程师把设计原型操作系统的任务交给 Fable 5.2。从空文件夹开始，模型协调超过 1000 个子代理，昼夜不停地写、测试和审查代码，做出能在笔记本上启动的操作系统。它有自己的核心来驱动这台机器、磁盘/键盘/网络驱动、永久文件存储、窗口、登录界面、安装程序，以及内置的 Claude 功能，并指向下方视频。官方原文用 core，转述帖写成 kernel。",
+  "background": "这是官方发布材料中的实验，不是可下载的开源系统。转述帖带图片。",
+  "what_was_built": "一个能启动的原型操作系统，功能以发布页列举的为准。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "超过 1000 个子代理"
+  ],
+  "process_steps": [
+    "一位 Anthropic 工程师把设计原型操作系统的任务交给模型。",
+    "从空文件夹开始。",
+    "模型协调超过 1000 个子代理。",
+    "连续八天编写、测试和审查。",
+    "得到可在笔记本上启动的原型。"
+  ],
+  "prompt_or_method_notes": "公开材料没有提示全文，也没有仓库。转述帖明确写 according to Anthropic。",
+  "result": "官方和转述都把它写成能启动的工作原型。",
+  "limitations": "无法独立安装验证。子代理数量和八天是官方表述。",
+  "how_to_try": "转述帖：https://x.com/kimmonismus/status/2119870808143298647 。原始说明：https://www.anthropic.com/claude-fable-and-mythos-5-2 。",
+  "who_its_for": "关心超长程多代理软件实验的人。",
+  "source_notes": "依据 2026-12-21 打开的转述帖，并对照发布页原文。高清截图拍的是转述帖。",
+  "sources": [
+    {
+      "url": "https://x.com/kimmonismus/status/2119870808143298647",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "role": "official",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "系统镜像是否会公开。",
+    "人工介入有多少。",
+    "硬件环境。",
+    "发布页视频里的具体启动画面细节，本文未逐帧核验。"
+  ],
+  "detail_level": "medium"
+}

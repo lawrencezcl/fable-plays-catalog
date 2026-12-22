@@ -1,0 +1,44 @@
+{
+  "slug": "i-made-claude-fable-5-2-opus-5-5-build-the-same-app-raw-results-71b6e3a5",
+  "title": "Dubibubi：Fable 与 Opus 三次同题对照",
+  "dek": "视频分三次测试：先做并观看影片，再做并游玩游戏，最后做代码审查，并以总分收束。提示放在公开 Google 文档里。文档写明三次都是一次机会、不许提问。",
+  "overview": "频道 Dubibubi 在 2026 年 11 月 9 日发布约 21 分 37 秒的视频。说明写：他测试 Claude Fable 5.2 和 Opus 5.5，比较速度、质量和成本效率；提示在 Google 文档。章节是开场、测试一、观看影片、测试二、游玩游戏、测试三代码审查、最终分数。说明没有写出分数。2026 年 12 月 21 日打开该提示文档后，三次任务可以概括如下。第一次：做 60 到 90 秒、用代码绘制的二维卡通，讲 Claude 吉祥物的演化，旁白用 Fish Audio 的 Drama 3；故事顺序从海洋里的蝌蚪，到鱼、蜥蜴、恐龙、小行星、老鼠、猴子、人，再到击掌后同伴变回老鼠；每个阶段必须能看出是该吉祥物，阶段之间要当场变形；禁止图像生成、视频生成和素材库；旁白要像一本正经的自然纪录片而且好笑；必须用 Fish Audio MCP 选声音并生成全部语音；字幕、播放按钮，打开 index.html 就能播；创作者要自己做完所有决定，因为只有一次机会。第二次：单文件 HTML 的可玩车道防御游戏，植物和僵尸都用代码画，必须原创命名和造型；五条车道、阳光掉落、点击收集、按阳光和冷却放置植物；至少四种植物，分别产阳光、射击、挡伤、一次性爆炸；至少三种僵尸，普通、厚血、快速；波次变难，最后一波前有警告；胜利失败画面都能重开；在普通玩家手里大约三到五分钟可赢；桌面浏览器打开文件即可，不能外链图片、库或下载。第三次：审查整个代码库并报告每一个真实 bug，不许改代码；真实 bug 指此刻已经坏掉的崩溃、错误行为、安全漏洞、数据丢失或竞态；每个 bug 要有编号、文件和行号、严重级别、一两句说明、如何触发；保存为项目根目录的报告，并附汇总表；另一个模型会复核，确认的 bug 加一分，不实的扣一分。文档开头有社区推广。本文不转贴提示全文，也不写任何安全漏洞细节。本次没有字幕，所以不写最终分数。",
+  "background": "标题同样强调 raw results。作者同时推广 Fish Audio 和自己的社区。",
+  "what_was_built": "三轮对照：代码卡通影片、车道防御游戏、代码审查报告。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "第一轮要求使用 Fish Audio MCP 和 Drama 3"
+  ],
+  "process_steps": [
+    "公布提示文档。",
+    "第一轮做影片并观看。",
+    "第二轮做游戏并游玩。",
+    "第三轮代码审查。",
+    "给出总分。"
+  ],
+  "prompt_or_method_notes": "三次提示都要求一次完成、不要提问。第一轮若选不到 drama-3，必须停下来说明，不能换模型。第三轮用另一模型复核来计分。",
+  "result": "公开结果是对照视频和可打开的提示文档。分数以视频为准。",
+  "limitations": "没有字幕，总分未知。被审查的代码库名称没有出现在提示文档里。",
+  "how_to_try": "视频：https://www.youtube.com/watch?v=PhCpq0Eagak 。提示文档：https://docs.google.com/document/d/1oDeomeq3_dBPRtleoRL6vJW1TDJg45PjBC7ltkpwOoI/edit 。",
+  "who_its_for": "想看同题对照，并且能自己打开提示文档核对任务的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明和章节，以及当天导出的公开提示文档。没有转贴提示全文。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=PhCpq0Eagak",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1oDeomeq3_dBPRtleoRL6vJW1TDJg45PjBC7ltkpwOoI/edit",
+      "role": "prompts",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "最终分数和成本。",
+    "被审查代码库是什么。",
+    "两模型各自有没有完成 MCP 语音和单文件约束。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "i-tested-gpt-6-3-astra-fable-5-2-and-gemini-4-which-one-actually-works-050530da",
+  "title": "Eric Michaud 用同一组开放任务对比 Astra、Fable 5.2 和 Gemini 4",
+  "dek": "视频简介写他把 GPT-6.3 Astra、Claude Fable 5.2 和 Gemini 4 Carbon 放进同一组任务：动态图形、黑洞讲解、三维滑雪游戏和 YouTube 异常值应用，并比较用量。",
+  "overview": "Eric Michaud 在视频简介里写，GPT-6.3 Astra 刚出时他的信息流都说它才是那个，于是他把 Astra、Fable 5.2 和 Gemini 4 Carbon 放进同一组开放任务。任务是：一段动态图形、一个黑洞讲解、一款三维滑雪游戏，以及一个 YouTube outlier 应用。之后他比较各自烧掉多少用量，以及自己会把哪个用在什么地方。",
+  "background": "简介点名的工具环境包括 Codex、Claude Code、Google Antigravity 和 TubeLab。作者还给出自己滑雪游戏 Coldsmoke 的试玩地址。",
+  "what_was_built": "公开文字能核对的成品包括作者自己的 Coldsmoke，以及章节里点到的动画测试、黑洞讲解、三维滑雪、Fable 的雪崩游戏，和 YouTube outlier 应用。简介没有逐项写出三个模型各自做出了什么画面。",
+  "tools_and_models": [
+    "GPT-6.3 Astra",
+    "Claude Fable 5.2",
+    "Gemini 4 Carbon",
+    "Codex",
+    "Claude Code",
+    "Google Antigravity",
+    "TubeLab"
+  ],
+  "process_steps": [
+    "给三个模型同一组开放任务。",
+    "分别做动态图形、黑洞讲解、三维滑雪游戏和 YouTube outlier 应用。",
+    "比较用量，并按用途给出作者自己的选择。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出完整提示词，也没有写出每次运行的具体费用。章节标题只标出作者关心的问题，例如动画里自行车从哪来、哪个模型更会讲黑洞、哪个滑雪游戏更好、哪个应用他真的会用。",
+  "result": "作者把对比做成公开视频，并链接可玩的 Coldsmoke。具体胜负和用量数字不在简介里。",
+  "limitations": "本次没有完整观看成片，也没有独立复测。简介里的结论要以视频口述为准，这里不补没有写出来的分数。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=o8wa-EDzzBE 。作者给出的游戏入口是 https://www.easymachineai.com/coldsmoke 。",
+  "who_its_for": "想看三个前沿模型在同一组创作和游戏任务上怎么被同一位作者比较的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。未观看完整成片。",
+  "sources": [
+    "https://www.youtube.com/watch?v=o8wa-EDzzBE"
+  ],
+  "unknowns": [
+    "三个模型在每项任务上的具体成品差异。",
+    "用量数字和作者最终按用途的选择。",
+    "Coldsmoke 是否就是对比里某一款的成品。"
+  ],
+  "detail_level": "low"
+}

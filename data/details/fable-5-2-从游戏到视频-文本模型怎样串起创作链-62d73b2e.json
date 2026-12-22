@@ -1,0 +1,37 @@
+{
+  "slug": "fable-5-2-从游戏到视频-文本模型怎样串起创作链-62d73b2e",
+  "title": "beihuang：文本模型怎样把游戏、绘图和视频串成一条创作链",
+  "dek": "作者用一批公开案例说明，Fable 5.2 仍是文本模型：它理解目标、写代码、调用工具，把一句话推进成可玩版本或成片。文章特别纠正，one-shot 不等于后台只调用一次。",
+  "overview": "哔哩哔哩专栏于 2026 年 11 月 11 日发布，作者 beihuang。正文点名 Aiden's Revenge、Turbo Tails、SAPPER、Fenlight、巨石阵交互场景、Mirror Earth、Jake Eaton 的代码绘画、Riley Brown 的 Blender 短片，以及作者自己对 Saltline 的整理和 GPT-6 Astra 复刻。",
+  "background": "作者写，这波案例值得注意的地方，不是行业明天消失，而是过去默认路径受到挑战：做三维先打开建模软件，做视频再逐个拼工具，做游戏先从引擎和资产搭起。",
+  "what_was_built": "这是一篇综述加作者自述，没有单独交付一个新产品。作者另外部署了 Saltline 标题页，并写明线上版本已含后续菜单交互修正，不是未经修改的原作。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "GPT-6 Astra（作者复刻对照）",
+    "Three.js",
+    "Blender",
+    "云端 GPU",
+    "音频工具"
+  ],
+  "process_steps": [
+    "作者收集公开游戏、三维和视频案例。",
+    "分别转述各原作者给出的提示次数、耗时和费用，并标明未独立核验。",
+    "用四个区分解释 one-shot：人的初始指令、模型内部多轮执行、外部工具调用、初版之后的迭代。",
+    "作者用 GPT-6 Astra 复刻 Saltline 全流程，并记录部署时遇到的按钮遮挡、窄窗口布局和点击迟滞。"
+  ],
+  "prompt_or_method_notes": "文章没有给出 Fable 5.2 的统一提示词。作者强调，Aiden's Revenge 博文里的约 600 次请求，不能写成作者手动改写了 600 次提示词；那是跨两天的最终用量。",
+  "result": "作者转述的数字包括：Lex 称睡前任务后出现 12 关版本；Peter Yang 称最初三条提示做出可玩卡丁车，随后又打磨漂移、道具和多人；SAPPER 作者称空项目、一条提示、约半小时；Fenlight 作者称约一小时、一次提示；Felix 的 Saltline 约 8 小时、约 550 美元、约 270 万输出和 4.45 亿输入 token。Riley Brown 一侧，作者转述 13 个镜头，以及 Brown 所称租用 10 块 GPU、52 分钟完成 4K、成本 5.75 美元。",
+  "limitations": "文中耗时、费用和制作流程均为作者自述。作者自己的 Astra 复刻也不是控制变量评测。配图注明来自原作者或当前部署页，不是独立复测。",
+  "how_to_try": "阅读 https://www.bilibili.com/read/cv53865985 。文章给出的体验入口包括 https://saltline.gameai.club ，以及各案例原帖链接。",
+  "who_its_for": "想分清 one-shot 说法、演示和部署差别的读者。",
+  "source_notes": "依据专栏正文中的案例转述、限定说明和作者自己的复刻记录。未逐一打开全部原帖核验数字。",
+  "sources": [
+    "https://www.bilibili.com/read/cv53865985"
+  ],
+  "unknowns": [
+    "作者复刻 Saltline 时的具体提示和费用。",
+    "各原案例是否仍与文章转述一致。",
+    "Brown 案例中的 GPU 数量和渲染费用未经本文核验。"
+  ],
+  "detail_level": "high"
+}

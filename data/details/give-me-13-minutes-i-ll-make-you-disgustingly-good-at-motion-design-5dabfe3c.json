@@ -1,0 +1,43 @@
+{
+  "slug": "give-me-13-minutes-i-ll-make-you-disgustingly-good-at-motion-design-5dabfe3c",
+  "title": "Chase AI 用 Fable 5.2 把同一场景做成 JavaScript、Three.js 和 Blender 三档",
+  "dek": "作者称同一场景做了三遍：643 行纯 JavaScript、Three.js 和 Blender。不用图像或视频生成模型，只写代码。Blender 镜头后来租了 8 张 GPU，29 分钟花了 295 点额度。",
+  "overview": "Chase AI 在 2026 年 11 月 30 日发布约 12 分 57 秒的视频，标题承诺用十三分钟讲动态设计。说明写他用 Fable 5.2 把同一场景做成三种做法：643 行纯 JavaScript、Three.js 和 Blender；没有 AI 图像生成器，也没有 AI 视频生成器，只有代码。视频拆动态设计的三个层级、各自何时使用，以及让三者都能工作的流程：参考、分镜，然后带检查的构建。硬件部分，说明写 Blender 镜头若在他的 RTX 5090 上渲染会超过两小时；他通过 Higgsfield MCP 租了 8 张 GPU，29 分钟完成，花费 295 credits。作者的结论是层级不如流程重要，流程对了，其余交给 Fable。章节对应三个层级和收尾。说明附开源动画技能仓库和 Blender skills 仓库链接。本次没有看完三个层级的成片对比。",
+  "background": "视频同时推广 Higgsfield 和作者的 Claude Code 课程。作者把硬件瓶颈单独提出来，说明代码动画的上限有时卡在渲染，而不是提示。",
+  "what_was_built": "同一场景的三种代码实现，以及一段关于租用 GPU 渲染 Blender 镜头的说明。成片内容要以视频画面为准，文字没有描述场景主题。",
+  "tools_and_models": [
+    "Claude Fable 5.2，在 Claude Code 中使用",
+    "纯 JavaScript，说明写 643 行",
+    "Three.js",
+    "Blender",
+    "Higgsfield MCP，用于租用 8 张 GPU",
+    "作者本地显卡说明为 RTX 5090"
+  ],
+  "process_steps": [
+    "说明给出的通用流程是：先找参考，再做分镜，再构建并加入检查。",
+    "第一档用纯 JavaScript 做场景。",
+    "第二档改用 Three.js。",
+    "第三档改用 Blender。",
+    "Blender 渲染改到租用的 8 张 GPU 上，说明写 29 分钟、295 credits。"
+  ],
+  "prompt_or_method_notes": "说明强调不用图像或视频生成模型。具体提示、三档各自的提示是否相同，文字没有贴出。295 credits 是 Higgsfield 点数，不是美元账单。",
+  "result": "公开结果是教学视频和作者给出的行数、渲染时间和点数。",
+  "limitations": "没有看完成片就不能比较三档画质。本地两小时是作者估计。费用没有换算成美元。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=uoRNXp77Vwc 。说明中的开源技能见 https://github.com/ctskool/chase-animations 和 https://github.com/EL4CTEO/blender-skills 。",
+  "who_its_for": "想在代码动态图形里按复杂度选 JavaScript、Three.js 或 Blender 的人。",
+  "source_notes": "依据 2026-12-21 打开的视频说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=uoRNXp77Vwc",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "场景主题和三条提示原文。",
+    "三档成片的实际完成度。",
+    "295 credits 对应的美元价格。",
+    "作者是否手工改过代码。"
+  ],
+  "detail_level": "medium"
+}

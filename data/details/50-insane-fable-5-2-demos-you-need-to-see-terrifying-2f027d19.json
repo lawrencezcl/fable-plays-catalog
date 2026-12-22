@@ -1,0 +1,35 @@
+{
+  "slug": "50-insane-fable-5-2-demos-you-need-to-see-terrifying-2f027d19",
+  "title": "五十个公开演示的导览：从射击游戏、代码影片到机器人和科学条目",
+  "dek": "AI Samson 发布约 21 分钟视频，按编号走过 50 个 Fable 5.2 相关例子，并写自己拿它和 Opus 5.5 做了对照。价格被写成每百万输入 token 8 美元、每百万输出 token 40 美元。",
+  "overview": "视频时长 1288 秒，查阅时播放约 6.7 万。简介写 Fable 5.2 于 11 月 9 日发布，人们已经用它做完整第一人称射击、用代码做完整动画电影，以及设计一次就能工作的装置。简介还转述 Anthropic 的说法：它解决了两个关于黑洞的开放问题，并在 30 小时内帮助以计算机可检查的形式证明费马大定理。作者提供视频中全部提示的免费下载页。",
+  "background": "这是合集导览，不是单一作品。中间有 Artlist Academy 赞助段落。章节从工程师做的第一人称射击开始，经过游戏资产、船只物理、GTA 风格开放世界、虚幻赛车、边玩边生成的开放世界、篮球模拟和战争机器仿作，再进入代码视频、讲解动画、Blender 恐龙片，以及 GPT Astra 与 Fable 5.2 的三维模型对照。",
+  "what_was_built": "一条把五十个公开例子串起来的视频。后半还包括作者自己的一次提示电商网站、一次提示动态图形系列、导演短片、产品图、浏览器物理、公寓数字孪生、完整操作系统、家用语音中枢、扬声器、掌上电子宠物、可制造电路板、三维打印外壳、基因治疗相关的蛋白质折叠、更便宜的药物研发、控制实体机器人，以及黑洞和量子引力方法局限等科学条目。",
+  "tools_and_models": "Claude Fable 5.2。对照提到 Opus 5.5。部分例子涉及 Unreal Engine、Blender 和机器人硬件，具体以各原作为准。",
+  "process_steps": [
+    "按编号展示五十个公开例子。",
+    "说明定价和 fast mode。",
+    "做 Opus 5.5 与 Fable 5.2 的动画成本对照。",
+    "展示作者自己的一次提示网站和动态图形测试。",
+    "插入赞助内容。",
+    "继续展示影片、产品图、物理、操作系统、硬件和机器人例子。",
+    "转到安全、对齐和两项科学结果。",
+    "给出总结。"
+  ],
+  "prompt_or_method_notes": "简介说提示可免费下载，但 YouTube 页面本身没有列出五十条提示。科学条目和定价都是简介中的转述。",
+  "result": "公开页给出完整用例目录。本次没有逐条回到五十个原作核对。",
+  "limitations": "二手合集。标题带有宣传语气。赞助段落和科学说法都需要分开核对。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=rTMZ-O2skv0 。提示下载页写在简介中：https://delightfuldesign.eo.page/fable-5-2 。",
+  "who_its_for": "想先按目录浏览 Fable 5.2 发布初期公开演示的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=rTMZ-O2skv0",
+    "https://delightfuldesign.eo.page/fable-5-2"
+  ],
+  "unknowns": [
+    "五十个原作的各自来源链接",
+    "作者自己测试的提示和费用",
+    "科学条目是否与官方原文一致"
+  ],
+  "detail_level": "source-read"
+}

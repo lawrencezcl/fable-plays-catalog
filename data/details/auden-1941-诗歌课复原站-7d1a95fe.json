@@ -1,0 +1,43 @@
+{
+  "slug": "auden-1941-诗歌课复原站-7d1a95fe",
+  "title": "Fate and the Individual：复原 Auden 1941 年诗歌课的网站",
+  "dek": "线上站点标题是 Fate and the Individual，副题是 Auden’s course of 1941，导航有 The class、The works、The shelf、About。Ethan Mollick 的推文把这个站写成 Fable 对 Auden 课程的重建。",
+  "overview": "目录来源是 https://auden-english-135.netlify.app/ 和 Mollick 的推文。打开站点能确认标题、课程年份和四个导航项。站点首页摘录很短，没有展开 35 部作品的正文。更完整的制作叙述出现在 Mollick 后来的文章里，但本条的直接来源是站点和推文。",
+  "background": "推文把这件事写成 Fable 重建了 Auden 1941 年的课。Mollick 称模型逐行阅读互联网档案馆里的书，靠反复的全文检索来完成阅读。站点本身的可见文字没有重复这些制作细节。",
+  "what_was_built": "一个公开网站，用来呈现这门课。可见结构是课程、作品、书架和关于页。本次没有逐页读完 35 部作品的注释。",
+  "tools_and_models": [
+    "推文中的 Fable",
+    "互联网档案馆文本，见推文所述阅读方式",
+    "Netlify 上的静态站"
+  ],
+  "process_steps": [
+    "公开站点提供课程入口。",
+    "Mollick 的推文说明这是 Fable 的重建，并描述了反复检索全书的阅读方式。",
+    "推文和站点都没有给出完整提示。"
+  ],
+  "prompt_or_method_notes": "推文强调的方法是让模型通过反复全文检索来读完一本无法一次吞下的书。具体检索提示未公开。",
+  "result": "网站可以打开。推文把它当作 Fable 能力的一个例子。本次没有核对站点内容与原始课程材料是否一致。",
+  "limitations": "站点首页信息很少。制作细节主要来自推文，不是站点自己的说明。没有费用和耗时。",
+  "how_to_try": "打开 https://auden-english-135.netlify.app/ 。推文地址是 https://x.com/emollick/status/2121641417483169934 。",
+  "who_its_for": "想看一门历史文学课如何被做成可浏览网站的读者。",
+  "source_notes": "依据打开的站点标题与导航，以及公开推文接口返回的文本。高清截图拍的是课程站。",
+  "sources": [
+    {
+      "url": "https://auden-english-135.netlify.app/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://x.com/emollick/status/2121641417483169934",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "站点全部 35 部作品页的内容。",
+    "提示原文。",
+    "制作耗时。",
+    "是否有人工改稿。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "model-configuration-select-fable-5-2-and-set-effort-335c560a",
+  "title": "Claude Code 模型配置：如何切到 Fable 5.2 并设定 effort",
+  "dek": "官方文档写明 Fable 5.2 不是任何套餐的默认模型，需要显式选择；effort 可用 /effort 保存或只作用于当前会话，Ultracode 是工作流开关而不是模型档位。",
+  "overview": "这篇文档是 Claude Code 的模型配置说明。它规定如何选择模型、如何解析 fable 别名、如何设置 effort，以及组织如何限制可选模型和最高 effort。对 Fable 5.2 来说，文档把“选模型”和“设努力档”写成两条独立路径：先确认 Claude Code 版本不低于 v2.1.321，再用 /model fable 或 claude --model fable 选中模型，再用 /effort 调整推理强度。文档不报告某次编码任务的结果，只给出可执行命令、版本门槛和默认值。",
+  "background": "文档把 Claude Fable 模型描述为 Claude Code 中能力最强的一档，适合超出单次会话的任务：能维持较长的自主会话、先调查再行动，并且比更小模型更常核对自己的工作。文档同时写明，任何套餐或提供商都不会把 Fable 设成账户默认，必须手动选择。它还把 Fable 使用和用量额度分开：视套餐和席位而定，Fable 可能改走 usage credits，而不是消耗套餐内额度。",
+  "what_was_built": "这不是一次具体作品，而是官方操作说明。页面覆盖可用模型、别名、Fable 选择、用量额度提示、模型切换优先级、恢复会话时用哪个模型、组织限制、effort 档位、Ultracode、ultrathink，以及查询当前模型。与本条目直接相关的是：Fable 5.2 的选择方式、版本要求、默认 effort 为 medium，以及 /effort 与 Ultracode 的区别。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2",
+    "Claude Fable 5.1 / Fable 5（文档对比选择方式）",
+    "Claude Opus 5.5、Sonnet 5.5、Haiku 5.5（别名解析对照）",
+    "/model、/effort、--model、--effort",
+    "CLAUDE_CODE_EFFORT_LEVEL、ANTHROPIC_DEFAULT_FABLE_MODEL、ANTHROPIC_MODEL"
+  ],
+  "process_steps": [
+    "确认 Claude Code 版本不低于 v2.1.321；若请求 Fable 5.2 失败，文档指向模型不受支持的错误说明，并建议运行 claude update。",
+    "在普通会话中运行 /model fable，或用 claude --model fable 启动。文档写明：除非设置了 ANTHROPIC_DEFAULT_FABLE_MODEL，fable 别名在 Claude apps gateway 会话中解析为 Fable 5，其他地方解析为 Fable 5.2。",
+    "若走 Claude apps gateway，改用 /model claude-fable-5-2；网关若未配置该模型会拒绝请求。",
+    "需要只改当前会话、不改默认模型时，先运行不带参数的 /model 打开选择器，再在目标模型那一行按 s。直接输入 /model <name> 的行为与按 Enter 相同，会保存为新会话默认。",
+    "查看 effort：Fable 模型支持 low、medium、high、xhigh、max。Fable 5.2 的默认 effort 是 medium。",
+    "设置 effort：运行 /effort 打开滑条，或直接写档位名；/effort auto 清除当前模型已保存的档位。Enter 或写出档位名会把该档存成该模型默认；在滑条或 /model 选择器里按 s 只作用于本会话，这一步需要 v2.1.257 或更高。",
+    "用 /effort status 查看当前档。文档举例：Effort level: auto 表示没有向模型发送档位。",
+    "若要打开动态工作流编排，使用 /effort ultracode 或滑条里的 Ultracode 开关。文档写明 Ultracode 不是模型 effort 档；用 /effort 或 ultracode 设置开关它，不会改变当前 effort。--effort ultracode 会打开它并把档位设为 xhigh。",
+    "会话切到 Fable 后，若出现用量额度确认框，可继续使用 usage credits，或改回默认模型。"
+  ],
+  "prompt_or_method_notes": "文档建议对 Fable：描述想要的结果而不是逐步指令；把含糊问题交给它，例如根因调查、故障排查和架构决策；通常不必反复提醒它去测试或检查；可以把平时会拆开的较大任务整块交给它。文档没有给出某条具体产品提示词。effort 解析顺序写为：环境变量 CLAUDE_CODE_EFFORT_LEVEL 最先，其次是会话中选择的档位，再次是启动时的 --effort，再次是设置文件，最后才是模型默认。",
+  "result": "读者按文档操作后，应能在合格版本的 Claude Code 中显式选中 Fable 5.2，并把 effort 设为该模型支持的档位。文档没有给出选模或调档之后某次重构、游戏或网站的实测结果。",
+  "limitations": "文档是持续更新的产品说明，没有独立实验。它写明 Fable 5.2 需要 v2.1.321 或更高，且可能因安全分类器触发自动回退，常见于网络安全和生物相关请求。组织可用 availableModels、maxEffortLevel 或角色上限限制可选模型和最高档。用户设置文件中的顶层 effortLevel，对 Fable 5.2 等较新模型会被忽略。max 除非通过环境变量设置，否则只作用于当前会话。Ultracode 在关闭工作流或模型不支持 xhigh 时不可用。",
+  "how_to_try": "打开 https://code.claude.com/docs/en/model-config ，按 “Work with Fable” 和 “Adjust effort level” 两节操作。交互会话里先 /model fable，再 /effort，最后用 /effort status 核对。",
+  "who_its_for": "已经在用 Claude Code、准备把会话切到 Fable 5.2 的开发者；需要区分默认模型、用量额度和 effort 的人；以及要给组织设置模型白名单或 effort 上限的管理员。",
+  "source_notes": "全文依据 2026-12-21 查阅的 Claude Code 英文文档及其 markdown 版本。页面日期按查阅日记，因为这是持续更新的文档。本文用自己的话概括命令和门槛，没有整页照录。",
+  "sources": [
+    "https://code.claude.com/docs/en/model-config",
+    "https://code.claude.com/docs/en/model-config.md"
+  ],
+  "unknowns": [
+    "文档没有给出某个账户实际看到的 Fable 价格或额度数字。",
+    "文档没有演示一次完整编码任务在各 effort 档下的结果。",
+    "第三方提供商上 Fable 5.2 的具体模型 ID 未在本页逐一列出。"
+  ],
+  "detail_level": "high"
+}

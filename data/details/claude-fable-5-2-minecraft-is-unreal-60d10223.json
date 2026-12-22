@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-minecraft-is-unreal-60d10223",
+  "title": "SlashTest 用 High 档 Fable 5.2 做 Minecraft 枪械和灾害模组",
+  "dek": "作者让 High 档的 Fable 5.2 先做九把枪的模组，再做龙卷风、海啸、洪水和天气雷达。简介给出两个模组名称、游戏版本和加载器，并把值不值这个价格留给结论段。",
+  "overview": "视频《Claude Fable 5.2 + Minecraft Is UNREAL...》由 SlashTest 发布。简介说，他把 High 档的 Claude Fable 5.2 推到极限：先做完整枪械模组，再做自然灾害模组。九把枪带第一人称换弹、检视、卡壳和不同弹药；之后是楔形龙卷风、三州龙卷风、多涡旋龙卷风、最大量级海啸、洪水、乳状云和天气雷达。作者问新模型是否对得起价格，并请观众给枪械动画打分。抓取时片长 957 秒，约 8237 次观看，发布日期为 2026-11-11。",
+  "background": "章节从介绍、High 档、枪械第一版和修改，讲到霰弹枪对末影龙和监守者，再展示轻机枪、狙击枪、加特林和火箭筒，然后进入天气模组的各种灾害，最后是结论。",
+  "what_was_built": "简介列出两个模组：Fable Arsenal，用于 Minecraft 1.21.1 NeoForge；Fable Disasters，用于 Minecraft 26.3 NeoForge。两者都写明用 Claude Fable 5.2 High 做成。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、High 档、Minecraft 和 NeoForge。没有写明使用哪个代理客户端。",
+  "process_steps": [
+    "把模型设在 High 档。",
+    "先做枪械模组第一版，再做修改。",
+    "分别展示霰弹枪、轻机枪、狙击枪、加特林和火箭筒。",
+    "再做天气模组，并依次展示多种龙卷风、海啸、洪水、乳状云和雷达。",
+    "最后给出是否值得的结论，简介没有把结论写进文字。"
+  ],
+  "prompt_or_method_notes": "简介没有公开提示词。它写明先有第一版，再有修改，说明过程不是只展示一次生成。",
+  "result": "公开结果是两个具名模组和一条演示视频。作者没有在简介里给出评分、耗时或下载地址。",
+  "limitations": "字幕抓取为 0 字。没有安装模组。结论段内容要看视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=JQUpCbcqbk0 。公开简介没有提供模组下载链接。",
+  "who_its_for": "适合想看 High 档 Fable 5.2 连续做两类 Minecraft 模组的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿转述了模组名称、版本和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=JQUpCbcqbk0"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "两款模组的下载地址。",
+    "制作耗时、费用和作者最终评分。",
+    "本次没有安装模组，也没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "alum-builder-ce572a11",
+  "title": "Alum builder：做一个明矾晶体的教学小游戏",
+  "dek": "Hacker News 标题把这个结晶教学游戏写成用 Fable 5.2 做成。可玩页提供英、波、德、法四种语言，页面脚本显示目标是按规则摆出硫酸铝钾晶体，并检查是否做对。",
+  "overview": "Hacker News 提交标题是《Show HN: Educational crystallography game built with Fable 5.2》，链接到 https://alum-builder.pages.dev/ ，提交者 adamkurkiewicz，抓取时 1 分，没有正文评论。打开游戏页，标题是 Alum builder – make your own crystal，可切换 English、Polski、Deutsch 和 Français。页面本身几乎是全屏画布加脚本，普通文本抓取几乎读不到说明书，但页面脚本里能看到面向化学学习者的说明：化合物是硫酸铝钾，也就是明矾，化学式写作 KAl(SO₄)₂·12H₂O，属于 α-alum 型，立方晶系，并给出空间群、晶胞参数和「这个方块就是一个晶胞」。",
+  "background": "脚本里还有检查结果文案：做对时会提示你做出了明矾，并指向真实晶体；做错时会说这是另一种晶体、不是明矾，或者到处都是交叉但结构不对。还有「检查我的晶体」，以及改动之后需要重新检查的提示。",
+  "what_was_built": "公开作品是一个在浏览器里摆放和检查晶体结构的教学游戏。四种语言界面都在。HN 标题把制作归到 Fable 5.2，游戏页本身这次没有再写出模型名。",
+  "tools_and_models": "HN 标题点名 Fable 5.2。游戏页能确认的是浏览器三维或画布交互，以及多语言文案。具体渲染库名称这次没有从页面标题区读到。",
+  "process_steps": [
+    "打开游戏并选择语言。",
+    "按页面规则放置原子或结构部件。",
+    "用检查功能判断当前结构是不是明矾。",
+    "若之后又改动，需要重新检查。"
+  ],
+  "prompt_or_method_notes": "公开来源没有提示词或制作记录。HN 只有标题，没有作者长文。",
+  "result": "能确认的是游戏可以打开，并且教学目标是做出并检查明矾晶胞。不能从现有文字还原 Fable 5.2 的具体用法。",
+  "limitations": "游戏说明主要埋在脚本里，本次没有把完整教程逐步玩完。HN 没有补充过程。模型归因目前主要来自提交标题。",
+  "how_to_try": "打开 https://alum-builder.pages.dev/ ，选择语言后开始摆放并检查。讨论入口是 https://news.ycombinator.com/item?id=50444369 。",
+  "who_its_for": "适合想找一个浏览器里的结晶教学小游戏，并核对其公开来源如何标注模型的读者。",
+  "source_notes": "主来源是游戏页和 HN 提交。详稿只写页面脚本里能核对到的化合物说明和检查结果，没有编造完整关卡流程。",
+  "sources": [
+    "https://alum-builder.pages.dev/",
+    "https://news.ycombinator.com/item?id=50444369"
+  ],
+  "unknowns": [
+    "完整操作教程和关卡步骤。",
+    "作者如何使用 Fable 5.2，除 HN 标题外没有制作说明。",
+    "使用的渲染库。",
+    "本次没有把游戏玩到检查通过。"
+  ],
+  "detail_level": "thin-source"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "20-wild-things-people-built-with-claude-fable-5-2-47dfb0e2",
+  "title": "按点赞排出的 20 件作品：从板球滑条到 Saltline",
+  "dek": "视频简介写作者浏览了 X 上大约 190 位创作者，按点赞排出 20 件作品，每位创作者只取一件。时间、费用和提示都是原作者自己的说法。第一名是 Saltline 第一人称射击，第二名是用 10 块租用 GPU 渲染的 Blender 房间短片。",
+  "overview": "YouTube 视频标题是《20 Wild Things People Built With Claude Fable 5.2》，作者 Code Bear，时长 621 秒。简介开头还写：发布后一天内，人们做出三句话的可玩 FPS、4K Blender 影片、整个地球的体素副本等。",
+  "background": "20 件作品从板球年龄滑条、巴赫众赞歌基准，一直排到伊斯坦布尔代码城市、船、Blender 房间片和 Saltline。中间还有 Fable 对 Opus 的汽车差速器和玻璃泳池对照、冰雪大教堂对照、达芬奇笔记三维化、Mirror Earth、芝诺悖论影片等。",
+  "what_was_built": "这是一条按热度排序的汇编，不是作者自己做的新游戏。简介为每件作品给出原帖链接。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "部分条目中的 Opus 对照",
+    "简介提到的 Blender 与租用 GPU"
+  ],
+  "process_steps": [
+    "作者查看约 190 位创作者的公开作品。",
+    "只保留作品，每位创作者一件，再按点赞排序。",
+    "按倒序逐件介绍，最后问哪一件最好。"
+  ],
+  "prompt_or_method_notes": "简介声明创作者的数字未经本视频改写。点赞排序不等于能力排序。",
+  "result": "简介没有公布作者心中的最终赢家。",
+  "limitations": "没有字幕。本次没有逐条打开 20 个原帖。汇编不能代替原作者说明。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=TGvmLGenH6E 。核对某一件作品时应打开简介里的原帖。",
+  "who_its_for": "想先看到发布初期高传播作品名单的读者。",
+  "source_notes": "依据公开视频标题、简介、章节和作品链接列表。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=TGvmLGenH6E",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者对每件作品的具体评语。",
+    "190 位创作者如何筛选。",
+    "各原帖里的提示和费用是否都被视频如实转述。"
+  ],
+  "detail_level": "medium"
+}

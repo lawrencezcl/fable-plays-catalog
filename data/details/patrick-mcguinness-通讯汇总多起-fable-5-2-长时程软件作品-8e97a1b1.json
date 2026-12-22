@@ -1,0 +1,31 @@
+{
+  "slug": "patrick-mcguinness-通讯汇总多起-fable-5-2-长时程软件作品-8e97a1b1",
+  "title": "Patrick McGuinness：通讯汇总多起 Fable 5.2 长时程软件和科研说法",
+  "dek": "这篇 2026 年 11 月 12 日的通讯把 Fable 5.2 写成适合长时间自主工作的模型，并汇总开发者博客和早期测试里的软件、硬件和科研案例。文中的时长、token 和费用是通讯转述，本次没有逐项回到原始出处核对。",
+  "overview": "文章标题是 Fable 5.2 Advances the Frontier，作者 Patrick McGuinness。文章先复述发布信息和一组基准数字，再按软件、科研、视觉和定价分段。",
+  "background": "作者写 Fable 5.2 与限制用途的 Mythos 5.2 一起发布。文章引用 Matt Berman 的说法：Fable 能接下很大、很含糊的任务并自己执行。作者还写，早期用户称它更适合短提示加一两条硬约束，而不是逐步说明书。",
+  "what_was_built": "通讯转述的软件例子包括：浏览器里的 Excel 克隆，约 50 小时，80 亿缓存输入 token 和 1500 万输出 token，等价 API 费用 11700 美元；Safelight，一个功能完整的 Photoshop 克隆；多人派对游戏 Tumble Beans，71 小时，超过 90 亿 token，约 13000 美元，10 关三维派对游戏；基于 Unreal 的战争机器式射击克隆，跑了几天，120 亿 token，约 15000 美元；8 天、1000 个代理做出的操作系统原型；一次会话做出的形式化验证虚拟机监视器，带 3500 多条机器检查证明；Every 测试者做的视频剪辑应用。",
+  "tools_and_models": "文章点名 Fable 5.2、Mythos 5.2、Opus 5.5、GPT-6 Astra 和 Gemini 4 Carbon。定价写成每百万输入 token 8 美元、输出 40 美元。",
+  "process_steps": [
+    "作者汇总发布说明和基准数字。",
+    "作者转述多起长时程软件作品，并写出通讯里的时长和费用。",
+    "作者转述费马大定理形式化、量子引力计算和 Mythos 对基因治疗衣壳结构的预测。",
+    "作者转述 Blender 房屋渲染、动画短片、可打印承重塔和三台设备设计。",
+    "作者建议用 effort 档位控制推理深度，并只把最难的任务交给这个模型。"
+  ],
+  "prompt_or_method_notes": "文章写：think less 或立刻作答这类提示已被弃用，因为模型在中档及以上会忽略它们。低到中档可以补上 Finish the whole task 这类完成指令。这些是通讯里的用法说明。",
+  "result": "这是一篇汇总，不是作者自己完成上述作品的实验记录。文章结论是软件定制会更容易，科研进展可能更重要。",
+  "limitations": "费用和 token 是通讯转述。部分基准写法在文章里前后不完全一致，例如图注出现 GPT-5 Astra。本次没有打开文中链接的原始帖。科研段落只作高层次记录。",
+  "how_to_try": "阅读 https://patmcguinness.substack.com/p/fable-52-advances-the-frontier 。文中作品需要各自回到原始作者页面核对。",
+  "who_its_for": "适合想一次看到通讯列出了哪些长时程案例、以及作者如何谈价格的人。",
+  "source_notes": "事实来自重新打开的通讯正文。没有粘贴长段原文。",
+  "sources": [
+    "https://patmcguinness.substack.com/p/fable-52-advances-the-frontier"
+  ],
+  "unknowns": [
+    "各案例的原始帖和账单本次没有逐条打开。",
+    "通讯中的费用是否等于订阅内实际支出，文章写成 API 等价费用。",
+    "部分科研结果只有通讯转述，没有在本文核对预印本。"
+  ],
+  "detail_level": "source-read"
+}

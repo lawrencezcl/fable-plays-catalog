@@ -1,0 +1,39 @@
+{
+  "slug": "choir-practice-c9dba24a",
+  "title": "Choir practice：仓库描述写由 Fable 5.2 做成的合唱练习站",
+  "dek": "GitHub 描述写这是给合唱队员用的练习站：能听每个声部、自己混音、把音乐放慢、循环某一段，并让高亮跟着印刷谱走；描述写 Built with Claude Fable 5.2。README 正文没有出现 Fable。",
+  "overview": "仓库 Corstiaan/choir-practise 的 README 把项目写成静态练习站。每首歌播放全部声部，每位歌手可以混合声部，并按印刷谱逐行跟随移动的高亮。目录分成 site/ 和 tools/：前者是可上传的网站，后者把 MuseScore 文件和乐谱 PDF 做成一首歌。",
+  "background": "网站显示印刷谱，所以 README 提醒只给持有授权乐谱的歌手使用，并给出 Apache 密码保护的做法。页面本身已要求搜索引擎不要收录。站点没有服务端代码，也可以直接双击 site/index.html 打开。可用 index.html?song=rudolph 打开某一首。",
+  "what_was_built": "歌手可以播放、暂停、停止、按小节步进；每个声部可调音量、静音、独奏，并有节拍轨；三种预设对应“我唱”：全体、自己的声部更大、去掉自己的声部。速度可在 40% 到 130% 之间变化而不改音高。循环可以在时间轴上拖选、输入小节号，或循环当前行。还有一小节预备拍和可选的节拍器。",
+  "tools_and_models": [
+    "仓库描述中的 Claude Fable 5.2",
+    "静态网站",
+    "MuseScore 文件与乐谱 PDF",
+    "构建脚本 tools/"
+  ],
+  "process_steps": [
+    "仓库描述声称用 Fable 5.2 做成。",
+    "README 没有写出提示或会话。",
+    "制谱的人用 tools/ 把 MuseScore 文件和 PDF 做成歌曲。",
+    "把 site/ 上传到任意静态主机即可。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从练习功能反推模型如何对齐乐谱和高亮。",
+  "result": "公开结果是可静态部署的练习站和构建流水线。本次没有上传乐谱实际练习。",
+  "limitations": "制作过程空白。乐谱版权要求由使用者自己保证。本次没有审查构建脚本。",
+  "how_to_try": "打开 https://github.com/Corstiaan/choir-practise ，按 README 在本地打开 site/index.html，或上传到静态主机。",
+  "who_its_for": "需要按声部练习合唱、并且自己持有乐谱授权的歌手和指挥。",
+  "source_notes": "依据 GitHub 描述和 README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/Corstiaan/choir-practise",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 具体写了哪些部分。",
+    "提示和耗时。",
+    "目前仓库里带了哪些示范曲目。"
+  ],
+  "detail_level": "medium"
+}

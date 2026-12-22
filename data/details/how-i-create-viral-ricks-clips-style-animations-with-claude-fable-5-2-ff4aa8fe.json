@@ -1,0 +1,39 @@
+{
+  "slug": "how-i-create-viral-ricks-clips-style-animations-with-claude-fable-5-2-ff4aa8fe",
+  "title": "AI Maskman：用 Fable 5.2、技能和总提示做动画短片流程",
+  "dek": "作者把流程写成从选题、故事、角色、动画、配音到成片，并加上缩略图、标题和 SEO 描述。技能和总提示放在他的社区链接里。",
+  "overview": "说明列出学习点：安装自定义 Claude Skill，使用免费总提示，生成 10 个动画点子，把点子变成剧本和分镜，做一致的角色和背景，用 ElevenLabs 配音，做成电影感 YouTube Shorts，并生成包装材料。",
+  "background": "作者同时推销一对一辅导、代运营和无脸频道服务。流程文字被说明自己写成 Step 列表，本次抓到的说明在第三步附近截断。",
+  "what_was_built": "一套面向无脸动画频道的工作流讲解。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "自定义 Claude Skill",
+    "总提示",
+    "ElevenLabs"
+  ],
+  "process_steps": [
+    "打开 Fable 5.2 并上传自定义技能。",
+    "加入总提示。",
+    "让模型建议动画视频点子。",
+    "后续步骤在公开说明截断处之后，要以视频为准。"
+  ],
+  "prompt_or_method_notes": "总提示未在说明里全文给出。",
+  "result": "公开结果是教程和资源领取入口。",
+  "limitations": "说明不完整，也没有字幕。",
+  "how_to_try": "https://www.youtube.com/watch?v=I7vso2R-oU0",
+  "who_its_for": "做无脸动画频道、想看技能加总提示流程的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=I7vso2R-oU0",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "完整步骤。",
+    "成片工具链。",
+    "费用。"
+  ],
+  "detail_level": "medium"
+}

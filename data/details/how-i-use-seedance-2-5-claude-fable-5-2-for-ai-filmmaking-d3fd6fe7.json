@@ -1,0 +1,37 @@
+{
+  "slug": "how-i-use-seedance-2-5-claude-fable-5-2-for-ai-filmmaking-d3fd6fe7",
+  "title": "Dan Kieft 的 AI 制片法：先用 Fable 5.2 和 Three.js 做场面调度，再交给 Seedance 2.5",
+  "dek": "Dan Kieft 在 2026-11-29 发布约 17 分钟教程，说明如何用 Claude Fable 5.2 做 Three.js 场面预演，再把这些参考送进 AI 视频模型，并比较 Seedance 2.5 与 Kling 4.0 的 4K 结果。",
+  "overview": "视频标题为 How I Use Seedance 2.5 & Claude Fable 5.2 For AI Filmmaking，频道 Dan Kieft，分类 Education，时长 1043 秒。简介写：他会讲自己如何用 Claude 和 Three.js 做 block out 场面，作为 AI 视频生成器的参考，并展示自己在项目里使用 Claude 的两种方法。页面章节把后半段留给 Seedance 2.5 的 4K 效果，以及和 Kling 4.0 的对照。",
+  "background": "作者把这条片子定位成 AI filmmaking 教程，同时在简介里放了 Higgsfield 折扣链接和自己的社群。关键词覆盖 seedance、claude fable 5.2、higgsfield 等。",
+  "what_was_built": "一条教学方法视频，而不是单独开源的短片工程。章节显示内容包括：为何用 Three.js、在 Claude 里搭场景、五条实践提示、片头怎么做、Seedance 2.5 的 4K，以及和 Kling 4.0 的 4K 比较。",
+  "tools_and_models": "简介和关键词点名 Claude Fable 5.2、Three.js、Seedance 2.5、Kling 4.0。简介还出现 Higgsfield。没有在页面文字里写出 Three.js 场景的完整代码仓库。",
+  "process_steps": [
+    "先说明这支教程要学什么。",
+    "解释为什么用 Three.js 做场面预演。",
+    "在 Claude 里搭建场景。",
+    "提示一：不要生成过于精细的 3D 块面。",
+    "提示二：先在 Claude 里把基础搭起来。",
+    "提示三：不要一次生成 30 秒镜头。",
+    "提示四：先用 480p 生成。",
+    "提示五：换一个角度重做同一场面。",
+    "展示片头是怎么做的。",
+    "看 Seedance 2.5 的 4K 结果，再和 Kling 4.0 的 4K 比较。"
+  ],
+  "prompt_or_method_notes": "页面只给出章节级方法，没有贴出完整提示词。作者说会把提示词放到免费社群。本次没有进入该社群核对。",
+  "result": "公开结果是一条可观看的教程。查阅时播放约 10.9 万。页面没有给出成片工程或逐镜头费用表。",
+  "limitations": "本文依据标题、简介和章节，没有把 17 分钟成片逐段看完，因此不能补写视频里才出现的具体镜头参数。简介含推广链接。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=OBZT227BVUU 。按章节可先看 Three.js 场面，再看 480p 预生成和换机位重做。",
+  "who_its_for": "想用大模型先做三维调度、再生成 AI 影像的短片作者。",
+  "source_notes": "依据 YouTube 观看页的标题、简介、时长、发布日期和章节。没有观看完整成片。",
+  "sources": [
+    "https://www.youtube.com/watch?v=OBZT227BVUU"
+  ],
+  "unknowns": [
+    "完整提示词",
+    "实际费用和生成次数",
+    "Two methods 在正片中的具体差别",
+    "是否公开了 Three.js 场景文件"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "fable52-auditor-skill-for-claude-code-ba28da73",
+  "title": "fable52-auditor：按 Fable 5.2 提示十点做的离线配置审计技能",
+  "dek": "这是给 Claude Code 和 Claude Desktop 的可安装技能。它按 Anthropic 文档里提示 Fable 5.2 的十点，找出写给旧模型的说明，测量每会话固定上下文重量，并只应用你批准的修改。",
+  "overview": "仓库 verissimodf/fable52-auditor 用葡萄牙语写 README。它针对 CLAUDE.md、AGENTS.md、MEMORY.md、技能、hooks、插件、settings.json 和脚本里那些为旧模型写的「隐形遗产」。审计阶段 100% 离线、只读：Python 3.8+ 标准库，不联网，不需要 API 密钥。支持 Windows、macOS、Linux 和 WSL。",
+  "background": "抓取时仓库 2 星、1 次提交。这不是又一次用 Fable 做游戏，而是围绕 Fable 5.2 提示方式整理配置的工具。",
+  "what_was_built": "可安装技能和离线审计器，审计后生成带图表的交互 HTML 报告。修改需用户批准才应用。Desktop 上传时，内部名称避开 claude、anthropic 等保留词。",
+  "tools_and_models": [
+    "面向 Claude Fable 5.2 的提示规范",
+    "Claude Code",
+    "Claude Desktop",
+    "Python 3.8+"
+  ],
+  "process_steps": [
+    "Claude Code 可用 npx skills add、插件市场，或不依赖 Node 的安装脚本。",
+    "项目级安装可加 --project，装到 ./.claude/skills/fable52-auditor。",
+    "Desktop 需打开代码执行和文件创建，再上传 zip 或 .skill，打开开关并新开对话。",
+    "审计只读；真正改文件发生在用户批准之后。"
+  ],
+  "prompt_or_method_notes": "十点来自公开的 Prompting Claude Fable 5.2 文档。本文不转写那份文档。",
+  "result": "一个可安装、可离线跑的审计技能仓库。",
+  "limitations": "星标和提交都很少。没有独立评测说明它找出问题的准确率。",
+  "how_to_try": "https://github.com/verissimodf/fable52-auditor 。安装命令见 README。",
+  "who_its_for": "已经堆了很多 Claude 配置、准备改用 Fable 5.2 的人。",
+  "source_notes": "依据 2026-12-21 打开的仓库 README。高清截图拍的是 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/verissimodf/fable52-auditor",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者是否用 Fable 写了这个工具。",
+    "实际项目里的审计样例。"
+  ],
+  "detail_level": "medium"
+}

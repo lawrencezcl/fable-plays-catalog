@@ -1,0 +1,31 @@
+{
+  "slug": "what-the-water-keeps-reverse-engineered-three-js-source-of-the-fable-5-2-game-91496781",
+  "title": "What the Water Keeps：把 Fable 5.2 游戏的压缩包还原成可读源码",
+  "dek": "Hacker News 帖和仓库写：一名 15 岁开发者看到 Kevin Ngo 用 Fable 5.2 做的 What the Water Keeps 后，把没有公开仓库和 source map 的压缩生产包还原成可本地运行的模块化项目。这是二次还原，不是原作者仓库。",
+  "overview": "主来源是 Hacker News 帖 50506981，提交者 ftcjnk，链到 github.com/dill-lk/What-the-Water-Keeps。帖子 2 分，有 1 条评论，评论者也是 ftcjnk。评论自称斯里兰卡 15 岁开发者，并给出源码和可玩镜像。",
+  "background": "评论写：原作以压缩生产包发布，没有公开仓库和 source map。作者想查看 WebGL 水面着色器、程序化岛屿和 Web Audio 合成是怎么实现的，于是逆向并重建成干净的本地项目。",
+  "what_was_built": "仓库 README 写：拆出可读模块，把 Three.js 依赖放到本地 vendor/three，恢复着色器、音频、界面样式和 PWA manifest。目录包括 assets、css、fonts、images、js、src、vendor/three、index.html 和 site.webmanifest。README 把原作归给 Kevin Ngo，重建归给 dill-lk，并写明仅供学习、研究和保存。",
+  "tools_and_models": "原作被评论写成用 Fable 5.2 构建。还原项目使用 Three.js。运行需要本地 HTTP 服务器，因为浏览器不允许用 file 协议加载 ES 模块和本地 Three.js 资源。",
+  "process_steps": [
+    "作者看到 Kevin Ngo 发布的 What the Water Keeps。",
+    "作者称原作是压缩生产包，没有公开仓库和 source map。",
+    "作者称把运行时拆成 src 和 js 下的可读模块。",
+    "作者称恢复了着色器、音频、界面和 PWA manifest，并给出可玩镜像。"
+  ],
+  "prompt_or_method_notes": "这不是原作提示词记录。仓库没有说明 Kevin Ngo 当时用了什么提示。重建步骤是作者自己的说明，本次没有逐步核对还原是否与原作逐像素一致。",
+  "result": "公开结果是一份可克隆的重建源码，以及 HN 评论里的可玩镜像地址。原作地址在 README 中写出。",
+  "limitations": "HN 帖互动很少。还原质量没有独立核验。README 里的克隆地址写成截断的 github.com，实际仓库是 dill-lk/What-the-Water-Keeps。",
+  "how_to_try": "阅读 https://news.ycombinator.com/item?id=50506981 和 https://github.com/dill-lk/What-the-Water-Keeps 。评论给出的镜像是 https://echoes-beneath-the-tide.vercel.app/ 。",
+  "who_its_for": "适合想阅读这份被还原出来的浏览器游戏源码，并分清原作与二次重建的人。",
+  "source_notes": "事实来自重新打开的 HN 帖、评论和仓库 README。",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50506981",
+    "https://github.com/dill-lk/What-the-Water-Keeps"
+  ],
+  "unknowns": [
+    "原作提示词和制作时长没有出现在这些来源里。",
+    "还原是否完整覆盖原作全部逻辑，来源只做了作者声明。",
+    "本次没有本地运行重建项目。"
+  ],
+  "detail_level": "source-read"
+}

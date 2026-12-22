@@ -1,0 +1,36 @@
+{
+  "slug": "i-rebuilt-bible-shorts-1-2m-month-bible-tiktok-with-claude-fable-5-2-and-you-can-80aeefd1",
+  "title": "Buildercult 用 Fable 5.2 重做可对话的圣经短片应用",
+  "dek": "视频简介写作者用 Claude Fable 5.2 重做 Bible Shorts：故事围着观众转，牧师 Eli 可以被暂停并口头回答。作者称做成真正的原生 iPhone 应用，用时 44 分钟。",
+  "overview": "Buildercult 的视频把 Bible Shorts 说成上线四个月、一名开发者、月收入约 120 万美元的应用，数字来自 AppMonkey 估计。作者的重做版把圣经故事做成短片，并加入可对话的牧师 Eli：你可以暂停他、随便问，他会立刻出声回答。简介写这是用 Claude Fable 5.2 做成的原生 iPhone 应用，用时 44 分钟。",
+  "background": "作者认为原应用赢在把圣经做成 TikTok 式短片。他觉得缺的是故事能停下来提问。收入和下载体量被标明是 AppMonkey 估计。",
+  "what_was_built": "简介写重做版里牧师 Eli 走在每条短片底部讲故事；暂停后可以提问，他会马上口头回答。剧集和 Eli 的形象用 Higgsfield 制作。应用本身、Eli 的现场回答以及画面里正在运行的部分，作者称为真实。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Higgsfield",
+    "AppMonkey",
+    "Buildercult MCP",
+    "Higgsfield MCP"
+  ],
+  "process_steps": [
+    "作者先说明原应用的形态和 AppMonkey 给出的收入估计。",
+    "用 Fable 5.2 重做应用，让故事围绕观看者展开。",
+    "接入可暂停、可提问、会出声回答的牧师角色。",
+    "简介按章节写到如何让他实时回话、如何把应用做出来，以及作者观察到的获客和广告。"
+  ],
+  "prompt_or_method_notes": "简介给出把 Buildercult 和 Higgsfield 接到 Claude 的连接器地址，但没有贴出完整提示词。44 分钟是作者自己的说法。",
+  "result": "作者公开了可对话的重做版说明，并强调收入数字是估计。本次没有安装应用，也没有核实收入。",
+  "limitations": "没有完整观看成片。收入、下载和 44 分钟都来自作者页面，不是独立审计。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=bsce0aCoUH8 。连接器说明见简介中的 mcp.buildercult.ai 与 Higgsfield MCP 地址。",
+  "who_its_for": "关心用模型重做短视频式应用、并加上可对话角色的人。",
+  "source_notes": "依据 YouTube 简介和章节。未观看完整成片，也未安装应用。",
+  "sources": [
+    "https://www.youtube.com/watch?v=bsce0aCoUH8"
+  ],
+  "unknowns": [
+    "完整提示词和 44 分钟里的具体步骤。",
+    "应用是否已上架、现在能否下载。",
+    "原应用收入估计的计算方法。"
+  ],
+  "detail_level": "medium"
+}

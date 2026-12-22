@@ -1,0 +1,39 @@
+{
+  "slug": "claude-fable-5-2-is-a-freak-a7fe105f",
+  "title": "长评测视频：简介只列出动画、钢琴、歌曲、房产 VR 和游戏等章节",
+  "dek": "视频标题是《Claude Fable 5.2 is a freak》，作者 AI Search，时长 1966 秒。简介几乎只有赞助信息和链接。能核对的结构来自章节：Claude Code、动画视频、现场钢琴、完整歌曲制作、房产 VR、Higgsfield 合作、虚幻游戏、物理理解、找青蛙、识别癌症、深度研究、构思、规格与削弱、突破、基准和用量。",
+  "overview": "这是一条很长的评测。简介写感谢赞助商 Higgsfield，并给出 Anthropic 发布文链接。本次没有观看成片，因此不能转述每一章的结论。",
+  "background": "章节显示作者不只测写代码，还测了音乐、游戏、研究和用量。公开文字没有写这些测试的提示或分数。",
+  "what_was_built": "按章节标题，演示覆盖动画、钢琴演奏、歌曲、房产 VR、虚幻游戏，以及找青蛙、癌症识别等研究向任务。这些标题不能代替成片内容。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "章节中的 Claude Code",
+    "章节中的 Higgsfield",
+    "章节中的 Unreal"
+  ],
+  "process_steps": [
+    "视频先介绍模型，再进入 Claude Code。",
+    "随后连续展示动画、音乐、三维和游戏。",
+    "后半转到研究、构思、规格、基准和用量。"
+  ],
+  "prompt_or_method_notes": "简介没有提示。章节名里的“nerfing”说明作者讨论了能力限制，但具体内容未知。",
+  "result": "公开文字没有给出总评分。",
+  "limitations": "没有字幕。简介过薄。含赞助。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=S7lpCyZSdJQ 。",
+  "who_its_for": "只想知道这期长评测按章节覆盖了哪些测试的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=S7lpCyZSdJQ",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "每一章的提示和结果。",
+    "作者对模型的最终判断。",
+    "用量章节的具体数字。",
+    "找青蛙和癌症识别具体怎么测。"
+  ],
+  "detail_level": "low"
+}

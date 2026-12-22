@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-built-a-call-of-duty-style-game-from-one-prompt-6bcc5765",
+  "title": "WolfByte 转述：Anthropic 工程师用一次提示展示射击游戏",
+  "dek": "简介说，一位 Anthropic 工程师展示新模型 Fable 5.2，并提到这是一次提示做出的游戏开发演示。公开文字没有写出游戏名称、提示词或试玩地址。",
+  "overview": "视频《Claude Fable 5.2 Built a Call of Duty-Style Game From ONE Prompt?!》由 WolfByte Studios 发布。简介说，一位 Anthropic 工程师展示新的 Claude Code 模型 Fable 5.2，该模型于 2026 年 11 月 9 日发布，并请观众看这位工程师用一次提示做出的游戏开发展示。抓取时片长 333 秒，约 1.77 万次观看，发布日期为 2026-11-09。简介其余部分是商务邮箱和社区链接。没有章节，字幕抓取为 0 字。",
+  "background": "标题把它写成 Call of Duty 风格，简介只写成游戏开发展示。公开文字没有说明这段展示是否就是 Saltline，也没有点名工程师。",
+  "what_was_built": "能确认的是一条转述或解说视频，主题是一次提示做出的游戏。游戏内容、引擎和完成度，简介没有写。",
+  "tools_and_models": "简介点名 Fable 5.2 和 Claude Code。没有写引擎。",
+  "process_steps": [
+    "视频介绍 Fable 5.2 的发布背景。",
+    "展示一位 Anthropic 工程师用一次提示做游戏。",
+    "简介没有再写出操作步骤。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出那条提示。",
+  "result": "公开结果是一条短视频。简介没有给出试玩地址或作者评价细节。",
+  "limitations": "公开文字很薄。不能仅凭标题确认游戏就是某一部已知作品。本次没有观看视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=eBb2MQUtg-M 。公开简介没有提供游戏地址。",
+  "who_its_for": "适合想找到这条转述视频的观众。现有文字不够写成制作说明。",
+  "source_notes": "主来源是 YouTube 观看页。因为简介缺少作品细节，详稿标为薄来源，没有把标题里的 Call of Duty 风格扩写成已核实玩法。",
+  "sources": [
+    "https://www.youtube.com/watch?v=eBb2MQUtg-M"
+  ],
+  "unknowns": [
+    "展示的游戏名称和试玩地址。",
+    "工程师是谁。",
+    "一次提示的原文。",
+    "视频是原样转载还是加了解说。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "thin-source"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-vs-astra-6-3-three-js-加-blender-58503551",
+  "title": "Three.js 加 Blender：作者称纯代码上 Fable 5.2 略胜 Astra 6.3",
+  "dek": "哔哩哔哩 UP 主 eddieliugd 发了一条 35 秒对照视频，认为 Fable 5.2 用 Three.js 加 Blender 做出的成片里，Blender 部分干净，纯写代码一项 Fable 略胜。",
+  "overview": "视频标题为“Claude Fable 5.2 vs Astra 6.3：Three.js 加 Blender 的画面，纯代码 Fable 略胜”，BV 号 BV1fLCkz5E6f，时长 35 秒，单 P。简介说 Fable 5.2 的成片把 Three.js 和 Blender 叠在一起，画面质感能让人想到赛博朋克级别的游戏；又说拿 prompt 跑 Fable 5.2，结果未必接近成片，提示词大概还有没交代清楚的部分。",
+  "background": "这是一条模型对照短视频，不是可玩仓库。作者在简介末尾自述是 AI 开发爱好者，并写了收藏复刻向的说明。标签为 Blender、Astra、Three.js、AI 3D。",
+  "what_was_built": "公开可见的是一条对照成片。简介声称画面来自 Fable 5.2 的 Three.js 与 Blender 组合。页面没有给出项目文件、在线演示或提示词全文。",
+  "tools_and_models": "点名的模型是 Claude Fable 5.2 和 Astra 6.3。点名的工具是 Three.js 和 Blender。没有写 Blender 是通过 MCP、无界面脚本还是人工操作接入。",
+  "process_steps": [
+    "作者用 Fable 5.2 做出 Three.js 加 Blender 的成片。",
+    "作者把同一对照问题放到 Astra 6.3 上，并写“能不能接住同水准，得看成片”。",
+    "作者给出主观判断：纯写代码一项 Fable 略胜，整体上 Astra 6.3 已是硬对手。",
+    "作者提醒：别人拿 prompt 复跑 Fable 5.2，结果未必接近这条成片。"
+  ],
+  "prompt_or_method_notes": "简介明确说提示词可能没有交代清楚。页面没有公开那条 prompt，因此无法按原提示复现。",
+  "result": "作者给出的结论是纯代码项 Fable 略胜，Astra 6.3 仍是强对手。查阅时播放约 7692、评论 51、收藏 164。这些是平台互动数，不是独立评分。",
+  "limitations": "35 秒视频加一段简介，没有对照表、没有耗时和费用、没有提示词。本次没有把成片逐帧比对两个模型的输出。",
+  "how_to_try": "打开 https://www.bilibili.com/video/BV1fLCkz5E6f 观看。没有公开的可运行项目。",
+  "who_its_for": "想看中文作者如何口头比较 Fable 5.2 与 Astra 6.3 做三维画面的人。",
+  "source_notes": "依据哔哩哔哩公开接口的标题、简介、时长和标签。没有观看之外的工程记录可核对。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1fLCkz5E6f"
+  ],
+  "unknowns": [
+    "完整提示词",
+    "Blender 的接入方式",
+    "两个模型各自的耗时、费用和人工修改",
+    "成片工程是否会公开"
+  ],
+  "detail_level": "thin-source"
+}

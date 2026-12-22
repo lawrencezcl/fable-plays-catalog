@@ -1,0 +1,51 @@
+{
+  "slug": "exosphere-fable-5-2-一次做完的程序化行星工作室-4c06af5b",
+  "title": "Exosphere：一颗像素一颗像素算出来的程序化行星工作室",
+  "dek": "仓库写明这是 Claude Fable 5.2 一次做完的实验：单枚 WebGL2 着色器画行星，没有贴图和网格。作者称这是概念，不是产品。",
+  "overview": "GitHub 仓库 VideoGameOutlaw/exosphere 的简介是：程序化行星工作室实验，由单个 WebGL2 着色器绘制，端到端由 Claude Fable 5.2 建成，概念而非产品。README 进一步写：Exosphere 由 Claude Fable 5.2 在一次会话里做成，实验目标是设计一个视觉上有意思的东西，再把它建出来、测完并交付。代码、测试、截图和这份 README 都由模型产出。项目按原样发布，不再维护。仓库只有 1 次提交，日期为 2026 年 11 月 16 日，提交说明写程序化行星工作室由 Claude Fable 5.2 建成。",
+  "background": "作品渲染的是不存在的行星。大陆、海洋、云层、极地冰、熔岩海、气体条带、光环和大气辉光，都按种子和少量数字逐像素、每一帧计算。勘察卡片上的半径、日长、温度和卫星是为了趣味从种子编出来的，不是物理模拟。",
+  "what_was_built": "六个编目世界：温带、沙漠、带淡光环的冰世界、熔岩世界、海洋世界和带环气态巨行星。按一个键可发现新行星，带自己的调色、气候、名字和勘察卡。可实时调节海洋高度、起伏、云、大气、冰盖、光环、光线角度、自转和四种颜色。拖动旋转，滚轮拉近。完整世界编码在 URL 里，同一链接总会重建同一颗行星。可按画布分辨率导出 PNG。窄屏时控件收成底部面板。运行时依赖为 0。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "WebGL2 与 GLSL",
+    "Node.js 20 或更新（本地开发）",
+    "Playwright Firefox 浏览器测试"
+  ],
+  "process_steps": [
+    "按 README，模型在一次会话里完成设计、实现、测试和发布。仓库没有贴出提示词或会话记录。",
+    "绘制流程写在 README：每个像素向单位球投射线并解析求交，没有光线步进，也没有几何体。",
+    "地形用域扭曲分形噪声得到球面高度，再叠加山脊噪声和细节层。",
+    "高度与海洋线比较，决定水和陆地；水按深度上色并加太阳高光，陆地从低地过渡到高地，并用高度梯度做凹凸法线。",
+    "冰由纬度、海拔和噪声决定；云是第二层缓慢漂移的噪声，并向太阳方向采样以投下阴影。",
+    "气态巨行星用被湍流扭弯的纬度条带，风暴位置由种子决定；光环做射线与平面求交和条带密度，行星与光环互相投影。",
+    "大气是盘面边缘项加上盘外指数光晕，都由太阳照亮。",
+    "本地可 npm install 后 npm run dev；另有单元测试、浏览器测试和静态构建。"
+  ],
+  "prompt_or_method_notes": "README 没有给出原始提示。它声称代码、测试、截图和 README 都由模型产出，但没有说明人类是否改过、用了哪个客户端。勘察数字被明确标成编造。",
+  "result": "公开结果是可打开的 GitHub Pages 演示和完整仓库。作者把状态写成 experiment / unmaintained，并说明需要 WebGL2 和还算有能力的 GPU，因为整幅图像每一帧都重算。",
+  "limitations": "不是产品，也不维护。勘察数据不是科学模拟。本次没有在浏览器里实际操作演示。费用未知。",
+  "how_to_try": "打开演示 https://videogameoutlaw.github.io/exosphere/ ，或按仓库 README 本地运行。仓库地址：https://github.com/VideoGameOutlaw/exosphere 。",
+  "who_its_for": "想看单着色器程序化行星、以及模型能否一次交付可运行前端实验的开发者。",
+  "source_notes": "依据 2026-12-21 打开的仓库简介、README 和唯一提交说明。绘制步骤按 README 转述。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/VideoGameOutlaw/exosphere",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://videogameoutlaw.github.io/exosphere/",
+      "role": "live-demo",
+      "accessed": "2026-12-21",
+      "note": "README 给出的演示地址。本次没有单独打开核对其运行表现。"
+    }
+  ],
+  "unknowns": [
+    "原始提示词和会话时长。",
+    "人类是否改过生成结果。",
+    "费用。",
+    "演示在不同设备上的帧率。",
+    "README 后半未完整展开的维护说明细节。"
+  ],
+  "detail_level": "high"
+}

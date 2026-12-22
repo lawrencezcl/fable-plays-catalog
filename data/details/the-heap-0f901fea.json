@@ -1,0 +1,45 @@
+{
+  "slug": "the-heap-0f901fea",
+  "title": "The Heap：一条长提示做成的邻里堆肥年",
+  "dek": "Zucchini Basket Games 把 The Heap 写成 Jamference Hack 4 的一次实验：Justin 写完整设计，Fable 5.2 一次做成，事后只改了堆肥从底下挖出这一处。",
+  "overview": "itch 页面写，The Heap 是照看邻里堆肥堆的一年，提交给 Jamference: AI Game Jam Hack 4，主题 solarpunk。邻居送来厨余，玩家让堆继续发酵，再把做好的土送到镇上花园。页面明确说，这是看 Claude Fable 5.2 一次性能走多远的实验：Justin 把整个设计写成一条长提示，Fable 单次建成。事后只做了一处为了更像真实堆肥的改动：真实堆肥不会停，所以新层加在顶上，做好的堆肥从底下挖出。其余都是那一次生成。游戏可在桌面或手机浏览器运行，并自动保存。",
+  "background": "页面开头用真实堆肥常识作引子：很小的户外空间也够放一个箱；未覆膜纸板即使印了墨也可堆，但要先检查胶带或亮膜这类塑料。署名写设计与指导 Justin，由 Claude Fable 5.2 建成。没有外部素材：画面用 SVG 和 canvas，声音用 Web Audio API。itch 的 AI 披露勾选了 AI Assisted，以及代码、图形、声音和文本。",
+  "what_was_built": "一年是 26 个回合，每回合两周，从春天开始。每回合 6 点体力；翻堆耗 2，其余动作耗 1：加一车料、浇水、盖上或揭开篷布、做挤压测试、挖出一车。每回合有几位邻居送来东西，送来什么跟季节走。可以收下或拒收，拒收的进填埋场。多余的棕色料可先放进储藏。同一回合加入的材料成为顶上一层；各层分解速度不同，最老的在底下先完成。底下暗而碎时挖出，选四个花园之一送去，送到的角落会变绿。年终总结送出多少堆肥、拦下多少本该进填埋的垃圾，并给一个堆肥称号。院子里还有一只幸运猫，邻居记得的比你以为的多，秋天适合耙地。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "SVG",
+    "canvas",
+    "Web Audio API",
+    "HTML5"
+  ],
+  "process_steps": [
+    "Justin 把完整设计写成一条长提示。",
+    "Fable 5.2 按该提示一次建成游戏。",
+    "作者事后只改了一处：新料加在顶上，熟料从底下挖出。",
+    "作品提交到 Jamference Hack 4，并在 itch 发布。"
+  ],
+  "prompt_or_method_notes": "页面没有贴出那条长提示。它把“一次做成”和“只改一处”写得很具体，这是作者自己的制作说明。",
+  "result": "公开结果是可玩的浏览器堆肥模拟，并附上碳氮比、湿度、氧气、温度的游戏内科学说明，以及按迹象读堆的短指南。绿料和棕料都列出了游戏内的碳氮比数字。",
+  "limitations": "提示原文、耗时、effort 和是否人工改代码，页面都没写。幸运猫如何找到，页面只给暗示。本次没有实际玩完整年。",
+  "how_to_try": "打开 https://zucchinibasketgames.itch.io/the-heap 在浏览器里玩。果酱页：https://itch.io/jam/jamference-ai-game-jam-hack-4 。",
+  "who_its_for": "想看一次提示游戏，同时对社区堆肥规则感兴趣的玩家。",
+  "source_notes": "依据 2026-12-21 读取的 itch 游戏页正文。高清截图拍的是该页。",
+  "sources": [
+    {
+      "url": "https://zucchinibasketgames.itch.io/the-heap",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://itch.io/jam/jamference-ai-game-jam-hack-4",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "长提示原文。",
+    "生成用了多久、哪一档 effort。",
+    "那一处改动是模型再跑还是作者手改。"
+  ],
+  "detail_level": "high"
+}

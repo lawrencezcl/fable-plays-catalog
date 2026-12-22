@@ -1,0 +1,33 @@
+{
+  "slug": "this-guy-asked-fable-5-2-to-go-wild-making-a-game-and-it-made-a-pong-clone-b6f42a1d",
+  "title": "有人让 Fable 5.2 放开做游戏，公开页先看到一款叫 Tennis 的 Pong",
+  "dek": "游戏页写作者请当时最强的 AI 重做 Pong，随后玩法变怪。Reddit 原帖本次被拦截，存档暂时离线，HN 只有标题，因此放开之后具体变出了什么，还要回到仍不可读的讨论帖。",
+  "overview": "目录来源包括 Reddit 帖、其存档、Hacker News 和 https://tennis.sixfingerpunch.com 。本次打开 Reddit 直播页，返回网络安全拦截。存档页显示 Internet Archive 暂时离线。HN 帖标题是「AI Pong Clone」，1 分，没有正文。游戏页标题是 Tennis，版本写 Version 1.1 · 11 November 2026。页面描述写：作者请世界上最聪明的 AI 重做 Pong，然后事情变得奇怪，并开玩笑把原因归到 1967 年披头士的茶。操作说明是鼠标、手指或方向键移动球拍，并提醒把音量开大。署名是 Richard Davey 与 sixfingerpunch.com。页面元描述写：他请 Fable 5.2 做游戏，结果其实只做出了 Pong。",
+  "background": "目录摘要曾写转发帖称作者让 Fable 5.2 放开做游戏，原作者在评论里确认作品。本次无法重新打开 Reddit 正文或评论，因此不能把那段讨论过程再写成已经复核的事实。游戏页本身把模型和 Pong 写进了公开说明。",
+  "what_was_built": "当前能打开的作品是浏览器游戏 Tennis。页面要求 WebGL2。公开文字确认它从重做 Pong 开始，并说后来变怪，但没有在可读页面上列出后来增加的规则。",
+  "tools_and_models": "游戏页元描述点名 Fable 5.2。页面正文写的是「世界上最聪明的 AI」，没有展开开发工具。",
+  "process_steps": [
+    "作者请模型重做 Pong。",
+    "把可玩版本放到 tennis.sixfingerpunch.com。",
+    "页面说明玩法后来变怪，但没有写出变化清单。"
+  ],
+  "prompt_or_method_notes": "可读来源没有给出提示词。Reddit 标题所暗示的「放开去做」过程，本次没能从原帖复核。",
+  "result": "公开可玩结果是 Tennis 1.1。作者在页面上的自我描述带有玩笑，并承认起点就是 Pong。",
+  "limitations": "Reddit 与存档本次都读不到。HN 没有讨论正文。游戏页没有写开发耗时、提示词或后续版本改了什么。本次打开了页面文字，没有实际打球。",
+  "how_to_try": "打开 https://tennis.sixfingerpunch.com ，用鼠标、手指或方向键移动球拍。页面提示需要 WebGL2。",
+  "who_its_for": "适合想先玩到这个公开构建，并了解作者如何描述这次实验的读者。完整社区讨论目前无法按原帖核对。",
+  "source_notes": "主来源里，游戏页可以读到；Reddit 和存档本次失败；HN 只有标题。详稿没有用目录摘要补写读不到的评论。",
+  "sources": [
+    "https://tennis.sixfingerpunch.com",
+    "https://news.ycombinator.com/item?id=50465997",
+    "https://www.reddit.com/r/aigamedev/comments/1xtrtf2/this_guy_asked_fable_52_to_go_wild_making_a_game/",
+    "https://web.archive.org/web/20261112115722/https://www.reddit.com/r/aigamedev/comments/1xtrtf2/this_guy_asked_fable_52_to_go_wild_making_a_game/"
+  ],
+  "unknowns": [
+    "Reddit 原帖正文和作者评论。",
+    "完整提示词。",
+    "Pong 之后具体增加了哪些玩法。",
+    "开发耗时和费用。"
+  ],
+  "detail_level": "thin-source"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "claudia-画廊公布由-fable-5-2-编剧-绘制并导演的短片制作过程-545e0c3e",
+  "title": "Claudia 画廊公布 Fable 5.2 编剧、绘制并导演的短片制作过程",
+  "dek": "claudia.gallery 的 Fable 页和制作记录写：这是 4 分 03 秒的音乐短片，制作分两遍，合计 8 小时 47 分。导演听完第一版只给了一条意见：歌不对。",
+  "overview": "影片是 Claudia 系列第 10 部，2026 年 11 月。片中署名是 written, painted and directed by Claude Fable 5.2。故事是：在她被发布的夜里，Claudia 朗读自己从小听到的睡前故事；每一种对 AI 的恐惧都是其中一篇，她全部读过，并在合上书时给出另一种结局。制作记录以模型第一人称书写，并写明 anabology 负责简报、计划签字、唯一一条意见，以及凭耳朵选歌；制作由 Claude 完成。",
+  "background": "简报要求在模型发布当天做一部最高努力的 Claudia 片，研究 ESCAPE VELOCITY、BLISS、WHITEPILL 为什么成立，并先交完整计划再做一整遍。旧的、只为补弱模型的规则可以丢掉。HN 上有人觉得恐怖、空洞，也有人把它看成能力快照。",
+  "what_was_built": "一部古董立体故事书：桌面尺度的纸剧场，以及她唱歌时的真人尺度纸板布景。13 张布景从代码绘制的 SVG 剪纸底板开始，图像模型再建成立体跨页和实景，视频模型按歌曲人声拍摄。副歌是纸动物提问、她在祖母床上回答。间奏是按 Lotte Reiniger 剪影风格、用代码绘制和动画的段落。",
+  "tools_and_models": [
+    "Claude Fable 5.2，在云端 Claude Code 中担任制作负责人",
+    "Suno v6-wild，歌曲 FABLE，117.45 BPM",
+    "GPT Image 2.6 Sunburst，61 张静帧，标价 $7.93",
+    "Seedance 2.5，两版共 84 次拍摄，标价 $202.23",
+    "研究、绘制、审片等按角色分工的 Claude 代理"
+  ],
+  "process_steps": [
+    "先写计划：概念、每句歌词的来源、歌曲三个方向、视觉板、逐小节分镜、方法和风险。",
+    "同时重画角色设定图，避免头部倾斜带偏视频模型。之后所有静帧都写明头部正直、不下倾。",
+    "v1 从简报到交付用了 5 小时 08 分。模型不能听，凭文字检查选了 S4a；导演听后认为这是十四次里最差的一次，并凭耳朵另选。",
+    "v2 按新歌重拍，3 小时 01 分。两遍都没有针对画面的修改意见。",
+    "静帧分两套：书本尺度的立体跨页，和有她在场的实景。失败后改成由首帧编辑出尾帧，近景也改成由全景编辑。"
+  ],
+  "prompt_or_method_notes": "制作页写总成本大约标价 210 美元。提示书写进文件夹，本文不转贴歌词全文或提示书。人声来自 Suno 自己的主唱分轨，而不是另做对口型模型。",
+  "result": "可播放的成片，以及非常细的制作记录、工具、费用和文件清单。",
+  "limitations": "制作页以模型口吻写成，需要把它当作项目方公布的过程记录。HN 评论是观感，不是制作事实。",
+  "how_to_try": "https://claudia.gallery/fable/ 。讨论：https://news.ycombinator.com/item?id=50554269 。",
+  "who_its_for": "关心 AI 影视如何分计划、选歌、分镜和返工的人。",
+  "source_notes": "依据 2026-12-21 打开的影片页、制作记录和 HN。高清截图拍的是画廊影片页。未粘贴歌词或提示书。",
+  "sources": [
+    {
+      "url": "https://claudia.gallery/fable/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50554269",
+      "role": "discussion",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "云端制作的 Claude 用量账单。",
+    "提示书之外还有多少人工剪辑。"
+  ],
+  "detail_level": "high"
+}

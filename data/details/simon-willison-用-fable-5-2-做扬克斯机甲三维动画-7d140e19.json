@@ -1,0 +1,34 @@
+{
+  "slug": "simon-willison-用-fable-5-2-做扬克斯机甲三维动画-7d140e19",
+  "title": "Yonkers Rises：Simon Willison 用 Fable 5.2 Medium 做的纽约机甲动画",
+  "dek": "他本来不知道扬克斯在哪，查了地图后让 Fable 5.2 Medium 用 Three.js 和 OpenStreetMap，把扬克斯做成站起来的巨型机甲，再走过纽约几个区。",
+  "overview": "Simon Willison 在 2026-11-10 的博客里介绍 Yonkers Rises。工具说明写：这是纽约市的三维动画立体模型，一台按扬克斯边界切出来的巨型机甲从地面站起，走过曼哈顿、布鲁克林、皇后区和布朗克斯，踩踏计数和机甲高度读数跟着进度变化。",
+  "background": "作者写自己查了 Google Maps，既想记住扬克斯的位置和形状，也想试试 Claude Fable 5.2 的三维建模和动画能力。",
+  "what_was_built": "场景先播放站立动作，再循环踩踏巡游。每落一脚，脚下建筑被压平。状态行会在它走陆地或涉水时变化。页面上的工具预览写着 SOMETHING STIRS UNDER YONKERS。",
+  "tools_and_models": [
+    "Claude Fable 5.2 Medium",
+    "Three.js",
+    "OpenStreetMap 地图数据"
+  ],
+  "process_steps": [
+    "作者先查扬克斯的位置。",
+    "再用 Fable 5.2 Medium 提出一条提示：做 Three.js 动画，让扬克斯像大机甲一样站起来，并在曼哈顿、皇后区和布鲁克林一带活动，使用 OpenStreetMap。",
+    "模型把提示里的手机键盘笔误 átomos 理解成 stomps。",
+    "作者把成品做成可交互的工具页并写进博客。"
+  ],
+  "prompt_or_method_notes": "公开提示就是博客里贴出的那一句。作者没有写费用或耗时。",
+  "result": "博客页嵌入了可播放的工具。说明文字覆盖了站起、巡游、踩踏和状态变化。",
+  "limitations": "没有制作时长。本次看到页面上的预览和说明，没有完整看完循环巡游。",
+  "how_to_try": "打开 https://simonwillison.net/2026/Nov/10/yonkers-rises/ 。",
+  "who_its_for": "想看一条带笔误的提示如何变成可交互三维地图动画的人。",
+  "source_notes": "依据 Simon Willison 博客正文和工具说明。",
+  "sources": [
+    "https://simonwillison.net/2026/Nov/10/yonkers-rises/"
+  ],
+  "unknowns": [
+    "制作耗时和费用。",
+    "作者是否改过模型的中间结果。",
+    "机甲动画的完整实现细节。"
+  ],
+  "detail_level": "high"
+}

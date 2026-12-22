@@ -1,0 +1,37 @@
+{
+  "slug": "fable-5-2-opus-5-5-asked-claude-to-make-my-screen-look-as-deep-as-a-fish-tank-it-1f0cd70a",
+  "title": "鱼缸屏：一个 186 KB 的 HTML，用投影错觉让屏幕看起来有深度",
+  "dek": "Greedy-Giraffe-4269 在 Reddit 写，自己让 Claude 把屏幕做成鱼缸一样深。Fable 5.2 写了引擎并导演短片，四个段落交给 Opus 子代理。成片 65 秒。",
+  "overview": "Reddit 直播页本次被拦截，正文来自 2026-11-17 的 Wayback 存档。作者说明这是由一个 HTML 文件做出的 65 秒短片，Claude 写了每一行。文件约 186 KB、约 3000 行，使用原始 WebGL，没有库、没有图像文件、没有三维引擎。鱼、礁石、鲸鲨、水母和玻璃都在加载时由数学生成。",
+  "background": "作者用普通语言给 Claude Code 一个挑战：做一张网页，让屏幕看起来像鱼缸那么深，然后反复说再往前推一点。作者写自己没有写代码，只在浏览器里看实时预览，并说出喜欢什么。",
+  "what_was_built": "可打开的 Fish Tank Screen 页面，以及据此渲染的短片。深度不靠眼镜，而靠投影：画面按屏幕是一扇窗来画，画框给眼睛一个固定边缘；鱼越过这个框时，大脑会把它放到屏幕前面。",
+  "tools_and_models": "Claude Fable 5.2、Opus 子代理、Claude Code、原始 WebGL、无头 Chromium、ffmpeg。渲染机器是 Mac mini（M5 Pro）。",
+  "process_steps": [
+    "作者用一句话提出鱼缸深度挑战。",
+    "Fable 5.2 编写引擎并导演短片。",
+    "四个段落按书面说明交给 Opus 子代理：鲸鲨、碎玻璃、珊瑚礁和发光的夜晚。",
+    "作者只看预览并反馈喜好。",
+    "同一页面可在浏览器里实时运行。",
+    "做短片时，在无头 Chromium 里逐帧渲染，再送进 ffmpeg。",
+    "每一帧是 64 次渲染的平均，镜头位置、时刻和灯光位置略有不同，用来得到景深、运动模糊和软阴影。",
+    "3900 帧、1080p60，作者记录用了 22 分钟。"
+  ],
+  "prompt_or_method_notes": "帖子没有贴完整提示词。作者给出的方法是：先用普通语言提出挑战，再不断要求继续推进。",
+  "result": "作者列出的数量：鱼群共 960 条，水母 9 只，玻璃碎片 335 片。还有两盏投射阴影的灯、镜面水面，以及随距离吸收红光的水体。可玩页标题是 Fish Tank Screen。",
+  "limitations": "Reddit 原页本次无法直接打开。没有制作总时长和费用。本次打开了实时页，没有重新渲染 65 秒短片。",
+  "how_to_try": "打开 https://orchidstreet.github.io/fish-tank-screen/ 。讨论存档：https://web.archive.org/web/20261117110512/https://www.reddit.com/r/ClaudeAI/comments/1xvo1su/fable_52_opus_55_asked_claude_to_make_my_screen/ 。",
+  "who_its_for": "想看单文件 WebGL 如何用投影和逐帧平均做出鱼缸纵深的人。",
+  "source_notes": "Reddit 原页返回拦截。正文依据 Wayback 存档和实时页。",
+  "sources": [
+    "https://www.reddit.com/r/ClaudeAI/comments/1xvo1su/fable_52_opus_55_asked_claude_to_make_my_screen/",
+    "https://web.archive.org/web/20261117110512/https://www.reddit.com/r/ClaudeAI/comments/1xvo1su/fable_52_opus_55_asked_claude_to_make_my_screen/",
+    "https://orchidstreet.github.io/fish-tank-screen/"
+  ],
+  "unknowns": [
+    "完整提示词",
+    "总制作时长和费用",
+    "Opus 子代理具体是不是 Opus 5.5",
+    "短片是否另有独立发布地址"
+  ],
+  "detail_level": "source-read"
+}

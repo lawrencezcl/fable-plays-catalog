@@ -1,0 +1,35 @@
+{
+  "slug": "thealex-展示早期权限期间用-fable-5-2-做的作品-含塞尔达时之笛向内容-5611b80a",
+  "title": "早期权限作品帖：正文点名的只有 Ocarina of Time",
+  "dek": "TheAlex 称自己有 Fable 5.2 早期权限，并说这是现在最好的模型。已取回的正文在作品列表里只写出 Ocarina of Time。",
+  "overview": "X 帖 https://x.com/The_Alex/status/2119867568253177920 ，接口时间 2026-11-09。正文是：I had early access to Fable 5.2 and I can easily say this is the best model out right now! Here are some things I made with it! 下一行只写了 Ocarina of Time。",
+  "background": "目录标题写“含塞尔达时之笛向内容”，与帖文点名的 Ocarina of Time 相符。帖文说“一些东西”，但取回文本没有列出其他作品名。",
+  "what_was_built": "公开点名的作品是 Ocarina of Time。它是可玩重制、片段还是演示，帖文没有说明。",
+  "tools_and_models": [
+    "Fable 5.2"
+  ],
+  "process_steps": [
+    "作者称获得早期权限。",
+    "作者发帖展示用它做的东西。",
+    "取回正文只点名这一项。"
+  ],
+  "prompt_or_method_notes": "没有提示、耗时或试玩链接。",
+  "result": "作者的评价是这是现在最好的模型。这是发布者判断。",
+  "limitations": "帖文极短。其他作品名、画面和链接未知。若原帖带图或视频，接口文本没有描述画面。",
+  "how_to_try": "打开原帖 https://x.com/The_Alex/status/2119867568253177920 。",
+  "who_its_for": "需要核对这条早期展示帖到底写了什么的读者。",
+  "source_notes": "依据 2026-12-21 通过公开接口读取的原帖文本。",
+  "sources": [
+    {
+      "url": "https://x.com/The_Alex/status/2119867568253177920",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "除 Ocarina of Time 外还展示了什么。",
+    "作品是否可玩。",
+    "制作过程。"
+  ],
+  "detail_level": "thin"
+}

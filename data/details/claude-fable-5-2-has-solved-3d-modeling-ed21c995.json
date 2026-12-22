@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-has-solved-3d-modeling-ed21c995",
+  "title": "fal：用 Fable 5.2 做带内部光学的电影镜头",
+  "dek": "fal 发布约 16 分钟视频，称用 Fable 5.2 做了一只细节很多、内部光学可工作的电影镜头，用来测试 CAD 建模与贴图。",
+  "overview": "视频于 2026-11-18 发布，作者栏写 fal，约 981 秒。说明写 Anthropic 的 Fable 5.2 在 3D 建模和贴图上有明显进步，尤其是 CAD。作者为此做了一只很细的电影镜头，并让内部光学工作。",
+  "background": "标题把结果说成“解决了 3D 建模”。公开说明更具体：测试对象是 CAD 向的镜头模型，不是任意有机形体。",
+  "what_was_built": "一只带可工作内部光学的电影镜头，以及围绕它的 3D 网页演示。章节还提到 iPhone Duo 应用演示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code"
+  ],
+  "process_steps": [
+    "作者设定测试目标：做出细节准确、内部光学可工作的电影镜头。",
+    "公开章节依次是背景、3D 网页应用演示、Claude Code 过程、Claude Code 提示、镜头逻辑与映射、iPhone Duo 应用演示、软件工程智能体与 3D 建模智能体比较、Better than Humans Benchmark、结论。"
+  ],
+  "prompt_or_method_notes": "章节写到 Claude Code 过程和提示，但本次没有拿到字幕全文，因此不补页面没有写出的提示原文或建模步骤。",
+  "result": "作者用公开视频展示镜头模型和网页演示。评论里有人认为镜头主要是叠在一起的圆柱，也有人认为镜头本身并不简单。这些是评论，不是作者的量化结论。",
+  "limitations": "没有字幕，也没有公开仓库链接。标题的“solved”是频道表述。本次未观看完整成片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=wPMwAX9rYuQ 。",
+  "who_its_for": "想看 Fable 5.2 被用来做 CAD 向精密零件，而不只是游戏场景的人。",
+  "source_notes": "依据 YouTube 标题、简介、章节和可见评论。没有字幕，没有独立复测镜头光学。",
+  "sources": [
+    "https://www.youtube.com/watch?v=wPMwAX9rYuQ"
+  ],
+  "unknowns": [
+    "提示词原文。",
+    "耗时、费用和失败次数。",
+    "镜头网格是否可下载。",
+    "iPhone Duo 应用的具体功能。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "techfren-记录-fable-5-2-在-claude-code-里无界面用-blender-做骑车鹈鹕-9a763b56",
+  "title": "骑车的鹈鹕：Fable 5.2 不打开 Blender 界面，写出约 4800 行 Python 并渲染 444 帧",
+  "dek": "Tech Friend AJ 在回复自己的帖子里写下技术细节：Fable 5.2 在不打开界面的情况下，用 Blender 做出骑在自行车上的鹈鹕，并在 RTX 5080 上用 56 分钟渲染完全部 444 帧。",
+  "overview": "这条技术说明发布于 2026-11-09，查阅时约 6160 次观看。作者写没有使用下载的三维模型，也没有手工建模。输出是 1080p、24 fps，再用 ffmpeg 编码成 H.264。",
+  "background": "这是一条把制作栈写得很具体的记录。代理在 Claude Code 中运行，Blender 以无界面命令行方式工作。",
+  "what_was_built": "一段鹈鹕骑自行车的三维动画。场景是程序化的海边步道，天空来自 Poly Haven。自行车是 14 英寸童车，牙盘 28 齿、飞轮 14 齿、链条 62 节。",
+  "tools_and_models": "Claude Fable 5.2、Claude Code、Blender 5.2.3、Cycles、OptiX、OpenImageDenoise、NumPy、bmesh、Geometry Nodes、Poly Haven CC0 贴图、ffmpeg。",
+  "process_steps": [
+    "在 Claude Code 中让 Fable 5.2 工作。",
+    "用命令行无界面运行 Blender 5.2.3。",
+    "用 NumPy 和 bmesh 以代码生成全部网格。",
+    "在身体和翅膀上散布弯曲的羽毛卡片。",
+    "建立 21 根骨头的骨架，并用代码计算蒙皮权重。",
+    "用 Geometry Nodes 修改器做羽毛颤动。",
+    "为皮肤、喙和脚使用带次表面散射的程序化着色器。",
+    "按 66 rpm 计算自行车物理，并在每一帧求解鹈鹕姿势。",
+    "安排五个带运动模糊和景深的镜头。",
+    "用 Cycles 在 GPU 上以 160 采样渲染，并使用 OptiX 和 OpenImageDenoise。",
+    "在 RTX 5080 上用 56 分钟渲完 444 帧，再编码输出。"
+  ],
+  "prompt_or_method_notes": "帖子没有贴提示词。作者强调的约束是：不打开 Blender 界面，不用下载模型，也不手工建模。",
+  "result": "作者给出的结果是约 4800 行 Python、444 帧、56 分钟渲染。本次没有重新渲染。",
+  "limitations": "这是回复帖，不是完整制作日志。没有费用和总制作时长。",
+  "how_to_try": "观看 https://x.com/techfren/status/2119926681716834440 。没有公开工程仓库。",
+  "who_its_for": "想看无界面 Blender 动画如何把建模、绑定、物理和渲染都写成代码的人。",
+  "source_notes": "依据作者公开的技术说明帖。",
+  "sources": [
+    "https://x.com/techfren/status/2119926681716834440"
+  ],
+  "unknowns": [
+    "提示词",
+    "总制作时长和费用",
+    "是否有人工修改",
+    "工程文件是否公开"
+  ],
+  "detail_level": "source-read"
+}

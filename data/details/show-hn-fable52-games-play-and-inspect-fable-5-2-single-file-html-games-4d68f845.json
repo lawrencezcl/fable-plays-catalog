@@ -1,0 +1,44 @@
+{
+  "slug": "show-hn-fable52-games-play-and-inspect-fable-5-2-single-file-html-games-4d68f845",
+  "title": "Show HN：fable52.games 收集可玩、可查看源码的单文件游戏",
+  "dek": "felixne 在 Hacker News 发布 Show HN，标题是可玩、可检查的 Fable 5.2 单文件 HTML 游戏站。帖子拿到 72 分和 61 条评论。讨论集中在：有些游戏没有公开提示，这是否还符合“单提示”的展示前提。",
+  "overview": "HN 帖地址是 https://news.ycombinator.com/item?id=50469007 ，外链指向 fable52.games。作者在评论里写，有些创作者只分享了可玩的 HTML 和源码，没有贴出准确提示，他不想编造一条假提示。没有提示的页面仍可检查完整单文件源码，作者会在原作者补上提示后更新。",
+  "background": "有评论认为没有单提示的游戏应撤下，或至少加一个只显示带提示条目的开关。作者回复会加上这个过滤，并且以后新投稿必须分享提示。另一位评论者称 BLAMELESS 很好玩，提示很短，幽默和节奏几乎是模型自己做出来的。作者同意那一款最让他意外。",
+  "what_was_built": "一个展示单文件浏览器游戏的站点，重点是能玩、能看源码。作者还在评论里处理了上线后的流量问题：他写 Cloudflare Worker 免费额度被首页流量打满，随后升级套餐，并把原始 HTML 放到带缓存的 R2 上。",
+  "tools_and_models": [
+    "目录和帖子标题中的 Claude Fable 5.2",
+    "单文件 HTML",
+    "Cloudflare Worker 与 R2，见作者评论"
+  ],
+  "process_steps": [
+    "作者把可玩的单文件游戏收到站点上，并允许查看源码。",
+    "对没有公开提示的条目，他保留源码，不补写提示。",
+    "讨论后他表示会加“只看有提示”的过滤，并要求新投稿必须附提示。",
+    "流量高峰后他改了托管方式，避免 Worker 代理每一个大文件。"
+  ],
+  "prompt_or_method_notes": "作者明确拒绝为别人的游戏编造提示。评论里有人说许多提示短到只有一句“做个水下游戏”或“给我一个惊喜”。这些是评论者的概括，不是逐条游戏的提示原文。",
+  "result": "HN 讨论留下了站点的定位、提示争议和一次上线故障。本次重读时，fable52.games 的后续抓取显示页面内容已变成 aiarcade.games 的社区街机说明，因此站点现状与 HN 当时的标题不完全相同。高清截图拍的是 HN 讨论页。",
+  "limitations": "HN 抓取没有完整保存作者的开帖正文。站点后来的页面不能代替发帖当时的游戏列表。评论里的游玩评价是个人感受。",
+  "how_to_try": "阅读 https://news.ycombinator.com/item?id=50469007 。当时的站点地址是 https://fable52.games 。若该域名已跳转，应以当前页面实际内容为准。",
+  "who_its_for": "想了解这批单文件游戏如何被集中展示，以及提示缺失为何成为争论焦点的读者。",
+  "source_notes": "依据 HN 帖标题、分数和可见评论。高清截图拍的是该 HN 页。fable52.games 的后续抓取不能当作发帖当天的站点截图。",
+  "sources": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50469007",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://fable52.games",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者开帖正文的完整说明。",
+    "发帖当时收录了哪些游戏。",
+    "提示过滤后来是否真的加上。",
+    "域名变更后的完整迁移说明。"
+  ],
+  "detail_level": "medium"
+}

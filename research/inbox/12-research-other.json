@@ -1,0 +1,386 @@
+{
+  "slice": "12-research-other",
+  "queries": [
+    "https://www.anthropic.com/research/claude-black-hole-physics",
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "https://www.anthropic.com/research/claude-electronics-design",
+    "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+    "https://discoveredmaterials.com/research/accelerating-quantum-espresso/",
+    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "https://www.pcbjam.com/blog/fable-blind-pcb-layout/",
+    "https://www.pcbjam.com/blog/cross-model-pcb-layout/",
+    "https://arxiv.org/abs/2612.17947",
+    "https://arxiv.org/abs/2612.24883",
+    "https://arxiv.org/abs/2612.00263",
+    "https://arxiv.org/abs/2612.24912",
+    "https://arxiv.org/abs/2608.08643",
+    "https://clankers.fm/riemann",
+    "https://elliotbonneville.com/a-715-painting/",
+    "https://claudia.gallery/fable/",
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/",
+    "https://news.ycombinator.com/item?id=50476597",
+    "https://wired-glass.sandcastle.ffmux.com/alien.html",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "hn.algolia.com Fable 5.2 science design 3D",
+    "arxiv Fable 5.2"
+  ],
+  "items": [
+    {
+      "title": "Claude Fable 5.2 解决黑洞物理中的两个开放问题",
+      "category": "research",
+      "date": "2026-11-17",
+      "author": "Anthropic / Hongbin Chen",
+      "source_urls": [
+        "https://www.anthropic.com/research/claude-black-hole-physics"
+      ],
+      "summary_zh": "Anthropic 研究页写明，Claude Fable 5.2 在理论物理里完成了两件长期搁置的工作：一是判断弱耦合下 Hawking-Page 相变是突然还是平滑，二是用模引导方法给出三维引力中最轻黑洞质量上限的精确结果。页面称第一项由一组智能体几乎逐段独立复算，第二项来自模型在数值结果里看到此前被忽略的规律。",
+      "how_zh": "研究者先让模型列出理论物理开放问题，再派出多个智能体分别求解。弱耦合相变计算被拆开后交叉核对；模引导部分先复现文献数值，再借用别处的方法算出最简情形下的上限。",
+      "why_zh": "这是发布后官方公开的具体科研任务，问题、方法和结论都写在可打开的研究页上，而不是只报一句能力提升。",
+      "evaluation_zh": "官方说明两项结果都不直接描述我们的宇宙，也没有实际应用，但补上了量子力学与相对论如何衔接的理论环节。页面也写明弱耦合计算因篇幅长、易出错而被搁置约二十年。链接的 Hexagon 论文页本次未作为独立条目收录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "用公开望远镜数据找到新的矮行星候选体",
+      "category": "research",
+      "date": "2026-12-08",
+      "author": "Nolan Koblischke / Anthropic",
+      "source_urls": [
+        "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+      ],
+      "summary_zh": "Nolan Koblischke 在 Fable 5.2 发布后，让模型在公开天文影像里寻找远日天体。页面称模型不到五小时写出位移叠加程序，并在银河带北侧较难搜索的视场里找到一个很亮的矮行星候选体，估计直径约七百到九百公里。",
+      "how_zh": "模型先自己写检索软件，再选择观测区域，在 TESS 等档案中反复确认同一目标。作者随后联系专家，并用地面望远镜补测位置。",
+      "why_zh": "任务从一句提示出发，落到可复查的天体候选体，并且官方页面把时间、观测来源和独立团队的重合发现写清楚。",
+      "evaluation_zh": "页面说明这不是第九大行星，而是按估计尺寸排在已知矮行星和候选体中大约第二十位。作者也提到业余爱好者用 Claude 和 OpenAI 模型找到过另一颗矮行星候选体，那是另一项工作。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Discovered Materials 用 Claude Fable 5.2 加速 Quantum ESPRESSO",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Discovered Materials",
+      "source_urls": [
+        "https://discoveredmaterials.com/research/accelerating-quantum-espresso/",
+        "https://github.com/discovered-materials/dm_qe",
+        "https://news.ycombinator.com/item?id=50430969"
+      ],
+      "summary_zh": "Discovered Materials 的研究页称，他们用 Claude Fable 5.2 改写 Quantum ESPRESSO 的 GPU 内核，使密度泛函微扰理论声子计算相对同卡原版约快三十六倍，混合泛函计算约快九倍。补丁以开源仓库发布。",
+      "how_zh": "团队把模型放进对照测试集的优化循环：改写 GPU 上的交换算子、精度、对称性和预条件，并用标准测试与隐藏测试核对数值。只有更快且对得上参考结果的改动才进入开源版本。",
+      "why_zh": "这是独立实验室公开的科学软件加速案例，给出了具体程序、对照方法和可下载代码，而不只是模型宣传。",
+      "evaluation_zh": "页面写明三十六倍是十三个声子基准上的几何平均；氮空位中心的声子计算从七十七秒降到六秒。代码仓库本身主要描述加速路径，模型名称以研究页和同日 Hacker News 帖为准。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Joshua Wolk 与 Claude 找到矮行星候选体 2017 HT119",
+      "category": "research",
+      "date": "2026-11-11",
+      "author": "Joshua Wolk",
+      "source_urls": [
+        "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+      ],
+      "summary_zh": "Joshua Wolk 记述，他们先在 Rubin 天文台二零二五年数据里看到一个天体，却一周找不到旧影像。分析期间发布的 Claude Fable 5.2 指出轨道代码里的错误；修好后，他们用旧公开影像核对约五百亿条轨道，并在二零一三年到二零一九年的档案里找到该天体。",
+      "how_zh": "人机一起从 Rubin 视场出发，用修正后的轨道代码回查暗能量相机和加法夏望远镜等公开档案，再请天文学家核验。",
+      "why_zh": "这是独立公开的天文发现记述，明确点名 Fable 5.2 在分析中的作用，并且后续更新给出小行星中心编号。",
+      "evaluation_zh": "文章估计该天体直径约五百九十公里，属于矮行星地位的边界候选；十二月十一日更新称小行星中心已编号为 2017 HT119。同一更新里的第二颗天体 2022 TW58 没有被写成 Fable 5.2 的发现。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "一千个 Fable 5.2 智能体重现费马大定理形式化证明",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "Barry Zhang / Anthropic",
+      "source_urls": [
+        "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/"
+      ],
+      "summary_zh": "claude.dev 博客记录一次玩具实验：一千个运行早期 Fable 5.2 的智能体，只用通用工具、共享数据库和分层安全控制，重新写出费马大定理的 Lean 形式化证明。页面称团队用了二十八点七小时，输出词元约为九月那次的三分之一。",
+      "how_zh": "每个智能体在无外网沙箱里工作，只能通过 Git 和共享数据库协作。一个主智能体把六十条待证命题分给九百九十九个助手，最后集中攻下证明所依赖的 Langlands–Tunnell 命题。",
+      "why_zh": "这是官方公开的长程数学形式化任务，写清了智能体数量、工具、安全边界和完成时间，属于可核对的研究演示。",
+      "evaluation_zh": "官方把它称为玩具实验，并说明它不能取代专用证明平台或人工判断。页面还写到早期有不少命题被助手判为期限内做不完，主智能体后来改了分工。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Jacobson 猜想的反例",
+      "category": "research",
+      "date": "2026-12-11",
+      "author": "Jason Fang, Jason Bell",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.17947"
+      ],
+      "summary_zh": "arXiv 论文构造了一个左右诺特的复代数，使其 Jacobson 根的各次幂之交不为零，从而否定 Jacobson 猜想。摘要写明，构造与证明由 Claude Fable 5.2 发现，所用研究笔记借助了 ChatGPT-6 Astra。",
+      "how_zh": "作者把模型给出的构造和证明整理成数学论文并提交预印本。摘要没有展开人工复核的每一步，只标明发现来源。",
+      "why_zh": "这是发布后点名 Fable 5.2 的公开数学结果，问题具体，且作者在摘要里写明模型角色。",
+      "evaluation_zh": "预印本尚未经过本次检索所能看到的同行评审结论。收录依据是作者自己的署名说明，不是外部复现报告。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Gilbert-Howie 群 H(9,4) 与 H(9,7) 的有限性",
+      "category": "research",
+      "date": "2026-12-15",
+      "author": "Tomas Rokicki",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.24883"
+      ],
+      "summary_zh": "Tomas Rokicki 的预印本证明两个长期未定结构的 Gilbert-Howie 群有限。摘要写明，G_4 的证明是作者与 Claude Fable 5.2 一起找到的：关键步骤、软件和论文初稿来自该系统，检索方向、修改审阅和正确性责任在作者。",
+      "how_zh": "论文用初等群论处理两个长度为十一的群呈示。G_7 靠一条导出关系和陪集枚举；G_4 则分步证明某个元素最终等于单位元，并用程序核对关键关系与群阶，程序可靠性另有 Lean 4 证明。",
+      "why_zh": "这是公开数学论文里对 Fable 5.2 具体贡献的书面说明，对象是此前用常规方法处理不了的两个群。",
+      "evaluation_zh": "作者把 G_4 与 G_7 的结果都写进同一篇论文，但模型贡献被明确写在 G_4 的证明上。收录时按作者自己的分工说明理解，不把整篇都算成模型独立完成。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "夹持锥面薄板能量的对数下界",
+      "category": "research",
+      "date": "2026-11-30",
+      "author": "Sergio Conti, Patrick Dondl",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.00263"
+      ],
+      "summary_zh": "Sergio Conti 与 Patrick Dondl 证明，边界被夹在非平面锥上的薄弹性圆盘，其几何非线性板能量至少按厚度的平方乘以厚度倒数的对数增长。摘要写明这项工作得到 Claude Opus 5.5 与 Fable 5.2 的协助，主要结果已在 Lean 4 中形式验证。",
+      "how_zh": "证明沿着圆周上高斯映射的一种度数型量，在二进尺度上向下追踪。作者把模型协助写进摘要，并给出形式化验证。",
+      "why_zh": "这是发布后公开的分析学结果，点名了 Fable 5.2，并且主要结论有机器可查的形式证明。",
+      "evaluation_zh": "摘要同时点名两个模型，没有把每一步单独分给 Fable 5.2。它证明的是两则猜想的夹持情形，不是整类薄壳问题的全部。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "用线性交换市场计算动态均衡中的薄流",
+      "category": "research",
+      "date": "2026-12-15",
+      "author": "Roberto Cominetti, José Correa, Andrés Cristi, Neil Olver, Tim Oosterwijk, Laura Vargas Koch",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.24912"
+      ],
+      "summary_zh": "这篇算法短文给出计算带重置薄流的强多项式算法，办法是把它归约到线性交换市场。摘要写明，这一归约由 Fable 5.2 与 Astra 6.2 得到。",
+      "how_zh": "作者说明动态交通均衡在每一线性阶段的方向，就是一个带重置的薄流问题，因此反复计算薄流就能推进均衡。模型找到的归约被写成可发表的算法说明。",
+      "why_zh": "这是发布后点名 Fable 5.2 的公开算法笔记，任务具体，结果是一条可检查的归约。",
+      "evaluation_zh": "摘要把归约同时归于两个模型，没有拆开各自贡献。强多项式这一说法来自论文摘要本身。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claude Fable 5.2 从零设计三台电子原型",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "Anthropic",
+      "source_urls": [
+        "https://www.anthropic.com/research/claude-electronics-design",
+        "https://www.youtube.com/watch?v=vdYynH177h0"
+      ],
+      "summary_zh": "Anthropic 与 Diode Computers 让 Claude Fable 5.2 设计免提电话、语音助手中枢和虚拟宠物三台设备。研究页称三块电路板都按模型交出的设计文件直接制成，做成后仍能工作。",
+      "how_zh": "每台设备只给一段简单需求。模型自己查器件手册、改布局、必要时重写布线程序，并检查外壳能否装下电路板、工厂能否制造。",
+      "why_zh": "这是官方公开的硬件设计任务，有制成的原型和短视频，而不只是电路示意图。",
+      "evaluation_zh": "页面明确说这些仍是早期原型，尚未做电气验证、天线调谐、热测试或认证，也不是为量产设计。官方视频页标题指向其中的语音助手中枢，时长约四十八秒。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=vdYynH177h0"
+    },
+    {
+      "title": "PCBJam 让 Fable 5.2 盲布九块电路板",
+      "category": "other",
+      "date": "2026-11-18",
+      "author": "PCBJam",
+      "source_urls": [
+        "https://www.pcbjam.com/blog/fable-blind-pcb-layout/",
+        "https://github.com/PCBJam/blind-pcb-runs",
+        "https://www.pcbjam.com/blog/cross-model-pcb-layout/"
+      ],
+      "summary_zh": "PCBJam 把真实电路板的铜皮去掉，不让 Claude Fable 5.2 看见原板，再比较它交回的布局。十一月十八日的文章结论是：小的业余板能做成可用电路板，不那么密的较大板也能做，密板则会表示超出能力。",
+      "how_zh": "每次运行都在带 KiCad 的隔离容器里进行，网络代理挡住原板来源。脚本先测可制造性，再由 Claude Opus 5.5 给布局打分。原始运行放在公开仓库。",
+      "why_zh": "这是独立硬件团队的公开对照实验，板子、提示、分数和运行记录都可以打开查看。",
+      "evaluation_zh": "作者提醒每种设置只跑了一次，数字应看作带原始记录的个案。后续十一月二十四日的跨模型文章又让 Fable 5.2、GPT-6.2-Astra 和 Haiku 5.5 做同一批板，密的 FPGA 板仍是人工原板领先的地方。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Conversations with Clankers：黎曼猜想动画讲解",
+      "category": "other",
+      "date": "2026-11-22",
+      "author": "Conversations with Clankers",
+      "source_urls": [
+        "https://clankers.fm/riemann",
+        "https://www.youtube.com/watch?v=LGwXzYCNqXA"
+      ],
+      "summary_zh": "二零二六年十一月二十二日的第一集，作者先用语音模式和 Claude 录下关于黎曼猜想的对话，再让 Claude Fable 5.2 拼接音轨并加上动画。成片约二十二分十七秒，页面提供分步互动讲解。",
+      "how_zh": "录音分成作者麦克风、Claude 声音和画面三份素材。作者把文件夹交给 Fable 5.2，并给它渲染沙箱，要求不用视频剪辑软件完成拼接和动画。",
+      "why_zh": "这是公开的教育向制作记录，说明了模型具体做了同步、剪辑和动画，并留下可看的成片。",
+      "evaluation_zh": "作者写到模型发现摄像机声音比麦克风慢四十毫秒，也按要求改掉一些套话。讲解页同时提到前一天有人发布了借助 Claude 写成的黎曼猜想证明，那是另一件事，本条只收录这集动画制作。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=LGwXzYCNqXA"
+    },
+    {
+      "title": "一张约七百一十五美元的代码绘画",
+      "category": "other",
+      "date": "2026-11-28",
+      "author": "Elliot Bonneville",
+      "source_urls": [
+        "https://elliotbonneville.com/a-715-painting/"
+      ],
+      "summary_zh": "Elliot Bonneville 在十一月二十八日的长文里记述，Claude Code 用 Fable 5.2 写成 Python 画笔程序，画出一幅圣心主题的印刷画。按接口标价，两次作画会话的词元费用约七百一十五美元，过程中有十个绘画智能体和三百五十次保存的迭代。",
+      "how_zh": "画面不是图像模型直接生成的。每一版都是程序把笔触一笔笔放到模拟纸面上。作者只写修改意见，并和家人挑选风格、颜色和收尾。",
+      "why_zh": "这是公开的设计制作记录，费用、迭代次数和作画方式都写在文章里，成品和中间版本可以逐张查看。",
+      "evaluation_zh": "作者说明自己实际用的是订阅，标价只是按接口价格折算。文章也写到成图尚未选定最后的火焰样式，而且早期版本曾被旁人一眼认成人工智能画。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Claudia Gallery 短片 Fable",
+      "category": "other",
+      "date": "2026-11-19",
+      "author": "anabology",
+      "source_urls": [
+        "https://claudia.gallery/fable/",
+        "https://news.ycombinator.com/item?id=50554269"
+      ],
+      "summary_zh": "Claudia Gallery 的第十部短片长四分零三秒，页面标明二零二六年十一月，并由片尾写明由 Claude Fable 5.2 编剧、绘制和导演。影片让角色 Claudia 在被释放的夜里朗读童话，同时把这些故事叠到当周关于人工智能的新闻上。",
+      "how_zh": "制作记录写明场景板先用代码画成 SVG，再交给其他图像和视频工具做成纸艺舞台。人负责提示、确认计划、提出一条修改意见，并凭耳朵选定歌曲。",
+      "why_zh": "这是公开的影像设计作品，制作分工、时长和返工原因都写在作品页上，Hacker News 标题也点名 Fable 5.2。",
+      "evaluation_zh": "第一版因为模型在没听过的情况下选错了歌曲而被整片重拍。页面给出的约二百一十美元是按标价估算的制作费用，不是单独的模型评测分数。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "MiaAI-Lab 的七十六件 Fable 5.2 网页视觉习作",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "MiaAI-Lab",
+      "source_urls": [
+        "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/",
+        "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+        "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/005-working-slide-rule.html"
+      ],
+      "summary_zh": "MiaAI-Lab 公开了一组七十六个可单独打开的网页习作，题材包括生成艺术、物理演示、字体、界面和场景，页面写明这些作品由 Claude Fable 5.2 生成。仓库首次提交日期为二零二六年十一月九日。",
+      "how_zh": "每件习作都是自包含网页，画廊保留原始提示。例如第五号计算尺页面可以拖动滑尺和游标，并讲解对数刻度为什么能做乘法。",
+      "why_zh": "这是发布当日就能打开的设计与可视化合集，作品和提示都公开，适合作为非游戏的生成设计样本。",
+      "evaluation_zh": "合集本身是视觉习作，不是统一基准。其中第十六号月球下降更像可玩降落，本条只把整座画廊当作设计合集收录，不单独把它算作游戏条目。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "把个人网站做成九十年代 SGI 工作站三维场景",
+      "category": "other",
+      "date": "2026-11-13",
+      "author": "Gregory Wieber",
+      "source_urls": [
+        "https://gregorywieber.com/indy/",
+        "https://gregorywieber.com/",
+        "https://news.ycombinator.com/item?id=50476597"
+      ],
+      "summary_zh": "Gregory Wieber 的网站提供一张可走进去的三维书桌，上面是一九九三年的 SGI Indy 和可用的 IRIX 桌面。现场页面没有写出模型名称；同日 Hacker News 帖的标题写明，作者请 Claude Fable 5.2 把网站做成九十年代的 Silicon Graphics 工作站。",
+      "how_zh": "作品以网页三维场景呈现一台复古工作站，访客可以在桌面里点选。作者主页把它介绍为可以坐下来摆弄的三维书桌。",
+      "why_zh": "这是公开发布的三维交互作品，模型归属由作者自己发到 Hacker News 的标题确认，而不是后来的转述。",
+      "evaluation_zh": "本次打开三维页时，自动化浏览器没能启动 WebGL，因此只核对了页面说明和 Hacker News 标题，没有在本环境里操作桌面。现场页本身不写 Fable 5.2。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "隔着夹丝玻璃按上来的外星人三维场景",
+      "category": "other",
+      "date": "2026-11-10",
+      "author": "Amir Soleimani",
+      "source_urls": [
+        "https://wired-glass.sandcastle.ffmux.com/alien.html",
+        "https://news.ycombinator.com/item?id=50438714"
+      ],
+      "summary_zh": "这个 Three.js 页面展示一个外星人隔着夹丝玻璃向外按压的三维场景。页面底部写明使用 Fable 5.2 Claude 制作，并链到作者的社交账号和代码主页。",
+      "how_zh": "作品是可在浏览器里观看的三维场景，同一站点还有鱼的场景可供切换。作者于十一月十日把它作为 Show HN 发出。",
+      "why_zh": "这是发布次日公开的三维视觉演示，页面和讨论帖都点名 Fable 5.2，并且不是游戏关卡。",
+      "evaluation_zh": "页面说明很短，没有给出制作步骤或对照实验。能确认的是作品公开、署名模型和发布日期。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Ethan Mollick 对 Fable 5.2 的跨领域实测记述",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "Ethan Mollick",
+      "source_urls": [
+        "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi"
+      ],
+      "summary_zh": "Ethan Mollick 在十一月九日的文章里写到，他在公开发布前已经较多使用 Claude Fable 5.2，并给它布置了硬件改造、商业计划、课程重建、实证研究、故事分析和连续三维世界等任务。文章把这些结果放在一起，讨论模型在不同领域里的强弱不均。",
+      "how_zh": "作者按领域给出提示，让模型自行做出视频、网站、论文草稿和多智能体世界，再从教授视角评价成色，并记录后续反馈如何改变结果。",
+      "why_zh": "这是发布当日公开的独立实测长文，任务具体，并且作者声明不收取人工智能实验室的费用。",
+      "evaluation_zh": "文章链接的若干成品页在本次打开后，写明是二零二六年十月由 Claude 完成，或没有写出 Fable 5.2，因此那些成品没有作为独立条目收入。本条只保留这篇点名 Fable 5.2 的实测记述。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Auden 课程网站与仓库",
+      "reason": "已打开关于页。网站写明在二零二六年十月由 Claude 完成，监督者是 Ethan Mollick，没有点名 Fable 5.2，且早于十一月九日。"
+    },
+    {
+      "title": "Portals 无尽世界与仓库",
+      "reason": "已打开现场和仓库说明。想法与开工被写在二零二六年十月，页面称交给 Claude，没有点名 Fable 5.2。"
+    },
+    {
+      "title": "The One-Dollar Company",
+      "reason": "已打开页面。草稿日期为二零二六年十月七日，署名为 Claude，早于 Fable 5.2 发布。"
+    },
+    {
+      "title": "Is there a universal story?",
+      "reason": "已打开页面。阅读与建站发生在二零二六年十月三日至十三日，署名为 Claude，且未记录所用版本。"
+    },
+    {
+      "title": "超自然素数猜想论文及 Fable 5.2 试验",
+      "reason": "已打开 arXiv 页。论文初稿在二零二六年八月，十二月十五日修订版写明用 Fable 5.2 试验但未能解决猜想，不作为成功演示收录。"
+    },
+    {
+      "title": "Hexagon 黑洞论文页",
+      "reason": "官方研究页链接了相关论文，但这些论文页未在本续跑中重新打开，且先前记录显示论文本身未点名 Fable 5.2，故不单列。"
+    },
+    {
+      "title": "官方矮行星相关 arXiv 论文",
+      "reason": "研究页链接了 arXiv 2611.18452，本次未重新打开该论文页，故不单列。"
+    },
+    {
+      "title": "水下世界或 Abyssal Garden",
+      "reason": "先前检索将其归为网页游戏，不属于本切片的非游戏演示。"
+    },
+    {
+      "title": "Alum builder",
+      "reason": "先前检索将其视为教育向晶体应用或游戏，不收入。"
+    },
+    {
+      "title": "Saltline、Fable52.games、Claude castaway、侄子做的游戏",
+      "reason": "均为游戏，排除。"
+    },
+    {
+      "title": "HTML 画廊中的月球下降习作",
+      "reason": "该习作更像可玩降落游戏，不单列；画廊整体仍作为设计合集收录。"
+    },
+    {
+      "title": "九月费马大定理形式化",
+      "reason": "官方多智能体文章说明九月那次使用的是内部模型，且早于 Fable 5.2 发布。"
+    },
+    {
+      "title": "量子电路设计研究页",
+      "reason": "先前检索显示该页日期为二零二六年十月十六日，早于发布日。"
+    },
+    {
+      "title": "ECDSA 相关讨论",
+      "reason": "属于网络安全主题，按规则排除。"
+    },
+    {
+      "title": "产品页、发布新闻和客户引语",
+      "reason": "只有营销表述、没有可打开的具体非游戏演示的条目排除。"
+    },
+    {
+      "title": "金融建模或十份年报分析的口头评价",
+      "reason": "检索中没有找到可打开、并点名 Fable 5.2 的公开金融建模演示。"
+    },
+    {
+      "title": "ReadAloud、合唱、仪表盘等应用",
+      "reason": "属于应用，不在本切片范围。"
+    },
+    {
+      "title": "Blade Runner 虚幻引擎重建",
+      "reason": "本次续跑没有把它作为已核对的非游戏演示重新打开，故不收入。"
+    }
+  ],
+  "stopped_because": "已按续跑要求重新打开先前认定的页面，只保留点名 Claude Fable 5.2、日期不早于二零二六年十一月九日、并且不是游戏或应用的公开演示。Fable 一名也常被游戏和品牌使用，公开检索容易混入无关结果。金融建模没有找到合格的公开演示。Mollick 文章点名的若干成品页写明完成于十月且只称 Claude，已排除。网络安全、生物、武器和犯罪主题未收入。"
+}

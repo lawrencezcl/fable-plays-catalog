@@ -1,0 +1,36 @@
+{
+  "slug": "x-ray-mirror-ab1d1375",
+  "title": "X-Ray Mirror：Hashem Al-Ghaili 用 Fable 5.2 做的摄像头透视镜",
+  "dek": "作者发帖写：对着脸打开摄像头，就能看到头骨、大脑和肌肉，并随动作跟踪。整个项目是一个 index.html，视频不离开本机。",
+  "overview": "GitHub 说明写，这个项目通过浏览器摄像头，实时看到自己脸下的头骨、大脑和解剖结构。演示页写：看到头骨、大脑和肌肉，举起手还能看到手骨。页面明确说这不是医学工具，显示的是典型位置，不是对你本人的扫描。",
+  "background": "作者在帖子里写，他是通过描述自己想要什么，用 Claude Fable 5.2 做成的。解剖模型来自 BodyParts3D，按 CC BY-SA 2.1 Japan 许可，并经过简化和重新对齐。",
+  "what_was_built": "演示页提供头骨、大脑、肌肉、眼睛、头轮廓和手骨等图层，可在 X-ray 与 Solid 外观之间切换，也可只显示半边脸、头顶或下半脸，或让透视跟着指尖。视频在本机处理，从不上传。作者还写：张开嘴时下颌会张开。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "浏览器摄像头",
+    "BodyParts3D 解剖模型",
+    "单文件 index.html"
+  ],
+  "process_steps": [
+    "作者按自己的描述让 Fable 5.2 做出网页。",
+    "他把项目开源，并提供可直接打开的演示页。",
+    "使用时先点 Start camera 并允许摄像头。"
+  ],
+  "prompt_or_method_notes": "帖子没有贴提示词。能核对的是作者说自己描述了想要的效果。",
+  "result": "演示页和仓库都已公开。页面提供下载试用。",
+  "limitations": "没有制作时长或费用。本次没有打开摄像头实测跟踪。",
+  "how_to_try": "打开 https://hashem-al-ghaili.github.io/xray-mirror/ 。源码见 https://github.com/Hashem-Al-Ghaili/xray-mirror 。原帖是 https://x.com/HashemGhaili/status/2120202746121085321 。",
+  "who_its_for": "想看本机摄像头如何叠上三维解剖模型的人。这不是医疗工具。",
+  "source_notes": "依据仓库说明、演示页文字和作者原帖。",
+  "sources": [
+    "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+    "https://hashem-al-ghaili.github.io/xray-mirror/",
+    "https://x.com/HashemGhaili/status/2120202746121085321"
+  ],
+  "unknowns": [
+    "提示词原文。",
+    "制作耗时。",
+    "跟踪在不同摄像头和光线下的稳定性。"
+  ],
+  "detail_level": "high"
+}

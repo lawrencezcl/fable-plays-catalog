@@ -1,0 +1,36 @@
+{
+  "slug": "fable-5-2-just-built-the-most-insane-game-engine-ffabb610",
+  "title": "Hearthmoor：作者把它说成会自己过日子的中世纪村子，简介没有制作步骤",
+  "dek": "Fun AI Builds With Mark 的视频简介写，他推动 Fable 5.2 做出会变化的天气、有日程的角色和可拾取投掷的物理物件。公开文字没有提示、耗时或费用。",
+  "overview": "YouTube 视频 ucrX7SAUw8w，频道 Fun AI Builds With Mark，目录日期 2026-11-21。简介写：动态天气、有日常作息的角色、能捡起、投掷并用真实物理互动的物件。作者称他把 Fable 5.2 推到做出一个真正像活着的世界，作品名 Hearthmoor。他写自己会走进细致的中世纪村子、带家具的室内、变化的天气和可交互系统，并给出对观感、手感和仍不足之处的印象。简介还问这是否是目前最接近用 AI 做出 3A 风格世界的一次，并请观众自己看实机判断。",
+  "background": "简介带有技能包、街机页和语音输入工具链接，这些是频道推广，不是制作步骤。标题把作品叫 game engine，简介实际描述的是一个可走进去的世界。",
+  "what_was_built": "按简介，Hearthmoor 有中世纪村子、室内陈设、天气变化和可交互物件。没有试玩链接。",
+  "tools_and_models": [
+    "Fable 5.2"
+  ],
+  "process_steps": [
+    "作者称推动 Fable 5.2 去建这个世界。",
+    "作者随后走进村子并给出自己的印象。",
+    "公开简介没有写出中间步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示、effort 或是否人工改代码的说明。",
+  "result": "作者称 Hearthmoor 让他吃惊。这是发布者判断。不足之处简介说会在视频里谈，文字没有展开。",
+  "limitations": "本次依据播放器接口恢复的标题和简介，没有观看完整视频。制作过程几乎空白。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=ucrX7SAUw8w 。",
+  "who_its_for": "想看这条中世纪村子演示、并接受简介信息很少的观众。",
+  "source_notes": "依据 2026-12-21 用播放器接口恢复的 YouTube 标题和简介。观看页当时曾遇到流量限制。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=ucrX7SAUw8w",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和工具链。",
+    "耗时与费用。",
+    "不足之处具体是什么。",
+    "是否可公开试玩。"
+  ],
+  "detail_level": "thin"
+}

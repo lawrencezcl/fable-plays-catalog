@@ -1,0 +1,48 @@
+{
+  "slug": "create-custom-subagents-model-choice-when-the-parent-runs-fable-252da5ef",
+  "title": "主会话跑 Fable 时，子代理到底跟哪一个模型",
+  "dek": "Claude Code 官方子代理文档写明：内置 Explore 在主会话使用 Fable 时，会按接入方式改跑 Opus 或继续留在 Fable；自定义子代理则按调用参数、定义里的 model、环境变量和父会话模型依次解析。",
+  "overview": "这篇不是一次具体作品演示，而是 Claude Code 文档《Create custom subagents》里，专门解释子代理模型如何选定的官方说明。页面把子代理定义成在独立上下文里处理旁路任务、只把摘要交回主会话的助手。文档特别写到：当主会话跑 Fable 时，内置 Explore 不一定继续用 Fable。订阅、Anthropic Console，以及经 ANTHROPIC_BASE_URL 访问的 LLM gateway 上，Explore 会改跑 opus 别名当前解析到的 Opus；Amazon Bedrock、Google Cloud 的 Agent Platform、Microsoft Foundry、Claude Platform on AWS，以及 Claude apps gateway 上，Explore 则仍留在 Fable。自定义子代理默认跟随启动它的会话模型，也可以用别名、完整模型 ID 或 inherit 覆盖。只设置 CLAUDE_CODE_SUBAGENT_MODEL 不会改内置 Explore 和 Plan。若要让所有子代理（含 Explore）走同一模型，需要同时设置该变量和 CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1，并且要求 Claude Code v2.1.257 或更高。",
+  "background": "社区里常见“Fable 负责规划、其他模型负责干活”的说法，但官方规则先取决于接入方式和内置子代理类型。文档把 Explore 写成擅长搜索和分析代码库的快速代理，工具包含 Bash 和 MCP，不含 Edit、Write、NotebookEdit。Plan 用于 plan mode 下设计实现方案，模型默认继承父会话。文档还说明子代理请求会计入与主会话相同的用量上限，因此选模型会直接影响费用。页面没有给出某次真实项目的成本对比表。",
+  "what_was_built": "交付物是一份可核对的配置规则，而不是某个游戏或应用。文档覆盖内置子代理、自定义子代理文件、模型选择顺序、嵌套子代理、强制统一模型、别名解析、allowlist 拦截后的回退，以及如何用 /tasks 查看子代理实际模型和 effort。它同时说明可用名为 Explore 的用户或项目子代理覆盖内置 Explore，并保留自己的 model 字段，例如写成 model: haiku。",
+  "tools_and_models": [
+    "Claude Code 子代理机制",
+    "主会话模型 Fable（文档用 Fable 指代主会话当前模型）",
+    "opus / sonnet / haiku / fable 别名，以及完整模型 ID",
+    "环境变量 CLAUDE_CODE_SUBAGENT_MODEL 与 CLAUDE_CODE_SUBAGENT_MODEL_FORCE",
+    "命令 /tasks（查看子代理模型，需 v2.1.242 或更高）"
+  ],
+  "process_steps": [
+    "先确认主会话当前模型是 Fable，并确认自己的接入方式属于订阅/Console/ANTHROPIC_BASE_URL gateway，还是 Bedrock、Google Cloud Agent Platform、Foundry、Claude Platform on AWS、Claude apps gateway。",
+    "按文档核对内置 Explore：前一类接入会改跑 opus 别名对应的 Opus，后一类接入仍留在 Fable。Plan 默认继承父会话模型。",
+    "若要让探索走更便宜的模型，新建一个名为 Explore 的用户或项目子代理，并在定义里写上自己的 model。注意自托管且 --trust-workspace false 时，v2.1.349 及以后会忽略占用内置名称的项目子代理。",
+    "自定义子代理的模型按此顺序解析：本次调用传入的 model 参数，定义里的 model 字段，CLAUDE_CODE_SUBAGENT_MODEL，最后才是主会话或派生子代理的模型。",
+    "不要指望只设置 CLAUDE_CODE_SUBAGENT_MODEL 就能改内置 Explore 和 Plan。",
+    "若要所有子代理、队友和 workflow agent 都用同一模型，同时设置 CLAUDE_CODE_SUBAGENT_MODEL 和 CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1，版本需 v2.1.257 或更高。开启 FORCE 后，定义里的 model 和调用时传入的模型会被忽略，但 fork，以及 model: inherit 的子代理 skill，仍跟随父会话模型。",
+    "用 /tasks 查看正在运行的子代理实际模型和 effort，确认配置生效。"
+  ],
+  "prompt_or_method_notes": "文档强调子代理描述要短，非内置子代理描述合计超过 15000 token 时会警告。模型字段可写别名、完整 ID 或 inherit。调用参数只能传别名，不能传完整模型 ID 或 inherit。Explore 被调用时，主会话会指定 thoroughness：quick、medium 或 very thorough。文档没有给出针对 Fable 主会话的推荐提示词全文。",
+  "result": "读者可以按接入方式预判 Fable 主会话下 Explore 会不会改跑 Opus，也可以按文档把探索或其他子代理固定到指定模型。文档本身没有展示一次完成的应用或基准分数。",
+  "limitations": "规则依赖 Claude Code 版本和接入渠道。文档举例的完整模型 ID 包括 claude-opus-5-5、claude-sonnet-5，别名解析还受父会话家族、Bedrock ARN 能否识别、availableModels 白名单影响。页面没有给出 Fable 5.2 与 Opus 在真实仓库上的费用或质量对照。",
+  "how_to_try": "打开 https://code.claude.com/docs/en/sub-agents ，先读 Built-in subagents 里 Explore 的 Model 段，再读 Choose a model 与 Run every subagent on one model。在本地 Claude Code 把主会话切到 Fable 后，按自己的接入方式核对 Explore 实际模型，必要时用 /tasks 查看。",
+  "who_its_for": "已经在 Claude Code 里用 Fable 做主会话、并希望控制子代理成本和模型分工的开发者与团队管理员。",
+  "source_notes": "正文依据 2026-12-21 打开的官方文档页及其 Markdown 版本整理。目录条目日期为 2026-12-20。未把文档全文搬进本条。高清截图拍的是该文档页首屏。",
+  "sources": [
+    {
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/sub-agents.md",
+      "role": "markdown-version",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "文档没有给出某次项目在 Fable 主会话下，Explore 改跑 Opus 后的实测费用差。",
+    "opus 别名当前解析到哪一个具体 Opus 版本，要另查 model-config，本页只说解析到 opus 别名对应的模型。",
+    "页面没有演示某个具体仓库的子代理分工结果。"
+  ],
+  "detail_level": "high"
+}

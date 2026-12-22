@@ -1,0 +1,40 @@
+{
+  "slug": "fable-5-2-built-gta-6-from-one-prompt-the-craziest-things-people-made-so-far-1c4f6ab2",
+  "title": "AI Fish：发布初期的作品巡礼，标题里的 GTA 6 是传播用语",
+  "dek": "标题写成「一条提示做出 GTA 6」。说明实际写的是：人们已经做出两小时的 GTA 克隆、地球实时镜像、看起来像实拍的蜂蜜，以及 Fable 与 Opus 5.5 的同提示对照。",
+  "overview": "频道 AI Fish 在 2026 年 11 月 11 日发布约 11 分 36 秒的视频。说明第一句把范围写清楚：Claude Fable 5.2 刚发布，人们已经做出两小时的 GTA clone、整个地球的 live mirror，以及看起来像拍出来的 honey。后面还有同一提示下 Fable 对 Opus 5.5、受限制的 Mythos 5.2 双胞胎，以及「一个设置就能用一半价格拿到 Opus 级结果」的说法。章节是开场、一条提示与整个世界、它现在也能做艺术、同一提示两个模型、更野的作品、转折、代价，以及该不该用。说明列出演示画面来源，包括 Alex Albert、Alex、Alix Ollivier、Deedy、Dev Ed、两则 Ethan Mollick、Kensei、Mathias Chapelon、Matt Shumer、Mr Tactical、Owen Carey、Token Gremlin、Tony、eric 和スナガク，并注明短片段用于评论。说明还写旁白和画面由 AI 工具根据上述来源做成。本次没有字幕，不转述各段评价，也不把「一半价格」写成已核验设置。",
+  "background": "这是新闻向合集。标题用了问号和 GTA 6，说明正文写的是 GTA clone，并且把时长写成 two hours。公开说明没有给出 Rockstar 作品被真正做出来的证据。",
+  "what_was_built": "一支盘点视频，串起发布后的一批公开演示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "对照中的 Opus 5.5",
+    "说明提到的 Mythos 5.2"
+  ],
+  "process_steps": [
+    "收集发布后的公开演示。",
+    "按「一条提示做出整个世界」来开场。",
+    "再看艺术向作品。",
+    "做同一提示、两个模型的对照。",
+    "展示更极端的案例。",
+    "最后谈转折、限制和是否值得用。"
+  ],
+  "prompt_or_method_notes": "说明提到一个能用更低价格接近 Opus 结果的设置，但没有写出档位名称。effort 文档只以链接出现。",
+  "result": "公开结果是合集视频和来源名单。",
+  "limitations": "标题容易被读成单一作品事实。本文按说明把范围还原成巡礼。没有字幕，口播评价未知。",
+  "how_to_try": "https://www.youtube.com/watch?v=Igl_rqBVq2M",
+  "who_its_for": "想看发布初期公开演示清单、并能把标题和说明分开读的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=Igl_rqBVq2M",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "口播里对每个演示的评价。",
+    "「半价接近 Opus」对应哪一档 effort。",
+    "两小时 GTA 克隆对应哪一位作者的原帖。"
+  ],
+  "detail_level": "medium"
+}

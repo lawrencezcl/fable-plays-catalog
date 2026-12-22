@@ -1,0 +1,29 @@
+{
+  "slug": "claude-fable-5-2-just-changed-motion-graphics-forever-crazy-results-d502bc7c",
+  "title": "Matt Penny：Fable 5.2 做动态图形有质量进步，但提示和参考往往比模型更要紧",
+  "dek": "视频简介写：作者展示若干例子，并并排比较 Fable 和 Opus。他的总评是 Fable 5.2 在动态图形质量上是可察觉的一步，尽管有些测试提升不大。他认为提示、上下文、参考材料和技能或仓库，比模型本身更重要。",
+  "overview": "视频标题是 Claude Fable 5.2 Just Changed Motion Graphics Forever (Crazy Results)，作者 Matt Penny。章节包括例子、并排比较、价格和速度、更便宜的用法，以及指南。",
+  "background": "简介把工作流入口放在作者的链接里。标题比作者后来写下的总评更满。",
+  "what_was_built": "能确认的是一期对照演示。具体做了哪些动态图形，简介没有逐条列出。",
+  "tools_and_models": "点名 Fable 5.2 和 Opus。简介没有写 Opus 的小版本号。",
+  "process_steps": [
+    "作者称会展示若干动态图形例子。",
+    "作者称会并排比较 Fable 和 Opus。",
+    "作者称会讲价格、速度和更便宜的用法。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。作者明确把提示、上下文、参考和技能放在模型前面。",
+  "result": "作者公开写下的结论是质量有进步，但不是每一项测试都提升很大。",
+  "limitations": "没有观看视频。价格和速度的具体数字不在简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=7Z81mhSvcZo 。",
+  "who_its_for": "适合想先看作者公开总评、再决定要不要看对照视频的人。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=7Z81mhSvcZo"
+  ],
+  "unknowns": [
+    "并排比较了哪些具体作品，简介没有列出。",
+    "价格和速度数字没有写在简介里。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

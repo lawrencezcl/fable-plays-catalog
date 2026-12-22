@@ -1,0 +1,43 @@
+{
+  "slug": "my-best-workflow-for-ai-game-dev-with-claude-fable-5-2-blender-godot-831cc8dd",
+  "title": "一条对话做完：Fable 5.2 加 Higgsfield，从预告片做到 Godot 首领战",
+  "dek": "视频简介写作者用 Claude Fable 5.2 和 Higgsfield MCP，从一次对话做出赛璐璐风格的 Hercules 首领战。Claude 用 Seedance 2.5 做预告，经 Higgsfield 生成三维角色，在 Blender 里绑定和做动画，并为每个动作做对照视频，最后在 Godot 里建成游戏。",
+  "overview": "YouTube 视频标题是《My BEST Workflow for Ai Game Dev With Claude fable 5.2 Blender Godot》。简介写视频由 Higgsfield 赞助。作者称不需要 Blender MCP 或 Godot MCP：Claude 直接从命令行驱动 Blender 和 Godot。游戏、三维模型和开发日志可在 AI Vice 社区免费下载。",
+  "background": "章节依次问：能不能在 Godot 里做成 3D 游戏、哪条工作流结果最准、如何注册并连接 Higgsfield MCP、预告片怎么做、成片什么样、模型和动画怎么做、第一次试玩哪里出错、花了多少钱用了多久、赞助方案，以及最终游戏怎么玩。简介没有把费用和时长写成数字。",
+  "what_was_built": "一款赛璐璐风格的 Hercules 首领战游戏，外加一条 AI 预告片。公开文字没有描述战斗规则、关卡长度或操作方式。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Higgsfield MCP",
+    "Seedance 2.5",
+    "Blender",
+    "Godot"
+  ],
+  "process_steps": [
+    "连接 Higgsfield MCP 到 Claude。",
+    "用 Seedance 2.5 做游戏预告片。",
+    "生成三维角色，在 Blender 中绑定并做动画。",
+    "为每个动作制作分屏对照视频。",
+    "在 Godot 中建成游戏，并做试玩。",
+    "简介把第一次试玩出错单独列成一章，但没有写出错误内容。"
+  ],
+  "prompt_or_method_notes": "简介称这是从一次聊天完成的 Godot 游戏开发流程，并强调 Claude 直接走命令行，而不是再接 Blender MCP 或 Godot MCP。完整提示没有贴在简介里。",
+  "result": "作者把这套流程称为自己目前最好的 AI 游戏开发工作流。可下载文件放在社区页。本次没有下载游戏，也没有观看成片。",
+  "limitations": "没有字幕。费用、耗时和第一次试玩的具体失败都不在简介文字里。视频含赞助。下载需要进入作者社区页面。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=2k2rsxl7djM 。简介给出的下载入口是 https://aivicecommunity.com/ 。",
+  "who_its_for": "想看预告片、三维角色、Blender 动画和 Godot 游戏如何串在同一条 Claude 对话里的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=2k2rsxl7djM",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "费用和总耗时。",
+    "第一次试玩具体错在哪里。",
+    "提示原文。",
+    "游戏是否不登录也能下载。"
+  ],
+  "detail_level": "medium"
+}

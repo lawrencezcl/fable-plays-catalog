@@ -1,0 +1,34 @@
+{
+  "slug": "fable-5-2-不到-5mb-的摄影模拟器游戏-c4146820",
+  "title": "Fable 5.2 摄影模拟器：三个世界和真实相机参数",
+  "dek": "Jaychi 用 Claude Fable 5.2 做摄影模拟器。玩家走进雪山湖泊、湖心别墅和霓虹街头，按真实相机规律调光圈、快门和焦距。",
+  "overview": "B 站视频于 2026-11-15 发布，时长约 332 秒。标题写不到 5 MB、真实物理摄影模拟。简介和 GitHub README 描述同一套玩法，并给出仓库和 B 站试玩入口。",
+  "background": "作者 Jaychi。README 写 Created by Jaychi with Claude Fable 5.2，游戏内最新更新标注为 2026-11-14。",
+  "what_was_built": "三个场景：雪山湖泊与海岸码头、湖心别墅落地玻璃大厅、霓虹城的落樱大道等地点。README 写 127 款机身、428 支镜头，支持 P/A/S/M。猫、车、鸟会进入画面。电脑和手机都有操作说明。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Node.js 构建",
+    "单文件 HTML"
+  ],
+  "process_steps": [
+    "作者用 Fable 5.2 做出可玩的摄影模拟器。",
+    "把项目放到 GitHub，并给出 B 站直接玩的入口。",
+    "README 说明可用 npm ci 和 node build.mjs 打成单个 index.html，也可直接下载该文件离线打开。"
+  ],
+  "prompt_or_method_notes": "公开材料没有提示词。README 写源码目录里的脚本、天空贴图和游戏使用的小型模型会一起打包。第三方许可另见 THIRD_PARTY_NOTICES.txt。",
+  "result": "仓库和试玩入口都公开。标题声称包体不到 5 MB。本次没有核对构建后的实际文件大小，也没有完整游玩。",
+  "limitations": "没有开发耗时和费用。天空贴图和小型模型来自项目自身打包，不宜写成完全没有素材文件。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1ums76hEc1 ，仓库 https://github.com/JaychiZ/Photo-sim ，试玩 https://jaychiz.github.io/Photo-sim/ 或简介中的 B 站 toy 地址。",
+  "who_its_for": "想看规则明确、能直接玩的小型模拟游戏，而不只是射击演示的人。",
+  "source_notes": "依据 B 站简介和 GitHub README。未完整试玩。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1ums76hEc1",
+    "https://github.com/JaychiZ/Photo-sim"
+  ],
+  "unknowns": [
+    "提示词和开发时长。",
+    "实际包体是否低于 5 MB。",
+    "天空贴图和小模型的具体来源细节。"
+  ],
+  "detail_level": "high"
+}

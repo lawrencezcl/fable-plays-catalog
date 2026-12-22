@@ -1,0 +1,36 @@
+{
+  "slug": "box-称-fable-5-2-在贷款申请材料中发现工资入账与银行余额不一致-63fe67fc",
+  "title": "Box：贷款材料里工资入账和银行余额对不上",
+  "dek": "发布页引用 Box 的 Yashodha Bhavnani：测试中，Fable 5.2 在审阅贷款申请附件时，标出工资入账与银行对账单余额不一致，方便核贷的人决定下一步查什么。",
+  "overview": "2026 年 12 月 21 日打开的发布页研究评价段，引用 Box 的 Yashodha Bhavnani，头衔 VP of AI Products。引语先说：在把 AI 放进工作流之前，需要能信任它的做法和结论。他们的测试里，Claude Fable 5.2 找出了不一致，跨整套文件使用上下文，并根据相关证据调整建议。例子是：审阅贷款申请附件时，它标出工资入账和银行对账单余额对不上，于是核贷的人可以集中去查该查的地方。本文只记录这条文档核对结果，不写审批规则。",
+  "background": "这是企业测试引语，不是公开数据集实验。",
+  "what_was_built": "公开材料确认的是一次文档不一致被标出。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "模型阅读贷款申请附件。",
+    "对照工资入账和银行余额。",
+    "把不一致标出来，留给核贷人员。"
+  ],
+  "prompt_or_method_notes": "没有提示或文件样本。",
+  "result": "客户引语中的单条例子。",
+  "limitations": "无法核对原始文件。不能据此推断模型可替代核贷。",
+  "how_to_try": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+  "who_its_for": "关心模型能否在成套商务文件里找矛盾的人。",
+  "source_notes": "依据 2026-12-21 打开的发布页引语。高清截图拍的是该发布页，并已点开 Box 面板，画面里能看到 Yashodha Bhavnani 的引语。",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "文件数量。",
+    "不一致的具体数字。",
+    "人工复核结果。",
+    "测试用的是真实客户文件还是构造样本。"
+  ],
+  "detail_level": "medium"
+}

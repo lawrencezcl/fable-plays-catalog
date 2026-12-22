@@ -1,0 +1,30 @@
+{
+  "slug": "i-gave-fable-5-2-five-hours-to-work-on-my-unreal-engine-game-93d06917",
+  "title": "Rotten Rabbit：让 Fable 5.2 在 20 美元方案的第一个 5 小时额度里改 Unreal 游戏",
+  "dek": "视频简介写：作者在做 Unreal Engine 5 的程序生成生存角色扮演游戏 Beyond the Last Kingdom。他拿到 Fable 5.2 后，想看在 20 美元方案碰到第一次 5 小时用量上限之前能做多少。这一轮主要检查程序世界的无缝衔接，树木生成在上限到来前没有做完。",
+  "overview": "视频标题是 I Gave Fable 5.2 Five Hours to Work on My Unreal Engine Game，作者 Rotten Rabbit。简介说这是几期测试里的第一期。",
+  "background": "游戏被写成尚未推出的开放世界奇幻生存角色扮演，特点包括大体素世界、可编辑体素地形、探索、制作、战斗、多人合作和基地建造。",
+  "what_was_built": "这一轮 Fable 测试了程序世界的无缝包裹，并检查地形修改、资源采集、树木和领地声明能否跨过世界边界，以及重启后是否还在。树木在巨大程序世界里的生成开了头，没有做完。",
+  "tools_and_models": "点名 Fable 5.2 和 Unreal Engine 5。简介还说作者会讲自己如何把不同模型一起用，但没有在简介里列出模型名单。",
+  "process_steps": [
+    "作者让 Fable 5.2 在第一个 5 小时额度内工作。",
+    "作者称这一轮测试世界边界上的衔接和重启后的保存。",
+    "作者称模型开始做树木生成，但在额度用尽前没有完成。",
+    "作者称会讲自己的代理开发流程，以及游戏目前做到哪一步。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。工作流细节被放在视频里。",
+  "result": "公开结果是：衔接和持久化被当作这一轮的工作内容，树木生成未完成。简介没有写出完成了多少百分比。",
+  "limitations": "没有观看视频。具体提交、提示和额度消耗没有写在简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=wNe8z2zym0c 。",
+  "who_its_for": "适合想知道这次 5 小时测试公开写了哪些游戏工作的人。",
+  "source_notes": "事实来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=wNe8z2zym0c"
+  ],
+  "unknowns": [
+    "提示词、具体改动和费用没有写在简介里。",
+    "作者同时使用的其他模型，简介没有点名。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

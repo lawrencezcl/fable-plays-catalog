@@ -1,0 +1,36 @@
+{
+  "slug": "claude-fable-5-2-is-crazy-for-ai-films-insane-experimental-ai-film-workflow-1a8f56bd",
+  "title": "Jon Filmmaking：Fable 5.2 的实验性 AI 电影工作流",
+  "dek": "Jon Filmmaking 发布约 14 分钟视频，标题把 Fable 5.2 写成适合 AI 电影的实验工作流。简介只列出工具和课程链接。",
+  "overview": "视频于 2026-11-14 发布，作者 Jon Filmmaking，时长约 843 秒。简介重复标题，并给出 Skool、Higgsfield、OpenArt、TopView 的推广链接，以及 Claude 与 DaVinci Resolve 的官网。",
+  "background": "标题写 Experimental。关键词里出现 Seedance 2.5、Blender MCP、DaVinci Resolve MCP、Claude Projects 和 AI screenwriting，但简介正文没有逐步说明这些工具如何串起来。",
+  "what_was_built": "公开文字没有写出成片片名、时长或镜头数。能确认的是作者把它作为实验性电影制作流程来展示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude",
+    "DaVinci Resolve",
+    "Higgsfield",
+    "OpenArt",
+    "TopView",
+    "Seedance（出现在话题标签和关键词里）"
+  ],
+  "process_steps": [
+    "作者发布实验性 AI 电影工作流视频。",
+    "简介邀请观众评论：镜头控制、故事、提示或剪辑里哪一项对电影帮助最大。"
+  ],
+  "prompt_or_method_notes": "公开简介没有提示词，也没有逐步流程。本次没有可用字幕文本。",
+  "result": "视频已公开。文字页不足以判断成片质量或 Fable 5.2 具体负责哪一步。",
+  "limitations": "没有字幕。没有成片参数、费用或耗时。推广链接很多，制作步骤没有写出来。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=ZbBwcShl_ZI 。",
+  "who_its_for": "想看影视创作者如何公开谈论用 Fable 5.2 做实验片的人。",
+  "source_notes": "依据 YouTube 标题、简介和元数据关键词。未观看完整成片。",
+  "sources": [
+    "https://www.youtube.com/watch?v=ZbBwcShl_ZI"
+  ],
+  "unknowns": [
+    "完整制作步骤和提示词。",
+    "成片内容、时长和费用。",
+    "Fable 与视频模型、剪辑软件的分工。"
+  ],
+  "detail_level": "low"
+}

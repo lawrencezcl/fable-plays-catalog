@@ -1,0 +1,33 @@
+{
+  "slug": "new-claude-fable-5-2-is-insane-yes-again-ce038add",
+  "title": "The AI Advantage 盘点 Fable 5.2：幻灯片、Saltline 射击和可交互讲解",
+  "dek": "视频简介写作者展示自己用 Fable 5.2 做的幻灯片，试玩别人做的第一人称射击，并打开酿酒和中央公园史的互动体验。",
+  "overview": "The AI Advantage 的视频标题是 New Claude Fable 5.2 Is Insane (Yes, Again!)。简介面向用 AI 做演示、教学或讲解的人。作者说会展示自己用 Claude Fable 5.2 做的幻灯片，试玩一款 AI 做的第一人称射击，并探索教酿酒和中央公园历史的互动体验。",
+  "background": "简介把若干外部作品标成来源：Felix Rieseberg 的 Saltline、Kieran Klaassen 的 First Crush 酿酒游戏、Pat Simmons 的中央公园视觉史，以及雪球和冰教堂对照帖。",
+  "what_was_built": "作者自己做成片里展示的幻灯片。其余条目是他试玩或对照的公开作品，简介没有把它们写成作者自己做的。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "简介点名的外部作品：Saltline、First Crush、中央公园视觉史"
+  ],
+  "process_steps": [
+    "章节先讲 Fable 5.2 能做什么、如何进入，以及基准和真实任务。",
+    "随后试玩 AI 做的射击游戏，并展示更好的幻灯片。",
+    "再看雪球和游戏物理、用互动游戏学习、浏览中央公园史。",
+    "后半对照 Fable 与 Opus 的三维细节和费用，以及视频和讲解动画。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词。能核对的是作者把哪些公开作品放进了这条盘点。",
+  "result": "视频已公开。具体画面和口播评价要以成片为准，本次没有观看完整视频。",
+  "limitations": "简介没有费用数字。外部作品的制作细节要以各自来源为准。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=6RAjpFNnST8 。",
+  "who_its_for": "想看发布后一周内，演示、游戏和讲解类作品被怎样串起来介绍的人。",
+  "source_notes": "依据 YouTube 简介、链接列表和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=6RAjpFNnST8"
+  ],
+  "unknowns": [
+    "幻灯片的具体主题和提示。",
+    "作者试玩后的具体结论。",
+    "费用对照数字是否出现在成片里。"
+  ],
+  "detail_level": "medium"
+}

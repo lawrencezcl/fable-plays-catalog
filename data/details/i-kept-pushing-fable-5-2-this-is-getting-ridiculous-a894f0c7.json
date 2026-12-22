@@ -1,0 +1,36 @@
+{
+  "slug": "i-kept-pushing-fable-5-2-this-is-getting-ridiculous-a894f0c7",
+  "title": "Spirehaven：不停往下推之后，简介只留下世界清单",
+  "dek": "Fun AI Builds With Mark 问：如果不在第一个结果停下，一直让 Fable 5.2 继续建，会怎样。简介介绍奇幻游戏 Spirehaven，没有提示和耗时。",
+  "overview": "YouTube 视频 TZciMltLfhk，频道 Fun AI Builds With Mark，目录日期 2026-11-13。简介问，如果让 Fable 5.2 一直建、而不是停在第一个结果，会发生什么。作者随后探索 Spirehaven：有第一人称剑与法术战斗、高大首领、浮空城堡、海盗船和可发现的城镇。他写自己会走过它建成的东西，并分享游戏如何成形的印象。",
+  "background": "简介提供免费游戏街机页和 game-workbench 技能与提示领取页，但没有把本次提示贴在简介里。",
+  "what_was_built": "Spirehaven，奇幻战斗与探索游戏。免费游玩入口是 https://www.createwithmark.co/arcade/ ，简介没有单独给出这一作的直链。",
+  "tools_and_models": [
+    "Fable 5.2"
+  ],
+  "process_steps": [
+    "作者称没有停在第一个结果，而是继续推动 Fable 5.2。",
+    "随后探索做成的 Spirehaven。",
+    "公开简介没有写出各轮改了什么。"
+  ],
+  "prompt_or_method_notes": "提示被放到外部领取页，本次没有读取该页内容。",
+  "result": "简介只承诺展示过程和印象，没有给出量化结果。",
+  "limitations": "没有转写视频。轮次、耗时、人工修改未知。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=TZciMltLfhk 。",
+  "who_its_for": "想看“不在第一版停下”这类连续生成演示的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=TZciMltLfhk",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "推了多少轮。",
+    "Spirehaven 的直达试玩地址。",
+    "作者印象里的具体缺点。"
+  ],
+  "detail_level": "thin"
+}

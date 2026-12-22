@@ -1,0 +1,32 @@
+{
+  "slug": "fable-5-2-beat-every-other-model-in-a-cs-1-6-bot-tournament-argon-s-2nd-76f40bf1",
+  "title": "公开赛况：十六个模型写反恐精英 1.6 对战程序并比赛",
+  "dek": "Hacker News 帖标题写 Fable 5.2 在一场反恐精英 1.6 对战程序比赛中胜过其他模型，Argon 第二。所链视频简介只说作者请 16 个模型各写对战程序，并在真实服务器上做 5 对 5 比赛。这里只记录公开赛况，不展开对战程序做法。",
+  "overview": "目录条目的主来源是 Hacker News 帖 50588236，提交者 souvlakee，标题为 Fable 5.2 beat every other model in a CS 1.6 bot tournament, Argon's 2nd。帖子链到 YouTube 视频 758rjhLM4Vs。HN 页本次只有 1 分，评论区为空。视频作者是 Олег Стефанов，俄文标题大意是在人工智能模型之间办了一场反恐精英 1.6 比赛。",
+  "background": "视频简介写：作者拿了 16 个当时的模型，包括 Claude、GPT、Gemini、Grok、DeepSeek、Kimi、GLM、MiMo 等，请每个模型写一个反恐精英 1.6 对战程序，再在真实服务器上安排 5 对 5 比赛。简介有赞助和社群链接。章节包括规则、场地、对战程序能看到什么、第一届、重赛、循环赛、领先者、Argon、Opus、Gemini 4 Carbon、Muse 与 Luna、DeepSeek、MiMo 与 Sonnet、最终积分榜、结论和决赛。",
+  "what_was_built": "公开文字确认的是一场模型对战程序比赛，不是一个可下载的游戏作品页。HN 标题把结果写成 Fable 5.2 胜过其他模型，Argon 第二。视频简介本身没有在文字里写出最终名次，名次出现在 HN 标题和视频章节里的“最终积分榜”。",
+  "tools_and_models": "视频简介点名的参赛范围包括 Claude、GPT、Gemini、Grok、DeepSeek、Kimi、GLM、MiMo 等，共 16 个。章节单独点到 Argon、Opus、Gemini 4 Carbon、Muse、Luna、DeepSeek、MiMo 和 Sonnet。HN 标题点名 Fable 5.2 和 Argon。",
+  "process_steps": [
+    "作者称请 16 个模型各自编写反恐精英 1.6 对战程序。",
+    "作者称在真实服务器上组织 5 对 5 比赛。",
+    "视频章节显示比赛有第一届、重赛、循环赛和决赛。",
+    "HN 标题把公开结果写成 Fable 5.2 胜过其他模型，Argon 第二。"
+  ],
+  "prompt_or_method_notes": "这里只记录公开来源写出的比赛安排和名次说法。对战程序如何观察、如何行动、如何接入服务器，不在本文展开。视频简介没有贴提示词，也没有给出积分榜数字。",
+  "result": "能公开核对的是：存在这样一场比赛视频，以及 HN 标题对名次的写法。HN 帖没有评论，也没有补充赛况细节。",
+  "limitations": "没有观看视频，因此不能把章节里的模型名单写成已核对的完整排名。HN 标题是提交者的概括，不是官方成绩单。对战程序实现细节按要求不收录。",
+  "how_to_try": "阅读 https://news.ycombinator.com/item?id=50588236 ，并观看 https://www.youtube.com/watch?v=758rjhLM4Vs 。源码若在作者社群，公开简介没有给出可直接下载的仓库地址。",
+  "who_its_for": "适合只想了解这场公开比赛被怎样报道、以及 Fable 5.2 被标成什么名次的读者。它不是对战程序教程。",
+  "source_notes": "HN 标题和空评论区来自重新打开的帖子。比赛安排来自视频简介和章节。没有收录任何对战程序做法。",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50588236",
+    "https://www.youtube.com/watch?v=758rjhLM4Vs"
+  ],
+  "unknowns": [
+    "完整积分榜数字没有出现在 HN 帖或视频简介正文里。",
+    "Fable 5.2 与目录中其他 Claude 型号如何对应，简介没有写清。",
+    "本次没有观看视频。",
+    "提示词和规则全文没有公开在已读文字里。"
+  ],
+  "detail_level": "source-thin"
+}

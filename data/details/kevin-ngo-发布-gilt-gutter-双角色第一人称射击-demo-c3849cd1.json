@@ -1,0 +1,37 @@
+{
+  "slug": "kevin-ngo-发布-gilt-gutter-双角色第一人称射击-demo-c3849cd1",
+  "title": "Kevin Ngo：浏览器里的 1v1 双角色射击 Gilt & Gutter",
+  "dek": "Kevin Ngo 发帖写 Claude Fable 5.2 做了这款可在浏览器玩的游戏演示。Gilt & Gutter 是 1v1 第一人称射击，有两名可玩角色。他回复说可以玩，并说明同色子弹打不中对方，打中会充能，另一种颜色会受伤。",
+  "overview": "开帖时间是 2026-11-10，附带游戏画面。作者回复里的链接卡片把试玩地址显示为 gilt-and-guttervercel.app，中间没有点号，这是截图上可见的写法。卡片说明把它写成浏览器双人竞技场，一个回合十二件武器，黄铜和铁是第一批。",
+  "background": "作者是创意工程师。开帖没有写提示、耗时或费用。回复里的规则很短，但已经说明友伤相关的颜色规则。",
+  "what_was_built": "一款可在浏览器打开的双角色第一人称射击演示。公开文字确认两名角色、1v1，以及按颜色区分的射击结果。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "浏览器"
+  ],
+  "process_steps": [
+    "作者发布游戏演示，并声明由 Fable 5.2 做成。",
+    "他在回复里给出试玩入口。",
+    "同一回复写明同色子弹与异色子弹的规则。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从开帖推断这是一条提示还是多轮修改。",
+  "result": "作者公开了可试玩说明。本次没有打开试玩页实际对战。",
+  "limitations": "来源很短。试玩地址在卡片上的写法可能缺一个点，本文按可见文字记录，不擅自改成别的域名。",
+  "how_to_try": "打开 https://x.com/kevin_t_ngo/status/2119900487688622171 。作者回复中的地址按卡片显示为 gilt-and-guttervercel.app。",
+  "who_its_for": "想先知道这款双角色射击公开了哪些规则的读者。",
+  "source_notes": "依据公开推文，以及高清截图上可见的开帖、作者回复和链接卡片。",
+  "sources": [
+    {
+      "url": "https://x.com/kevin_t_ngo/status/2119900487688622171",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和耗时。",
+    "正确的试玩网址是否带点。",
+    "十二件武器分别是什么。",
+    "是否有人工改稿。"
+  ],
+  "detail_level": "medium"
+}

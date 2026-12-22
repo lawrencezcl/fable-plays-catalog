@@ -1,0 +1,33 @@
+{
+  "slug": "fable-5-2-一夜把侄子的手绘设计做成十二关四人清版动作游戏-b98da8db",
+  "title": "Lex Toumbourou：Fable 5.2 一夜把侄子的手绘做成十二关四人清版动作游戏",
+  "dek": "作者写：侄子 Aiden 画好了英雄、十二个 Boss 和故事大纲，要一款自己的清版动作游戏。六月那一版能运行，但玩不了几分钟。拿到 Fable 5.2 后，作者睡前发了一条提示，早上看到一款他觉得很好玩的十二关游戏。后来两天家人又补了角色，五个英雄变成十八个。",
+  "overview": "文章在 NotesByLex，日期 2026 年 11 月 10 日。试玩地址由作者写成 try it here。目录里的试玩页是 https://aidens-revenge.pages.dev/ 。Hacker News 当时显示 507 分、455 条评论。",
+  "background": "六月版本主要用 Claude Code、Opus 4.8 和 Fable 5，并借助一个横版模板。作者说那一版不值得玩超过几分钟。他这次被要求拿 Fable 5.2 试最有野心的用法。",
+  "what_was_built": "一夜之后，作者称游戏有过场、可砸的箱子和结局。模型丢掉了大部分旧代码并重写。作者从推理记录里看到，它写了一个机器人，在无头浏览器里打完十二关并查看截图。家人试玩后补了必杀、可解锁家人和宠物。",
+  "tools_and_models": "点名 Fable 5.2、ChatGPT Images 2.5 和 ElevenLabs。试玩用了四个 PS4 手柄，接到作者的 MacBook 上。",
+  "process_steps": [
+    "作者把侄子的扫描手稿和一条完整提示交给 Fable 5.2，并允许推倒重来。",
+    "第二天作者看到一夜生成的游戏，称大约有 175 张图和 140 段音频。",
+    "四个手柄在家人到来前接好，侄子说这就是他想象的游戏。",
+    "试玩后作者按家人意见改角色能力，并陆续加入更多可解锁家人。",
+    "五个英雄变成十八个。作者随后统计两天的请求和素材数量。"
+  ],
+  "prompt_or_method_notes": "提示要求做成现代忍者神龟式的清版动作，画面要好看，可以使用指定的图像和声音服务，最多四人用手柄玩，并以好玩为主要目标。作者说提示用了给模型鼓劲的写法。本文不粘贴提示全文。",
+  "result": "作者统计大约 600 次 Claude 请求，约 3.2 亿 token 从缓存读取，1900 万写入缓存，100 万输出；图像约 500 张；音乐 11 首，音效约 100 个，播报约 90 句。作者把 token 合计写成大约 3.4 亿。作者没有测 Opus 5.5。",
+  "limitations": "一夜成果和两天后的成品要分开看。费用没有由作者给出美元总数。评论里有人估算 2560 到 13000 美元，那是评论者的算法，不是作者账单。",
+  "how_to_try": "阅读 https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game ，讨论见 https://news.ycombinator.com/item?id=50433659 ，试玩见 https://aidens-revenge.pages.dev/ 。",
+  "who_its_for": "适合想分清一夜生成、家人试玩后的修改，以及作者自己统计数字的人。",
+  "source_notes": "事实来自重新打开的文章和 Hacker News 页面。没有粘贴提示词全文。",
+  "sources": [
+    "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game",
+    "https://news.ycombinator.com/item?id=50433659",
+    "https://aidens-revenge.pages.dev/"
+  ],
+  "unknowns": [
+    "作者没有给出这次工作的美元账单。",
+    "试玩页当前是否仍是文章发表时的版本，本次没有逐关游玩。",
+    "Hacker News 评论里的费用估算没有被作者确认。"
+  ],
+  "detail_level": "source-read"
+}

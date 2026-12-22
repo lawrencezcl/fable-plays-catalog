@@ -1,0 +1,39 @@
+{
+  "slug": "fable-5-2-just-broke-gaming-ffa92b33",
+  "title": "三条提示加重参考图：Fortnite、Skate 3 和旷野之息风格的浏览器游戏",
+  "dek": "视频简介写作者用 Claude Fable 5.2、Three.js 和 Blender，只靠 AI 重做三款游戏。每一款都给了提示和参考图，对象是 Fortnite、Skate 3 和《塞尔达传说：旷野之息》。三款都可以在浏览器免费游玩。",
+  "overview": "YouTube 视频标题是《Fable 5.2 Just Broke Gaming.》，作者 LanceyPoo，时长 934 秒。简介给出三个试玩地址，并建议在电脑上玩。章节先展示制作，再展示作者自己试玩，包括狙击、作弊、机器人，以及旷野之息段落里的首领战。",
+  "background": "这是一条作者自己做并自己玩的演示。公开文字没有写提示原文、耗时或费用。章节名保留了原作里的玩法词，例如 Thornmother Boss Fight。",
+  "what_was_built": "三款可在浏览器打开的游戏。Fortnite 段落后面有狙击和作弊测试。Skate 3 段落后面有 The Colossus 和 After Hours。旷野之息段落后面有作弊、首领战和最终首领。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Three.js",
+    "Blender",
+    "参考图"
+  ],
+  "process_steps": [
+    "为每一款游戏给出提示和参考图。",
+    "让模型做出 Fortnite、Skate 3 和旷野之息风格的游戏。",
+    "作者分别试玩，并在后两段加入作弊或首领测试。"
+  ],
+  "prompt_or_method_notes": "简介没有公开提示。它明确说用了参考图，而不只是一句话。",
+  "result": "作者公开了三款可玩地址。本次没有打开试玩，也没有观看完整成片。",
+  "limitations": "没有字幕。简介没有讨论与原作的相似程度或资产来源。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=vOOlvzO71sg 。简介给出的试玩地址是 https://lucid-prana-n3aj.here.now/ 、https://glacial-dory-btn3.here.now/ 和 https://radiant-sage-79sp.here.now/ 。",
+  "who_its_for": "想看同一套提示加参考图流程能做出哪三类浏览器游戏的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片，也没有试玩。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=vOOlvzO71sg",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三条提示原文。",
+    "参考图是什么。",
+    "每款游戏的耗时和费用。",
+    "试玩手感。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "dónde-estoy-2352d36c",
+  "title": "¿Dónde estoy?：仓库描述写由 Fable 5.2 做成的山地到达时间分享",
+  "dek": "GitHub 描述写这是一个在越野跑或徒步时分享实时位置的项目，并根据真实配速和剩余爬升估算到达时间；描述末尾写 Built with Claude Fable 5.2。README 正文详细讲产品功能，没有写制作过程。",
+  "overview": "仓库 alexm3133/donde-estoy 的 README 标题是 ¿Dónde estoy?，意思是“我在哪”。它要解决的问题是：等你的人只知道你在哪，地图软件又常按平地估到达时间。这个项目通过链接分享位置，并给出类似“大约 22 分钟后到达”的估计。估计来自这次出行的真实配速，再按前方爬升和下降调整。",
+  "background": "模型署名目前稳定出现在仓库描述里。README 把产品写成跑步者发起会话、选择终点，再用 WhatsApp、系统分享或复制链接发出去。查看者不需要账号或应用。",
+  "what_was_built": "跑步者可上传 GPX 路线或在地图上点一个终点。查看者打开链接后看到实时地形图、大号到达时间、剩余距离和爬升下降、海拔剖面，以及对方是在移动、停下还是失去信号。到达时间使用 Tobler 徒步函数描述地形，再乘以配速修正。项目有 CI 徽章，许可证 MIT。README 还列出后续待做事项，例如到达时间区间、离线地图和更多语言。",
+  "tools_and_models": [
+    "仓库描述中的 Claude Fable 5.2",
+    "Tobler 徒步函数",
+    "GPX 路线",
+    "GitHub Actions CI"
+  ],
+  "process_steps": [
+    "仓库描述声称用 Fable 5.2 做成。",
+    "README 没有写出提示、会话或迭代。",
+    "使用者按 README 了解如何发起会话和分享链接。",
+    "贡献说明邀请人们提交翻译、用自己的 GPX 轨迹补到达时间测试，以及做无障碍审查。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从功能说明反推模型如何实现定位和地图。",
+  "result": "公开结果是带说明、截图和 CI 的开源项目。本次没有实际发起一次位置分享。",
+  "limitations": "制作过程空白。README 仍留有待补演示 GIF 的 TODO。本次没有审查到达时间在真实山路上的误差。",
+  "how_to_try": "打开 https://github.com/alexm3133/donde-estoy 阅读 README。是否已有公开部署地址，本次读取的摘录没有给出。",
+  "who_its_for": "需要向等候的人报告山地行程到达时间的跑步者和徒步者，以及想核对仓库描述与 README 分工的读者。",
+  "source_notes": "依据 2026-12-21 读取的 GitHub 描述和 README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/alexm3133/donde-estoy",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 具体写了哪些部分。",
+    "提示和耗时。",
+    "是否已有公开线上服务。",
+    "到达时间在真实路线上的误差。"
+  ],
+  "detail_level": "medium"
+}

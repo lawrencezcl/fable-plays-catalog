@@ -1,0 +1,41 @@
+{
+  "slug": "matt-shumer-用-fable-5-2-做可游玩-可破坏的镜像地球-5805a601",
+  "title": "镜像地球：帖文只写可去任何地方、可破坏任何东西，天气跟真实地球同步",
+  "dek": "Matt Shumer 称 Fable 5.2 把镜像地球做成游戏，并给出 spawn 探索链接。帖文没有制作步骤。",
+  "overview": "X 帖 https://x.com/mattshumer_/status/2119877065701036047 ，接口时间 2026-11-09。正文是：Fable 5.2 created a MIRROR EARTH as a game. Go anywhere. Destroy anything. Weather and more match the real Earth, in real-time. Go explore，并给出 https://www.spawn.co/@mattshumer/earth?room=local 。",
+  "background": "目录还列了同一 spawn 地址。本次打开该页时拿到的是 spawn 世界页的前端壳，没有读到一段可引用的玩法说明。",
+  "what_was_built": "按帖文，这是可探索、可破坏、天气等与真实地球实时对应的镜像地球游戏。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "spawn.co"
+  ],
+  "process_steps": [
+    "作者称 Fable 5.2 做成这款游戏。",
+    "作者给出探索链接。",
+    "帖文没有写出提示或迭代。"
+  ],
+  "prompt_or_method_notes": "没有提示。",
+  "result": "公开结果是一句作品声明和一个探索入口。",
+  "limitations": "帖文很短。本次没有在 spawn 页完成可玩核验。实时天气如何接入，帖文没写。",
+  "how_to_try": "读原帖，再打开帖中的 spawn 链接。",
+  "who_its_for": "想找到这款镜像地球演示入口的读者。",
+  "source_notes": "依据 2026-12-21 读取的原帖文本。spawn 页本次没有提供可用正文。",
+  "sources": [
+    {
+      "url": "https://x.com/mattshumer_/status/2119877065701036047",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.spawn.co/@mattshumer/earth?room=local",
+      "role": "demo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和耗时。",
+    "破坏和天气同步如何实现。",
+    "是否一次生成。"
+  ],
+  "detail_level": "thin"
+}

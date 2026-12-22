@@ -1,0 +1,39 @@
+{
+  "slug": "building-a-pixel-art-game-with-claude-fable-5-2-871c88e4",
+  "title": "The Last Ember：两小时像素实验，作者明确说还不是完成的游戏",
+  "dek": "Isa Greco 给了 Fable 5.2 一个脑子里的小故事和两个小时，看它能走多远。作者写这不是完成的游戏，到处不一致，但想法很快活起来仍然有趣。",
+  "overview": "YouTube 视频 2PAwgZNd0WQ，作者 Isa Greco，目录日期 2026-11-12。简介说她给了 Claude Fable 5.2 一个自己脑子里的小故事，以及两个小时，看它能走多远。她明确写：这不是完成的游戏，到处都有不一致，但这么快看到想法活起来仍然很有趣。她问观众，若把 The Last Ember 做成正式游戏，会不会玩。英雄形象来自社区 AI Game Makers Club 的标志。",
+  "background": "章节包括预告、新模型、像素骑士测试、给英雄做动画、做成游戏、标题画面和故事、用 Codex 设计反派、偷走光、修标志和标题画面、写美术指导 brief、把外观带进关卡、首领战和最后想法。",
+  "what_was_built": "名为 The Last Ember 的像素实验，含预告、骑士、关卡和首领战。作者不把它称为完成品。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Codex（章节写用于设计反派）"
+  ],
+  "process_steps": [
+    "先做像素骑士测试并给英雄做动画。",
+    "再把它变成游戏，补标题和故事。",
+    "用 Codex 设计反派。",
+    "做偷光情节，并修标志和标题画面。",
+    "写美术 brief，把外观带进关卡。",
+    "做到首领战。"
+  ],
+  "prompt_or_method_notes": "故事原文和提示没有贴在简介里。两小时是作者给的时间盒。",
+  "result": "作者的结论是过程有趣，成品不一致很多。",
+  "limitations": "没有转写视频。哪些部分由 Fable 完成、哪些由作者或 Codex 完成，简介只点到反派用了 Codex。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=2PAwgZNd0WQ 。",
+  "who_its_for": "想看一次限时像素游戏实验、并接受它尚未完成的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=2PAwgZNd0WQ",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和故事原文。",
+    "两小时里实际完成了哪些系统。",
+    "是否可公开试玩。"
+  ],
+  "detail_level": "medium"
+}

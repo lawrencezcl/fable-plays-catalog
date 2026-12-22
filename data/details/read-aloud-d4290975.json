@@ -1,0 +1,45 @@
+{
+  "slug": "read-aloud-d4290975",
+  "title": "Read Aloud：GitHub 描述写 Made with Fable 5.2 的 Chrome 朗读扩展",
+  "dek": "pari/ReadAloud 是一个朗读网页正文的 Chrome 扩展，会高亮当前句和当前词并跟着滚动。模型署名出现在仓库描述里，README 正文讲功能和隐私，没有写制作过程。",
+  "overview": "仓库描述写：Chrome 扩展，朗读任意网页的正文，逐句逐词高亮并自动滚动跟随，可用系统内置声音，或经 OpenRouter 使用 ElevenLabs；Made with Fable 5.2。README 说明它找出文章，跳过菜单、侧栏、评论、表格和代码块；高亮时不改页面本身；用户自己滚动后停止跟随。浮动播放器可暂停、前后句、调速度和换声音。可从选中文字开始，也可点击段落跳转。",
+  "background": "README 声明本项目与 Chrome 网上应用店里的 “Read Aloud” 扩展无关，也与 ElevenLabs、OpenRouter 无关。扩展不在商店上架，需要从源码加载。需要 Chrome 116 或更新。开发测试在 macOS 上完成，Windows 和 Linux 应能工作但未测。",
+  "what_was_built": "Manifest V3 扩展，无构建步骤、无依赖。后台脚本用 chrome.tts 一句一句朗读，并把词事件传回页面。正文提取、句子切分、高亮、播放状态和浮动播放器分在不同文件。云端声音在隐藏的 offscreen 文档里播放。可选云端声音按字符向 OpenRouter 账户计费。仓库带测试页 test/tests.html，用替身语音服务检查文本逻辑和阅读器。",
+  "tools_and_models": [
+    "仓库描述中的 Fable 5.2",
+    "Chrome 扩展 Manifest V3",
+    "系统内置语音",
+    "可选：OpenRouter 上的 ElevenLabs"
+  ],
+  "process_steps": [
+    "仓库描述声称用 Fable 5.2 做成。",
+    "README 没有写出提示、会话或迭代。",
+    "使用者克隆仓库，在 chrome://extensions 打开开发者模式，加载已解压的扩展。",
+    "点击工具栏按钮或按 Alt+Shift+R 开始朗读；Alt+Shift+P 可在任意标签页暂停。",
+    "开发者可用 python3 -m http.server 8765 打开测试页，标题会变成 PASS 或 FAIL。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从功能清单反推模型一步步做了什么。README 把隐私边界写清楚：扩展没有自己的分析、追踪或服务器；用系统声音时正文留在本机；Chrome 的 Google 在线声音会把文本发给 Google；打开云端声音后，正在朗读的文本会发到 OpenRouter 再转到 ElevenLabs。API 密钥存在本机扩展存储，只发给 openrouter.ai。",
+  "result": "公开结果是可从源码加载的扩展和完整手册。许可证 MIT。本次没有在浏览器里安装朗读。",
+  "limitations": "只支持普通网页；chrome://、网上应用店和内置 PDF 阅读器不能用。只支持英语声音。本地 file:// 需要另行允许。云端声音只测过错误处理，还没有用已充值的 API 密钥测过播放。README 正文没有 Fable 字样。",
+  "how_to_try": "打开 https://github.com/pari/ReadAloud ，按 README 以开发者模式加载。快捷键可在 chrome://extensions/shortcuts 修改。",
+  "who_its_for": "想要一个本地优先的网页朗读扩展的人，以及想核对“仓库描述有模型署名、手册没有制作日志”的读者。",
+  "source_notes": "依据 2026-12-21 读取的 GitHub 页面描述和 README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/pari/ReadAloud",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pari/ReadAloud/HEAD/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 具体写了哪些部分。",
+    "提示和耗时。",
+    "云端声音在真实密钥下的播放效果。"
+  ],
+  "detail_level": "medium"
+}

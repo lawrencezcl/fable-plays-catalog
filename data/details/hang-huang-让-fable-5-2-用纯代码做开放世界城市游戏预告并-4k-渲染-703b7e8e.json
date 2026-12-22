@@ -1,0 +1,33 @@
+{
+  "slug": "hang-huang-让-fable-5-2-用纯代码做开放世界城市游戏预告并-4k-渲染-703b7e8e",
+  "title": "Hang Huang：Fable 5.2 用纯代码做城市游戏预告并 4K 渲染",
+  "dek": "作者称请 Claude 做开放世界城市游戏预告。Fable 5.2 规划并写代码建成城市、角色和汽车，再在 instabox 上租 7 张 GPU 渲成 4K。没有游戏引擎，纯代码。",
+  "overview": "2026-11-13 的帖子附约 49 秒、1920×1080 视频。作者简介写自己在做给 AI 代理用的云电脑 instabox。",
+  "background": "回复里作者给出细节链接，并说可以把内容丢给 Claude Code。该细节页本次没有打开。",
+  "what_was_built": "一条开放世界城市游戏预告。公开文字写城市、角色和汽车都由代码建成，并完成 4K 渲染。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender（帖文说模型在这件事上很强）",
+    "instabox 上的 7 张 GPU"
+  ],
+  "process_steps": [
+    "作者向 Claude 要一条开放世界城市游戏预告。",
+    "模型规划并写出建成城市、角色和汽车的代码。",
+    "在 instabox 上租 7 张 GPU，把整段渲成 4K。"
+  ],
+  "prompt_or_method_notes": "主帖没有贴完整提示词。作者强调没有游戏引擎。",
+  "result": "视频已公开。渲染规模由作者写明，本次没有复测渲染时间或费用。",
+  "limitations": "细节链接未核对。没有费用、耗时或提示词全文。作者本人在做渲染所用的云电脑产品。",
+  "how_to_try": "阅读 https://x.com/hanghuang_/status/2121361932456427644 。",
+  "who_its_for": "想看不进游戏引擎、由代码和云端 GPU 交出城市预告的人。",
+  "source_notes": "依据原帖和回复中的细节链接提示。未打开细节页。",
+  "sources": [
+    "https://x.com/hanghuang_/status/2121361932456427644"
+  ],
+  "unknowns": [
+    "完整提示词和细节页内容。",
+    "渲染耗时和费用。",
+    "Blender 在流程里的具体角色。"
+  ],
+  "detail_level": "medium"
+}

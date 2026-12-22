@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-first-look-can-it-build-a-3d-arpg-game-with-three-js-live-day-1-018a49bd",
+  "title": "Mergestorm AI 的 ARPG 直播回看：视频页几乎只留下游戏链接",
+  "dek": "观看页标题写 Fable 5.2 能否用 Three.js 做三维 ARPG，并标成 Day 100。简介只有游戏地址和仓库链接。游戏站和仓库描述了一款可玩的等距暗黑 ARPG，但没有写明由 Fable 5.2 制作。",
+  "overview": "YouTube 视频当前标题是《Claude Fable 5.2 First Look: Can It Build a 3D ARPG Game with Three.js Live? (Day 100)》，频道 Mergestorm AI。抓取时片长 2746 秒，约 468 次观看，发布日期为 2026-11-12。简介全文只有三行链接：游戏 https://ggnorenoqq.com 、ARPG https://theloststorm.com 、仓库 https://github.com/marginsystems/the-lost-storm 。没有提示词、没有制作步骤，也没有在简介里再次写出模型名称。字幕抓取为 0 字。",
+  "background": "目录条目和视频标题把这场直播与 Fable 5.2 连在一起。为了核对作品本身，这次打开了简介给出的仓库说明。仓库 README 把 The Lost Storm 写成三幕等距暗黑奇幻动作 RPG，可用刀、弩、法杖或重武器构筑，最多再邀请三名朋友合作；浏览器客户端用 Three.js、TypeScript 和 Vite，代码是 MIT，游戏处于公开测试。站点首页和 README 正文这次检索不到 Fable 或 Claude。",
+  "what_was_built": "按仓库说明，公开作品是 The Lost Storm：可在浏览器免费玩，有官方构建、离线包和多个门户版本。官方构建写有声音、配音对话、云存档和实时合作。这些是游戏现状说明，不是直播当天的制作记录。",
+  "tools_and_models": "视频标题点名 Fable 5.2 和 Three.js。仓库确认客户端使用 Three.js。仓库和游戏站这次没有把制作模型写成 Fable 5.2。",
+  "process_steps": [
+    "观看页目前只提供直播或回看，以及三个外部链接。",
+    "按链接可以打开游戏站和源码仓库。",
+    "仓库说明如何游玩、下载离线包和本地运行，没有说明这场直播里模型做了什么。"
+  ],
+  "prompt_or_method_notes": "公开视频简介没有方法说明。不能根据标题把后来的完整游戏过程补写成第一天或第一百天的提示步骤。",
+  "result": "能确认的是：有一条很长的公开视频，以及一个仍可访问的 Three.js ARPG。不能从当前简介确认模型完成了哪些系统，或直播结束时做到哪一步。",
+  "limitations": "简介过短，字幕未抓到，本次也没有看完 2746 秒视频。游戏仓库能说明作品是什么，但不能单独证明它由 Fable 5.2 做成。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=uUUuIPCq5EY 。游戏可从 https://theloststorm.com 进入，源码在简介给出的 GitHub 仓库。",
+  "who_its_for": "适合想找到这场直播和对应游戏入口的读者。若要了解制作过程，目前公开文字不够。",
+  "source_notes": "主来源是 YouTube 观看页；补充阅读了简介指向的仓库 README 和游戏站。详稿把「视频声称」和「游戏页实际写出的内容」分开。",
+  "sources": [
+    "https://www.youtube.com/watch?v=uUUuIPCq5EY",
+    "https://theloststorm.com",
+    "https://github.com/marginsystems/the-lost-storm"
+  ],
+  "unknowns": [
+    "直播中的提示词、当天进度和模型分工。",
+    "视频标题中的 Day 100 与目录里的 Day 1 如何对应。",
+    "The Lost Storm 的哪些部分由 Fable 5.2 完成，游戏页和仓库没有写。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "thin-source"
+}

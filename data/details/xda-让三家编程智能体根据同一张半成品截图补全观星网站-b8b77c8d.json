@@ -1,0 +1,38 @@
+{
+  "slug": "xda-让三家编程智能体根据同一张半成品截图补全观星网站-b8b77c8d",
+  "title": "XDA：三家编程智能体根据同一张半成品截图补全观星网站",
+  "dek": "Nolen Jonker 把一张只做了一半的观星主题设计截图分别交给 Codex、Antigravity 和 Claude Code，要求做成三到五个页面的纯 HTML 网站。Fable 5.2 一侧做成只在新月前后开放的 Moonless。",
+  "overview": "XDA 作者 Nolen Jonker 在 2026-12-17 发文，比较 GPT-6.2 Astra（Codex）、Gemini 4 Carbon（Antigravity）和 Fable 5.2（Claude Code）如何把同一张未完成截图做成可点的网站。作者认为多数线上对比给的是详细规格，而含糊需求更接近非程序员的真实用法。三家都交出了可浏览站点，但各自脑补出不同的公司设定。作者认为 Fable 的路线图、月相日历和预订流程最完整，也最接近原截图风格；同时它最慢，并且沿用了截图里的 2024 档期。",
+  "background": "作者在 Google Stitch 里做了一半观星生意的视觉方向，本来没打算做完。概念大致成立，其余全部留给模型。提示要求三到五个页面、没有死链、纯 HTML，并画一张 roadmap.svg 说明页面如何连接。照片无法从截图里抠出来，所以模型可以开口要图。作者把各家最强模型分别放进对应的编程智能体，而不是拿便宜型号凑数。",
+  "what_was_built": "Claude Code 中的 Fable 5.2 把项目做成 Moonless：营地分布在犹他、内华达和得州，只在每次新月前后最暗的四个晚上开放。路线图 SVG 是三家里最细的。视觉最接近原截图，包括相近的圆角字体。首页有滑条可以把月亮移出天空，拖动时营地从关闭变成开放。影片是 76 秒、用代码现场绘制的 Red Spires 营地一夜，而不是视频文件。作者最喜欢月相日历：开放日期落在每次新月上；九个营地各自显示价格和剩余穹顶数；打开一个营地能看到每晚有多少小时黑暗。Request 页可选营地和人数，并为访客保留穹顶 72 小时，等待一位天文学家回电。",
+  "tools_and_models": [
+    "Claude Fable 5.2 in Claude Code",
+    "GPT-6.2 Astra in Codex",
+    "Gemini 4 Carbon in Antigravity",
+    "Google Stitch 半成品截图",
+    "纯 HTML 网站与 roadmap.svg"
+  ],
+  "process_steps": [
+    "作者准备一张只完成一半的观星主题设计截图，概念和视觉方向大致存在，其余留白。",
+    "给三家编程智能体同一张截图和同一条含糊提示：三到五个页面、无死链、纯 HTML，并画出页面连接用的 roadmap.svg；若需要图片可以询问作者。",
+    "Codex 一侧约五分钟完成，自行用代码画出银河与砂岩尖峰的主视觉，把站点做成 Monument Valley 附近的季节行程品牌 Astervale，并把按钮改成 2027 档期。",
+    "Antigravity 一侧做成犹他、内华达和新墨西哥的暗空度假品牌 Aetheria，页面结构更完整，但几乎逐字保留截图文案，包括 2024 档期；作者称实际等待约 30 分钟，中间应用多次停下来要批准。",
+    "Claude Code 中的 Fable 5.2 先做出最详细的路线图，再按“只在新月前后开放”这一条规则铺开 Moonless 的页面、月相日历和留位流程。",
+    "作者分别检查信息架构、预订是否真能发生、手机可读性，以及站点是否还在卖截图里的旧档期。"
+  ],
+  "prompt_or_method_notes": "提示故意含糊，没有给出完整信息架构或预订规则。作者允许模型索要截图里没有的图片。比较重点是模型如何填补空白：公司设定、页面关系、访客要完成的动作，以及是否更新过时信息。文章没有贴出完整提示词原文。",
+  "result": "作者结论是：三家从一张裁切截图做出了三个不同生意。Codex 的 Astervale 像行程规划，但站点上无法预订。Antigravity 的 Aetheria 文案偏技术，更像写给已经有望远镜的人。作者说自己只会认真考虑预订 Moonless，因为它标出最暗的夜晚、价格，并允许先留穹顶、暂不付款。Fable 一侧的具体缺点是：沿用 2024 档期；工作约二十分钟后才打开浏览器，是三家里最慢的；手机宽度下主视觉落在最亮的背景上，文字难读。",
+  "limitations": "这是一位作者、一次截图、三个智能体的对照，不是可重复基准。文章没有公布三家的 token、费用或完整提示。作者对画质和文案的判断是个人观感。本次条目重写时依据公开文章，没有重新跑三个智能体。",
+  "how_to_try": "阅读原文：https://www.xda-developers.com/asked-gpt-62-astra-gemini-4-carbon-fable-52-to-turn-same-screenshot-into-working-website/ 。文章没有给出三家成品站点的公开试玩地址。",
+  "who_its_for": "想看含糊设计稿如何被编程智能体补全的人；关心 Fable 5.2 在规划、预订流程和视觉还原上表现的产品与前端读者。",
+  "source_notes": "依据 XDA 2026-12-17 公开文章。作者署名为 Nolen Jonker。文章中的时长、页面功能和评价均来自该文，未另做复测。未粘贴长段原文。",
+  "sources": [
+    "https://www.xda-developers.com/asked-gpt-62-astra-gemini-4-carbon-fable-52-to-turn-same-screenshot-into-working-website/"
+  ],
+  "unknowns": [
+    "完整提示词原文未在正文中逐字给出。",
+    "三家成品的公开 URL、费用和 token 消耗未公布。",
+    "作者是否向 Fable 提供过截图以外的图片，正文写的是模型可以询问，但没有记录 Fable 是否真的要了图。"
+  ],
+  "detail_level": "high"
+}

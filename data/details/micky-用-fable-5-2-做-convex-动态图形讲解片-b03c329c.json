@@ -1,0 +1,28 @@
+{
+  "slug": "micky-用-fable-5-2-做-convex-动态图形讲解片-b03c329c",
+  "title": "Convex 讲解片：作者只写 Fable 5.2 很擅长动态图形",
+  "dek": "Micky 发帖称 Fable 5.2 做动态图形很好，并做出了这支 Convex 讲解片。帖文没有写工具链、时长或提示。",
+  "overview": "帖子发布于 2026-11-09，查阅时约 1.22 万次观看、244 个赞。全文只有两句评价，并附有视频。",
+  "background": "这是一条展示帖。Convex 是被讲解的对象，帖子没有说明讲解内容。",
+  "what_was_built": "一支 Convex 动态图形讲解视频。",
+  "tools_and_models": "帖子只点名 Fable 5.2。",
+  "process_steps": [
+    "作者用 Fable 5.2 制作 Convex 讲解片。更细的步骤没有写在帖子里。"
+  ],
+  "prompt_or_method_notes": "没有提示词。",
+  "result": "成片附在帖子中。作者表示印象很深。",
+  "limitations": "来源很薄。本文不补写制作过程。",
+  "how_to_try": "观看 https://x.com/Rasmic/status/2119919466163093768 。",
+  "who_its_for": "只想找到这支讲解片入口的人。",
+  "source_notes": "依据作者公开帖全文。",
+  "sources": [
+    "https://x.com/Rasmic/status/2119919466163093768"
+  ],
+  "unknowns": [
+    "提示词",
+    "使用的动画工具",
+    "制作时长和费用",
+    "是否有人工修改"
+  ],
+  "detail_level": "thin-source"
+}

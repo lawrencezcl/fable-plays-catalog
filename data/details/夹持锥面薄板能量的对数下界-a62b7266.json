@@ -1,0 +1,32 @@
+{
+  "slug": "夹持锥面薄板能量的对数下界-a62b7266",
+  "title": "夹持锥面薄板：能量至少按厚度平方乘对数增长",
+  "dek": "Conti 与 Dondl 的 arXiv 摘要写：把薄弹性圆盘沿边界夹到精确的非平面锥面上后，厚度为 h 时的几何非线性板能量至少是 c h² log(1/h)。作者写明工作得到 Opus 5.5 和 Fable 5.2 协助，主要结果已在 Lean 4 中形式验证。",
+  "overview": "论文标题是 A logarithmic lower bound for clamped conical sheets，编号 arXiv:2612.00263，2026 年 11 月 30 日提交，分类为数学中的偏微分方程分析。作者是 Sergio Conti 与 Patrick Dondl。摘要研究一块薄弹性圆盘：边界被夹到精确的非平面锥上，边界上的位置和梯度都被指定。",
+  "background": "摘要把这项结果写成证明了两则猜想的夹持情形：Brandman、Kohn 与 Nguyen 在 2013 年的猜想，以及 Olbermann 在 2019 年的猜想。MSC 分类包括 74K20、74B20、49Q10、49J45。",
+  "what_was_built": "摘要证明的下界是：几何非线性板能量在厚度 h 下至少为 c 乘 h 的平方再乘 log(1/h)。同样的结论适用于三维弹性，条件是整个侧边界都给 Dirichlet 数据；也适用于 Föppl–von Kármán 模型里的夹持比较函数。证明沿着二进尺度追踪 Gauss 映射在圆周上的一个次数型量，作者称之为 lobe functional，并使用迭代磨光。",
+  "tools_and_models": "摘要写：This work was carried out with the assistance of the AI models Claude Opus 5.5 and Fable 5.2。主要结果已在 Lean 4 中形式验证。摘要没有拆分两个模型各自做了哪一步。",
+  "process_steps": [
+    "作者设定问题：薄弹性圆盘沿边界夹到精确非平面锥面，边界位置和梯度被指定。",
+    "作者证明几何非线性板能量至少按 c h² log(1/h) 增长。",
+    "同一下界被写到三维弹性和 Föppl–von Kármán 夹持情形。",
+    "证明方法是沿二进尺度追踪 Gauss 映射的 lobe functional，并做迭代磨光。",
+    "作者写明得到 Opus 5.5 与 Fable 5.2 协助，主要结果经 Lean 4 形式验证。"
+  ],
+  "prompt_or_method_notes": "摘要没有贴出给模型的提示，也没有说明 Lean 证明由谁写出、人工改了多少。能确认的方法是论文自己的数学路线，以及作者对人工智能协助和形式验证的一句说明。",
+  "result": "公开结果是一篇预印本摘要及其 PDF/HTML 入口。下界、适用模型和猜想归属都写在摘要里。本次没有审读全文证明，也没有重跑 Lean。",
+  "limitations": "摘要只说协助，没有说明模型贡献边界。形式验证覆盖哪些引理，摘要没有展开。本次没有独立核对证明。",
+  "how_to_try": "阅读 https://arxiv.org/abs/2612.00263 ，并可打开摘要页上的 PDF 或实验性 HTML。Lean 仓库地址摘要没有给出。",
+  "who_its_for": "适合关心薄板理论和形式化数学、并想知道作者如何标注人工智能协助的读者。它不是游戏或应用教程。",
+  "source_notes": "事实来自重新打开的 arXiv 摘要页。没有把论文正文未核对的中间引理写进来。",
+  "sources": [
+    "https://arxiv.org/abs/2612.00263",
+    "https://export.arxiv.org/api/query?id_list=2612.00263"
+  ],
+  "unknowns": [
+    "两个模型各自承担了哪些步骤，摘要没有写。",
+    "Lean 4 代码仓库地址摘要没有给出。",
+    "本次没有审读全文，也没有编译 Lean 证明。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "让-fable-5-2-做命运石之门-aa54e12e",
+  "title": "《让 Fable 5.2 做命运石之门》：简介只给出分工表",
+  "dek": "B 站视频标题是“让Fable 5.2做命运石之门”，时长 237 秒，作者缪月蔷薇。简介写成：导演、动画、建模是 Fable 5.2，人物角色是 GPT image，音乐是 GATE OF STEINER 的钢琴版。没有提示、工期或制作步骤。",
+  "overview": "视频 BV1dYW16DEyd 的画面尺寸是 1920×1080。页面标注含 AI 生成内容。简介没有说明这是游戏、动画短片还是别的形式。",
+  "background": "标题点名一部现成作品。公开文字没有说明是否使用原作画面或音乐文件。音乐一行写的是 GATE OF STEINER -Piano，因此至少音乐署名不是模型现场作曲。",
+  "what_was_built": "按分工表，Fable 5.2 承担导演、动画和建模，人物形象交给 GPT image。成片约 4 分钟。本次没有观看视频。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "GPT image",
+    "GATE OF STEINER 钢琴曲"
+  ],
+  "process_steps": [
+    "作者按分工表完成成片。",
+    "简介没有写出这些分工如何衔接。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从分工表反推每一镜是怎样生成的。",
+  "result": "成片可在 B 站观看。本次没有核对画面内容。",
+  "limitations": "简介极薄。没有字幕。登录墙不影响读取标题和简介，但本次没有完整观看。",
+  "how_to_try": "打开 https://www.bilibili.com/video/BV1dYW16DEyd 。",
+  "who_its_for": "想先知道这条视频如何给模型和工具分工的读者。",
+  "source_notes": "依据 B 站公开接口返回的标题、简介、时长和作者。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.bilibili.com/video/BV1dYW16DEyd",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "成片类型和情节。",
+    "提示和工期。",
+    "是否有人工剪辑。",
+    "音乐是否为授权使用。"
+  ],
+  "detail_level": "low"
+}

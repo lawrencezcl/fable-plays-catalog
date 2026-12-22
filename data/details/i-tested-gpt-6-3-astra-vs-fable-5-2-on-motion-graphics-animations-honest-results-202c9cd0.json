@@ -1,0 +1,40 @@
+{
+  "slug": "i-tested-gpt-6-3-astra-vs-fable-5-2-on-motion-graphics-animations-honest-results-202c9cd0",
+  "title": "Krystian 用五道动态图形题对照 GPT-6.3 Astra 和 Fable 5.2",
+  "dek": "五个项目各用一条提示、不做修改、双方都开 high effort，全部用代码做。说明写会给每条片子打分，并比较制作时间和 API 费用。",
+  "overview": "Krystian Wojtarowicz AI 在 2026 年 12 月 14 日发布约 18 分 34 秒的对照视频。说明列出五题：工作室 showreel、带旁白的 Vox 风格讲解、Apple 风格的耳机发布片、北极光场景，以及一段三维宇航员短片。规则是每题一条提示、没有修订、两边都是 high effort、全部用代码构建。作者说会给每条视频打分，并比较构建时间和 API 成本，且称结果让他意外。章节有开场、GPT-6.3 Astra 的新变化、五题各自时段，以及 17:27 的 final score。说明没有写出分数、用时和费用数字。五条提示放在作者的 Skool 课堂，说明提供了链接。本次没有打开该课堂，也没有看完打分口播。",
+  "background": "这是模型发布后的动态图形对照，而不是单一作品发布。作者同时推广 Higgsfield、Apify、Hostinger 和 ElevenLabs，部分链接为推广链接。说明把“全部用代码”写成测试条件。",
+  "what_was_built": "十段对照成片：同一组五题分别由两个模型各做一次。说明没有给出成片下载地址。最终分数出现在视频后段，文字说明没有复述。",
+  "tools_and_models": [
+    "GPT-6.3 Astra",
+    "Claude Fable 5.2",
+    "代码生成动态图形或动画（说明写 all built with code）",
+    "两边均为 high effort"
+  ],
+  "process_steps": [
+    "每题只给一条提示，不允许修订。",
+    "两个模型都开 high effort。",
+    "五题按章节顺序展示，最后给出总分。",
+    "提示全文按说明放在 Skool 课堂链接，本次没有打开该页正文。"
+  ],
+  "prompt_or_method_notes": "说明写 one prompt each, no revisions。具体提示、使用的客户端、是否允许模型自己检查渲染，文字页没有写。分数、时间和费用只承诺在视频里公布。",
+  "result": "公开结果是对照视频。作者称结果出乎意料，但说明没有写出谁得分更高。",
+  "limitations": "没有看到分数表就不能把胜负写成事实。提示在 Skool，本次未核验。单次运行，说明没有写重复试验。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=2ptwfi7s6v0 。作者称可在说明中的 Skool 链接看到十条视频并免费取得五条提示。",
+  "who_its_for": "想比较两家新模型做代码动态图形、并关心一次提示能到什么程度的创作者。",
+  "source_notes": "依据 2026-12-21 打开的视频说明和章节。没有把未看完的打分写成结果。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=2ptwfi7s6v0",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "五条提示全文。",
+    "每题分数、总时间和 API 费用。",
+    "使用的客户端和渲染检查方式。",
+    "作者所说的意外结果具体是什么。"
+  ],
+  "detail_level": "medium"
+}

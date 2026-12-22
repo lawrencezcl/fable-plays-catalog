@@ -1,0 +1,31 @@
+{
+  "slug": "用-claude-code-和-fable-5-2-做成的三套交付工具-86db2341",
+  "title": "Agent Stack Kits：用 Claude Code 和 Fable 5.2 做成的三套交付工具",
+  "dek": "仓库提供三套免费小工具：把转写改成社媒稿、把带出处的事实做成幻灯片、把访谈整理成就绪度审计。README 公布了首次构建和按提示重做的 token 与时间，并写明检查通过不等于内容真实。",
+  "overview": "GitHub 仓库 FarhanR15/agent-stack-kits 的 README 说，这是三套免费小工具，用来把 Claude Code 变成可向客户提供的服务。每套都带四周计划，用来检验是否有人愿意付钱，而不只是提示词。三套分别是：repurposer，输入一份转写和一段声音样本，产出 LinkedIn 帖、X 长帖、3 条短帖和 6 条短视频脚本，并由脚本检查；carousel-studio，输入带出处链接的事实和品牌色，产出 7 到 10 页 PNG 幻灯；audit-kit，输入 30 分钟访谈笔记，产出给小企业打分的 AI 就绪度审计。每套都有可粘贴的 PROMPT.md、已经建好的工具、路线图、运行日志、干净重做测试和演示数据。",
+  "background": "README 先声明这些工具不承诺收入，只节省制作时间，不创造需求。找买家主要靠展示样品和反复沟通。项目声明与 Anthropic 无隶属关系。测量日期是 2026 年 11 月 12 日，模型是 Claude Code 里的 Fable 5.2。",
+  "what_was_built": "公开仓库包含三套可运行工具、构建提示、演示输入输出和测试记录。提交历史显示仓库由 FarhanR15 与 claude 共同提交，说明写三套工具用 Claude Code 和 Fable 建成并测试。",
+  "tools_and_models": "README 要求 Claude Code、Python 3.9 或更新，且不必安装额外包。提示是用 Fable 5.2 测的，其他模型没有测。carousel-studio 还需要 Chrome；Chromium、Edge 或 Brave 可能可用但未测试。Windows 和 Linux 也没有测。",
+  "process_steps": [
+    "把某套工具的 PROMPT.md 贴进空文件夹里的 Claude Code，让它建成该工具；也可以直接用已经建好的版本。",
+    "用演示数据运行检查脚本。",
+    "另开一个会话，只根据 PROMPT.md 重做该工具，再由第二个会话复查。",
+    "按路线图做四周付费意愿测试，并阅读运行日志里的失败记录。"
+  ],
+  "prompt_or_method_notes": "README 给出测量表：repurposer 首次构建 208,689 token、9.5 分钟，按提示重做 161,221 token、4.1 分钟，失败 0；carousel-studio 首次 205,073 token、7.9 分钟，重做 171,877 token、4.4 分钟，失败 0；audit-kit 首次 201,856 token、10.2 分钟，重做 174,335 token、6.8 分钟，失败 1。作者说明 token 是每次运行报告的总数，没有拆成输入输出，所以没有写成美元。文中同时引用当日 Fable 5.2 API 标价：每百万输入 8 美元、输出 40 美元，并提醒价格会变。作者还写，每套提示的第一稿都超出自己的字数上限 80 到 120 词，需要改四五次。",
+  "result": "作者检查到：每套检查脚本能在演示上通过，自检也能抓住它要抓的坏例子；干净会话可以按提示重做。同时写明，审计检查曾放过一份含有一处编造细节的报告，是重做会话像怀疑的客户那样阅读后才发现。",
+  "limitations": "README 列出未检查项：Windows 与 Linux、修复重试循环、把技能安装成 Claude Code skills、以及是否有人愿意付钱。检查通过不能证明内容为真。carousel-studio 只在 macOS 加 Chrome 上跑过。",
+  "how_to_try": "打开 https://github.com/FarhanR15/agent-stack-kits ，阅读 README 后按各套 ROADMAP 开始。不要把真实客户数据贴进 issue。",
+  "who_its_for": "适合想把 Claude Code 收成可重复交付流程，并且愿意自己读输出、自己找客户的人。",
+  "source_notes": "主来源是仓库 README。详稿转述了工具分工、测量表、已检查与未检查事项，没有展开四周销售计划的每一条。",
+  "sources": [
+    "https://github.com/FarhanR15/agent-stack-kits"
+  ],
+  "unknowns": [
+    "PROMPT.md 的完整正文这次没有逐份粘贴核对。",
+    "audit-kit 重做失败的具体原因要看运行日志。",
+    "实际有没有客户付费，README 写明尚未验证。",
+    "其他模型是否也能按这些提示建成工具，作者写明没有测试。"
+  ],
+  "detail_level": "source-read"
+}

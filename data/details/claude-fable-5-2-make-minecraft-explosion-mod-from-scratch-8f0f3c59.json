@@ -1,0 +1,34 @@
+{
+  "slug": "claude-fable-5-2-make-minecraft-explosion-mod-from-scratch-8f0f3c59",
+  "title": "Andrew Vikuk：让 Claude Fable 5.2 从零做 Minecraft 爆炸模组",
+  "dek": "公开视频页写明作者请 Fable 5.2 从零制作 Minecraft 爆炸模组。文字材料只有标题、简介和章节，完整提示和下载同样绑在点赞门槛之后。",
+  "overview": "Andrew Vikuk 在 2026-12-01 发布约 10 分 24 秒的视频。简介说他请 Claude Fable 5.2 从零做爆炸模组，并认为结果令人意外。章节是 Intro、Claude Fable 5.2、Minecraft Result、Explosion Mod、Crazy Explosion、Outro。公开页没有仓库或试玩链接。",
+  "background": "这条和同一作者后来的魔法模组视频属于同一系列。简介写：达到 500 个赞后，会把模组或提示发到 Discord。",
+  "what_was_built": "按标题和章节，产出是一个 Minecraft 爆炸模组，视频后段还有一段更夸张的爆炸展示。公开文字没有说明模组规则或实现方式，这里不补写制作步骤。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Minecraft"
+  ],
+  "process_steps": [
+    "作者在片头引入任务。",
+    "章节显示随后进入 Claude Fable 5.2 和游戏内结果。",
+    "再展示爆炸模组和更夸张的爆炸段落。",
+    "最后进入片尾。公开页没有写出提示、修复轮次或耗时。"
+  ],
+  "prompt_or_method_notes": "完整提示未在公开简介中给出。本文不根据标题补写任何爆炸或模组实现细节。",
+  "result": "作者对结果给出正面评价。公开页没有费用、用时或下载地址。",
+  "limitations": "公开文字很薄，没有字幕。本次没有观看完整成片，也没有安装模组。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=qWI67ksu74s 。模组和提示是否已公开，需以作者 Discord 当时状态为准，本次未核实。",
+  "who_its_for": "想看作者如何展示这类模组演示的观众；公开文字不够当作开发教程。",
+  "source_notes": "依据 YouTube 标题、简介、章节和时长。未获取字幕。",
+  "sources": [
+    "https://www.youtube.com/watch?v=qWI67ksu74s"
+  ],
+  "unknowns": [
+    "完整提示词。",
+    "开发环境和加载器。",
+    "耗时、费用和修改轮次。",
+    "模组具体功能与下载地址。"
+  ],
+  "detail_level": "low"
+}

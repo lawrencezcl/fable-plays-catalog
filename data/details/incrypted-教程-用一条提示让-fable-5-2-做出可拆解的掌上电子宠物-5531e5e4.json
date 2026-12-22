@@ -1,0 +1,40 @@
+{
+  "slug": "incrypted-教程-用一条提示让-fable-5-2-做出可拆解的掌上电子宠物-5531e5e4",
+  "title": "Incrypted 教程：先用一段提示做出可拆解的掌上宠物，再补声音和演示",
+  "dek": "Incrypted 在 2026-11-12 的文章里，先介绍 Fable 5.2 的变化，再带读者在 claude.ai 里做一只掌上虚拟宠物。作者写技术说明可以放进一段提示；做成之后，又用第二条提示加上 8-bit 音效和 20 秒自动演示。作者是 Mykhailo Yatsenko。",
+  "overview": "文章标题是《Claude Fable 5.2: What’s New in Anthropic’s Flagship, and How to Build a 3D Model of a Pocket Gadget》。实操部分要求付费 Claude 计划。步骤是新建对话、选择 Fable 5.2，并把默认的 Medium 改成 High，以便一次生成复杂场景。作者写在 High 档它会先思考，生成可能要几十分钟。",
+  "background": "文章前半是发布说明的整理：Fable 与 Mythos 是同一底座，价格、fast mode、基准和额度活动都有数字。这些数字来自文章对官方材料的转述。实操要做的东西被写成带爆炸视图、屏幕上真能玩的像素宠物。作者声明不手写代码。",
+  "what_was_built": "一个单文件 HTML 工件：圆角掌机，有像素屏、三个按钮、USB-C 口和挂绳孔。用户可以用鼠标旋转和缩放。Exploded view 开关把前壳、屏幕、四层电路板、电池和后壳分开，并带短标签。屏幕上的像素宠物可以用三个按钮喂食、玩耍和睡觉，并显示饥饿、心情和能量。第二条提示要求用代码生成按键和宠物反应的音效，加静音开关，再加 Demo 按钮：镜头环绕设备，爆炸视图开合，宠物走完喂食、玩耍和睡觉。",
+  "tools_and_models": [
+    "Claude Fable 5.2，claude.ai",
+    "High effort",
+    "单文件 HTML、CSS 和 JavaScript"
+  ],
+  "process_steps": [
+    "选择 Fable 5.2，把 effort 调到 High。",
+    "提交第一段提示，要求单文件掌机、爆炸视图和可操作的像素宠物。",
+    "按按钮检查宠物是否响应，再旋转设备并打开爆炸视图。",
+    "用第二条提示加上音效和 20 秒自动演示。",
+    "如果部件挡住标签，用普通句子继续改。"
+  ],
+  "prompt_or_method_notes": "文章把第一段提示称为可以放进一个段落的技术说明，但实操实际用了两段提示。第一段明确要求只用一个 HTML 文件、不用外部素材。第二段明确要求声音由代码生成。",
+  "result": "文章给出了检查方法：按钮要能改变宠物状态，爆炸视图要平滑分开并带标签。本次没有在 claude.ai 重做这两段提示。",
+  "limitations": "文章没有给出这次实操的耗时或费用。High 档“几十分钟”是作者的估计。前半的基准数字不是这次宠物实验测出来的。",
+  "how_to_try": "阅读 https://incrypted.com/en/claude-fable-5-2-whats-new-in-anthropics-flagship/ 。按文章在 claude.ai 选择 Fable 5.2 和 High，再使用文中的两段提示。",
+  "who_its_for": "想按公开步骤在网页聊天里做一只可拆解掌上宠物的读者。",
+  "source_notes": "依据 Incrypted 文章正文中的实操章节和提示。高清截图拍的是该文章页。",
+  "sources": [
+    {
+      "url": "https://incrypted.com/en/claude-fable-5-2-whats-new-in-anthropics-flagship/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "这次生成实际花了多久。",
+    "第一次生成是否一次通过检查。",
+    "成品文件大小。",
+    "作者是否又做了文中没写的修改。"
+  ],
+  "detail_level": "high"
+}

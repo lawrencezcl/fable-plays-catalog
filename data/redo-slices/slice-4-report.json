@@ -1,0 +1,824 @@
+{
+  "slice": 4,
+  "slice_file": "data/redo-slices/slice-4.json",
+  "details_written": 80,
+  "hd_screenshots_ok": 79,
+  "hd_screenshots_failed": 1,
+  "detail_level_counts": {
+    "source-read": 41,
+    "source-thin": 39
+  },
+  "hd_failures": [
+    {
+      "slug": "claude-fable-5-2-创意编程分析-程序化生成-多智能体协作与工程验收-d78cf05d",
+      "reason": "blocked:http-521; later browser 403 WAF; retry still 403; no archive"
+    }
+  ],
+  "notes": [
+    "Every slug in the slice has a detail JSON in data/details/.",
+    "Successful HD screenshots are 1920x1080 JPEGs of the public source.",
+    "The CSDN source stayed blocked. A later 1440px Wayback placeholder was removed because it did not show the article.",
+    "Existing media/screenshots files were 1280px wide and were not reused.",
+    "Thin or blocked sources are marked source-thin and list unknowns."
+  ],
+  "entries": [
+    {
+      "slug": "escalate-hard-decisions-with-the-advisor-tool-d3348aaa",
+      "detail": "data/details/escalate-hard-decisions-with-the-advisor-tool-d3348aaa.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/escalate-hard-decisions-with-the-advisor-tool-d3348aaa.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://code.claude.com/docs/en/advisor"
+    },
+    {
+      "slug": "godot-claude-fable-5-2-vs-star-who-builds-the-better-3d-dolphin-game-3435d1be",
+      "detail": "data/details/godot-claude-fable-5-2-vs-star-who-builds-the-better-3d-dolphin-game-3435d1be.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/godot-claude-fable-5-2-vs-star-who-builds-the-better-3d-dolphin-game-3435d1be.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=iakEx43H33E"
+    },
+    {
+      "slug": "6-3-astra-vs-fable-film-quality-hogwarts-recreation-5d55182c",
+      "detail": "data/details/6-3-astra-vs-fable-film-quality-hogwarts-recreation-5d55182c.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/6-3-astra-vs-fable-film-quality-hogwarts-recreation-5d55182c.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=Z0uAKvoijK8"
+    },
+    {
+      "slug": "fable-5-2-built-a-backrooms-game-that-actually-terrified-me-8e4bfc99",
+      "detail": "data/details/fable-5-2-built-a-backrooms-game-that-actually-terrified-me-8e4bfc99.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/fable-5-2-built-a-backrooms-game-that-actually-terrified-me-8e4bfc99.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=VwNxjdEaDG4"
+    },
+    {
+      "slug": "gpt-6-3-astra-destroys-fable-5-2-in-blender-b8fb696d",
+      "detail": "data/details/gpt-6-3-astra-destroys-fable-5-2-in-blender-b8fb696d.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/gpt-6-3-astra-destroys-fable-5-2-in-blender-b8fb696d.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=cXk4tKwxXYM"
+    },
+    {
+      "slug": "0xdeliriumm-展示-fable-5-2-加-three-js-与-blender-的太阳朋克城市-c312cb8f",
+      "detail": "data/details/0xdeliriumm-展示-fable-5-2-加-three-js-与-blender-的太阳朋克城市-c312cb8f.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/0xdeliriumm-展示-fable-5-2-加-three-js-与-blender-的太阳朋克城市-c312cb8f.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/0xDeliriumm/status/2131426489035894954"
+    },
+    {
+      "slug": "夜间街区-fable-5-2-多智能体写成的地铁剖面微缩景观-49d3874a",
+      "detail": "data/details/夜间街区-fable-5-2-多智能体写成的地铁剖面微缩景观-49d3874a.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/夜间街区-fable-5-2-多智能体写成的地铁剖面微缩景观-49d3874a.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/xsun4231/night-block-diorama"
+    },
+    {
+      "slug": "reservoir-hill-claude-edition-4b446a30",
+      "detail": "data/details/reservoir-hill-claude-edition-4b446a30.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/reservoir-hill-claude-edition-4b446a30.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://abedev1.itch.io/reservoir-hill-claude"
+    },
+    {
+      "slug": "i-made-3-games-with-gemini-4-neon-vs-claude-fable-5-2-2d0f8923",
+      "detail": "data/details/i-made-3-games-with-gemini-4-neon-vs-claude-fable-5-2-2d0f8923.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/i-made-3-games-with-gemini-4-neon-vs-claude-fable-5-2-2d0f8923.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=VI8JvxE0hfk"
+    },
+    {
+      "slug": "scott-用-fable-5-2-在-three-js-里做-imperial-riviera-33c695b1",
+      "detail": "data/details/scott-用-fable-5-2-在-three-js-里做-imperial-riviera-33c695b1.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/scott-用-fable-5-2-在-three-js-里做-imperial-riviera-33c695b1.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/scottstts/status/2128550217502900642"
+    },
+    {
+      "slug": "夹持锥面薄板能量的对数下界-a62b7266",
+      "detail": "data/details/夹持锥面薄板能量的对数下界-a62b7266.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/夹持锥面薄板能量的对数下界-a62b7266.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://arxiv.org/abs/2612.00263"
+    },
+    {
+      "slug": "claude-fable-5-2-built-a-pixel-art-shooter-in-godot-with-sprite-fusion-the-resul-5454375c",
+      "detail": "data/details/claude-fable-5-2-built-a-pixel-art-shooter-in-godot-with-sprite-fusion-the-resul-5454375c.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/claude-fable-5-2-built-a-pixel-art-shooter-in-godot-with-sprite-fusion-the-resul-5454375c.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=5R5otCz11Bw"
+    },
+    {
+      "slug": "can-claude-fable-5-2-build-an-insane-game-website-i-tried-24a30794",
+      "detail": "data/details/can-claude-fable-5-2-build-an-insane-game-website-i-tried-24a30794.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/can-claude-fable-5-2-build-an-insane-game-website-i-tried-24a30794.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=1TVq4MMySik"
+    },
+    {
+      "slug": "3d-showdeck-980d2fec",
+      "detail": "data/details/3d-showdeck-980d2fec.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/3d-showdeck-980d2fec.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/dr-jun/3d-showdeck"
+    },
+    {
+      "slug": "cogspire-一条提示-未手改的钟楼首领连战-4a0b7ab0",
+      "detail": "data/details/cogspire-一条提示-未手改的钟楼首领连战-4a0b7ab0.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/cogspire-一条提示-未手改的钟楼首领连战-4a0b7ab0.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/gradedprompts/cogspire"
+    },
+    {
+      "slug": "hice-un-rpg-en-roblox-con-fable-5-2-5f1a319b",
+      "detail": "data/details/hice-un-rpg-en-roblox-con-fable-5-2-5f1a319b.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/hice-un-rpg-en-roblox-con-fable-5-2-5f1a319b.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=lPnH6laTKKo"
+    },
+    {
+      "slug": "i-rebuilt-a-new-york-street-in-blender-fable-5-2-ed0111b7",
+      "detail": "data/details/i-rebuilt-a-new-york-street-in-blender-fable-5-2-ed0111b7.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/i-rebuilt-a-new-york-street-in-blender-fable-5-2-ed0111b7.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=eK4OoFE5uOQ"
+    },
+    {
+      "slug": "furkan-cavlak-让-fable-5-2-与-opus-5-5-用-hyperframes-和-capcut-对打剪辑-bfbe8a34",
+      "detail": "data/details/furkan-cavlak-让-fable-5-2-与-opus-5-5-用-hyperframes-和-capcut-对打剪辑-bfbe8a34.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/furkan-cavlak-让-fable-5-2-与-opus-5-5-用-hyperframes-和-capcut-对打剪辑-bfbe8a34.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/furkancavlak/claude-edit-yarisi"
+    },
+    {
+      "slug": "i-built-a-game-with-claude-code-fable-5-2-then-put-myself-in-it-1b9c0de5",
+      "detail": "data/details/i-built-a-game-with-claude-code-fable-5-2-then-put-myself-in-it-1b9c0de5.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/i-built-a-game-with-claude-code-fable-5-2-then-put-myself-in-it-1b9c0de5.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=znEcf7Mxt7U"
+    },
+    {
+      "slug": "randomai-演示用-fable-5-2-从主题做到纪录片成片-b8e7e801",
+      "detail": "data/details/randomai-演示用-fable-5-2-从主题做到纪录片成片-b8e7e801.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/randomai-演示用-fable-5-2-从主题做到纪录片成片-b8e7e801.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=5IJ2M7BBalY"
+    },
+    {
+      "slug": "fable-5-2-beat-every-other-model-in-a-cs-1-6-bot-tournament-argon-s-2nd-76f40bf1",
+      "detail": "data/details/fable-5-2-beat-every-other-model-in-a-cs-1-6-bot-tournament-argon-s-2nd-76f40bf1.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/fable-5-2-beat-every-other-model-in-a-cs-1-6-bot-tournament-argon-s-2nd-76f40bf1.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://news.ycombinator.com/item?id=50588236"
+    },
+    {
+      "slug": "crash-quota-9eb6ea36",
+      "detail": "data/details/crash-quota-9eb6ea36.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/crash-quota-9eb6ea36.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://smashi.app/games/carmageddon/crash-quota-fable/"
+    },
+    {
+      "slug": "matt-shumer-称-fable-5-2-十二小时做出涩谷复制场景-5e8eebc4",
+      "detail": "data/details/matt-shumer-称-fable-5-2-十二小时做出涩谷复制场景-5e8eebc4.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/matt-shumer-称-fable-5-2-十二小时做出涩谷复制场景-5e8eebc4.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/mattshumer_/status/2123538258265075804"
+    },
+    {
+      "slug": "星烬原野-fable-5-2-编写的二次元开放世界动作演示-5dee3bd1",
+      "detail": "data/details/星烬原野-fable-5-2-编写的二次元开放世界动作演示-5dee3bd1.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/星烬原野-fable-5-2-编写的二次元开放世界动作演示-5dee3bd1.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/weit0529/gamedemo_by_Fable5.2"
+    },
+    {
+      "slug": "hexagonal-earth-d6b8e1cf",
+      "detail": "data/details/hexagonal-earth-d6b8e1cf.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/hexagonal-earth-d6b8e1cf.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://hexagonal.earth/"
+    },
+    {
+      "slug": "claude-fable-5-2-makes-a-viral-game-in-roblox-6dd82780",
+      "detail": "data/details/claude-fable-5-2-makes-a-viral-game-in-roblox-6dd82780.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/claude-fable-5-2-makes-a-viral-game-in-roblox-6dd82780.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=ESg48eRmMDU"
+    },
+    {
+      "slug": "gpt-6-astra-vs-opus-5-5-vs-fable-5-2-three-js-沙丘进浏览器-e56558a4",
+      "detail": "data/details/gpt-6-astra-vs-opus-5-5-vs-fable-5-2-three-js-沙丘进浏览器-e56558a4.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/gpt-6-astra-vs-opus-5-5-vs-fable-5-2-three-js-沙丘进浏览器-e56558a4.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.bilibili.com/video/BV1kHsM64EtP"
+    },
+    {
+      "slug": "claude-fable-5-2-短时间内做出的多个演示项目-a0aed16e",
+      "detail": "data/details/claude-fable-5-2-短时间内做出的多个演示项目-a0aed16e.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/claude-fable-5-2-短时间内做出的多个演示项目-a0aed16e.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/bibinjacobm/Claude-Fable-5.2-Demo-Projects"
+    },
+    {
+      "slug": "dirigent-让-fable-5-2-负责规划和验收的-claude-code-插件-9aa9b24a",
+      "detail": "data/details/dirigent-让-fable-5-2-负责规划和验收的-claude-code-插件-9aa9b24a.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/dirigent-让-fable-5-2-负责规划和验收的-claude-code-插件-9aa9b24a.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/Kompas/dirigent"
+    },
+    {
+      "slug": "fable-5-2-blender-makes-the-most-cinematic-scenes-b3f03c2f",
+      "detail": "data/details/fable-5-2-blender-makes-the-most-cinematic-scenes-b3f03c2f.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/fable-5-2-blender-makes-the-most-cinematic-scenes-b3f03c2f.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=VCRE4yX5spI"
+    },
+    {
+      "slug": "城堡影片-fable-5-2-一条提示生成的代码短片-e90c1385",
+      "detail": "data/details/城堡影片-fable-5-2-一条提示生成的代码短片-e90c1385.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/城堡影片-fable-5-2-一条提示生成的代码短片-e90c1385.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/Leonxlnx/castle-cinematic"
+    },
+    {
+      "slug": "what-the-water-keeps-reverse-engineered-three-js-source-of-the-fable-5-2-game-91496781",
+      "detail": "data/details/what-the-water-keeps-reverse-engineered-three-js-source-of-the-fable-5-2-game-91496781.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/what-the-water-keeps-reverse-engineered-three-js-source-of-the-fable-5-2-game-91496781.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://news.ycombinator.com/item?id=50506981"
+    },
+    {
+      "slug": "jungle-loop-标明用-fable-5-2-做的像素无限跑酷-2af2e107",
+      "detail": "data/details/jungle-loop-标明用-fable-5-2-做的像素无限跑酷-2af2e107.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/jungle-loop-标明用-fable-5-2-做的像素无限跑酷-2af2e107.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/burnout293/Jungle-Loop"
+    },
+    {
+      "slug": "claude-fable-5-2-创意编程分析-程序化生成-多智能体协作与工程验收-d78cf05d",
+      "detail": "data/details/claude-fable-5-2-创意编程分析-程序化生成-多智能体协作与工程验收-d78cf05d.json",
+      "detail_level": "source-thin",
+      "hd": null,
+      "hd_status": "failed",
+      "hd_failure": "blocked:http-521; later browser 403 WAF; retry still 403; no archive"
+    },
+    {
+      "slug": "有人让-fable-5-2-接管鼠标-在画图软件里画了两个半小时-0a3358d4",
+      "detail": "data/details/有人让-fable-5-2-接管鼠标-在画图软件里画了两个半小时-0a3358d4.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/有人让-fable-5-2-接管鼠标-在画图软件里画了两个半小时-0a3358d4.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.xda-developers.com/someone-paid-45-for-claude-fable-52-to-make-an-ms-paint-image-and-the-results-arent-too-bad/"
+    },
+    {
+      "slug": "kevin-ngo-发布纯代码画面的横版-rpg-demo-868b97a5",
+      "detail": "data/details/kevin-ngo-发布纯代码画面的横版-rpg-demo-868b97a5.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/kevin-ngo-发布纯代码画面的横版-rpg-demo-868b97a5.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/kevin_t_ngo/status/2121701020598415465"
+    },
+    {
+      "slug": "fable-5-2-给我搓了一个-3d-美少女射击二游-e2e29e80",
+      "detail": "data/details/fable-5-2-给我搓了一个-3d-美少女射击二游-e2e29e80.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/fable-5-2-给我搓了一个-3d-美少女射击二游-e2e29e80.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.bilibili.com/video/BV1YBWC6zExp"
+    },
+    {
+      "slug": "claude-fable-5-2-can-now-make-viral-3d-roblox-animations-full-tutorial-dc4c4fdd",
+      "detail": "data/details/claude-fable-5-2-can-now-make-viral-3d-roblox-animations-full-tutorial-dc4c4fdd.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/claude-fable-5-2-can-now-make-viral-3d-roblox-animations-full-tutorial-dc4c4fdd.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=iqpqTWW98NU"
+    },
+    {
+      "slug": "0xmovez-展示-fable-5-2-用纯代码一小时做出的-three-js-打斗短片-7d1e0ee1",
+      "detail": "data/details/0xmovez-展示-fable-5-2-用纯代码一小时做出的-three-js-打斗短片-7d1e0ee1.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/0xmovez-展示-fable-5-2-用纯代码一小时做出的-three-js-打斗短片-7d1e0ee1.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/0xMovez/status/2121721290687983906"
+    },
+    {
+      "slug": "xda-介绍用-fable-5-2-做的摄像头透视解剖镜-65788ef8",
+      "detail": "data/details/xda-介绍用-fable-5-2-做的摄像头透视解剖镜-65788ef8.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/xda-介绍用-fable-5-2-做的摄像头透视解剖镜-65788ef8.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.xda-developers.com/someone-use-claude-fable-52-to-create-an-x-ray-mirror-with-their-webcam-and-you-can-try-it-too/"
+    },
+    {
+      "slug": "i-made-fable-5-2-gpt-6-astra-opus-5-5-build-4-games-raw-results-d4f92c00",
+      "detail": "data/details/i-made-fable-5-2-gpt-6-astra-opus-5-5-build-4-games-raw-results-d4f92c00.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/i-made-fable-5-2-gpt-6-astra-opus-5-5-build-4-games-raw-results-d4f92c00.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=P66vdBlPi7w"
+    },
+    {
+      "slug": "fable-5-2-骑马与砍杀-ffa1dd20",
+      "detail": "data/details/fable-5-2-骑马与砍杀-ffa1dd20.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/fable-5-2-骑马与砍杀-ffa1dd20.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.bilibili.com/video/BV1ZLWq6cEh9"
+    },
+    {
+      "slug": "claude-fable-5-2-make-minecraft-olympic-games-mod-from-scratch-2111f570",
+      "detail": "data/details/claude-fable-5-2-make-minecraft-olympic-games-mod-from-scratch-2111f570.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/claude-fable-5-2-make-minecraft-olympic-games-mod-from-scratch-2111f570.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=CZ08069fvKQ"
+    },
+    {
+      "slug": "anthropic-發布了有史以來最強的ai模型-claude-fable-5-2-1082de33",
+      "detail": "data/details/anthropic-發布了有史以來最強的ai模型-claude-fable-5-2-1082de33.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/anthropic-發布了有史以來最強的ai模型-claude-fable-5-2-1082de33.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=QTawe_f0FV4"
+    },
+    {
+      "slug": "happycapyai-用一条提示让-fable-5-2-做出水下寻宝游戏-34cb3b57",
+      "detail": "data/details/happycapyai-用一条提示让-fable-5-2-做出水下寻宝游戏-34cb3b57.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/happycapyai-用一条提示让-fable-5-2-做出水下寻宝游戏-34cb3b57.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/happycapyai/status/2120848983300169825"
+    },
+    {
+      "slug": "patrick-mcguinness-通讯汇总多起-fable-5-2-长时程软件作品-8e97a1b1",
+      "detail": "data/details/patrick-mcguinness-通讯汇总多起-fable-5-2-长时程软件作品-8e97a1b1.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/patrick-mcguinness-通讯汇总多起-fable-5-2-长时程软件作品-8e97a1b1.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://patmcguinness.substack.com/p/fable-52-advances-the-frontier"
+    },
+    {
+      "slug": "how-i-make-cinematic-ai-ads-with-fable-5-2-seedance-2-5-5686c88a",
+      "detail": "data/details/how-i-make-cinematic-ai-ads-with-fable-5-2-seedance-2-5-5686c88a.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/how-i-make-cinematic-ai-ads-with-fable-5-2-seedance-2-5-5686c88a.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=jeMl0OSwDss"
+    },
+    {
+      "slug": "claude-fable-5-2-read-a-month-of-my-failed-attempts-and-got-it-right-the-first-t-31bf20ef",
+      "detail": "data/details/claude-fable-5-2-read-a-month-of-my-failed-attempts-and-got-it-right-the-first-t-31bf20ef.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/claude-fable-5-2-read-a-month-of-my-failed-attempts-and-got-it-right-the-first-t-31bf20ef.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=owMtQh_3k4k"
+    },
+    {
+      "slug": "can-claude-fable-5-2-beat-3d-generators-ba35afe5",
+      "detail": "data/details/can-claude-fable-5-2-beat-3d-generators-ba35afe5.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/can-claude-fable-5-2-beat-3d-generators-ba35afe5.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=UTffozEcD4U"
+    },
+    {
+      "slug": "用-claude-fable-5-2-重构官网-85-分钟烧-52-美元-撞上配额上限中断-8739e7ee",
+      "detail": "data/details/用-claude-fable-5-2-重构官网-85-分钟烧-52-美元-撞上配额上限中断-8739e7ee.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/用-claude-fable-5-2-重构官网-85-分钟烧-52-美元-撞上配额上限中断-8739e7ee.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://juejin.cn/post/7706577325618921491"
+    },
+    {
+      "slug": "where-is-everybody-c3b46404",
+      "detail": "data/details/where-is-everybody-c3b46404.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/where-is-everybody-c3b46404.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://where-is-everybody-fermi.netlify.app/"
+    },
+    {
+      "slug": "origami-helper-8e1ac759",
+      "detail": "data/details/origami-helper-8e1ac759.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/origami-helper-8e1ac759.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://origamihelper.com/zh/"
+    },
+    {
+      "slug": "i-tested-fable-5-2-build-the-same-app-at-every-effort-level-8abea05c",
+      "detail": "data/details/i-tested-fable-5-2-build-the-same-app-at-every-effort-level-8abea05c.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/i-tested-fable-5-2-build-the-same-app-at-every-effort-level-8abea05c.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=VNG_SVEtvgI"
+    },
+    {
+      "slug": "fable-5-2-18-wild-things-people-are-building-8572846d",
+      "detail": "data/details/fable-5-2-18-wild-things-people-are-building-8572846d.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/fable-5-2-18-wild-things-people-are-building-8572846d.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=o8hqvv3Cbls"
+    },
+    {
+      "slug": "custom-suit-studio-e48e2074",
+      "detail": "data/details/custom-suit-studio-e48e2074.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/custom-suit-studio-e48e2074.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/KooEmmanuel/custom-suit-studio"
+    },
+    {
+      "slug": "claude-fable-5-2-feels-like-agi-here-s-everything-it-can-do-de55beae",
+      "detail": "data/details/claude-fable-5-2-feels-like-agi-here-s-everything-it-can-do-de55beae.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/claude-fable-5-2-feels-like-agi-here-s-everything-it-can-do-de55beae.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=XQfbNtp67OE"
+    },
+    {
+      "slug": "世界最强ai-深度实测claude-fable-5-2-价格更低-速度更快-7大场景真实测评-从可探索的古画场景到unity-3d游戏开发到godot-4复杂游-dba62cfb",
+      "detail": "data/details/世界最强ai-深度实测claude-fable-5-2-价格更低-速度更快-7大场景真实测评-从可探索的古画场景到unity-3d游戏开发到godot-4复杂游-dba62cfb.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/世界最强ai-深度实测claude-fable-5-2-价格更低-速度更快-7大场景真实测评-从可探索的古画场景到unity-3d游戏开发到godot-4复杂游-dba62cfb.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=wZYzXW3tQYQ"
+    },
+    {
+      "slug": "小北ai-用-fable-5-2-做儿童英语启蒙动画-3043358a",
+      "detail": "data/details/小北ai-用-fable-5-2-做儿童英语启蒙动画-3043358a.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/小北ai-用-fable-5-2-做儿童英语启蒙动画-3043358a.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/linxiaobei888/status/2119978892861829227"
+    },
+    {
+      "slug": "humanoidharness-让-claude-fable-5-2-指挥人形机器人抓取-8ae523d5",
+      "detail": "data/details/humanoidharness-让-claude-fable-5-2-指挥人形机器人抓取-8ae523d5.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/humanoidharness-让-claude-fable-5-2-指挥人形机器人抓取-8ae523d5.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/EMendezJ/humanoidHarness"
+    },
+    {
+      "slug": "sumi-os-空文件夹加一条提示做出的桌面试用系统-2058ad2b",
+      "detail": "data/details/sumi-os-空文件夹加一条提示做出的桌面试用系统-2058ad2b.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/sumi-os-空文件夹加一条提示做出的桌面试用系统-2058ad2b.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/hama-jp/sumi-os-claude-fable-5-2"
+    },
+    {
+      "slug": "kevin-ngo-发布黑暗奇幻魂类-boss-战-demo-f2c08f7a",
+      "detail": "data/details/kevin-ngo-发布黑暗奇幻魂类-boss-战-demo-f2c08f7a.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/kevin-ngo-发布黑暗奇幻魂类-boss-战-demo-f2c08f7a.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/kevin_t_ngo/status/2120238844754923874"
+    },
+    {
+      "slug": "i-gave-fable-5-2-five-hours-to-work-on-my-unreal-engine-game-93d06917",
+      "detail": "data/details/i-gave-fable-5-2-five-hours-to-work-on-my-unreal-engine-game-93d06917.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/i-gave-fable-5-2-five-hours-to-work-on-my-unreal-engine-game-93d06917.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=wNe8z2zym0c"
+    },
+    {
+      "slug": "fable5-2-画手柄很牛-小测-3-个例子-d9bc3808",
+      "detail": "data/details/fable5-2-画手柄很牛-小测-3-个例子-d9bc3808.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/fable5-2-画手柄很牛-小测-3-个例子-d9bc3808.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://juejin.cn/post/7706384412187164710"
+    },
+    {
+      "slug": "fable-5-2-一夜把侄子的手绘设计做成十二关四人清版动作游戏-b98da8db",
+      "detail": "data/details/fable-5-2-一夜把侄子的手绘设计做成十二关四人清版动作游戏-b98da8db.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/fable-5-2-一夜把侄子的手绘设计做成十二关四人清版动作游戏-b98da8db.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game"
+    },
+    {
+      "slug": "fable-5-2-is-the-best-ai-web-designer-ever-full-workflow-7af711f1",
+      "detail": "data/details/fable-5-2-is-the-best-ai-web-designer-ever-full-workflow-7af711f1.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/fable-5-2-is-the-best-ai-web-designer-ever-full-workflow-7af711f1.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=60owO8Zb_vc"
+    },
+    {
+      "slug": "claude-fable-5-2-首发实测-顶级的审美-蛋疼的价格-79c54140",
+      "detail": "data/details/claude-fable-5-2-首发实测-顶级的审美-蛋疼的价格-79c54140.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/claude-fable-5-2-首发实测-顶级的审美-蛋疼的价格-79c54140.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://juejin.cn/post/7706399649741799467"
+    },
+    {
+      "slug": "claude-fable-5-2-just-changed-motion-graphics-forever-crazy-results-d502bc7c",
+      "detail": "data/details/claude-fable-5-2-just-changed-motion-graphics-forever-crazy-results-d502bc7c.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/claude-fable-5-2-just-changed-motion-graphics-forever-crazy-results-d502bc7c.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=7Z81mhSvcZo"
+    },
+    {
+      "slug": "boring-game-sf-bay-area-transit-2d469c10",
+      "detail": "data/details/boring-game-sf-bay-area-transit-2d469c10.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/boring-game-sf-bay-area-transit-2d469c10.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/"
+    },
+    {
+      "slug": "vibe-coding-with-fable-5-2-live-first-look-e379f0a9",
+      "detail": "data/details/vibe-coding-with-fable-5-2-live-first-look-e379f0a9.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/vibe-coding-with-fable-5-2-live-first-look-e379f0a9.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=FPkfLJolE58"
+    },
+    {
+      "slug": "claude-dev-演示-同一项目里由-fable-5-2-负责把网店从-javascript-迁到-typescript-f7ba07d6",
+      "detail": "data/details/claude-dev-演示-同一项目里由-fable-5-2-负责把网店从-javascript-迁到-typescript-f7ba07d6.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/claude-dev-演示-同一项目里由-fable-5-2-负责把网店从-javascript-迁到-typescript-f7ba07d6.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://claude.dev/blog/which-claude-model-should-you-build-with/"
+    },
+    {
+      "slug": "thealex-称-fable-5-2-一次提示完成竖屏剪辑和动效-e80f748f",
+      "detail": "data/details/thealex-称-fable-5-2-一次提示完成竖屏剪辑和动效-e80f748f.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/thealex-称-fable-5-2-一次提示完成竖屏剪辑和动效-e80f748f.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/The_Alex/status/2119867570669203554"
+    },
+    {
+      "slug": "riley-brown-直播中让-fable-5-2-一次提示做出-blender-房间动画成片-627f0171",
+      "detail": "data/details/riley-brown-直播中让-fable-5-2-一次提示做出-blender-房间动画成片-627f0171.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/riley-brown-直播中让-fable-5-2-一次提示做出-blender-房间动画成片-627f0171.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/rileybrown/status/2119902109709537708"
+    },
+    {
+      "slug": "matt-shumer-称-fable-5-2-一次完成一条视频-7b9283e7",
+      "detail": "data/details/matt-shumer-称-fable-5-2-一次完成一条视频-7b9283e7.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/matt-shumer-称-fable-5-2-一次完成一条视频-7b9283e7.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/mattshumer_/status/2119884041331892403"
+    },
+    {
+      "slug": "jake-eaton-让-fable-5-2-画一幅尽量像照片的画-4f0e20f8",
+      "detail": "data/details/jake-eaton-让-fable-5-2-画一幅尽量像照片的画-4f0e20f8.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/jake-eaton-让-fable-5-2-画一幅尽量像照片的画-4f0e20f8.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/jkeatn/status/2119874018706874601"
+    },
+    {
+      "slug": "harvey-称-fable-5-2-在-i-9-合规审查中给出更可执行的纠正指引-6bcca2b2",
+      "detail": "data/details/harvey-称-fable-5-2-在-i-9-合规审查中给出更可执行的纠正指引-6bcca2b2.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/harvey-称-fable-5-2-在-i-9-合规审查中给出更可执行的纠正指引-6bcca2b2.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+      "slug": "fable-5-2-first-impressions-11321157",
+      "detail": "data/details/fable-5-2-first-impressions-11321157.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/fable-5-2-first-impressions-11321157.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=QwaU4yU0PdQ"
+    },
+    {
+      "slug": "dante-用一句提示让-fable-5-2-以-three-js-remotion-写出-30-秒短片-f891e6db",
+      "detail": "data/details/dante-用一句提示让-fable-5-2-以-three-js-remotion-写出-30-秒短片-f891e6db.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/dante-用一句提示让-fable-5-2-以-three-js-remotion-写出-30-秒短片-f891e6db.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://x.com/danteeonsol/status/2119887623070077213"
+    },
+    {
+      "slug": "claude-fable-5-2-is-out-it-built-an-operating-system-from-scratch-5438baff",
+      "detail": "data/details/claude-fable-5-2-is-out-it-built-an-operating-system-from-scratch-5438baff.json",
+      "detail_level": "source-thin",
+      "hd": "media/hd/claude-fable-5-2-is-out-it-built-an-operating-system-from-scratch-5438baff.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://www.youtube.com/watch?v=l3cZAPTewHM"
+    },
+    {
+      "slug": "blackout-fable-5-2-用三维网页代码做的动画短片-9ac89ab0",
+      "detail": "data/details/blackout-fable-5-2-用三维网页代码做的动画短片-9ac89ab0.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/blackout-fable-5-2-用三维网页代码做的动画短片-9ac89ab0.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/anstapnever/blackout"
+    },
+    {
+      "slug": "three-model-claude-code-agent-team-fable-lead-opus-developer-sonnet-tester-d1a77304",
+      "detail": "data/details/three-model-claude-code-agent-team-fable-lead-opus-developer-sonnet-tester-d1a77304.json",
+      "detail_level": "source-read",
+      "hd": "media/hd/three-model-claude-code-agent-team-fable-lead-opus-developer-sonnet-tester-d1a77304.jpg",
+      "hd_status": "ok",
+      "width": 1920,
+      "height": 1080,
+      "capture_url": "https://github.com/selmakcby/fable-ajan-takimi"
+    }
+  ]
+}

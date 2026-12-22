@@ -1,0 +1,41 @@
+{
+  "slug": "fieldnote-crm-c5cbcca3",
+  "title": "Fieldnote CRM：Fable 5.2 做出的可交互客户看板概念稿",
+  "dek": "设计师 dejvdesign 发帖说，这是和 madebymicrodose 一起、用 Claude Fable 5.2 做的带实时交互的 CRM 看板。线上页面能打开账户表、看板、预测和 Copilot 入口。",
+  "overview": "推文很短，只写 CRM Dashboard - Live interactions built with Claude Fable 5.2，并给出试用地址。页面标题是 Fieldnote CRM。抓取到的界面包含工作区、账户列表、表格和看板切换、列设置、预测数字、管道报告，以及用自然语言询问账户的 Copilot。页面角落写明：这是作者设计和建造的概念，并留下合作联系方式。",
+  "background": "这是设计概念，不是已上线的真实 CRM 业务系统。示例数据、工作区和成员数都出现在界面文案里，不能当成真实客户。",
+  "what_was_built": "可浏览的账户产品界面：账户按契合度排序、阶段与赢率、配额与缺口、CSV 导出、撤销、设置页。设置里多项功能标着 Soon，例如通知、管道字段。删除工作区需要输入 Fieldnote 确认，并写 14 天内可恢复。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Vercel 上的演示站"
+  ],
+  "process_steps": [
+    "公开帖没有写提示或制作步骤。",
+    "作者把完成的交互演示放到 Vercel，并邀请人打开。",
+    "页面提供表、看板、筛选、预测和 Copilot 提问等可点的交互。"
+  ],
+  "prompt_or_method_notes": "来源没有给出提示、轮次或费用。",
+  "result": "一个可打开的 CRM 概念界面，作者用来展示交互完成度。",
+  "limitations": "不知道哪些界面由模型一次生成，哪些由设计师后改。Copilot 是否接入真实模型，页面文案没有说明。",
+  "how_to_try": "https://fieldnote-crm-pi.vercel.app/ 。原帖：https://x.com/dejvdesign/status/2122335319634874710 。",
+  "who_its_for": "产品设计师和想看 AI 做出可点后台界面的人。",
+  "source_notes": "依据 2026-12-21 打开的演示站和推文。高清截图拍的是演示站账户页。",
+  "sources": [
+    {
+      "url": "https://fieldnote-crm-pi.vercel.app/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://x.com/dejvdesign/status/2122335319634874710",
+      "role": "announcement",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "制作流程。",
+    "madebymicrodose 的具体分工。",
+    "数据是否全部为示意。"
+  ],
+  "detail_level": "medium"
+}

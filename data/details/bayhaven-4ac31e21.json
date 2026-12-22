@@ -1,0 +1,35 @@
+{
+  "slug": "bayhaven-4ac31e21",
+  "title": "Bayhaven：工作室出策划和美术，代码由 Fable 5.2 按会话提交",
+  "dek": "仓库把 Bayhaven 写成原创开放世界犯罪游戏。Fable 5.2 写每一行代码、做每一次提交，并与 2026 年 11 月 19 日的 GTA 6 发售赛跑。",
+  "overview": "README 写计划用于直播：每次会话都在 fablestar.games/watch 直播。Fable 每场读取同一份路线图和游戏圣经。",
+  "background": "这不是一次提示做完的游戏，而是按会话持续推进的工程。策划和美术来自工作室，代码归 Fable。项目声明自己不是 GTA，也不隶属 Rockstar 或 Take-Two。",
+  "what_was_built": "three.js 游戏源码、Fable 所依据的计划、模块合同、每次会话必须通过的检查，以及 Fable 自己维护的变更、缺陷和路线图。本地用 npm ci 和 npm run dev 运行。npm run check 会在无头 Chromium 里跑完整检查。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "three.js",
+    "无头 Chromium 检查"
+  ],
+  "process_steps": [
+    "工作室准备计划和美术。",
+    "Fable 按会话读计划、写代码并提交。",
+    "每场结束更新变更说明和缺陷记录。",
+    "外人可以认领 issue，手写或把自己的编码代理对准 CONTRIBUTING 里的提示，通过检查且符合计划的合并请求会被接上。"
+  ],
+  "prompt_or_method_notes": "公开 README 没有贴完整提示词。贡献说明写可以粘贴一段提示给自己的代理。",
+  "result": "仓库可打开。早期抓取时可见约 96 次提交，最新说明是第二天会话结束。本次没有跑游戏或检查套件。",
+  "limitations": "没有总耗时或总费用。直播页和计划页本次没有逐页核对当前进度。",
+  "how_to_try": "打开 https://github.com/fablestar/bayhaven 。直播入口是 https://fablestar.games/watch.html 。",
+  "who_its_for": "想看长周期、可直播的模型写游戏流程，而不是一次生成演示的人。",
+  "source_notes": "依据仓库 README。未完整游玩，未观看全部直播。",
+  "sources": [
+    "https://github.com/fablestar/bayhaven",
+    "https://raw.githubusercontent.com/fablestar/bayhaven/main/README.md"
+  ],
+  "unknowns": [
+    "到 11 月 19 日游戏推进到哪一步。",
+    "每场会话的 token 和费用。",
+    "工作室人工改过哪些代码。"
+  ],
+  "detail_level": "high"
+}

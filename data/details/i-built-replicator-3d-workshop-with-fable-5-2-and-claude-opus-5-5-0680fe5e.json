@@ -1,0 +1,61 @@
+{
+  "slug": "i-built-replicator-3d-workshop-with-fable-5-2-and-claude-opus-5-5-0680fe5e",
+  "title": "Replicator：Fable 5.2 先规划，Opus 5.5 带子代理接着做",
+  "dek": "作者在 Reddit 写明：用 Fable 5.2 按一条详细元提示做规划，再切到 Opus 5.5 和子代理实现。仓库 README 补充了建造程序、实体内核和检查方式，但当前 README 不点名这两个模型。",
+  "overview": "Reddit r/ClaudeAI 帖，作者 u/Distinct-Pie2389，标题 “I built Replicator (3d workshop) with Fable 5.2 and Claude Opus 5.5”，标签 Built with Claude。2026-12-21 直播 Reddit 返回 403；Wayback 快照 20261115232629 打开了帖文。作者写：Replicator 是本地优先的三维工坊和研究中心；Fable 5.2 担任规划者，输入是一条说明自己想要什么的提示，这条详细元提示来自 Astra；随后从计划模式切到 Opus 5.5，并让它带子代理继续做。作品用了过去一周，当时仍在测试。帖内给出仓库 https://github.com/T-Crypt/replicator 。同日读取的 README 把产品写成工程师用的三维工坊：可选语言模型写出 BuildProgram，manifold3d 按步建造，十四项测量检查核对结果。",
+  "background": "帖文把制作过程明确拆成规划和实施两段，并点名两个 Claude 模型。README 面向现在的使用者，说模型是“你选择的”，并可指向 llama.cpp、Ollama、vLLM 或托管的 OpenAI 兼容端点。因此制作署名以 Reddit 帖为准，当前软件能力以 README 为准，两者不要合成一次未写明的流水线。",
+  "what_was_built": "按帖文，用户用一句话描述对象，例如带平面图的房子、电路板、台灯、火箭发动机、水冷电脑，或尚未有人做过的概念。语言模型根据工程知识规划并写出建造程序；实体建模内核逐步建造；帖文写十三项测量检查。用户可在任一步停下、修改、拆开、测量、出图，并送到 CAD、渲染器、Blender 或打印机。设计被写成可验证程序，零件有尺寸、材料和质量。Reverse 模式把已有模型拆开，并用证据账本区分测到的、推断的和无法判断的。帖文表格列出：一句话生成带平面图和立面的建筑并检查屋顶是否盖住墙；按真实比例布置电路板；用公式运算做机器并导出 STEP；导出带质量、重心和惯性的 URDF/MJCF；导入 24 种格式后拆解，Explain 写核对过的说明，Present 做旁白；按打印床缩放且放不下就拒绝；用测量实体打分的种子基准和可复核语料导出。README 另写：九个示例、27 种操作（Rao 钟形喷管、渐开线齿轮、NACA 机翼、ISO 273 螺孔）、打印一体铰链、爆炸拆解、任意轴剖切、X 光、带出处的水冷回路审计、按打印床门控 STL/3MF，以及 STEP、DXF、STL、3MF、GLB、OBJ、URDF、MJCF。README 还写 MCP 服务每次写入先校验并建成，以及 Windows 0.4.0 免 Python 压缩包。",
+  "tools_and_models": [
+    "Claude Fable 5.2（帖文：规划者）",
+    "来自 Astra 的详细元提示（帖文原话）",
+    "Claude Opus 5.5 与子代理（帖文：计划之后的实现）",
+    "BuildProgram JSON（README）",
+    "manifold3d（README）",
+    "MCP（README）",
+    "OrcaSlicer，用于打印时间与成本（README）"
+  ],
+  "process_steps": [
+    "作者先用 Fable 5.2 做规划。输入是一条说明目标的提示，帖文称之为来自 Astra 的详细元提示。",
+    "规划结束后，作者从计划模式切换到 Opus 5.5，并让它使用子代理继续实现。",
+    "制作跨越大约一周，发帖时仍在测试和继续添加。",
+    "帖文描述的使用路径是：用一句话指定物体，由模型规划并写出建造程序，内核逐步建造，再用测量检查核对。",
+    "README 的安装路径是 pipx 安装 replicator-workshop 后运行 replicator；要生成新物体时，把工坊指向模型端点。",
+    "作者在评论里同意别人也在做相近工具，并写自己从 nurb 得到一些启发。"
+  ],
+  "prompt_or_method_notes": "帖文没有贴出那条元提示全文，只说明它详细、来自 Astra、内容是作者想要什么。Fable 与 Opus 的分工写得很短：Fable 规划，Opus 在切换后带子代理实现。README 没有重复这段制作分工。帖文写十三项测量检查，当前 README 写十四项，两个数字都保留。",
+  "result": "公开结果是可安装的本地工坊，以及一篇说明双模型制作过程的 Reddit 帖。评论区有人提到自己在做类似的 SolidWorks 工具 OneBolt；作者回复欢迎对照，并提到 nurb。",
+  "limitations": "元提示原文、子代理数量、耗时细节和费用都没有公开。直播 Reddit 本次 403，正文来自 Wayback 快照。README 不提 Fable 5.2 或 Opus 5.5。Windows 压缩包未签名，README 写首次启动会遇到 SmartScreen 警告。测试环境写的是 Linux。",
+  "how_to_try": "先读 Wayback 帖文快照和仓库 README。安装见 README：pipx install \"replicator-workshop[app,mcp]\"，然后运行 replicator。网站是 https://t-crypt.github.io/replicator/ 。",
+  "who_its_for": "想看本地 CAD 工坊如何把“一句话建造并检查”做成程序，以及作者如何把规划和实现分给两个模型的读者。",
+  "source_notes": "依据 2026-12-21 打开的 Wayback Reddit 快照、GitHub README，以及帖内仓库链接。高清截图拍的是该 Wayback 快照上的原帖标题和开头。没有把 README 的功能清单写成帖文原话。",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xx8mec/i_built_replicator_3d_workshop_with_fable_52_and/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://web.archive.org/web/20261115232629/https://www.reddit.com/r/ClaudeAI/comments/1xx8mec/i_built_replicator_3d_workshop_with_fable_52_and/",
+      "role": "archive",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/T-Crypt/replicator",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/T-Crypt/replicator/main/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "来自 Astra 的元提示全文。",
+    "Opus 5.5 用了多少子代理、各自做什么。",
+    "制作费用和具体工时。",
+    "帖文的十三项检查与 README 的十四项检查如何对应。",
+    "当前版本是否仍用这两个模型驱动。"
+  ],
+  "detail_level": "high"
+}

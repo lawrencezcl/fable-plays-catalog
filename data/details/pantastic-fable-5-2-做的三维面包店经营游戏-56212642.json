@@ -1,0 +1,37 @@
+{
+  "slug": "pantastic-fable-5-2-做的三维面包店经营游戏-56212642",
+  "title": "Pantastic：README 写明用 Fable 5.2 做成的三维面包店游戏",
+  "dek": "README 把 Pantastic 写成舒适的三维游戏：和面、发酵、柴火炉烘烤，再卖给保存着祖母配方的 Migas 镇邻居。文末写“Hecho con Claude Fable 5.2”。",
+  "overview": "仓库 gavilanbe/pantastic 的描述与 README 一致，并写明用 Claude Fable 5.2 做成。试玩地址是 https://gavilanbe.github.io/pantastic/ 。操作是 WASD 移动，E 做其余事情，L 打开本子，B 挂上“马上回来”的牌子。",
+  "background": "游戏是西班牙语界面。README 很短，没有写工期、提示或作者分工。能确认的制作信息只有最后一句模型署名。",
+  "what_was_built": "十种面包、七位邻居、价格每天变化的杂货铺、扩建作坊和广场的工程、柴火、信箱，以及名为 La Hornada 的结局。技术上使用 three.js，没有外部资产：模型、纹理、图标和音乐都由代码生成。本地运行是 npm install 之后执行 node tools/serve.mjs，或双击 Jugar-Pantastic.command。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "three.js",
+    "代码生成的模型、纹理、图标和音乐"
+  ],
+  "process_steps": [
+    "README 声明游戏用 Fable 5.2 做成。",
+    "没有公布提示或迭代。",
+    "玩家打开 GitHub Pages 试玩，或按 README 在本地启动。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从玩法列表反推制作步骤。",
+  "result": "公开结果是可试玩的三维面包店游戏和一份很短的说明。本次没有实际游玩。",
+  "limitations": "制作过程几乎空白。没有费用、耗时或人工修改说明。",
+  "how_to_try": "打开 https://gavilanbe.github.io/pantastic/ ，或阅读 https://github.com/gavilanbe/pantastic 。",
+  "who_its_for": "想玩一款无外部资产的舒适经营游戏，或核对 README 如何署名模型的读者。",
+  "source_notes": "依据 GitHub 描述和 README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/gavilanbe/pantastic",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和耗时。",
+    "是否有人工改稿。",
+    "游戏时长和结局条件的细节。"
+  ],
+  "detail_level": "medium"
+}

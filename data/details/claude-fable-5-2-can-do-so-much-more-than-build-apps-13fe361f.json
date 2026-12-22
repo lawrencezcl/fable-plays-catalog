@@ -1,0 +1,37 @@
+{
+  "slug": "claude-fable-5-2-can-do-so-much-more-than-build-apps-13fe361f",
+  "title": "Lil Token：用 Claude 把 99 美元桌面机器人改成会查日程、读邮件并用作者声音回答的助手",
+  "dek": "Mark Kashef 发布约 12 分钟视频。Fable 5.2 帮助规划和做出最初几版，之后由 Opus 5.5 协助迭代，前后修了 20 个版本里的问题。",
+  "overview": "视频发布于 2026-11-12，时长 710 秒，查阅时播放约 4.0 万。作者买了一台 99 美元的桌面机器人，把它改成个人助手：查日历、读邮件、做研究，并用克隆的作者声音说话。机器人被拿起时会反应，能响应触摸，也能跟着音乐跳舞。",
+  "background": "硬件是 M5Stack StackChan。作者提供免费的 Build Your Bot 套件，里面有开源项目、安装指南、架构、机器人面孔和可交给代理的提示。声音段落由 Fish Audio 赞助，作者使用其 Drama 3 API 做声音克隆和有表现力的语音。",
+  "what_was_built": "一台名为 Lil Token 的桌面助手，以及可下载的构建套件。简介写软件和固件都被重做。",
+  "tools_and_models": "Claude Fable 5.2、Claude Opus 5.5、M5Stack StackChan、Fish Audio Drama 3、Firecrawl、Composio、MCP、Claude Agent SDK。关键词还出现 Claude Code。",
+  "process_steps": [
+    "从一台 99 美元的 M5Stack 机器人开始。",
+    "使用分成八部分的构建提示。",
+    "重做软件和固件。",
+    "用 Fish Audio 克隆作者的声音。",
+    "修正在 20 个版本中出现的问题。",
+    "说明一次语音请求如何走完。",
+    "加入机器人面孔和触摸反应。",
+    "教它跳舞。",
+    "放出项目和构建指南。"
+  ],
+  "prompt_or_method_notes": "简介写有八部分提示，但没有把提示贴在页面上。完整提示在免费套件里。",
+  "result": "公开页确认机器人能完成简介列出的功能。套件可从 Gumroad 获取。本次没有组装硬件。",
+  "limitations": "视频含赞助段落。20 个版本的具体故障没有写在简介里。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=5cZontQjBH4 。套件 https://markkashef.gumroad.com/l/lil-token-build-kit 。",
+  "who_its_for": "想看 Claude 从应用走到桌面硬件和语音助手的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=5cZontQjBH4",
+    "https://markkashef.gumroad.com/l/lil-token-build-kit"
+  ],
+  "unknowns": [
+    "八部分提示的原文",
+    "制作时长和费用",
+    "Fable 5.2 和 Opus 5.5 各自完成了哪些版本",
+    "开源仓库地址"
+  ],
+  "detail_level": "source-read"
+}

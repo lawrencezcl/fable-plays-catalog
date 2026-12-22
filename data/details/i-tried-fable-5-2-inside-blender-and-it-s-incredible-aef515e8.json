@@ -1,0 +1,29 @@
+{
+  "slug": "i-tried-fable-5-2-inside-blender-and-it-s-incredible-aef515e8",
+  "title": "第一次在 Blender 里用 Fable 5.2：作者要做一套三维房间",
+  "dek": "Kosta Motresku 发布约 5 分钟视频，简介只写：第一次在 Blender 里试用 Claude Fable 5.2，并尝试创建一套 3D setup room。",
+  "overview": "视频时长 297 秒，查阅时播放约 2248。简介非常短，没有章节，也没有写提示、耗时、费用或最终房间是否完成。",
+  "background": "标题表达了作者的正面评价。简介本身没有展开这个评价依据什么。",
+  "what_was_built": "一次在 Blender 中搭建三维房间的尝试。页面没有给出工程文件。",
+  "tools_and_models": "Claude Fable 5.2、Blender。",
+  "process_steps": [
+    "作者第一次在 Blender 里使用 Fable 5.2。",
+    "尝试创建一套三维房间。更细的步骤没有写在简介里。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词，也没有写如何把模型接到 Blender。",
+  "result": "视频可看。结果细节需要看正片。",
+  "limitations": "来源文字很薄。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=C-yXR0zisvk 。",
+  "who_its_for": "想看作者第一次在 Blender 中试用该模型的人。",
+  "source_notes": "依据 YouTube 标题、简介和时长。",
+  "sources": [
+    "https://www.youtube.com/watch?v=C-yXR0zisvk"
+  ],
+  "unknowns": [
+    "提示词",
+    "是否使用 Blender MCP",
+    "制作时长和费用",
+    "最终房间完成度"
+  ],
+  "detail_level": "thin-source"
+}

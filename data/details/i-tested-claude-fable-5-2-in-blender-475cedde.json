@@ -1,0 +1,33 @@
+{
+  "slug": "i-tested-claude-fable-5-2-in-blender-475cedde",
+  "title": "Blender 四项测试：表情、移动、大教堂和后空翻，并与 Fable 5.1、GPT-6 Astra 对照",
+  "dek": "Aidan Stanik 在模型发布当天发布约 14 分钟视频，用自己惯用的 Blender 题目测试 Claude Fable 5.2，再和 Fable 5.1、GPT-6 Astra 并排比较。",
+  "overview": "视频发布于 2026-11-09，时长 844 秒，查阅时播放约 4.7 万。测试包括：在已绑定角色上做面部表情、完整移动、后空翻接蜘蛛侠式落地，以及根据一张参考图重建作者常做的大教堂。简介还引用 Anthropic 的 FrontierCode 2.0：Fable 5.2 在 x-high 努力程度下得分 49.1%，大约每题 14.19 美元；Opus 5.5 为 45.5%，Fable 5.1 为 32.4%。",
+  "background": "这是作者自己的固定测试，不是转述别人的作品。简介把频道定位写成 Claude Code 与创意工作流。",
+  "what_was_built": "一条测试视频。页面没有给出工程文件或可下载场景。",
+  "tools_and_models": "Claude Fable 5.2、Blender。对照模型是 Fable 5.1 和 GPT-6 Astra。目录摘要还提到 Claude Code。",
+  "process_steps": [
+    "先看数字。",
+    "完成接入设置。",
+    "测试面部表情。",
+    "测试移动。",
+    "根据一张参考图重建大教堂。",
+    "测试后空翻。"
+  ],
+  "prompt_or_method_notes": "简介没有贴各题提示词。基准数字来自作者转述的 Anthropic 页面，本次没有重新打开该基准页核对。",
+  "result": "公开页确认做了四项测试和模型对照。谁在每一题上更好，简介没有写出。",
+  "limitations": "没有费用和耗时。本文没有看完正片，因此不补写胜负。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=eUmiy54xhqQ 。",
+  "who_its_for": "想看作者如何用固定 Blender 题目测试新模型的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节时间戳。",
+  "sources": [
+    "https://www.youtube.com/watch?v=eUmiy54xhqQ"
+  ],
+  "unknowns": [
+    "各题提示词",
+    "每题的胜负",
+    "制作时长和费用",
+    "是否使用 Blender MCP"
+  ],
+  "detail_level": "source-read"
+}

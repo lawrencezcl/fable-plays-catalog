@@ -1,0 +1,38 @@
+{
+  "slug": "claude-fable-5-2-vs-opus-5-5-made-minecraft-shaders-from-scratch-results-are-cra-8076d00f",
+  "title": "SlashTest：Fable 与 Opus 从零各做一套我的世界光影包",
+  "dek": "作者让两个模型在没有现成光影代码可抄的情况下，各自做一套 shader。Fable 的叫 Fablelight，Opus 的叫 Determination Shaders，然后放进同一批世界里对比。",
+  "overview": "说明列出对比项：云、日落、水和反射、雨、带银河的夜空、水下、下界和末地。明确没有光线追踪或路径追踪，只看各自能做出什么。结尾有打分和胜者。",
+  "background": "这是游戏画面对照，不是官方光影。",
+  "what_was_built": "两套从零写的 Minecraft 光影包，以及并排对比视频。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Minecraft"
+  ],
+  "process_steps": [
+    "不提供现成 shader 代码。",
+    "两个模型各自完成一套包。",
+    "在同一批场景里并排看。",
+    "结尾给出评分和胜者。"
+  ],
+  "prompt_or_method_notes": "评分和胜者在视频里，本次没有字幕，因此不写谁赢。",
+  "result": "公开结果是对照视频和两套包的名字。",
+  "limitations": "没有下载地址、提示或费用。",
+  "how_to_try": "https://www.youtube.com/watch?v=SLPmIwcH4UE",
+  "who_its_for": "关心模型能否从零写图形效果的玩家和开发者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=SLPmIwcH4UE",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "最终评分。",
+    "光影包是否公开下载。",
+    "制作时长。"
+  ],
+  "detail_level": "medium"
+}

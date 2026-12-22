@@ -1,0 +1,31 @@
+{
+  "slug": "harvey-称-fable-5-2-在-i-9-合规审查中给出更可执行的纠正指引-6bcca2b2",
+  "title": "Harvey 的 Niko Grupen：称 Fable 5.2 在 I-9 合规审查里给出更清楚的纠正方向",
+  "dek": "Anthropic 的 Fable 产品页引用 Harvey 人工智能研究负责人 Niko Grupen 的话：在一次 I-9 合规审查里，Claude Fable 5.2 比 Fable 5.1 给出了更清楚的方向。它指出哪些员工需要马上处理，并说明每项问题怎么纠正、该由谁来做。这是一段带署名的评价，页面没有给出审查步骤、样本或准确率。",
+  "overview": "目录同时列出发布页和产品页。Harvey 这段评价出现在 https://www.anthropic.com/claude/fable 。发布页本次提取文本里没有找到这段话。",
+  "background": "产品页把这段话放在用户评价位置。它不是一份可复核的案例研究。",
+  "what_was_built": "能确认的是 Harvey 方面对一次 I-9 审查结果的描述。被审查的材料、客户是谁、模型如何接入，页面都没有写。",
+  "tools_and_models": "评价点名 Claude Fable 5.2 和 Fable 5.1。",
+  "process_steps": [
+    "Harvey 的研究负责人评价了一次 I-9 合规审查。",
+    "评价称 Fable 5.2 比 Fable 5.1 方向更清楚。",
+    "评价称模型指出需要马上处理的员工。",
+    "评价称模型说明了如何纠正，以及该由谁行动。"
+  ],
+  "prompt_or_method_notes": "页面没有贴提示词，也没有展示审查表格。本文不把这段评价写成法律操作说明。",
+  "result": "公开结果是一段署名评价。没有独立的前后对照数据。",
+  "limitations": "这是厂商页面上的客户评价。方法、样本和是否有人工复核都没有写。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude/fable 。发布说明在 https://www.anthropic.com/claude-fable-and-mythos-5-2 。",
+  "who_its_for": "适合想确认这段评价原文说了什么、以及它没有提供哪些方法细节的人。",
+  "source_notes": "事实来自重新打开的 Anthropic 产品页。没有把评价扩写成审查流程。",
+  "sources": [
+    "https://www.anthropic.com/claude/fable",
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "这次审查的输入材料、提示词和输出样本都没有公开。",
+    "Harvey 是否在其他页面写了更长说明，目录没有列出。",
+    "发布页本次提取文本里没有这段 Harvey 评价。"
+  ],
+  "detail_level": "source-thin"
+}

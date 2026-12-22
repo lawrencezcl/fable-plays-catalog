@@ -1,0 +1,36 @@
+{
+  "slug": "peter-yang-用-fable-5-2-做可浏览器游玩的-turbo-tails-卡丁车-14335cc0",
+  "title": "Turbo Tails：Peter Yang 用 Fable 5.2 做的浏览器卡丁车",
+  "dek": "作者发帖写游戏直接在浏览器运行，有 6 名车手，带漂移、坡道和道具，并支持单人和多人。免费试玩地址是 turbo-tails.vercel.app。",
+  "overview": "Peter Yang 在 2026-11-09 发帖介绍自己用 Claude Fable 5.2 做的三维卡丁车。同一天更早的帖子写他拿到早期权限，把 Fable 5.2 和 Opus 5.5 放在五个场景里对照：日本旅行视频、三维卡丁车、网站改版、一篇不带套话的 600 词文章，以及被反驳时是否坚持立场。他写 Fable 赢了 4 项，Opus 仍赢了 1 项，具体哪一项要看视频。",
+  "background": "卡丁车是这五项对照里的一项。原帖把制作视频链到 YouTube，本次没有看完整对照视频。",
+  "what_was_built": "试玩页标题是 Turbo Tails，副标题 Wild Isle Grand Prix。页面提供单人、多人、四条赛道的大奖赛或单赛道：Coral Cove 海滩、Thunder Temple 丛林、Magma Peak 火山和 Sky Castle 终点。操作说明包括方向驾驶、空格跳跃漂移和坡道特技、Shift 加速、E 使用道具、M 静音。赢法写成捡金币加速，漂移和特技填充加速槽。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "浏览器试玩页",
+    "对照视频中的 Claude Opus 5.5"
+  ],
+  "process_steps": [
+    "作者先做五项与 Opus 5.5 的对照。",
+    "再单独发帖介绍 Fable 做出的卡丁车，并给出试玩地址。",
+    "试玩页提供选车、选赛道、单人或多人房间。"
+  ],
+  "prompt_or_method_notes": "原帖没有贴提示词。对照结果只有作者自己的 4 胜 1 负，没有在帖子里写出卡丁车这一项谁更好。",
+  "result": "游戏页可打开，能看到菜单、赛道名和操作说明。本次没有完整跑完一场比赛。",
+  "limitations": "没有制作时长和费用。YouTube 对照视频本次未能打开正文。",
+  "how_to_try": "打开 https://turbo-tails.vercel.app 。原帖是 https://x.com/petergyang/status/2119901658394358005 。对照说明见 https://x.com/petergyang/status/2119870223562191289 。",
+  "who_its_for": "想直接试玩这条浏览器卡丁车，并核对该作者五项对照说法的人。",
+  "source_notes": "依据两条原帖和试玩页可见文字。",
+  "sources": [
+    "https://x.com/petergyang/status/2119901658394358005",
+    "https://turbo-tails.vercel.app",
+    "https://youtu.be/SsSKJA0EHD4",
+    "https://x.com/petergyang/status/2119870223562191289"
+  ],
+  "unknowns": [
+    "提示词和制作时长。",
+    "五项对照里 Opus 赢的是哪一项。",
+    "多人模式的实际稳定性。"
+  ],
+  "detail_level": "high"
+}

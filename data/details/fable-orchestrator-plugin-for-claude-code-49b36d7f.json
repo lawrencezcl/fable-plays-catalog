@@ -1,0 +1,48 @@
+{
+  "slug": "fable-orchestrator-plugin-for-claude-code-49b36d7f",
+  "title": "Fable Orchestrator：让 Fable 只当主持，大量工作交给 Sonnet，硬活交给 Opus",
+  "dek": "Rylaa 的 Claude Code 插件把 Fable 5.2 固定在计划、仲裁和选工人档位。Sonnet 5.5 做大量工作，Opus 5.5 做架构、不可逆迁移和安全审查。任何一档 effort 都不超过 high。",
+  "overview": "仓库 Rylaa/fable5.2-opus5.5-orchestrator 的 README 开篇写：整天跑 Fable 5.2，却不用盯着用量。插件认为 Fable 适合当一场 Claude Code 会话的主持，也是最贵的座位。它让 Fable 留在计划和决定上，把工作交给点名的工人：大量工作给 Sonnet 5.5，硬切片直接给 Opus 5.5。升级说明写当前版本到 v0.17.2。",
+  "background": "分工图把工人分成四档：Sonnet 低到中 effort 做机械批量；Sonnet 中到高做实现和测试；Sonnet 中到高做常规判断和审查；Opus high 做架构、迁移和安全。升级是单向的：high 不够就升一档模型，而不是把 effort 再往上加。被拒绝的任务会原样换一档重跑，不改写；若那一档也拒绝，主持停下来告诉你。",
+  "what_was_built": "一个可安装的 Claude Code 插件。每次会话注入约 3.7k 字符的主持核心：默认委派、通过 ./.workflow/scratch/ 交接、点名工人、每次派出时设置 model 和 effort。细节放在 orchestrator:playbook skill。工人报告上限 40 行，更长的材料写到磁盘。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Sonnet 5.5",
+    "Claude Opus 5.5",
+    "Claude Code 插件",
+    "python3 3.10+",
+    "tmux"
+  ],
+  "process_steps": [
+    "用插件市场命令添加并安装 orchestrator。",
+    "重启 Claude Code，因为 hook 在 CLI 启动时加载。",
+    "主持建议跑在 medium，最难的计划用 high。",
+    "建议设置 CLAUDE_CODE_SUBAGENT_MODEL=sonnet，避免忘记写 model 的派出落到 Fable。",
+    "若要看见工人，在 tmux 里启动 claude。",
+    "Fable 额度用尽时，用 claude --continue --model opus 换主持，不要用 /model。"
+  ],
+  "prompt_or_method_notes": "solo guard 会计数主持自己的 Edit/Write/MultiEdit/NotebookEdit；在还没派出工人的会话里，第 3 次会被拒绝一次，之后不再拦。派出一个工人就会解除。命名门会在第一次未命名且提示达到 1500 字符以上的派出时拒绝一次。每条用户提示还会附一行：You are the CHAIR. Delegate by default. 这些规则只约束主持。",
+  "result": "README 给出的结果是一套可安装、可测试的分工约束，不是某次项目的节省账单。仓库写 MIT 许可。",
+  "limitations": "README 自己列出：solo guard 数的是编辑次数，不是工作量，主持若用 Bash 写文件就不会触发；每道门每场只响一次，主持可以忽略后继续；/model 对 hook 不可见。只支持 macOS 或 Linux。插件和手动安装不要一起开，否则 hook 会打两次。",
+  "how_to_try": "阅读 https://github.com/Rylaa/fable5.2-opus5.5-orchestrator ，按 README 安装。测试命令是 python3 -m pytest tests/ -q。",
+  "who_its_for": "想在 Claude Code 里长时间使用 Fable，又不想让它包办改代码的人。",
+  "source_notes": "依据 2026-12-21 读取的插件 README。仓库页没有给出明确发布日期。",
+  "sources": [
+    {
+      "url": "https://github.com/Rylaa/fable5.2-opus5.5-orchestrator",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rylaa/fable5.2-opus5.5-orchestrator/main/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "真实项目上的费用变化。",
+    "Windows 是否有未写进 README 的用法。",
+    "v0.17.2 之后是否已改规则。"
+  ],
+  "detail_level": "high"
+}

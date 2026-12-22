@@ -1,0 +1,36 @@
+{
+  "slug": "fable-5-2-new-king-of-3d-but-at-what-cost-opus-5-5-gpt-sol-and-astra-in-blender-dc6c8128",
+  "title": "Prompt Rematch：四个模型在 Blender 里从零建一座山顶石堡",
+  "dek": "视频简介写 Fable 5.2、Opus 5.5、GPT Sol 6.1 和 GPT Astra 6.0 拿到同一任务，全部跑在 max 模式。费用和时间写在视频里，简介没有给出数字。",
+  "overview": "Prompt Rematch 的视频标题问 Fable 5.2 是否成为新的三维之王，以及代价是什么。简介写四个模型在 Blender 里从零建造山顶石堡，任务只有一个概念。",
+  "background": "这是对照评测，不是单一作品展示。简介承诺检查几何、砌体、屋瓦、大门、庭院和周围环境，并说明多边形数量本身不能决定质量。",
+  "what_was_built": "公开文字能确认的成品是四座按同一任务生成的石堡场景。简介没有描述每座城堡长什么样。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "GPT Sol 6.1",
+    "GPT Astra 6.0",
+    "Blender"
+  ],
+  "process_steps": [
+    "四个模型使用同一概念和同一任务。",
+    "全部在 max 模式运行。",
+    "先分别看各模型如何工作，再把 Fable 和 Opus 并排比较。",
+    "最后拆时间、token、约 100 美元订阅的等效额度，以及 API 等价费用，并提到 Fable 另有每周上限。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。游戏引擎里的表现被作者留到下一次测试。",
+  "result": "视频已公开。胜负和具体费用要看片中表格，简介没有写出。",
+  "limitations": "本次没有观看成片。不能把标题里的 king 当成已核对的结论。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=hSvLs0_0Mw4 。",
+  "who_its_for": "想看同一座石堡任务下四个模型对照的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=hSvLs0_0Mw4"
+  ],
+  "unknowns": [
+    "各模型耗时、token 和费用。",
+    "最终排名。",
+    "提示词原文。"
+  ],
+  "detail_level": "medium"
+}

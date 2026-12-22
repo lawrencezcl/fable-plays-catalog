@@ -1,0 +1,32 @@
+{
+  "slug": "who-wins-i-built-cod-nuketown-in-godot-unity-and-unreal-using-fable-5-2-fb10e4f1",
+  "title": "JC BuenaVentura 用 Fable 5.2 同时在三款引擎里做 Nuketown",
+  "dek": "作者给 Fable 5.2 一条最高推理提示，要求同时用 Godot、Unity 和 Unreal 做同一款 Nuketown 风格射击。简介写出总时长、token、费用和试玩机器，并提供 Godot 版下载。",
+  "overview": "视频《Who Wins? I Built COD Nuketown in Godot, Unity and Unreal Using Fable 5.2》由 JC BuenaVentura 发布。简介说，他给 Claude Fable 5.2 一条最高推理提示：同时在 Godot 4.7.2、Unity 6 和 Unreal Engine 5.8 里做同一款 Nuketown 风格第一人称射击，可用 MCP 或命令行。作者写，并没有使用 Godot MCP、Unity MCP 或 Unreal 游戏引擎 MCP；Claude 三边都选了命令行。Unreal MCP 虽然装了，但从未连上。真正用到的 MCP 是美术侧：Blender MCP 驱动 Higgsfield 的 Blender 插件，Higgsfield MCP 连接器运行在 Claude 里。之后他玩了三款游戏，比较帧率、启动时间、成本和构建时间。抓取时片长 326 秒，约 3.4 万次观看，发布日期为 2026-11-10。",
+  "background": "简介把完整提示、报告、素材包和三个工程放在社区下载页，需要另行打开。作者还预告后续会做龙、半人马和面部表情。",
+  "what_was_built": "三款同一题材的射击游戏，分别跑在 Godot、Unity 和 Unreal。作者用 Xbox 手柄试玩。公开下载目前在简介里只给出 Godot 的 macOS 版本。",
+  "tools_and_models": "简介点名 Fable 5.2、Godot 4.7.2、Unity 6、Unreal Engine 5.8、Blender MCP、Higgsfield Blender 插件和 Higgsfield MCP。测试机器是 MacBook Pro M5 Max，128 GB。",
+  "process_steps": [
+    "用一条最高推理提示，要求同时做三款引擎版本。",
+    "模型通过三款引擎的命令行推进构建。",
+    "用 Blender 和 Higgsfield 相关 MCP 处理美术。",
+    "作者分别试玩，并比较帧率、启动、成本和时间。"
+  ],
+  "prompt_or_method_notes": "完整提示词被放在下载页，公开简介没有贴出正文。作者特别澄清：游戏引擎 MCP 并不是这次三边构建的实际通道。",
+  "result": "简介给出的数字是：同一段对话里 21 小时 41 分钟同时做完三款；大约 46 亿 token；按 API 标价大约 1629 美元。作者没有在简介文字里宣布哪款引擎获胜，而是问观众哪边看起来最好。",
+  "limitations": "数字来自作者简介，本次没有下载报告核对。Unity 和 Unreal 的下载地址没有写在简介里。字幕抓取为 0 字。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=bpldrTWbFtQ 。Godot 版下载地址写在简介中的 itch.io 链接。完整提示和工程见简介给出的社区页。",
+  "who_its_for": "适合想看同一提示在三款引擎里并行落地、并比较运行表现的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿转述了引擎版本、工具选择和作者给出的总量数字。",
+  "sources": [
+    "https://www.youtube.com/watch?v=bpldrTWbFtQ",
+    "https://the-ai-vice.itch.io/nuketown-godot"
+  ],
+  "unknowns": [
+    "完整提示词正文，简介只给了下载入口。",
+    "三款游戏各自的帧率、启动时间和单项费用。",
+    "Unity 与 Unreal 版本是否公开下载。",
+    "本次没有下载或试玩。"
+  ],
+  "detail_level": "source-read"
+}

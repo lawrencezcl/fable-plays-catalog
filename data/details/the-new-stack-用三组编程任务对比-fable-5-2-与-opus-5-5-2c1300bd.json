@@ -1,0 +1,35 @@
+{
+  "slug": "the-new-stack-用三组编程任务对比-fable-5-2-与-opus-5-5-2c1300bd",
+  "title": "The New Stack：三组编程任务上 Fable 5.2 与 Opus 5.5 同分，费用接近四倍",
+  "dek": "Jessica Wachtel 给两个模型同样的三组任务，每组再加难两次。九次运行里两边都拿满分，Fable 估计费用约 8.98 美元，Opus 约 2.29 美元。",
+  "overview": "The New Stack 2026-11-15 的文章标题是 Claude Fable 5.2 vs. Opus 5.5: Same scores at almost 4x the cost。作者要核对的是：官方说 Fable 几乎全面超过 Opus，却又建议多数编程和知识工作从 Opus 开始。她做了比官方基准小得多的动手测试，并写明这些测试不能证明或推翻官方分数。",
+  "background": "文章先复述官方数字：FrontierCode 2.0 上 Fable 在 Xhigh 为 49.1%，Opus 在 Max 为 45.5%；Fable 在 High 为 45.3%，费用大约是那次 Opus 的一半。FrontierSWE v2 上官方写 Fable 69.9%、Opus 62.3%。Fable 标准 API 价是 Opus 的两倍。",
+  "what_was_built": "作者没有做应用，而是做了三组编程与代理任务：按规格写定时任务代码再接受变更；在小型发票库里修互相牵连的缺陷，并报告一条错误测试但不去改它；用终端根据日志、指标和部署记录找出支付中断原因，数据里有诱饵部署和时钟不准的服务器。第一版两边都满分后，每组又加难两次。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Anthropic API 默认设置"
+  ],
+  "process_steps": [
+    "每个模型每项测试只跑一次，走 API 默认设置，不设回合上限。",
+    "作者写明默认努力程度并不相同：Fable 默认 high，Opus 默认 medium。",
+    "用脚本按隐藏的 50 分测试给每次最终结果打分。",
+    "费用按报告的 token 用量估算。",
+    "三组都加难后再跑两轮，最后汇总分数、token、费用和时间。"
+  ],
+  "prompt_or_method_notes": "定时任务三轮里两边都是 50/50，但 Fable 的推理量是 Opus 的两到三倍，分数没有因此提高。三轮合计 Opus 358 秒、约 0.99 美元，Fable 661 秒、约 3.29 美元。发票修复同样满分，Opus 每版都不到一分钟，Fable 大约 1 分 46 秒到近 4 分钟，三轮费用大约是 Opus 的八倍。事故调查两边也满分，但 Fable 每版回合更少；三轮 Fable 约 2.54 美元，Opus 约 0.91 美元。",
+  "result": "九次运行总分相同。Fable 合计输入/输出 token 为 722,188 / 168,099，Opus 为 637,949 / 78,293。估计总费用 8.98 对 2.29 美元，总时间 1,579 对 701 秒。作者因此倾向这类短而难的工作先用 Opus，只有 Opus 不再给出理想结果时再上 Fable。",
+  "limitations": "每项只跑一次。默认努力程度不同，文章承认无法分开努力程度和模型本身的差距。测试短，不是开放式长任务。直播页本次返回 403，正文来自 2026-12-19 的公开网页存档。",
+  "how_to_try": "阅读 https://thenewstack.io/claude-fable-5-2-vs-opus-5-5/ 。若直播页被拦截，可对照公开存档。",
+  "who_its_for": "要决定日常编程任务先用 Opus 还是 Fable 的开发者。",
+  "source_notes": "依据 The New Stack 文章存档正文。未粘贴全文。",
+  "sources": [
+    "https://thenewstack.io/claude-fable-5-2-vs-opus-5-5/"
+  ],
+  "unknowns": [
+    "隐藏测试集是否公开。",
+    "若两边改成同一努力程度，费用差会怎样。",
+    "作者未公开完整提示或仓库。"
+  ],
+  "detail_level": "high"
+}

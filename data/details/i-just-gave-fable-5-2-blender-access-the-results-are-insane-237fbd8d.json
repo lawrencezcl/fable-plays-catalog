@@ -1,0 +1,40 @@
+{
+  "slug": "i-just-gave-fable-5-2-blender-access-the-results-are-insane-237fbd8d",
+  "title": "Pat Simmons 让 Fable 5.2 接管 Blender，做出施塔尔住宅、瓦伦西亚艺术科学城和恐怖散步",
+  "dek": "作者给三次构建各一份提示和同一套 Blender 技能。博客写出成品、浏览器版本，以及按 API 价估算的费用和工时。",
+  "overview": "Pat Simmons 的视频和博客都写：他让 Claude Fable 5.2 控制 Blender，做三件事。第一件是好莱坞山坡上施塔尔住宅的黄昏飞越。第二件是瓦伦西亚整座艺术科学城的金色时刻航拍。第三件是带原创故事和旁白的第一人称恐怖散步。博客标题是作者把提示、技能和费用一并公开。",
+  "background": "作者写自己不必会写代码、做三维或使用 Blender，并称设置大约五分钟。每项构建单独一个文件夹，里面放 prompt.md 和技能副本。他用 high effort 启动，只留下一句 /goal，完整要求由模型去读 prompt.md。",
+  "what_was_built": "施塔尔住宅成片 79 秒，Cycles 渲染，环境声由 ElevenLabs 生成。博客写模型先研究 1960 年图纸、舒尔曼照片，并为著名转角镜头做了相机求解和颜色表，因为多数照片是黑白的。它建了房子、用真实高程数据做的山坡和下方洛杉矶灯光，批评子代理对照真实照片改了八轮才出片。作者后来又要了一个浏览器可飞版本。瓦伦西亚成片 103 秒。作者写模型把“整座”当真，建了全部构筑、花园和水池、按地图数据放置的约 19000 棵树、周边城市、旧河床和路上的交通。浏览器版用 three.js，并把 Blender 灯光提前烘焙进模型；远看可以，近看会失真，人是静止的，水也不动。恐怖散步由模型自己选定地点并写故事：Until I Say，夜间走过废弃的 1930 年代公共浴场 Marlow Street Baths，大约六分钟，从门厅走到排干的池底。旁白 22 句，用 Fish Audio 设计的声音和 Drama 3 模型，男孩的三句低语是第二个声音。音乐和 85 个音效来自 ElevenLabs。房间都在 Blender 里用脚本建模和打光，灯光在租来的 GPU 上烘焙，再在浏览器里实时播放。",
+  "tools_and_models": [
+    "Claude Fable 5.2，博客写 high effort",
+    "Blender 与 Cycles",
+    "作者提供的 blender-production 技能",
+    "ElevenLabs",
+    "Fish Audio Drama 3",
+    "Vast.ai 上八张 RTX 5090",
+    "浏览器版使用 three.js"
+  ],
+  "process_steps": [
+    "每次构建先研究真实对象，把带出处的结果写进 research/REFERENCES.md，再开始建模。",
+    "先出测试静帧，让批评子代理和真实照片对照，再渲染成片。",
+    "最终成片在租来的八卡机器上用 Cycles 渲染。",
+    "完成后部署网页，并用无界面浏览器打开线上地址核对。",
+    "作者后来又要求两座建筑的浏览器可飞版本。"
+  ],
+  "prompt_or_method_notes": "博客公开了三份提示的结构：先研究、再建造、再自检、再发布。施塔尔提示要求 60 到 90 秒飞越；瓦伦西亚提示要求 90 到 120 秒；恐怖提示要求一次通关 5 到 8 分钟，没有背包、战斗和多余菜单。这里只概括要求，不复述全文。",
+  "result": "博客表格写：施塔尔住宅输入 3.70 亿 token、输出 230 万，API 等价费用 250.63 美元，构建时间 8 小时 35 分。瓦伦西亚输入 6.78 亿、输出 430 万，546.41 美元，8 小时 06 分。恐怖散步输入 4.09 亿、输出 230 万，306.95 美元，7 小时 56 分。三项 Vast.ai 租金合计 46.51 美元，共 13.1 小时。作者写自己用的是 200 美元 Ultra 订阅，没有按 API 价付款；构建时间不含额度用尽后的暂停。博客数字高于视频里读出的数字，因为录完后代理还在改浏览器版本。三项大约用掉他一周的 Ultra 额度。",
+  "limitations": "费用是 API 等价估算。浏览器版被作者自己写成近看会掉细节。本次没有观看完整视频，也没有进入浏览器场景游玩。",
+  "how_to_try": "先看 https://www.aiformortals.co/blog/fable-5-2-blender ，再看 https://www.youtube.com/watch?v=zVmnw-sgJPA 。博客页上有成片、静帧和浏览器入口。",
+  "who_its_for": "想按公开提示复现 Blender 飞越或短恐怖散步，并核对真实费用的人。",
+  "source_notes": "依据作者博客正文、费用表和视频简介与章节。未粘贴完整提示。",
+  "sources": [
+    "https://www.youtube.com/watch?v=zVmnw-sgJPA",
+    "https://www.aiformortals.co/blog/fable-5-2-blender"
+  ],
+  "unknowns": [
+    "技能文件正文需从作者页另行获取。",
+    "浏览器可飞版本的具体地址未在本次摘录中逐条核对。",
+    "视频口播与博客最终数字的逐项差额。"
+  ],
+  "detail_level": "high"
+}

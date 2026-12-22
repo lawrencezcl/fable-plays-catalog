@@ -1,0 +1,31 @@
+{
+  "slug": "custom-suit-studio-e48e2074",
+  "title": "Custom Suit Studio：Fable 5.2 做的定制西装演示店，结账后能看订单路程",
+  "dek": "仓库 README 写：这是一家定制西装品牌的演示店面，由 Claude Fable 5.2 配合 rail-to-door 这个 Claude Code 技能做成。顾客从衣架选西装、拖进袋子、结账，再滚动观看订单被装箱、上传送带、进货车、上飞机，从阿克拉出发，送到门口。付款是演示，不收银行卡。",
+  "overview": "仓库是 KooEmmanuel/custom-suit-studio。页面是普通 HTML、CSS、JavaScript 加 three.js。必须用本地服务打开，因为用了 ES 模块。",
+  "background": "README 写品牌是虚构的。西装图由 Higgsfield 生成，包含正面、背面和侧面。世界地图使用 Natural Earth 数据。",
+  "what_was_built": "能确认的交互是选衣、拖进袋子、结账，以及一段由滚动驱动的三维运输动画。文件分工写在 README 的表格里。",
+  "tools_and_models": "点名 Claude Fable 5.2、rail-to-door 技能、three.js r160 和 Higgsfield。本地服务脚本是 serve.py，端口 8791。",
+  "process_steps": [
+    "README 称店面由 Fable 5.2 和 rail-to-door 技能做成。",
+    "顾客从衣架挑选西装并拖进袋子。",
+    "顾客走演示结账，不提交真实银行卡。",
+    "页面用滚动播放装箱到送达的三维路程。"
+  ],
+  "prompt_or_method_notes": "README 没有贴提示词。提交历史页在目录来源里，但本次主要依据 README。",
+  "result": "公开结果是可克隆的演示店面。许可证是 Apache 2.0。",
+  "limitations": "这是演示，不是真实电商。本次没有本地运行。",
+  "how_to_try": "阅读 https://github.com/KooEmmanuel/custom-suit-studio 。README 写克隆后运行 python3 serve.py，再打开 http://localhost:8791 。",
+  "who_its_for": "适合想看一个可本地打开的 Fable 演示店面如何分工的人。",
+  "source_notes": "事实来自重新打开的 README。",
+  "sources": [
+    "https://github.com/KooEmmanuel/custom-suit-studio",
+    "https://github.com/KooEmmanuel/custom-suit-studio/commits/main"
+  ],
+  "unknowns": [
+    "提示词、制作时长和费用没有写在 README 里。",
+    "本次没有阅读完整提交历史。",
+    "本次没有本地运行店面。"
+  ],
+  "detail_level": "source-read"
+}

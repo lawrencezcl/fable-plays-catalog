@@ -1,0 +1,32 @@
+{
+  "slug": "watch-me-build-an-animated-website-with-claude-fable-5-2-9b9398ee",
+  "title": "Ruben Stom 用 Fable 5.2 做一套动画网站",
+  "dek": "作者为虚构的布景师设计并搭建高端动画网站：先定概念、字体、色彩和线框，再用 Higgsfield 出图，最后用 Claude Code 和 Fable 5.2 建成，并做移动版和主视觉视频。",
+  "overview": "视频《Watch Me Build an Animated Website with Claude Fable 5.2》由 Ruben Stom 发布。简介问，怎样用 AI 做出一个不像其他 AI 网站的站点。作者写自己为一位虚构布景师设计并搭建带动画的高端网站，流程从第一个概念走到最终建成。他会讲概念、字体、色板和线框背后的想法，再展示如何用 Higgsfield 上的 Soul 2.0 做出暖色、偏编辑风格的视觉。随后用 Claude Code 和 Fable 5.2 建站，并写自己没有手写一行代码。他还会讲如何组织搭建提示、如何让每段动画都有明确目的、如何处理移动版、以后如何改 AI 做出的网站，以及如何用 AI 视频让主视觉动起来。抓取时片长 682 秒，约 2.2 万次观看，发布日期为 2026-11-14。Higgsfield 是这期赞助方。",
+  "background": "章节对应：今天做什么、如何在用 AI 之前规划网站概念、如何用 Soul 2.0 做出一致视觉、如何用 Claude Code 和 Fable 5.2 建动画网站、如何设计移动版、如何用 Higgsfield MCP 给主视觉做动画，以及问答。作者还提到自己做的 PromptGrid，里面有免费图库和对应提示。",
+  "what_was_built": "公开结果是一个给虚构布景师的动画网站，包含桌面和移动考虑，以及会动的主视觉。简介没有给出网站公开地址，也没有写出页面数量或最终技术栈细节。",
+  "tools_and_models": "简介点名 Claude Code、Fable 5.2、Higgsfield、Soul 2.0 和 Higgsfield MCP。作者说可以在 Claude 对话里通过 MCP 使用 Higgsfield。",
+  "process_steps": [
+    "先确定要做的网站，并在动手前规划概念、字体、色彩和线框。",
+    "用 Soul 2.0 生成风格一致的暖色编辑视觉。",
+    "用 Claude Code 和 Fable 5.2 搭建动画网站，作者称自己没有手写代码。",
+    "单独处理移动版。",
+    "用 Higgsfield MCP 让主视觉动起来。"
+  ],
+  "prompt_or_method_notes": "作者强调搭建提示的结构，以及每段动画都要有明确目的。完整提示词没有出现在简介里。他还提到之后如何更新这类 AI 网站，但简介没有展开更新步骤。",
+  "result": "公开结果是一条从概念到成站的过程视频。简介没有给出耗时拆分以外的费用，也没有提供上线链接。",
+  "limitations": "字幕抓取为 0 字。没有观看视频，就不能核对动画效果和移动版完成度。赞助关系需要和教程内容分开看。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Op5kncXOL-A 。公开简介没有给出该虚构网站的访问地址。",
+  "who_its_for": "适合想看设计师如何把概念、出图和代码代理串成一条建站流程的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿依据简介和章节，没有补写简介未给出的提示词。",
+  "sources": [
+    "https://www.youtube.com/watch?v=Op5kncXOL-A"
+  ],
+  "unknowns": [
+    "完整搭建提示词。",
+    "成品网站的公开地址。",
+    "生成图片和视频的具体费用。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

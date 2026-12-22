@@ -1,0 +1,38 @@
+{
+  "slug": "lume-media-对比-fable-5-2-与-opus-5-5-剪竖屏成片-c4ac2ef8",
+  "title": "Lume Media 对比 Fable 5.2 与 Opus 5.5 剪竖屏成片",
+  "dek": "频道用真实素材让 Claude 在 Premiere Pro 里剪完整竖屏短片。他们先用 Opus 迭代出 31 条规则，再在 Fable 5.2 发布后做对照，并写明自己一开始以为贵的模型会赢，后来发现判断错了。",
+  "overview": "视频公开标题是《We Tested Claude Fable 5.2 vs Opus 5.5 on Video Editing (Honest Results)》。简介说有两条竖屏成片，都由 AI 完成剪切、字幕、动态图形，大约每分钟 80 个音效；一条由贵一倍的 Claude Fable 5.2 剪，另一条由 Opus 5.5 剪。作者先给 Claude 真实素材，要求在 Premiere Pro 里剪完整竖屏片。第一次结果被剪辑师用两个词评价为一般。之后视频展示参考片、没有帮上忙的现成 skill、5 小时修正，以及最终的 31 条规则。Fable 5.2 出来后，作者几乎要宣布贵的模型获胜，简介写明他们错了，并说原因是这条视频里最有用的部分。抓取时片长 1024 秒，约 5400 次观看，发布日期为 2026-11-21。",
+  "background": "频道是 Lume Media。简介点名 Claude Code、Claude Opus 5.5、Claude Fable 5.2 和 Adobe Premiere Pro。作者还提供自己社群里的 reel skill，写明包含 31 条规则和 12 个步骤。简介强调这不是魔法按钮：AI 没有取代剪辑师，只是接走一天里比较乏味的部分，成片发出前仍由剪辑师检查。",
+  "what_was_built": "公开材料展示两条由 AI 剪出的竖屏短片，以及从第一次结果到自写规则的改进过程。作者没有在简介里公布两条成片的具体题材，只要求观众先猜哪条是 Fable 剪的。",
+  "tools_and_models": "工具是 Claude Code 中的 Claude Opus 5.5 与 Claude Fable 5.2，以及 Adobe Premiere Pro。简介写 Fable 5.2 的成本是另一边的两倍，但没有给出具体金额。",
+  "process_steps": [
+    "先放出两条成片，请观众猜哪条是 Fable。",
+    "介绍频道和团队。",
+    "回应“按两个按钮就完成”的说法。",
+    "第一次尝试：Opus 加一条参考片。",
+    "第二次尝试：使用现成 skill，简介称它没有帮上忙。",
+    "第三次尝试：团队自己教模型，并经过约 5 小时修正，收成 31 条规则。",
+    "Fable 5.2 发布后，用更贵的模型再剪。",
+    "作者写到自己一度准备宣布贵模型获胜，随后改口。",
+    "做一次公平测试：Opus 加上自写 skill。",
+    "讨论 Fable 是否值两倍价格。",
+    "交代诚实限制，以及去哪里获取这套 skill。"
+  ],
+  "prompt_or_method_notes": "方法重点是：先给参考，再试现成 skill，最后把人工修正写成规则。简介没有贴出 31 条规则全文，也没有给出完整剪辑提示词。作者把“贵的模型获胜”这个预判写成后来被推翻的判断，但简介没有用一句话写出公平测试的最终胜负表述，需要看视频才能核对。",
+  "result": "作者明确写了两件事：第一次成片被剪辑师评为一般；他们后来发现自己差点宣布的结论是错的。简介还写明 AI 没有取代剪辑师。具体哪条成片更好、成本差多少，公开文字没有写成可引用的数字表。",
+  "limitations": "31 条规则和 12 个步骤放在外部社群，本次没有打开。简介没有给出 Premiere 工程文件或完整提示。本次没有观看完整视频，也没有复剪同一段素材。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=5EFoxWGmCrU 按章节观看。作者说 reel skill 在 School by Lume。复做所需的规则全文不在观看页简介里。",
+  "who_its_for": "适合已经在用 Premiere 剪短视频、想知道模型能否接走剪切、字幕和音效这些重复工作的团队。它强调人工终审，不把 AI 说成可以单独出片。",
+  "source_notes": "主来源是 YouTube 观看页的标题、简介和章节。详稿转述作者自己的流程和改口，没有替作者补写公平测试的具体胜负句。",
+  "sources": [
+    "https://www.youtube.com/watch?v=5EFoxWGmCrU"
+  ],
+  "unknowns": [
+    "31 条规则的全文在外部社群，本次没有打开。",
+    "公平测试里 Opus 加 skill 与 Fable 的具体胜负表述，简介没有写成一句结论。",
+    "两条成片的具体成本和耗时没有出现在简介中。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

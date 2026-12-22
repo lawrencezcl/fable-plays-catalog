@@ -1,0 +1,35 @@
+{
+  "slug": "how-to-make-insane-motion-graphics-with-claude-fable-5-2-9c191f8a",
+  "title": "Matteo AI：用 Fable 5.2 做动态图形的教程视频",
+  "dek": "视频标题是 How To Make Insane Motion Graphics with Claude Fable 5.2。说明很短，强调系统如何根据提示处理灯光、构图和运动。说明里带 Higgsfield 推广链接。",
+  "overview": "频道 Matteo AI。说明没有章节，也没有列出逐步流程。本次没有字幕，因此不能把视频里的具体操作写成步骤。",
+  "background": "说明把观众设定为想加快动态图形制作的设计师或创作者。",
+  "what_was_built": "一支动态图形教程视频。成片细节要以视频画面为准。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "说明中推广的 Higgsfield / Claude MCP"
+  ],
+  "process_steps": [
+    "公开说明只确认这是用 Fable 5.2 做动态图形的教程。",
+    "没有可核对的逐步文字。"
+  ],
+  "prompt_or_method_notes": "不能补写提示。",
+  "result": "公开结果是教程视频本身。",
+  "limitations": "说明过短，缺少字幕。",
+  "how_to_try": "https://www.youtube.com/watch?v=MD5VM5iqhtM",
+  "who_its_for": "想找 Fable 动态图形教程入口的创作者。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题和说明。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=MD5VM5iqhtM",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "具体软件栈。",
+    "提示原文。",
+    "成片是否全部由代码生成。"
+  ],
+  "detail_level": "thin"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "i-tested-claude-fable-5-2-vs-opus-5-5-on-motion-graphics-animations-honest-resul-b04e5d03",
+  "title": "Fable 5.2 对 Opus 5.5 做动态图形：简介承诺同提示对照，但没给结论",
+  "dek": "RandomAI 写 Fable 更贵，所以要问它做动态图形和动画是否值得。两边拿完全相同的提示，分三阶段对照。简介没有写出谁赢或各花多少钱。",
+  "overview": "YouTube 视频 IwXn5UYIt0g，作者 RandomAI，目录日期 2026-11-11。简介说 Claude Fable 5.2 是 Anthropic 当时最强的模型，但比 Opus 5.5 贵很多，因此要问做动态图形和动画时是否值得多付钱。测试分三阶段：动态图形、二维动画和三维动画。两个模型拿到完全相同的提示。作者说会并排展示原始结果、各自赢在哪里、哪里彻底垮掉，以及每条视频实际花费。",
+  "background": "简介推广作者的付费社区系统。没有章节列表。",
+  "what_was_built": "一条对照视频。具体题目和成片不在简介里。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5"
+  ],
+  "process_steps": [
+    "设定三阶段对照。",
+    "给两边相同提示。",
+    "并排看原始结果。",
+    "记录各自花费。"
+  ],
+  "prompt_or_method_notes": "提示原文没有贴出。",
+  "result": "简介承诺会给出胜负和费用，但文字本身没有这些数字。",
+  "limitations": "没有转写视频，因此不能补写谁更好或花了多少。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=IwXn5UYIt0g 。",
+  "who_its_for": "想先知道这场对照的问题设置、还需要看片才能得到结论的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=IwXn5UYIt0g",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "各阶段题目和提示。",
+    "谁赢。",
+    "每条片子的费用。",
+    "失败镜头具体是什么。"
+  ],
+  "detail_level": "thin"
+}

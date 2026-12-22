@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-built-a-3d-game-from-one-screenshot-claude-fable-5-2-is-insane-54a6c39c",
+  "title": "The Metaverse Guy 用六个三维与设计任务测试 Fable 5.2",
+  "dek": "作者用一张截图做出可玩公路赛车，又用单条提示做吉萨高原、低多边形曼哈顿和财务应用界面，再用 Blender MCP 重建角色并设计笔记本支架。简介同时列出规格和价格，并说有的结果好、有的不好。",
+  "overview": "视频标题是《Claude Fable 5.2 Built a 3D Game From One Screenshot - Claude Fable 5.2 is INSANE》，作者是 The Metaverse Guy。简介说，他用六个真实的三维和设计项目测试 Anthropic 的新模型，看它是否配得上「目前最适合三维世界、游戏和动态图形」这类说法。一张截图做出可玩的公路赛车；单条提示做出三维吉萨高原、three.js 低多边形曼哈顿和财务应用界面。他还在 Claude Code 里用 Blender MCP 重建、绑定并动画一个写实三维角色，并设计和模拟可调节的 MacBook 支架。作者写有些结果令人印象深刻，有些不是，两边都会展示。后半介绍上下文窗口、输出上限、思考与努力档、速度、快速模式、代理团队，以及相对 Fable 5.1 和 Opus 5.5 的价格。抓取时片长 529 秒，约 5.1 万次观看，发布日期为 2026-11-15。视频有 TextExpander 赞助段。",
+  "background": "章节先快速闪过赛车、吉萨、曼哈顿、财务界面和 Blender 角色，赞助之后再回到赛车提示、曼哈顿建筑数量、角色耗时和支架。作者随后说明自己为什么选三维任务来测，并给出规格表。",
+  "what_was_built": "简介点名的产出包括：由一张截图生成的可玩公路赛车；单提示生成的吉萨三维世界、three.js 曼哈顿和财务应用界面；用 Blender MCP 重建的 GTA 6 风格角色；以及可调节 MacBook 支架的设计与模拟。作者没有在简介里给每个项目打分。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Claude Code、Three.js、Blender 和 Blender MCP。规格段写：上下文 100 万 token，单次最大输出 12.8 万 token；思考始终开启，努力档为 low、medium、high、extra high、max；输出可比 Fable 5.1 快至多 30%，快速模式还可再快至多 2.5 倍；可协调 1000 个以上子代理。价格写成每百万 token 输入 8 美元、输出 40 美元，快速模式 16 美元和 80 美元；对照的 Opus 5.5 为 4 美元和 20 美元。",
+  "process_steps": [
+    "用一张截图让模型做可玩公路赛车，并在后段展示作者所说的完整提示。",
+    "用单条提示做吉萨三维世界、曼哈顿城市和财务应用界面。",
+    "在 Claude Code 中通过 Blender MCP 重建、绑定并动画三维角色。",
+    "设计和模拟可调节 MacBook 支架。",
+    "对照规格、价格，并讨论何时用 Fable 5.2、何时用 Opus 5.5。"
+  ],
+  "prompt_or_method_notes": "简介承诺赛车段会给出完整提示，但公开文字没有贴出提示原文。作者强调自己同时展示成功和不成功的结果。规格和价格是作者写在简介里的转述，本次没有回到官方页面逐项核对这期视频的引用。",
+  "result": "公开结果是六个项目的演示和一份规格说明。作者没有在简介里写出每个项目的耗时、费用或最终评价，只说角色段会讲花了多久。",
+  "limitations": "字幕抓取为 0 字。没有观看视频，就不能核对哪些项目失败、赛车提示原文和角色耗时。赞助内容与测试结论需要分开看。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=4SJEwGSr5RU 。公开简介没有提供这些演示的下载地址。",
+  "who_its_for": "适合想看同一作者如何用截图、单提示和 Blender MCP 连续测试三维任务的读者。",
+  "source_notes": "主来源是 YouTube 观看页和简介里的规格表。详稿没有把章节标题扩写成视频里才出现的评价。",
+  "sources": [
+    "https://www.youtube.com/watch?v=4SJEwGSr5RU"
+  ],
+  "unknowns": [
+    "赛车任务的完整提示词没有出现在简介文字中。",
+    "六个项目各自的耗时、费用和成败判断要看视频。",
+    "可玩演示的公开地址。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

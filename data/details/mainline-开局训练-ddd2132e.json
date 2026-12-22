@@ -1,0 +1,33 @@
+{
+  "slug": "mainline-开局训练-ddd2132e",
+  "title": "Mainline：用 Fable 5.2 一起做成的浏览器国际象棋开局训练器",
+  "dek": "GitHub 简介写这个开局训练器是和 Claude Fable 5.2 一起 vibecode 出来的。应用提供 149 个开局、两千多条谱线，离开棋谱会被纠正，进度存在浏览器里。",
+  "overview": "在线页 https://inspire111.github.io/learn-chess-openings/ 的标题是 Mainline — learn chess openings。页面写：选一个开局，在棋盘上走它的谱线，一旦离开棋谱就会被纠正；共 149 个开局、2538 条谱线，免费，无需账号。可按执白、执黑筛选，并列出西西里、西班牙开局等条目及各自谱线数。仓库 Inspire111/learn-chess-openings 的 GitHub 简介写：用 Mainline 轻松学开局，它是免费开源的替代选择，这个应用是和 Claude Fable 5.2 一起 vibecode 的。",
+  "background": "README 把产品定位成完全在浏览器里运行的开局训练器，没有账号、服务器和付费墙。仓库可见提交不多，其中一次提交作者栏同时出现 Inspire111 和 claude。",
+  "what_was_built": "README 说明功能：可按名称、变例或 ECO 代码搜索；训练时你走自己的一方，对方应招，任何该开局的谱着都会被接受，其他着法会被标错并撤回；提示会圈出应走的棋子；进度树展示谱线，完成条件是无失误、无提示地从头走到尾；一条线结束后可继续对 Stockfish，引擎在前三选中随机应招，失分超过 0.99 兵的着法双方都不算；白方和黑方进度分开，存在浏览器中。",
+  "tools_and_models": "GitHub 简介点名 Claude Fable 5.2。技术表写开局数据来自 Lichess 的 CC0 数据集，规则用 chess.js，棋盘用 Chessground，引擎用单线程 Stockfish.js WASM，应用是 React、TypeScript 和 Vite，没有后端。许可证因 Stockfish 和 Chessground 而采用 GPL-3.0-or-later。",
+  "process_steps": [
+    "仓库简介把制作方式写成与 Fable 5.2 一起完成，但没有给出提示词或会话记录。",
+    "用脚本从 Lichess 开局数据生成谱线树。",
+    "训练时只接受谱着，离开棋谱立即纠正。",
+    "完成后可选择继续与 Stockfish 对弈。",
+    "本地用 Node.js 20 以上安装并运行，或通过 GitHub Pages 发布。"
+  ],
+  "prompt_or_method_notes": "公开材料把模型和产品功能分开写：模型出现在仓库简介，README 讲的是产品和技术，没有复述生成过程。",
+  "result": "公开结果是一个已上线的开局训练页和开源仓库。页面上的开局数量与 README 一致。本次打开了选开局页面，没有把某条谱线练完。",
+  "limitations": "没有提示词、耗时或作者验收记录。README 的克隆示例仍写着占位仓库地址。本次没有核对 2538 条是否都能训练。",
+  "how_to_try": "打开 https://inspire111.github.io/learn-chess-openings/ 选一个开局开始。源码在 https://github.com/Inspire111/learn-chess-openings 。",
+  "who_its_for": "适合想在浏览器里按谱练开局、并查看这个项目如何声明与 Fable 5.2 一起做成的读者。",
+  "source_notes": "主来源是在线页、GitHub 简介和 README。详稿没有把目录摘要里的「首次提交日期」写成这次重新核对到的字段。",
+  "sources": [
+    "https://inspire111.github.io/learn-chess-openings/",
+    "https://github.com/Inspire111/learn-chess-openings"
+  ],
+  "unknowns": [
+    "完整提示词和生成过程。",
+    "Fable 5.2 具体写了哪些部分。",
+    "开发耗时和费用。",
+    "本次没有完成一条开局训练。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "ryan-sael-用-fable-5-2-一夜做出可玩-demo-farewell-light-6ad88c6f",
+  "title": "Ryan Sael：用 Fable 5.2 一夜做出 Farewell Light 可玩 demo",
+  "dek": "作者称 Fable 5.2 很擅长做电子游戏，并给出自己一夜做成的 gameplay demo。回复补充音乐和三维模型另有来源，音效、过场和其余部分用代码完成。",
+  "overview": "2026-11-12 的帖子附约 145 秒视频，并给出试玩地址。试玩页公开标题屏写 Farewell Light、Keepers of the Night Road、New Game 和 Options，并注明这是 demo，最好用鼠标或手柄，打开声音。",
+  "background": "页面 meta 把故事概括为守护者和灯匠、一条夜里被海收回的路，以及水里很大的东西；并写这是可玩 demo，一座灯塔，一场战斗。站点对自动读者有限制：可以索引和链接，但不要复述到足以重建页面的程度。",
+  "what_was_built": "一个可在浏览器打开的游戏 demo。标题屏提供 New Game 和 Options。作者录制时回复说忘了把画质调到 Ultra。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Suno（作者回复：音乐）",
+    "Tripo（作者回复：三维模型）"
+  ],
+  "process_steps": [
+    "作者用一夜做出可玩 demo。",
+    "发布试玩地址和演示视频。",
+    "随后说明音乐由 Suno 生成，三维模型来自 Tripo，音效、过场和其余部分用 Fable 5.2 写成代码。"
+  ],
+  "prompt_or_method_notes": "主帖没有提示词。分工来自作者自己的回复。",
+  "result": "试玩页可打开标题屏。本次没有进入游戏内部，也没有复述页面结构。",
+  "limitations": "没有耗时、费用或提示词。可见说明只到标题屏和 meta 描述。",
+  "how_to_try": "阅读 https://x.com/RyanSael/status/2120695866684231998 ，并打开 https://sael.net/demo/farewell-light/ 。",
+  "who_its_for": "想看一夜级可玩 demo，以及作者如何公开分工的人。",
+  "source_notes": "依据原帖、作者回复，以及试玩页标题屏和公开 meta。未进入游戏，未描述页面内部。",
+  "sources": [
+    "https://x.com/RyanSael/status/2120695866684231998",
+    "https://sael.net/demo/farewell-light/"
+  ],
+  "unknowns": [
+    "提示词和一夜里的迭代次数。",
+    "费用。",
+    "游戏内部系统和关卡细节。"
+  ],
+  "detail_level": "medium"
+}

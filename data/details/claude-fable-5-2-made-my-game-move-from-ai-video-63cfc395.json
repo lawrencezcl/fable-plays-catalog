@@ -1,0 +1,40 @@
+{
+  "slug": "claude-fable-5-2-made-my-game-move-from-ai-video-63cfc395",
+  "title": "Can It Code：用 AI 视频给 Fable 5.2 的滑雪游戏补动作参考",
+  "dek": "视频说明写，作者先用 Fable 5.2 在 Unreal 里做出整座山，但角色还不会动。他再用 Seedance 2.5 从游戏一帧生成 4K 动作片，并对照只给文字的一次运行。",
+  "overview": "频道 Can It Code 的视频发布于说明所给日期。问题很具体：Fable 知道滑雪的人大致怎么动，但必须自己想象每一步；如果能看到这段动作的视频，动画会好多少。作者从游戏里取一帧，让 Higgsfield 上的 Seedance 2.5 生成同一角色滑行、跳跃、翻腾和行走的 4K 片段。然后跑两次 Fable 5.2：一次只给文字，一次还按帧提供这些片段。三轮分别是滑行、后空翻，以及他认为游戏动画里最难的普通行走。",
+  "background": "视频由 Higgsfield 赞助，并写明更适合桌面、没有手机应用。完整游戏，以及山、雪和树的 Claude / Codex 技能，放在作者 Patreon。",
+  "what_was_built": "一座已能运行、角色当时还不能动的 Unreal 滑雪山，以及两次动画对照实验。章节还问雪看起来为什么差这么多、能不能模仿后空翻、为什么走路比空翻更难。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Unreal Engine",
+    "Seedance 2.5",
+    "Higgsfield"
+  ],
+  "process_steps": [
+    "Fable 先做出整座山。",
+    "从游戏取一帧，生成 4K 动作参考。",
+    "一次只给文字，一次再给逐帧片段。",
+    "分滑行、后空翻、行走三轮比较。",
+    "结尾讨论片段是否有帮助，以及 Seedance 4K 的费用和竞赛。"
+  ],
+  "prompt_or_method_notes": "说明没有贴完整提示。本次没有取回口播字幕，因此不转述作者最终如何判定「有没有帮助」。",
+  "result": "公开材料确认做了对照，以及赞助和获取方式。胜负结论要以视频口播为准，本文不编造。",
+  "limitations": "没有字幕，看不到两次运行的具体动作差异和费用数字。",
+  "how_to_try": "https://www.youtube.com/watch?v=kp4usPzW534",
+  "who_its_for": "想用生成视频当游戏动画参考的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 说明和章节。高清截图拍的是视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=kp4usPzW534",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "两次运行各自的动画结果。",
+    "Seedance 4K 的具体费用。",
+    "口播里的最终结论。"
+  ],
+  "detail_level": "medium"
+}

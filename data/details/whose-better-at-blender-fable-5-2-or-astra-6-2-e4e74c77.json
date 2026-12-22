@@ -1,0 +1,31 @@
+{
+  "slug": "whose-better-at-blender-fable-5-2-or-astra-6-2-e4e74c77",
+  "title": "Blender 对照：页面只给出三轮测试标题和 Higgsfield 连接器",
+  "dek": "blendereverything 发布约 7 分钟视频，标题询问 Fable 5.2 和 Astra 6.2 谁更会用 Blender。简介几乎只有 Higgsfield 连接器链接。",
+  "overview": "视频发布于 2026-11-20，时长 436 秒。章节为：介绍和方法、测试 1 建模与贴图、测试 2 生成资产、测试 3 视频生成和最终结论。简介提供 Fable 5.2 与 ChatGPT 6.2 Astra 的 Higgsfield connector 链接。",
+  "background": "这是一条对照评测，不是单一作品发布。关键词仍是频道惯用的 blender、eevee、cycles 等，并不等于本次测试只用了这些渲染器。",
+  "what_was_built": "三轮对照测试的视频记录。页面没有给出工程文件或分数表。",
+  "tools_and_models": "标题点名 Fable 5.2 和 Astra 6.2。简介点名 Blender，以及两个 Higgsfield connector。",
+  "process_steps": [
+    "先说明介绍和方法。",
+    "做建模与贴图测试。",
+    "做生成资产测试。",
+    "做视频生成并给出最终结论。"
+  ],
+  "prompt_or_method_notes": "简介没有写测试提示、评分标准或胜者。这些若出现，只在正片里。",
+  "result": "公开页确认做了三轮对照。最终谁更好，简介没有写。查阅时播放约 1.07 万。",
+  "limitations": "来源文字很薄。本文没有看完正片，因此不补写胜负。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=em__gnAKz8A 。",
+  "who_its_for": "想看作者如何用 Blender 比较两个模型的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=em__gnAKz8A"
+  ],
+  "unknowns": [
+    "测试提示和评分",
+    "最终结论",
+    "耗时和费用",
+    "是否使用 Higgsfield 连接器完成全部测试"
+  ],
+  "detail_level": "thin-source"
+}

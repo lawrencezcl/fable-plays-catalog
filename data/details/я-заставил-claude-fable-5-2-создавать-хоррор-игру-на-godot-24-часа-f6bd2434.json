@@ -1,0 +1,32 @@
+{
+  "slug": "я-заставил-claude-fable-5-2-создавать-хоррор-игру-на-godot-24-часа-f6bd2434",
+  "title": "НейроАрс：让 Fable 5.2 在 24 小时里做 Godot 恐怖游戏",
+  "dek": "作者说新模型 Fable 5.2 发布两天后，他给它 24 小时做一款游戏，并放出成片和 Telegram 试玩入口。",
+  "overview": "俄语标题视频于 2026-11-12 发布，时长约 461 秒。简介写任务是在 24 小时内做游戏，并称这是新的游戏水平。游戏链接放在作者的 Telegram。",
+  "background": "章节包括游戏讲什么、如何给 Claude 做 KYC、朋友第一次试玩，以及结论和后续计划。公开文字没有写出游戏规则。",
+  "what_was_built": "作者称为 Godot 上的恐怖游戏。标题屏之后的玩法、关卡和操作没有写在简介里。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Godot（出现在标题里）"
+  ],
+  "process_steps": [
+    "作者给 Fable 5.2 一天时间做游戏。",
+    "发布演示，并让朋友试玩一次。",
+    "把游戏入口放在 Telegram。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词。这里只保留高层说明，不展开恐怖内容。",
+  "result": "视频和 Telegram 入口都公开。本次没有加入频道，也没有试玩。",
+  "limitations": "没有字幕。没有费用、提示词或仓库。恐怖玩法细节未从文字页得到。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=1LHEwAmtTdg 。游戏入口按作者说明在 Telegram。",
+  "who_its_for": "想看俄语区作者如何用一天时间测试 Fable 5.2 做游戏的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。未观看完整视频，未打开 Telegram。",
+  "sources": [
+    "https://www.youtube.com/watch?v=1LHEwAmtTdg"
+  ],
+  "unknowns": [
+    "游戏名称、规则和完成度。",
+    "提示词和实际花费。",
+    "Telegram 里的游戏文件。"
+  ],
+  "detail_level": "low"
+}

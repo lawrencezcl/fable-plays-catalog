@@ -1,0 +1,37 @@
+{
+  "slug": "claude-fable-5-2-deep-dive-real-builds-benchmarks-costs-28304029",
+  "title": "AI Mathias 深挖 Fable 5.2：电路板、操作系统原型、讲解片和基准费用",
+  "dek": "视频简介写它先看实体电路板、操作系统原型和一位外部测试者的动画讲解，再把 Fable 5.2 与 Opus 5.5、GPT-6 Astra、GPT-6.1 Sol 放在已公布的编程和知识工作基准上比较。",
+  "overview": "AI Mathias 在 2026-11-09 发布深挖视频。简介写会看 Fable 修改前后的 PCB 布线，跟随一个漏掉清理情况的真实基准补丁，并解释分数如何随测试框架和推理强度变化，以及按 token 计价漏掉了整次运行的成本。演示和基准来自简介列出的来源。现场测试费用是估算的 API 等价金额。",
+  "background": "简介把配置和结果限定为 2026-11-09 能看到的来源。视频使用 ElevenLabs 合成英语旁白。",
+  "what_was_built": "章节包括：从原理图到可工作硬件、硬件基准测什么、代理做成的操作系统、外部测试者做了什么、生成的动态讲解、四个模型在 FrontierCode 2.0 上的比较、一次真实补丁失败、同一任务不同评测框架、effort 与时间和费用、基准赢家何时改变、token 价格与实际展开成本、作者会先试哪个模型，以及如何做公平比较。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "GPT-6 Astra",
+    "GPT-6.1 Sol"
+  ],
+  "process_steps": [
+    "先看官方硬件和操作系统演示。",
+    "再看外部测试者的作品和讲解片。",
+    "然后比较公开基准，并检查一次补丁失败。",
+    "最后讨论费用和公平比较方法。"
+  ],
+  "prompt_or_method_notes": "这支视频是综述，不是作者自己从零做的游戏。外部测试来源之一是 Forward Future 的现场测试文。该文公开部分写：Gears of War 风格项目烧掉 85 亿 token，约合 1.5 万美元；Excel 克隆约 50 小时、估计 1.17 万美元。文章后半需要会员，本次只读到公开部分。",
+  "result": "视频已公开。本次没有看完整成片，因此不能转述作者最终会先试哪个模型。",
+  "limitations": "综述依赖二手来源。Forward Future 的完整五项测试没有全部公开。合成旁白意味着口播不是作者原声。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=2_WXyIKkI7I 。来源链接写在视频简介中。",
+  "who_its_for": "想把官方演示、外部实测和公开基准放在一起看的人。",
+  "source_notes": "依据 YouTube 简介、章节，以及 Forward Future 文章的公开段落。",
+  "sources": [
+    "https://www.youtube.com/watch?v=2_WXyIKkI7I",
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "https://forwardfuture.com/newsletter/originals/i-put-fable-5-2-to-work-5-real-world-field-tests-and-what-i-learned"
+  ],
+  "unknowns": [
+    "视频里的最终结论和具体费用表。",
+    "Forward Future 会员墙后的其余测试。",
+    "补丁失败案例的完整内容。"
+  ],
+  "detail_level": "medium"
+}

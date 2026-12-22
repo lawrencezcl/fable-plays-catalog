@@ -1,0 +1,38 @@
+{
+  "slug": "discovered-materials-用-claude-fable-5-2-加速-quantum-espresso-28c6cf89",
+  "title": "Discovered Materials：用 Fable 5.2 和测试套件加速 Quantum ESPRESSO",
+  "dek": "研究页称，他们用 Claude Fable 5.2 给 Quantum ESPRESSO 打补丁，使密度泛函微扰论声子计算快 36 倍，混合泛函计算快约 9 倍。补丁以开源仓库发布。",
+  "overview": "页面介绍 DFT 是材料计算里最常用的方法，Quantum ESPRESSO 约有 60 万行 Fortran。声子计算通常比普通 DFT 更贵，因此很多筛选会跳过动力学稳定性检查。",
+  "background": "作者让 Fable 5.2 加快声子代码和混合泛函算法在 GPU 上的速度。为确认加速没有做错，他们用了标准基准，以及覆盖代表性体系的隐藏测试，避免只拟合公开题。",
+  "what_was_built": "一套开源补丁，仓库为 dm_qe。只有既更快、又对得上参考结果的改动进入发布。页面还用金刚石氮空位缺陷把两项加速放在一起测。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Quantum ESPRESSO",
+    "GPU",
+    "Discovered Materials 测试套件"
+  ],
+  "process_steps": [
+    "把加速声子和混合泛函的任务交给 Fable 5.2。",
+    "模型改写 GPU 核函数，测试套件返回耗时、失败和回退。",
+    "对照原版 QE 的参考结果，检查正确性。",
+    "公开基准表和开源补丁。",
+    "再用 NV 中心例子说明两项加速如何叠在同一工作流里。"
+  ],
+  "prompt_or_method_notes": "页面没有贴给模型的提示词。它写混合泛函加速来自把轨道留在 GPU、批量交换算子、把初始化放到 GPU、在 GPU 上算交换应力，以及小规模本征问题仍放 CPU。声子加速来自混合精度、利用晶体对称、更好的预条件和把准备步骤移到 GPU。混合泛函任务里，模型还在未被要求的情况下做了多 GPU 版本。",
+  "result": "作者公布声子 13 个基准相对同卡原版 GPU 的几何平均加速 36 倍，整套基准从 3.3 小时降到 4 分钟以内；相对 CPU 的几何平均为 14 倍。混合泛函几何平均约 9 倍。NV 中心声子从 77 秒到 6 秒。Anthropic 发布页上 Akash Ramdas 的评价复述了 36 倍、13 个案例和 3.3 小时到不到 4 分钟，并称这比 Fable 5.1 的加速高 3 到 4 倍。",
+  "limitations": "数字来自该公司自己的基准。页面写数值差异落在实验表征的测量误差内，但没有在本文重跑。HN 讨论帖不是本条目录的主研究页。",
+  "how_to_try": "阅读 https://discoveredmaterials.com/research/accelerating-quantum-espresso/ ，仓库 https://github.com/discovered-materials/dm_qe 。",
+  "who_its_for": "想看模型改科学计算代码时，作者如何用测试环和公开表交代结果的人。",
+  "source_notes": "依据研究页正文、基准表摘要和 Anthropic 发布页上的公司评价。未编译或重跑 QE。",
+  "sources": [
+    "https://discoveredmaterials.com/research/accelerating-quantum-espresso/",
+    "https://github.com/discovered-materials/dm_qe",
+    "https://news.ycombinator.com/item?id=50430969"
+  ],
+  "unknowns": [
+    "给 Fable 的提示和迭代轮数。",
+    "隐藏测试的具体体系清单。",
+    "补丁是否已被上游 QE 接收。"
+  ],
+  "detail_level": "high"
+}

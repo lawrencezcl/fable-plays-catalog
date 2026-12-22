@@ -1,0 +1,42 @@
+{
+  "slug": "i-made-a-viral-3d-animation-with-claude-fable-5-2-full-workflow-2e2a2394",
+  "title": "用代码做三维卡通短片：Fable 5.2 在 1 小时 20 分钟里建成",
+  "dek": "视频简介写作者给 Fable 5.2 一件事：按一个单条视频常有 3300 万观看的频道风格，做一条三维卡通 Short。没有动画师，也没有 AI 视频生成器。Claude Code 在他自己的电脑上用代码写出每一帧。Fable 5.2 用了 1 小时 20 分钟建成。",
+  "overview": "YouTube 视频标题是《I Made a VIRAL 3D Animation with Claude Fable 5.2 (Full Workflow)》，作者 mr miro，时长 228 秒，发布于模型上线当天。工具是 Claude Code 加 Fable 5.2、Remotion 加 three.js，声音用 ElevenLabs。参考频道是 @RicksClips3000。",
+  "background": "简介列出作者先做的功课：逐帧研究参考频道，发现平均每 0.86 秒就有一次镜头运动；又看了 25 条 What If 视频，比较爆款和失败；还提到 Fable 出现之前他做过一部 9 分钟影片，第一版看起来很廉价。后来他把每次错误收成一份技能文件。",
+  "what_was_built": "一条用代码渲染的三维卡通短片。简介没有给出成片标题或发布地址。章节包括研究赢家、研究故事、做影片、为何显得廉价、技能文件、交给 Fable 的内容、Fable 如何工作，以及真正的技巧。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Remotion",
+    "three.js",
+    "ElevenLabs"
+  ],
+  "process_steps": [
+    "研究参考频道的镜头节奏。",
+    "研究爆款和失败故事。",
+    "先做出一部看起来廉价的影片。",
+    "把错误收成技能文件。",
+    "把技能和任务交给 Fable 5.2，用时 1 小时 20 分钟。"
+  ],
+  "prompt_or_method_notes": "简介说会讲他给了 Fable 什么，但没有贴出原文。技能文件内容也不在简介里。",
+  "result": "作者称 Fable 做成了短片，并会说明哪里让他意外、哪里做错。本次没有观看成片。",
+  "limitations": "没有字幕。参考频道的片段只作评论展示。成片是否真的获得传播，简介没有给数据。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=RA5hTtCOinY 。",
+  "who_its_for": "想看如何先研究参考片、再把规则收成技能、交给模型用代码做三维短片的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=RA5hTtCOinY",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "交给 Fable 的原文。",
+    "技能文件内容。",
+    "成片哪里做错。",
+    "费用。"
+  ],
+  "detail_level": "medium"
+}

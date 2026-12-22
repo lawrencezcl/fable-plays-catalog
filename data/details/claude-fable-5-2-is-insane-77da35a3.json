@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-is-insane-77da35a3",
+  "title": "Ropilot 让 Fable 5.2 在 Roblox 里重做三款大型游戏",
+  "dek": "作者给 Fable 5.2 三款知名游戏，要求用 Ropilot 在 Roblox 里做成可玩版本：Driftfall、Faultline 和 Gumdrop Gauntlet。简介列出每款的人数、武器或回合，并说自己没有改过脚本。",
+  "overview": "视频《Claude Fable 5.2 is INSANE.》由 Ropilot AI 发布。简介说，作者把三款最大的游戏交给 Claude Fable 5.2，让它用 Ropilot 在 Roblox 里做出来，分别对应 Fortnite、Valorant 和 Fall Guys，而且每款都可玩，作者没有碰过任何脚本。抓取时片长 542 秒，约 5834 次观看，发布日期为 2026-11-11。",
+  "background": "章节是：Fable 5.2 能否做游戏、Fortnite 对应的 Driftfall、Valorant 对应的 Faultline、Fall Guys 对应的 Gumdrop Gauntlet，以及哪一款最好。简介带有 Ropilot 试用链接。",
+  "what_was_built": "Driftfall 被写成完整大逃杀：6 名漂流者、7 把枪、建造、Static 和 24 个机器人。Faultline 是 5 对 5 战术射击：4 名探员、16 个技能、9 把枪和真实经济系统。Gumdrop Gauntlet 有 3 个回合、24 名玩家，结束时有领奖台。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Ropilot 和 Roblox。",
+  "process_steps": [
+    "选定三款参照游戏。",
+    "让 Fable 5.2 通过 Ropilot 分别做成 Roblox 版本。",
+    "作者称自己没有修改脚本。",
+    "按作品展示后，请观众评选哪一款最好。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出三款游戏各自的提示词，也没有写每款花了多久。",
+  "result": "公开结果是三款可玩演示和一条比较视频。简介没有给出作者最终评选结果，也没有提供游戏链接。",
+  "limitations": "字幕抓取为 0 字。没有进入游戏核对简介里的人数和武器数。产品频道演示需要和独立测试分开看。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=zKhHWYrK6ek 。公开简介没有给出三款游戏的 Roblox 地址。",
+  "who_its_for": "适合想看同一工具链连续重做三类 Roblox 游戏的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿转述了简介列出的三款作品数据。",
+  "sources": [
+    "https://www.youtube.com/watch?v=zKhHWYrK6ek"
+  ],
+  "unknowns": [
+    "三款游戏的提示词和制作时长。",
+    "可玩地址。",
+    "作者最终认为哪一款最好。",
+    "本次没有游玩，也没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "claude-fable-5-2-roblox-studio-is-insane-aedb6ee4",
+  "title": "Roblox Studio：各用一条提示做 Minecraft、Rocket League 和 Fortnite",
+  "dek": "视频简介写作者给 Fable 5.2 各一条提示，让它在 Roblox 里做 Minecraft、Rocket League 和 Fortnite。他认为结果很夸张，尤其是 Fortnite 那段：倾斜塔、完整战斗巴士、战利品和机器人都放了进去。",
+  "overview": "YouTube 视频标题是《Claude Fable 5.2 + Roblox Studio is Insane.》，作者 Cole，时长 613 秒。简介附有 ForgeGUI，并写构建可在作者社区访问。章节按三次提示排列：先做、再试玩 Minecraft，然后是 Rocket League，最后是 Fortnite。高清截图拍到的是 Rocket League 测试画面。",
+  "background": "简介附有 ForgeGUI 和作者社区链接。公开文字没有写提示原文、耗时或费用。",
+  "what_was_built": "三个在 Roblox 里的游戏原型。简介只具体描述了 Fortnite 那一次的内容。另外两个原型的完成度要看成片。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Roblox Studio"
+  ],
+  "process_steps": [
+    "用第一条提示做 Minecraft，再试玩。",
+    "用第二条提示做 Rocket League，再试玩。",
+    "用第三条提示做 Fortnite，再试玩。"
+  ],
+  "prompt_or_method_notes": "简介写 each 使用一条提示，但没有贴出这三条提示。",
+  "result": "作者称结果夸张。本次没有观看成片，也没有进入 Roblox 试玩。",
+  "limitations": "没有字幕。没有说明与原作的资产关系。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=EKMCt3Z2KIg 。简介写可在作者社区访问这些构建。",
+  "who_its_for": "想看同一模型在 Roblox 里连续做三款知名游戏类型原型的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页，画面停在 Rocket League 测试段。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=EKMCt3Z2KIg",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三条提示原文。",
+    "每款原型的完成度。",
+    "耗时和费用。",
+    "社区里的构建是否仍可打开。"
+  ],
+  "detail_level": "low"
+}

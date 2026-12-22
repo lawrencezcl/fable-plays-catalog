@@ -1,0 +1,42 @@
+{
+  "slug": "i-made-fable-5-2-and-opus-5-5-build-the-same-app-raw-results-85c68187",
+  "title": "Bart Slodyczka：Fable 与 Opus 四轮同提示盲评",
+  "dek": "作者给两个模型完全相同的提示，做开放世界城市游戏、五支动态图形、一轮去套话的网站/路演稿/博文，以及一辆 Blender 卡车，最后还有拒绝测试。评分按盲评进行。",
+  "overview": "频道 Bart Slodyczka 在 2026 年 11 月 10 日发布约 37 分 7 秒的视频。说明写：Anthropic 刚发布 Claude Fable 5.2，所以他给 Fable 和 Opus 5.5 在四次构建里完全相同的提示，并做盲评。四次分别是游戏、动态图形、一轮 un-slop，以及一辆 Blender 卡车，最后还有拒绝测试。章节依次是：盲测怎么做；第一轮开放世界城市游戏；第二轮五支动态图形视频；第三轮去套话，范围是网站、路演稿和博文；第四轮 Blender 卡车；拒绝环节；最终分数和成本。说明没有写出胜负、分数或费用数字。本次没有字幕，所以不写谁赢、赢多少。",
+  "background": "标题强调 raw results，意思是把过程和结果直接给观众看。盲评被单独做成开场章节。",
+  "what_was_built": "四组对照作品和一次拒绝测试。第三轮被作者叫作 un-slop，覆盖网站、路演稿和博文。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "第四轮使用 Blender"
+  ],
+  "process_steps": [
+    "先说明盲评怎么做。",
+    "第一轮开放世界城市游戏。",
+    "第二轮五支动态图形。",
+    "第三轮网站、路演稿和博文。",
+    "第四轮 Blender 卡车。",
+    "拒绝测试。",
+    "公布最终分数和成本。"
+  ],
+  "prompt_or_method_notes": "说明称提示完全相同，但没有贴出提示全文。盲评规则只出现在章节标题里。",
+  "result": "公开结果是盲评视频。分数和成本以视频为准，说明没有文字数字。",
+  "limitations": "没有字幕。拒绝测试的具体题目不展开。",
+  "how_to_try": "https://www.youtube.com/watch?v=O9SMvsiFzmA",
+  "who_its_for": "想看同提示盲评、并关心游戏、动态图形、去套话文本和 Blender 的人。",
+  "source_notes": "依据 2026-12-21 打开的 YouTube 标题、说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=O9SMvsiFzmA",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "最终分数。",
+    "成本数字。",
+    "四轮提示原文。",
+    "拒绝测试的具体题目和结果。"
+  ],
+  "detail_level": "medium"
+}

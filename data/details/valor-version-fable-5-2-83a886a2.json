@@ -1,0 +1,30 @@
+{
+  "slug": "valor-version-fable-5-2-83a886a2",
+  "title": "Valor Version Fable 5.2：itch 上的可下载游戏，页面说明很少",
+  "dek": "Ai Dev YT 在 itch.io 发布可下载游戏 Valor... Version Fable 5.2，提供 59 MB 的 Fable_Valorant.zip。页面写了 AI 辅助披露，没有展开制作过程。",
+  "overview": "itch 页标题为 Valor... Version Fable 5.2，作者 Ai Dev YT，状态 Released，分类 Games、Free。下载文件名是 Fable_Valorant.zip，大小 59 MB。AI Disclosure 写 AI Assisted，范围包括 Code、Graphics、Sounds、Text。",
+  "background": "标题把作品和 Fable 5.2、Valorant 联想在一起。公开页没有说明这是完整克隆、粉丝向作品，还是仅借用命名。",
+  "what_was_built": "一个可下载的游戏压缩包。页面称 A downloadable game。没有在已读文字里看到浏览器直接运行按钮。",
+  "tools_and_models": "标题点名 Fable 5.2。AI 披露只说使用了 AI 辅助，没有拆开代码、图像、声音、文本分别由谁完成。",
+  "process_steps": [
+    "作者在 itch.io 发布可下载页面。",
+    "访客下载 Fable_Valorant.zip。",
+    "页面没有给出安装步骤或操作说明。"
+  ],
+  "prompt_or_method_notes": "没有提示词、耗时或引擎说明。",
+  "result": "公开结果是一个 59 MB 的下载包和简短的 AI 披露。本次没有下载或运行该压缩包。",
+  "limitations": "页面几乎没有制作记录。标题里的 Valorant 名称涉及现有游戏，公开页没有版权说明。",
+  "how_to_try": "打开 https://ai-dev-yt.itch.io/valor-version-fable-52 下载。运行前自行检查压缩包内容和系统要求。",
+  "who_its_for": "想下载作者标注为 Fable 5.2 版本的射击游戏包、并自己检查内容的人。",
+  "source_notes": "依据 itch.io 公开页可见文字。后续再次抓取时该站出现过 429，但首次打开已读到上述字段。",
+  "sources": [
+    "https://ai-dev-yt.itch.io/valor-version-fable-52"
+  ],
+  "unknowns": [
+    "游戏引擎和系统要求",
+    "Fable 5.2 具体做了什么",
+    "与 Valorant 的关系及素材来源",
+    "制作时长和提示词"
+  ],
+  "detail_level": "thin-source"
+}

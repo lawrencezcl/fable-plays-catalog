@@ -1,0 +1,32 @@
+{
+  "slug": "crt-ident-127e7c13",
+  "title": "CRT Ident：Amir Mušić 用 Fable 5.2 做的 1986 风格标志动画工具",
+  "dek": "工具页让你输入名字，得到一段 1986 年风格的标志动画。作者在 X 上写他用 Claude Fable 5.2 做成这个工具。",
+  "overview": "https://crt-ident.vercel.app/ 的页面标题是 CRT Ident，副题是把你的名字做成 1986 标志动画。页面提供名字、第二行、成立年份、颜色和格式，并可复制链接、保存图片或视频。页脚写全部在浏览器里完成，什么都不上传，作者是 Amir Mushich。",
+  "background": "作者 2026-11-30 的帖子把这件事接到 Bethesda 新标志动画上，说还不是上古卷轴 6，但 Bethesda 有了新的标志动画；他自己用 Claude Fable 5.2 做了一个能给你做同类动画的工具。",
+  "what_was_built": "公开页面能看到的是一个网页工具：输入文字后生成复古标志动画，并支持导出。页面本身没有写出动画分镜或着色器细节。",
+  "tools_and_models": [
+    "Claude Fable 5.2（作者帖子如此写）",
+    "浏览器网页工具"
+  ],
+  "process_steps": [
+    "作者在帖子里说明工具由 Fable 5.2 做成。",
+    "公开工具页提供输入、预览和导出。"
+  ],
+  "prompt_or_method_notes": "帖子和工具页都没有公开提示词、制作时长或源码。",
+  "result": "工具页可公开打开。作者把用途说成给名字生成 1986 风格标志动画。",
+  "limitations": "没有源码仓库。本次没有实际导出视频。Bethesda 相关表述来自作者帖子，不是官方制作说明。",
+  "how_to_try": "打开 https://crt-ident.vercel.app/ ，对照作者帖 https://x.com/AmirMushich/status/2127549864737399142 。",
+  "who_its_for": "想试用复古标志动画生成器的人。",
+  "source_notes": "依据工具页和作者 X 帖。",
+  "sources": [
+    "https://crt-ident.vercel.app/",
+    "https://x.com/AmirMushich/status/2127549864737399142"
+  ],
+  "unknowns": [
+    "提示词和制作过程。",
+    "是否开源。",
+    "动画具体如何用代码生成。"
+  ],
+  "detail_level": "low"
+}

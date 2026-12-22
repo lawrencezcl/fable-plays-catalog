@@ -1,0 +1,40 @@
+{
+  "slug": "parley-3f95e036",
+  "title": "Parley：Fable 5.2 用一条提示在 44 分钟里写出的离线聊天界面",
+  "dek": "仓库写明应用代码全部由 Claude Fable 5.2 在 Claude Code 里完成，墙钟 43 分 45 秒。它是 Discord 风格的 UI 演示，不连接网络，也不含 Discord 代码。",
+  "overview": "GitHub 仓库 masamunecode/parley 介绍：这是用 Rust 和 GPUI 写的 Discord 风格聊天应用。背景是 Discord 在 2026-11-04 宣布用 Rust 和 Zed 的 GPUI 重做桌面应用，这个仓库展示一个模型在同一技术栈上一次做完什么。Parley 与 Discord 无关，启动时本地生成服务器、成员和消息。名称、标志和配色是模型自己起的。",
+  "background": "仓库强调这是仅有界面的离线应用：没有网络，也没有真实语音。MIT 许可。抓取时仓库星标为 0，有 5 次提交。",
+  "what_was_built": "功能包括：带未读和提及角标的服务器栏、带分类的频道列表、说话人带脉冲环的语音频道、#general 里虚拟化列出的 10 万条消息（可甩动滚动、可拖滚动条并显示日期、可跳到当前）、按作者分组的回复/反应/代码块/提及/图片占位、可用的输入框、约 1000 人按角色分组的成员列表、Cmd+K 模糊搜索。--demo 会自己播放 45 秒导览并画出光标，--hud 显示帧率、帧时间和内存。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Rust",
+    "GPUI",
+    "macOS 与 Metal"
+  ],
+  "process_steps": [
+    "模型得到 PROMPT.txt，以及一个空文件夹和辅助脚本 snap.sh。",
+    "snap.sh 负责构建、在不抢焦点的情况下打开应用，并只截该窗口。",
+    "仓库记录：墙钟 43 分 45 秒，189 个代理步骤，13 个文件共 5378 行 Rust；第一次真正编译前已写 5126 行，当时只有 1 个编译错误；模型第 27 分钟才第一次看自己的窗口。",
+    "发布构建 6.7 MB。演示期间在 Apple M4 上加载 10 万条消息，RSS 约 118–146 MB，绘制约 4 ms/帧，在 60 Hz 屏上 60 fps。"
+  ],
+  "prompt_or_method_notes": "NOTES.md 是模型自己列的已完成和未完成项。摘要说：不能选中或复制文本，链接不能点，有些按钮只是摆设。运行需要 macOS、Rust 和 Xcode 命令行工具，不需要完整 Xcode，因为启动时会编译 Metal 着色器。",
+  "result": "得到可在 macOS 上编译运行的桌面演示。仓库标题写 44 分钟，数字表写 43 分 45 秒。",
+  "limitations": "只有界面，没有真实消息或语音。部分交互未做。提示全文在 PROMPT.txt，本文不整段转贴。",
+  "how_to_try": "https://github.com/masamunecode/parley 。按 README：cargo build --release 后运行，或加 --demo --hud。",
+  "who_its_for": "关心一次提示能做出多少桌面 UI、以及 GPUI 原型速度的开发者。",
+  "source_notes": "依据 2026-12-21 打开的仓库 README 与页面。高清截图拍的是 GitHub 仓库页。",
+  "sources": [
+    {
+      "url": "https://github.com/masamunecode/parley",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "PROMPT.txt 全文。",
+    "作者是否在运行中追加过指令。",
+    "费用。"
+  ],
+  "detail_level": "high"
+}

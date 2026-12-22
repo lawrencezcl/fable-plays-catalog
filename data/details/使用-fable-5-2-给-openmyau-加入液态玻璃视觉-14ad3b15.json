@@ -1,0 +1,31 @@
+{
+  "slug": "使用-fable-5-2-给-openmyau-加入液态玻璃视觉-14ad3b15",
+  "title": "OpenMyau 开发日志：用 Fable 5.2 给界面加上液态玻璃",
+  "dek": "B 站简介把这一轮的工作写成界面改造：实时模糊、液态玻璃、弹簧动画、顶部胶囊和纯代码音效，并注明本视频由 Opus 剪辑。",
+  "overview": "FloorGod_充电站的视频标题是给 OpenMyau 加入液态玻璃视觉的开发日志。简介列出这一轮主要做的界面能力，片长约 90 秒，分辨率 3840×2160。",
+  "background": "标题把工具写成 Fable 5.2。简介末尾又写本视频由 Opus 剪辑，说明成片剪辑和界面生成不是同一件事。",
+  "what_was_built": "简介列出的界面结果包括：双 Kawase 实时模糊，3 到 4 级降采样，所有玻璃每帧共用一次；液态玻璃面板边缘折射、RGB 色散和左上高光，强度可调；面板错开 45 毫秒入场并回弹，开关圆钮按住会被拉长；模块开关、方块计数和开箱进度收进顶部胶囊；主菜单背景纯代码绘制；25 种界面音效全部运行时合成，没有音频文件；背包、箱子、暂停菜单统一换成玻璃皮肤。",
+  "tools_and_models": [
+    "Claude Fable 5.2（标题如此写）",
+    "Opus（简介写用于剪辑）",
+    "OpenMyau"
+  ],
+  "process_steps": [
+    "公开简介只列出这一轮做成的界面能力，没有逐步制作记录。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词。能核对的是视觉和音效的实现要点，都写在作者自己的说明里。",
+  "result": "开发日志视频已公开。界面效果要以成片为准，本次没有逐帧观看。",
+  "limitations": "没有源码地址。没有观看完整视频。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1Puss66Eeu 。",
+  "who_its_for": "关心游戏界面如何加上实时模糊和液态玻璃的人。",
+  "source_notes": "依据 B 站标题和简介。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1Puss66Eeu"
+  ],
+  "unknowns": [
+    "提示词。",
+    "OpenMyau 本身是什么项目。",
+    "这些界面是否已随客户端发布。"
+  ],
+  "detail_level": "medium"
+}

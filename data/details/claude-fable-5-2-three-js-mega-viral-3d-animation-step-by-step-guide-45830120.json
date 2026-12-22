@@ -1,0 +1,30 @@
+{
+  "slug": "claude-fable-5-2-three-js-mega-viral-3d-animation-step-by-step-guide-45830120",
+  "title": "SciSam 的视频称用 Fable 5.2 和 Three.js 做可传播的三维动画",
+  "dek": "公开简介几乎只有一句：如何做出像 Paper Billions 那样的病毒式二维或三维动画和纪录片，完整流程放在作者的社区页。",
+  "overview": "视频标题是 Claude Fable 5.2 + Three.js = Mega Viral 3d Animation (Step by Step Guide)。简介写 How to Make Viral 2d/3d Animations & Documentaries like Paper Billions，然后把工作流入口指到作者的 Skool 页。",
+  "background": "公开 YouTube 文字没有章节，也没有写出成片内容。",
+  "what_was_built": "能核对的只有标题所指向的组合：Fable 5.2 与 Three.js，以及简介提到的 Paper Billions 式动画或纪录片。具体成片本次没有从简介核对。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Three.js"
+  ],
+  "process_steps": [
+    "公开来源没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "标题称逐步指南，但步骤在视频和作者社区页，不在公开简介里。",
+  "result": "视频已公开。本次没有观看成片，也没有进入社区页。",
+  "limitations": "公开文字过少，不能补写流程。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=g1pgLIZbdDc 。",
+  "who_its_for": "想看这条教程视频本身的人。",
+  "source_notes": "依据 YouTube 标题和简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=g1pgLIZbdDc"
+  ],
+  "unknowns": [
+    "逐步流程。",
+    "提示词。",
+    "成片内容和是否可公开试看。"
+  ],
+  "detail_level": "low"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "i-turned-claude-fable-5-2-into-a-video-editing-genius-free-skill-27617050",
+  "title": "Jason Lee 用 Fable 5.2、自定义技能和 Storyboard Player 剪短视频",
+  "dek": "作者在 Claude 桌面应用里，用自定义 skill 和免费的 Storyboard Player，把口播原片剪成带代码动态图形的短视频，并和 Opus 5.5 比较结果与成本。",
+  "overview": "Jason Lee 在 2026 年 11 月 27 日发布约 15 分 13 秒的视频。说明写他用 Claude Fable 5.2 为自己的应用剪短视频：从切自己的口播原片，到加入用代码写的动态图形。全部在 Claude 桌面应用里完成，配合自定义 Claude skill 和免费的 Storyboard Player，然后和 Claude Opus 5.5 比较结果与成本。他还用 Higgsfield MCP 和 Kling 3.0 Omni Edit 生成 AI B-roll，并替换背景和服装，让一次录制变成面向 YouTube Shorts、TikTok 和 Instagram Reels 的内容工厂。章节包括为何做短视频、找参考、Storyboard Player、动画风格、Higgsfield、AI B-roll、换背景和服装，以及 14:14 起的 Fable vs Opus Cost。说明提供 skill 与 Storyboard Player 的下载页，以及 99 种免费动画风格链接。本次没有看完成本对比口播，说明里也没有写出费用数字。",
+  "background": "作者把短视频生产写成可重复流程，而不是单次生成一条片子。推广链接包括 Higgsfield 的黑五优惠。",
+  "what_was_built": "一套短视频剪辑工作流，以及可下载的 Motion Reel skill 和 Storyboard Player。成片效果要以视频为准。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5，用于对照成本和结果",
+    "Claude 桌面应用",
+    "自定义 Motion Reel skill",
+    "Storyboard Player",
+    "Higgsfield MCP",
+    "Kling 3.0 Omni Edit"
+  ],
+  "process_steps": [
+    "说明中的流程从找参考开始。",
+    "用 Storyboard Player 看分镜。",
+    "选择动画风格，并用代码加入动态图形。",
+    "通过 Higgsfield 做 AI B-roll，并替换背景和服装。",
+    "最后比较 Fable 与 Opus 的成本和结果。数字在视频章节里，说明没有写出。"
+  ],
+  "prompt_or_method_notes": "skill 和播放器按说明可免费下载。本次没有打开下载页核对文件内容。成本对比的具体金额未知。",
+  "result": "公开结果是教学视频和免费资源入口。",
+  "limitations": "没有看到成本数字就不能转述谁更便宜。没有成片工程文件。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=uzuUmyCCM8w 。资源页：https://www.thebreadcrumb.co/resources/motion-reel 。动画风格列表：https://lemomo-ai.github.io/lemo-opuscar/ 。",
+  "who_its_for": "要用 Claude 把一次口播录制成多条短视频的创作者。",
+  "source_notes": "依据 2026-12-21 打开的视频说明和章节。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=uzuUmyCCM8w",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 与 Opus 的具体费用和耗时。",
+    "skill 文件里的完整提示。",
+    "人工剪辑还保留多少。",
+    "成片是否公开发布。"
+  ],
+  "detail_level": "medium"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "震惊瘫坐-fable-5-2-用纯-three-js-做出日式刀剑第一人称游戏-598663ad",
+  "title": "Meng To 称 Fable 5.2 在樱谷场景上用 Three.js 做出日式第一人称刀剑游戏",
+  "dek": "原帖写游戏是 Fable 5.2 做的，HTML 不到 10MB，没有图片或模型文件。B 站视频是转载，并注明体积和制作方式未经独立核实。",
+  "overview": "B 站视频标题是震惊体，简介给出 Meng To 的原帖。Meng To 在 2026-11-13 的帖子里写：Fable 5.2 在他的樱谷场景之上，用 three.js 做出一款日式风格的第一人称射击或刀剑游戏。他写整个 HTML 不到 10MB，没有图片或模型文件。他还给出灵感来源和自己的樱谷场景地址。",
+  "background": "转载页把原帖说法又复述了一遍，并明确写体积与制作方式未经独立核实。原帖用的是 fps game 这个说法。",
+  "what_was_built": "能核对的是：作者称这是建立在已有樱谷场景上的日式第一人称游戏，单文件 HTML，无外部贴图或模型。具体战斗和关卡，帖子没有展开。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Three.js",
+    "Meng To 的 sakura valley 场景"
+  ],
+  "process_steps": [
+    "作者先有樱谷三维场景。",
+    "再让 Fable 5.2 在这个场景上做日式第一人称游戏。",
+    "他把结果发到 X，转载视频随后出现。"
+  ],
+  "prompt_or_method_notes": "帖子没有提示词。不到 10MB 和无外部文件是作者说法。",
+  "result": "原帖和转载视频都在。本次没有打开游戏文件核对体积。",
+  "limitations": "没有公开试玩地址。转载页自己也写了未经独立核实。",
+  "how_to_try": "阅读 https://x.com/MengTo/status/2121139143615074501 。转载视频是 https://www.bilibili.com/video/BV1r3Wz6rEbs 。樱谷场景见 https://threeui.com/three-js/sakura-river-valley 。",
+  "who_its_for": "想核对这条 Three.js 第一人称游戏声明的人。",
+  "source_notes": "依据 Meng To 原帖和 B 站转载简介。",
+  "sources": [
+    "https://x.com/MengTo/status/2121139143615074501",
+    "https://www.bilibili.com/video/BV1r3Wz6rEbs",
+    "https://threeui.com/three-js/sakura-river-valley"
+  ],
+  "unknowns": [
+    "提示词。",
+    "游戏是否公开可玩。",
+    "HTML 实际体积。"
+  ],
+  "detail_level": "medium"
+}

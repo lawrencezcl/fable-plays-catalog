@@ -1,0 +1,32 @@
+{
+  "slug": "openvibes-机器人课程-e976b921",
+  "title": "OpenVibes 机器人课：作者称 Fable 5.2 用代码生成全部三维模型",
+  "dek": "Khairallah AL-Awady 在 2026-12-07 发帖，把 openvibes.si/robotics 说成用 Fable 5.2 做成的免费互动机器人课。课程页本身写的是 16 章、16 个可拖动模拟和 48 道测验。",
+  "overview": "课程页标题为 Robotics engineering, the interactive free course。页面写 16 章按顺序从旋转矩阵讲到人形机器人，每章有白话数学、例题、可拖动模拟、Python 或 ROS 2 代码和测验，并链到 MIT、Stanford、ETH 等 39 门免费课。页面标注 Checked 27 Nov 2026，约 7 小时，零元、无需注册，进度存在浏览器里。",
+  "background": "作者在 X 上写自己“用 Fable 5.2 永远解决了机器人工程教育”，并对比花 2000 美元以上买入门套件。同一帖还列出按零件组装：取放、回流焊、焊接、插接。课程页的公开文字更克制，主要描述教学内容，没有在首页展开模型生成过程。",
+  "what_was_built": "一个免费互动课程站。路线分四段：几何（坐标系、齐次变换、正运动学、逆运动学与雅可比）；物理与控制（动力学、PID、状态空间与 LQR、卡尔曼滤波）；自主（定位与 SLAM、A*、机械臂运动规划、立体视觉）；软件与学习（ROS 2、仿真积分器、Q-learning、人形与足式）。",
+  "tools_and_models": "作者帖子写 Fable 5.2 generated every 3D model in code, no ready-made 3D files or photos。课程页本身没有再次点名模型。帖子附有视频。",
+  "process_steps": [
+    "打开课程首页，从第 01 章 Frames & rotations 开始。",
+    "每章阅读白话讲解和关键公式，再操作该章的实时模拟。",
+    "运行页面给出的 Python 或 ROS 2 示例，并完成该章测验。",
+    "需要更深内容时，按页面链接去外部免费课程。",
+    "作者在社交帖里把三维模型的生成归到 Fable 5.2，并给出课程网址。"
+  ],
+  "prompt_or_method_notes": "公开帖没有贴出生成课程或三维模型的提示词。课程页的第一章示例使用 ROS REP 103 约定和 numpy 旋转矩阵，这些是教学内容，不是制作提示。",
+  "result": "课程页可打开，16 章目录和第一章内容可见。作者帖查阅时约 3041 次观看、43 个赞。页面写进度保存在本机浏览器。本次没有做完 16 章，也没有核对每一个三维模型是否确由代码生成。",
+  "limitations": "课程页没有写制作过程、耗时或费用。作者帖的宣传语气强，例如“永远解决教育”，这是作者自己的说法。社交帖提到的焊接组装演示，和课程页列出的 16 章并不完全同一套目录。",
+  "how_to_try": "打开 https://openvibes.si/robotics ，无需注册。作者帖：https://x.com/eng_khairallah1/status/2129959413373173790 。",
+  "who_its_for": "想先在浏览器里动手看机器人数学和仿真、再决定要不要买硬件的初学者。",
+  "source_notes": "依据课程首页可见文字和作者 2026-12-07 的公开帖。没有把 16 章正文全部读完。",
+  "sources": [
+    "https://openvibes.si/robotics",
+    "https://x.com/eng_khairallah1/status/2129959413373173790"
+  ],
+  "unknowns": [
+    "Fable 5.2 的具体提示词和会话次数",
+    "三维模型是否全部由代码生成、有无后期人工修改",
+    "课程页 Checked 日期与发帖日期之间作者改了什么"
+  ],
+  "detail_level": "source-read"
+}

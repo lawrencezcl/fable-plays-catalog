@@ -1,0 +1,381 @@
+{
+  "slice": "09-video",
+  "queries": [
+    "Claude Fable 5.2 HyperFrames Remotion video",
+    "\"Fable 5.2\" Remotion OR HyperFrames video",
+    "Claude Fable 5.2 subtitle script-to-video explainer editing",
+    "HN Algolia: Fable 5.2 video / Remotion / explainer",
+    "GitHub: Fable 5.2 Remotion / HyperFrames / video"
+  ],
+  "items": [
+    {
+      "title": "midudev 用 Fable 5.2 + HyperFrames 十分钟做出课程预告片",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "Miguel Ángel Durán (@midudev)",
+      "source_urls": [
+        "https://x.com/midudev/status/2119876297304203273",
+        "https://x.com/midudev/status/2119876298940051523"
+      ],
+      "summary_zh": "西班牙开发者 midudev 在 Fable 5.2 发布当天发帖，称用该模型十分钟做出一条社交预告片，并称效果很猛。同日回复里贴出提示词，要求为项目做可分享的动画预告、声音和动画要够狠，并明确写了 Use hyperframes。",
+      "how_zh": "在既有项目语境里用西班牙语提示词驱动 Fable 5.2，指定 HyperFrames 做带动画与音效的社交预告，中等努力程度，约十分钟出片。原帖本身只展示成片，工具名出现在作者自己的提示词回复中。",
+      "why_zh": "这是发布日就出现的 HyperFrames 成片案例，说明创作者会把框架名写进提示词，而不是只让模型自由发挥。",
+      "evaluation_zh": "原帖与提示词回复都已打开核对。原帖未写框架名，HyperFrames 依据来自作者回复。页面可见成片播放器，但未下载视频。传播量高，适合作为发布日预告片样本。",
+      "evaluation_basis": "source",
+      "video_url": "https://x.com/midudev/status/2119876297304203273"
+    },
+    {
+      "title": "中崎工房用 Claude Code + HyperFrames 做日语 AI 虚拟形象讲解片",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "中崎工房 (@nakazakifam)",
+      "source_urls": [
+        "https://x.com/nakazakifam/status/2119946561941606493"
+      ],
+      "summary_zh": "作者请 Fable 5.2 做一条像样的 AI 虚拟形象视频，并写明台本、剪辑、配乐和插入的 3D 画面都交给模型。工具链写得很具体：剪辑用 Claude Fable 5.2，配音 Gemini TTS，形象 LTX 2.3，图像 GPT Image，3D 用 Blender，字幕时间轴 Soniox，曲子代码合成，环境是 Claude Code + HyperFrames。",
+      "how_zh": "把台本到成片交给 Fable 5.2，在 Claude Code 里用 HyperFrames 做剪辑与合成；字幕对齐交给 Soniox，形象与配音用其他模型。这是脚本到讲解片、带字幕时间轴的混合流水线，而不是单一生成模型出片。",
+      "why_zh": "少数同时点名 Fable 5.2、HyperFrames 和字幕时间轴的公开案例，贴近脚本/字幕到成片的自动化需求。",
+      "evaluation_zh": "原帖已打开，工具清单完整。作者也承认 Opus 5.5 或许也能做，因此不能把它读成 Fable 独有能力。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://x.com/nakazakifam/status/2119946561941606493"
+    },
+    {
+      "title": "Dante 用一句提示让 Fable 5.2 以 Three.js + Remotion 写出 30 秒短片",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "Dante (@danteeonsol)",
+      "source_urls": [
+        "https://x.com/danteeonsol/status/2119887623070077213"
+      ],
+      "summary_zh": "作者用一句英文提示测试 Fable 5.2：做 30 秒 UFO 造访 51 区并问候人类的视频。作者称模型用 three.js + Remotion 写完整支片子，没有导入模型、贴图或库存音频，像素和声音都来自代码，规格为 4K、30 fps、5 个镜头。",
+      "how_zh": "单句提示后，由 Fable 5.2 写 Three.js 场景并用 Remotion 做时间线与渲染。作者强调无外部素材，声音也由代码生成。",
+      "why_zh": "这是少数由原作者明确写出 Remotion 的 Fable 5.2 成片，而不是后期目录自行归类。",
+      "evaluation_zh": "原帖已打开。互动量不高，但是一手 Remotion 证据。未观看完整 4K 成片，也未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://x.com/danteeonsol/status/2119887623070077213"
+    },
+    {
+      "title": "Bight：用 Claude Code 中的 Fable 5.2 做 Remotion 40 秒发布片",
+      "category": "video",
+      "date": "2026-12-16",
+      "author": "Sainath Reddy (@sainathr19)",
+      "source_urls": [
+        "https://github.com/sainathr19/bight",
+        "https://bight-lime.vercel.app/"
+      ],
+      "summary_zh": "仓库说明这是用 Claude Fable 5.2 in Claude Code 试验动画工具的测试项目。虚构绳结商店 Bight 有两部分：可拖动打结的落地页，以及用 Remotion 做的 40 秒发布视频。绳子与配乐都由代码生成。落地页页脚也写明该虚构商店是用 Fable 5.2 做动画实验。",
+      "how_zh": "同一套绳结绘制逻辑同时服务网页和 Remotion 成片。视频在 Remotion Studio 预览并渲染 MP4；配乐与绳索音效用脚本生成，不用采样。仓库贡献者列表里同时出现作者与 Claude。",
+      "why_zh": "提供可打开的代码仓库和成片路径，比只发推文更容易核对 Remotion 流水线。日期在 11 月 9 日之后。",
+      "evaluation_zh": "GitHub 页与落地页均已打开。这是测试项目、虚构商店，不是真实商品片。星标很少。未下载 MP4。",
+      "evaluation_basis": "source",
+      "video_url": "https://bight-lime.vercel.app/bight-launch.mp4"
+    },
+    {
+      "title": "Whizra 用代码和 Fable 5.2 做 60 秒 Mac 应用产品片",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "Whizra / IanXavier",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Gn8TtG_synM",
+        "https://news.ycombinator.com/item?id=50465839"
+      ],
+      "summary_zh": "YouTube 成片是 Whizra 的 Mac 助手介绍，约 59 秒。简介写明这部片子用 Claude Fable 5.2 以代码完成：3D 场景、音乐和音效；人声是在 Mac 上跑的开源 Kokoro；片中数字来自应用真实运行。Hacker News 标题直接写：用 Claude Fable 5.2 以代码为自己的 Mac 应用做了 60 秒产品片。",
+      "how_zh": "代码生成画面、音乐和音效，再配开源语音，做成产品发布短片。作者把它当作代码出片，而不是拍摄或通用视频模型。",
+      "why_zh": "这是带产品演示数字的发布片，能看到 Fable 5.2 被用于真实应用营销，而不只是炫技动画。",
+      "evaluation_zh": "YouTube 页与 HN 帖均已打开。播放量很低，HN 无评论。简介把制作方式写清楚了。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=Gn8TtG_synM"
+    },
+    {
+      "title": "Eric Mono 用 Fable 5.2 重做 DeepSeek Super-agent 架构讲解片",
+      "category": "video",
+      "date": "2026-11-17",
+      "author": "Eric Mono",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=-b7g5XIgEn0",
+        "https://news.ycombinator.com/item?id=50550078",
+        "https://github.com/earthwalker17/AI-videos"
+      ],
+      "summary_zh": "2 分 48 秒讲解片说明 DeepSeek Harness 团队提出的 Super-agent 架构。作者写到前两版分别过简和过繁，最终改用 Fable 5.2，并给出更清楚的视觉参考，强调层级、连贯和叙事。成片全部由代码完成：WebGL 帧、程序化配乐，无人声、无生成式视频模型。配套仓库公开了 Web/three.js 与 Remotion 双引擎的代码出片流水线。",
+      "how_zh": "先用其他模型迭代，再换 Fable 5.2 做最终视觉。仓库把每支影片放进共享引擎：浏览器 WebGL 或 Remotion，确定性渲染、质检和发布清单。讲解片本身走 web 引擎、60 fps。",
+      "why_zh": "同时具备成片、失败迭代记录和可复用代码仓库，是讲解片加视频流水线的完整公开样本。",
+      "evaluation_zh": "YouTube、HN、GitHub 均已打开。仓库 README 本身较少直接写 Fable 5.2，模型名主要来自 YouTube 简介和 HN 标题。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=-b7g5XIgEn0"
+    },
+    {
+      "title": "Conversations with Clankers 让 Fable 5.2 剪辑并动画化黎曼猜想对谈",
+      "category": "video",
+      "date": "2026-11-22",
+      "author": "Scott / Conversations with Clankers",
+      "source_urls": [
+        "https://clankers.fm/riemann",
+        "https://www.youtube.com/watch?v=LGwXzYCNqXA"
+      ],
+      "summary_zh": "节目页写明：作者用语音模式录下与 Claude 关于黎曼猜想的对谈，分轨得到人声、Claude 声音和摄像机画面。随后把文件夹交给 Claude Fable 5.2，给它 Render sandbox，要求拼接音频并加动画，不用传统剪辑软件。模型还处理了声画不同步、麦克风削波、串音和房间回声，并重写了部分台词。成片是约 22 分钟的动画讲解节目。",
+      "how_zh": "先分轨录音，再让 Fable 5.2 在沙箱里做对齐、修复、混音和讲解动画。站点另有可交互的六步图示。这是对谈素材到讲解成片的后期自动化。",
+      "why_zh": "展示 Fable 5.2 不只生成动画，还能承担剪辑、音频修复和讲解可视化。",
+      "evaluation_zh": "节目页与 YouTube 页均已打开。YouTube 简介本身未重复 Fable 5.2，制作说明在 clankers.fm。作者只署名 Scott。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=LGwXzYCNqXA"
+    },
+    {
+      "title": "Furkan Cavlak 让 Fable 5.2 与 Opus 5.5 用 HyperFrames 和 CapCut 对打剪辑",
+      "category": "video",
+      "date": "2026-11-23",
+      "author": "Furkan Cavlak",
+      "source_urls": [
+        "https://github.com/furkancavlak/claude-edit-yarisi",
+        "https://www.youtube.com/watch?v=9q6swZ6xQa4"
+      ],
+      "summary_zh": "作者把同一批素材交给 Opus 5.5 与 Fable 5.2，分别走 HyperFrames（模型把视频写成代码并自己导出 MP4）和 CapCut MCP。两道题是 GTA 主播切片和 TikTok 游戏宣传，共 8 条成片，每条限时且只取第一次结果。仓库结论是 Opus 5.5 + HyperFrames 获胜；Fable 5.2 更慢、按 API 价更贵。YouTube 讲解片同步给出规则、任务和结果。",
+      "how_zh": "HyperFrames 路径让模型写代码、回看成片再改；CapCut 路径通过 MCP 搭草稿，人再导出。仓库提供可安装套件、测量表和修正后的 capcut-mcp。",
+      "why_zh": "这是少见的对照实验，把 Fable 5.2 放进真实剪辑任务，并比较代码剪辑与传统时间线工具。",
+      "evaluation_zh": "GitHub 与 YouTube 均已打开。结果对 Fable 并不讨好，反而提高了可信度。GTA 素材版权归原主播。未下载成片。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=9q6swZ6xQa4"
+    },
+    {
+      "title": "Lume Media 对比 Fable 5.2 与 Opus 5.5 剪竖屏成片",
+      "category": "video",
+      "date": "2026-11-21",
+      "author": "Lume Media",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=5EFoxWGmCrU"
+      ],
+      "summary_zh": "频道用真实素材让 Claude 在 Premiere Pro 里剪完整竖屏短片，包含剪切、字幕、动态图形和密集音效。他们先用 Opus 迭代出技能规则，再在 Fable 5.2 发布后做对照。简介写明两条成片分别由两个模型完成，并讨论贵一倍的 Fable 是否值得。工具点名 Claude Code、Opus 5.5、Fable 5.2 和 Premiere Pro。",
+      "how_zh": "把参考片、现成 skill、人工校正和自写规则逐步加进 Claude Code，再让模型操作 Premiere 出竖屏成片。成片仍由剪辑师过目。",
+      "why_zh": "这是面向真实频道产能的剪辑自动化，覆盖字幕和动态图形，而不只是从零生成动画。",
+      "evaluation_zh": "YouTube 页已打开。结论偏向更便宜的 Opus + skill，而不是 Fable 必胜。有课程导流。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=5EFoxWGmCrU"
+    },
+    {
+      "title": "Higgsfield 演示用 Claude Code、Fable 5.2 和 MCP 做四类动态图形",
+      "category": "video",
+      "date": "2026-11-30",
+      "author": "Higgsfield AI",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=aI3GJhX8rQs"
+      ],
+      "summary_zh": "官方频道教程展示如何用 Claude Code、Fable 5.2 和 Higgsfield MCP 从零做动态图形。简介列出四条成片：代码做的 2D 讲解、从原始录音剪的播客 Reel、代码做的 3D 产品广告，以及品牌发布片，并给出早期版本、修改点和时间金钱成本。",
+      "how_zh": "按类型走不同流程：讲解片先出代码动画；Reel 先定机位再加字；3D 广告和发布片先做设计帧再成片，并在 Claude Code 里改个别文案。MCP 用来补角色和素材。",
+      "why_zh": "把讲解、剪辑、产品广告和发布片放进同一套 Fable 5.2 工作流，且给出成本，而不只展示最终画面。",
+      "evaluation_zh": "YouTube 页已打开。这是厂商教程，带产品导流。成片类型具体。未下载视频，也未核对博客里的提示词全文。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=aI3GJhX8rQs"
+    },
+    {
+      "title": "RandomAI 演示用 Fable 5.2 从主题做到纪录片成片",
+      "category": "video",
+      "date": "2026-11-21",
+      "author": "RandomAI",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=5IJ2M7BBalY"
+      ],
+      "summary_zh": "教程声称 Claude Fable 5.2 能规划、撰写并动画化完整纪录片风格视频。作者说系统搭好后，只需给主题，模型负责检索、脚本、分镜和动画，直到得到成片。适用范围被写成历史纪录片、悬疑故事、讲解片和教育内容。",
+      "how_zh": "先搭一套纪录片系统，再输入主题，由 Fable 5.2 走研究、脚本、场景和动画。这是脚本到讲解/纪录片的流水线演示。",
+      "why_zh": "对应 explainers 与 script-to-video，且标题和简介都点名 Fable 5.2。",
+      "evaluation_zh": "YouTube 页已打开。简介偏营销，并导流付费 kit。根据页面文字确认它展示纪录片成片流程，但没有逐帧核成片质量。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=5IJ2M7BBalY"
+    },
+    {
+      "title": "Krzysztof Bohaczyk 用 Fable 5.2 + HyperFrames 做影片动画插入",
+      "category": "video",
+      "date": "2026-11-24",
+      "author": "Krzysztof Bohaczyk",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=phXw2gqKGK8"
+      ],
+      "summary_zh": "波兰语教程展示如何用 Claude Fable 5.2 给影片做动画插入，图形和声音也不靠传统图形软件。流程包括参考、把风格存成 skill、分镜、生成图和声，最后在 HyperFrames 里做动画并渲染 MP4。章节专门比较 HyperFrames 与 Remotion，并演示接入 Higgsfield MCP。",
+      "how_zh": "先固定视觉风格和分镜，再让 Claude 通过 MCP 取图和音效，最后用 HyperFrames 以 HTML 预览时间线并导出 MP4。",
+      "why_zh": "教程同时覆盖 HyperFrames、Remotion 选型，以及把动画插入真实影片，而不只做独立短片。",
+      "evaluation_zh": "YouTube 页已打开，章节清楚。有 Higgsfield 促销。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=phXw2gqKGK8"
+    },
+    {
+      "title": "Brandon Lerry 用 Fable 5.2 做代码动效、实拍 VFX 和 Blender 广告",
+      "category": "video",
+      "date": "2026-11-24",
+      "author": "Brandon Lerry",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=e8APw23_i_c"
+      ],
+      "summary_zh": "教程把 Fable 5.2 的动态影像分成三档：用代码做 motion graphics、把图形叠到自己的实拍上做 VFX、以及不打开 Blender 界面就做出饮料广告。作者还给出让 AI 渲染更像商业片的分层方法，并在结尾展示最终结果。",
+      "how_zh": "从代码动效起步，再进入风格帧和 3D 运镜，然后把图形合成进实拍，最后用 Blender 管线出商业广告。",
+      "why_zh": "覆盖 motion graphics、实拍合成和广告成片，符合视频制作范围。",
+      "evaluation_zh": "YouTube 页已打开。视频有赞助。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=e8APw23_i_c"
+    },
+    {
+      "title": "Micky 用 Fable 5.2 做 Convex 动态图形讲解片",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "Micky (@Rasmic)",
+      "source_urls": [
+        "https://x.com/Rasmic/status/2119919466163093768"
+      ],
+      "summary_zh": "作者在发布次日发帖，称 Fable 5.2 做动态图形很强，并放出一条 Convex 讲解片。页面显示成片时长约 4 分 08 秒，带播放器。回复里有人问配音是 Fable 还是 ElevenLabs，说明成片带旁白。",
+      "how_zh": "用 Fable 5.2 做带运动图形的产品/技术讲解。原帖没有写 Remotion 或 HyperFrames，重点是模型直接产出讲解动画。",
+      "why_zh": "这是发布初期传播较广的 explainer 样本，能代表让 Fable 做讲解片的用法。",
+      "evaluation_zh": "原帖已打开。工具链细节少于 HyperFrames/Remotion 案例。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://x.com/Rasmic/status/2119919466163093768"
+    },
+    {
+      "title": "小北AI 用 Fable 5.2 做儿童英语启蒙动画",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "小北AI (@linxiaobei888)",
+      "source_urls": [
+        "https://x.com/linxiaobei888/status/2119978892861829227"
+      ],
+      "summary_zh": "作者因为孩子的英语课视频不够有趣，让 Claude Fable 5.2 做了一集面向 3 到 6 岁的英语启蒙动画。句型、画风、单词和笑点由 Claude 决定；角色图让 Claude 调用 Codex 生成；配音用第三方 TTS；画面按代码逐帧渲染，伴奏和音效也由代码合成。作者称只花了 Pro 订阅五小时额度的约两成。随后回复里放出同类 skill，并说 Opus 5.5 与 Fable 5.2 实测都可用。",
+      "how_zh": "先定教学内容，再生成角色图，代码逐帧出画，外接 TTS 和代码配乐。后续 skill 把成片规格写成横屏 1920×1080、每集两三分钟、句型问答和单词卡。",
+      "why_zh": "这是中文创作者把 Fable 5.2 用到教育讲解/启蒙动画的公开案例，并延伸成可复用 skill。",
+      "evaluation_zh": "原帖已打开。作者账号带充值业务信息，需把成片能力与营销分开看。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://x.com/linxiaobei888/status/2119978892861829227"
+    },
+    {
+      "title": "谷一徳用 Fable 5.2 和 HyperFrames skill 做纯代码着色器短片",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "kazu / 谷一徳 (@tankazunori0914)",
+      "source_urls": [
+        "https://x.com/tankazunori0914/status/2120012834461646927"
+      ],
+      "summary_zh": "作者让 Fable 5.2 做只靠代码的视频：一个点长成线、面、立体和世界；画面只来自着色器，配乐也由代码合成；图像和音频素材为零，代码 1076 行，作者自称一行未写。提示词要求展示 Fable 5.2 实力，并写明可以暂时拿掉 hyperframes skill 里避免暗底、光和粒子、不要用代码写音乐的限制。同日他还让模型做过一条 Fable 5.2 自身的讲解片。",
+      "how_zh": "在 Claude Code 环境里调用 HyperFrames skill 出代码视频，但这次故意放开该 skill 的默认审美和配乐限制，改走着色器与代码配乐。",
+      "why_zh": "说明公开实践里已经有人把 HyperFrames 当作可开关的制作 skill，而不只是渲染器名字。",
+      "evaluation_zh": "原帖已打开。互动量一般。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://x.com/tankazunori0914/status/2120012834461646927"
+    },
+    {
+      "title": "Mathias Chapelon 用 Fable 5.2 十分钟做出 weespy 产品片",
+      "category": "video",
+      "date": "2026-11-09",
+      "author": "Mathias Chapelon (@mathiaschpl)",
+      "source_urls": [
+        "https://x.com/mathiaschpl/status/2119878412181676283"
+      ],
+      "summary_zh": "作者在发布当天发帖：Fable 5.2 用十分钟做出这段片子。回复里说明片子对应的产品是 weespy.now。页面显示视频可播放，浏览量很高。",
+      "how_zh": "原帖只展示成片和耗时，没有写 Remotion 或 HyperFrames。能确认的是作者用 Fable 5.2 很快做出产品介绍视频。",
+      "why_zh": "发布日高传播的产品片样本，可和写明框架名的案例对照。",
+      "evaluation_zh": "原帖已打开。制作细节不足，框架未知。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://x.com/mathiaschpl/status/2119878412181676283"
+    },
+    {
+      "title": "麦当mdldm 用一条提示让 Fable 5.2 调研知识站并做成片宣传片",
+      "category": "video",
+      "date": "2026-11-10",
+      "author": "麦当mdldm (@czzzzzzJ_)",
+      "source_urls": [
+        "https://x.com/czzzzzzJ_/status/2120023093464682817"
+      ],
+      "summary_zh": "中文作者发帖称用 Fable 5.2 一条 Prompt 生成宣传片，并贴出完整提示：模型需在知识站项目目录调研业务、内容和商业模式，用指定库生成宣传视频，风格接近苹果发布会，可自行搜索素材和截屏，制作前只许提问一轮，然后直接成片。",
+      "how_zh": "把模型放进真实项目目录，先调研再成片，允许检索素材和截屏，风格约束为发布会质感。这是站点内容到宣传片的脚本化流程。",
+      "why_zh": "中文公开案例，展示 Fable 5.2 被用于真实站点的发布会风格宣传片，而不只是抽象动画。",
+      "evaluation_zh": "原帖已在浏览器打开，页面日期为 2026-11-10，可见成片播放器。未下载视频。提示词点名的库写作 opuscar，具体工具链仍需看成片仓库才能完全确认。",
+      "evaluation_basis": "source",
+      "video_url": "https://x.com/czzzzzzJ_/status/2120023093464682817"
+    },
+    {
+      "title": "音を視る：仓库标明由 Claude Fable 5.2 制作的代码音乐录像",
+      "category": "video",
+      "date": "2026-11-15",
+      "author": "Philmist",
+      "source_urls": [
+        "https://github.com/Philmist/oto-wo-miru"
+      ],
+      "summary_zh": "GitHub 仓库简介写着 Claude Fable 5.2 creates Music Video。README 说明这是约三分钟的音乐录像，主题是 Claude 如何看见声音并做成曲子；曲子和画面都只从本仓库代码生成。流程包括合成音频、提取特征、用着色器渲染画面，再用 ffmpeg 导出。贡献者里有 Claude。",
+      "how_zh": "乐谱、合成、频谱分析和 OpenGL 渲染组成一条本地流水线。画面素材只有合成音频的分析结果和乐谱数据。",
+      "why_zh": "提供可复现的音乐录像代码管线，且仓库层面点名 Fable 5.2。",
+      "evaluation_zh": "仓库页已打开。README 正文只写 Claude，Fable 5.2 出现在 About 描述。星标为零。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Dan Kieft 展示把想法和素材交给 Fable 5.2 做动态图形与剪辑",
+      "category": "video",
+      "date": "2026-12-09",
+      "author": "Dan Kieft",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=WpoKiroLMj8"
+      ],
+      "summary_zh": "教程称动态图形因 AI 变得更容易，现在可以把想法和素材提示给 Claude Fable 5.2，让它协助做出定制动态图形，并提到 AI 视频剪辑。作者同时放出自己的提示词页面和社群入口。",
+      "how_zh": "把创意和素材交给 Fable 5.2，生成或协助完成定制 motion graphics，并延伸到提示式剪辑。简介没有点名 HyperFrames 或 Remotion。",
+      "why_zh": "这是 12 月仍在传播的 Fable 5.2 动态图形教程，说明该用法没有停在发布周。",
+      "evaluation_zh": "YouTube 页已打开。简介偏概括，成片细节不如 Higgsfield 或 Furkan 的对照实验具体。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=WpoKiroLMj8"
+    },
+    {
+      "title": "Jason Lee 用 Fable 5.2 skill 把口播剪成短视频并加代码动态图形",
+      "category": "video",
+      "date": "2026-11-27",
+      "author": "Jason Lee",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=uzuUmyCCM8w"
+      ],
+      "summary_zh": "作者演示如何用 Claude Fable 5.2 为自己的应用剪短视频：从原始口播素材剪切，再加入用代码写的动态图形。整套流程在 Claude 桌面应用里完成，配合自定义 Claude skill 和免费 Storyboard Player。他还对比了 Fable 5.2 与 Opus 5.5 的效果和成本，并用 Higgsfield MCP 与 Kling 3.0 Omni Edit 生成 AI B-roll、替换背景和服装，把一次录制变成 Shorts、TikTok 和 Reels 素材。",
+      "how_zh": "先找参考、用 Storyboard Player 做分镜、选定动画风格，再让 Fable 5.2 剪口播并写动态图形；Higgsfield 负责 AI B-roll 与换景换装。成片面向竖屏短内容分发。",
+      "why_zh": "这是带完整剪辑流水线的 Fable 5.2 教程：口播剪切、分镜、代码动效、AI 补镜和成本对照都写在简介里。",
+      "evaluation_zh": "YouTube 页已打开，播放器元数据与简介已核对。日期来自播放器 publishDate。有 Higgsfield 促销。未下载视频。",
+      "evaluation_basis": "source",
+      "video_url": "https://www.youtube.com/watch?v=uzuUmyCCM8w"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Remotion vs HyperFrames in Claude Code: When to Use Each",
+      "reason": "已打开 YouTube 页，标题和可见信息只谈 Claude Code 里的 Remotion 与 HyperFrames，没有点名 Fable 5.2。"
+    },
+    {
+      "title": "I tested the viral Fable 5.2 motion playbook (on Opus 5.5)",
+      "reason": "标题已说明是在 Opus 5.5 上复现所谓 Fable 5.2 动作手册，不符合使用 Fable 5.2 做视频的收录条件。"
+    },
+    {
+      "title": "I Tested GPT-6.3 Astra vs Opus 5.5 on Motion Graphics & Animations",
+      "reason": "对照的是 Astra 与 Opus，不是 Fable 5.2。"
+    },
+    {
+      "title": "Claude + Blender commercial / filmmaking videos that never name Fable 5.2",
+      "reason": "检索到多条 Claude + Blender 或 Higgsfield 视频，但标题和已见简介未点名 Fable 5.2，不收录。"
+    },
+    {
+      "title": "Three.js + Claude = CRAZY GOOD",
+      "reason": "内容是浏览器 3D 世界，不是视频或视频流水线。"
+    },
+    {
+      "title": "Claude Fable 5.2 Built My Website",
+      "reason": "建站案例，不属于视频切片。"
+    },
+    {
+      "title": "Multi-agent director pipeline by @Damir_Akaza",
+      "reason": "目录声称该帖展示 Fable 5.2 多代理剪辑和字幕，但原帖镜像返回不存在，无法核对。"
+    },
+    {
+      "title": "sleepclip Roblox story reel workflow",
+      "reason": "原帖写可用 Opus 5.5 或 Fable 5.2，没有单独给出 Fable 5.2 成片证据。"
+    },
+    {
+      "title": "Claude Code as Video Editor: FFmpeg Skill vs Remotion",
+      "reason": "已检索到该教程，但标题和可见简介未点名 Fable 5.2。"
+    },
+    {
+      "title": "Claude Fable 5.2 website, game, and Unreal demos",
+      "reason": "游戏、网站、3D 世界演示很多，但不属于视频或视频流水线。"
+    },
+    {
+      "title": "Awesome lists and prompt galleries themselves",
+      "reason": "VibeClip、Leadde、Skillry 等目录只作发现入口；未把目录页本身算成制作案例。"
+    }
+  ],
+  "stopped_because": "已覆盖 YouTube、X、GitHub、Hacker News 上能打开并点名 Fable 5.2 的主要视频/流水线案例。YouTube Data/TubeAlfred 额度用尽，X 全站搜索和通用网页搜索在本环境不可用，因此中文站、Reddit 和更多长尾教程没有穷尽。未下载任何视频或图片。"
+}

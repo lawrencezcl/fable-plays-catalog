@@ -1,0 +1,32 @@
+{
+  "slug": "claude-fable-5-2-in-unity-6-is-a-freak-d0ce3244",
+  "title": "Viral Echoes 把 Fable 5.2 接到 Unity 6 和 Blender，分三段演示",
+  "dek": "公开简介只写作者把 Claude Fable 5.2 接到 Unity 6 和 Blender。章节把演示分成 Minecraft、Poppy Playtime 和 Elden Ring 三段。",
+  "overview": "Viral Echoes 的视频标题是 Claude Fable 5.2 In Unity 6 Is a FREAK。简介写作者把 Claude Fable 5.2 连接到 Unity 6 和 Blender，并表示结果很夸张。片长约 1054 秒。",
+  "background": "章节是公开来源里唯一能核对的内容结构。简介没有写出每段具体做了什么关卡、角色或系统。",
+  "what_was_built": "按章节，视频依次展示 Minecraft、Poppy Playtime 和 Elden Ring 三段。这些名字来自章节标题，公开文字没有说明是复刻、模组还是风格练习。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Unity 6",
+    "Blender"
+  ],
+  "process_steps": [
+    "简介只写完成了工具连接，没有逐步制作记录。",
+    "章节显示视频按三个主题分段。"
+  ],
+  "prompt_or_method_notes": "没有提示词，也没有费用或耗时。",
+  "result": "视频已公开。本次没有观看成片，不能补写画面细节。",
+  "limitations": "简介过短。章节名不能当成完整制作说明。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=mhpJS_vTbZI 。",
+  "who_its_for": "想看这条 Unity 6 演示的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=mhpJS_vTbZI"
+  ],
+  "unknowns": [
+    "三段分别做成了什么。",
+    "提示词、耗时和费用。",
+    "成品是否可玩或可下载。"
+  ],
+  "detail_level": "low"
+}

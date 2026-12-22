@@ -1,0 +1,39 @@
+{
+  "slug": "fable-5-2-控制机器人完成魔方-拧瓶盖和画机器人等任务-bc00f265",
+  "title": "Anthropic 发布页：Fable 5.2 控制机器人解谜方块、拧瓶盖和作画",
+  "dek": "发布页写 Fable 5.2 控制物理机器人的能力比早期 Claude 明显提高，甚至能做没有专门训练过的任务。页面写视频展示它控制机器人解开一个 puzzle cube、拧开瓶盖，以及画一幅机器人的画。目录标题把它写成魔方；正文按发布页的 puzzle cube 记录。在公开的 RoboDojo 基准上，Max effort 的 Fable 5.2 得到 64.9%。",
+  "overview": "来源是 2026-11-09 的 Anthropic 发布文。RoboDojo 测试模型如何根据相机图像控制模拟双臂机器人。发布页写分数来自内部运行，并使用各模型当时可用的最高 effort。对照图上的数字是：Gemini 4 Argon High 34.2，GPT-6 Astra Max 29.8，Fable 5.1 Max 27.6，Opus 5.5 Max 39.4，Fable 5.2 Max 64.9。",
+  "background": "同一节还写了硬件设计实验：用一段提示设计三台可工作的电子设备，但本条目录关注的是机器人控制。基准表里 RoboDojo Sim 一行的五列是 64.9、27.6、39.4、29.8，以及 Gemini 4 Carbon 的空缺。表注写 RoboDojo Sim 使用最高可用 effort，并且是内部运行。",
+  "what_was_built": "这不是第三方教程，而是官方演示和基准说明。页面称 Fable 5.2 超过了同一套测试框架上的其他前沿模型，也超过大多数专门做机器人控制的系统。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "物理机器人",
+    "RoboDojo 模拟双臂机器人",
+    "对照模型 Gemini 4 Argon、GPT-6 Astra、Fable 5.1、Opus 5.5"
+  ],
+  "process_steps": [
+    "官方展示机器人完成解开 puzzle cube、拧瓶盖和作画。",
+    "在同一套框架上内部运行 RoboDojo。",
+    "按各模型最高可用 effort 报告平均成功率。"
+  ],
+  "prompt_or_method_notes": "发布页没有公开机器人任务的提示或控制代码。64.9% 被写成比 GPT-6 Astra 和 Fable 5.1 高出一倍以上。",
+  "result": "官方给出演示任务和基准分数。本次没有复现实验。高清截图拍的是发布页顶部，没有滚到机器人章节。",
+  "limitations": "分数是官方内部运行。Gemini 4 Carbon 在表格该行没有数字。物理演示的成功次数没有写在已读取的段落里。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 的硬件与机器人一节，并观看页内视频。",
+  "who_its_for": "想核对官方如何描述 Fable 5.2 机器人控制和 RoboDojo 分数的读者。",
+  "source_notes": "依据 Anthropic 发布页正文、基准表和对照图数字。高清截图拍的是该发布页。",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "机器人演示的提示和失败次数。",
+    "RoboDojo 的具体任务列表。",
+    "内部运行与公开排行榜是否同一套设置。",
+    "物理机器人实验的硬件型号。"
+  ],
+  "detail_level": "high"
+}

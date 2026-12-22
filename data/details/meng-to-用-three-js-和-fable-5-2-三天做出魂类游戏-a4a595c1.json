@@ -1,0 +1,44 @@
+{
+  "slug": "meng-to-用-three-js-和-fable-5-2-三天做出魂类游戏-a4a595c1",
+  "title": "Meng To：三天做出受黑暗之魂启发的 Three.js 游戏",
+  "dek": "开帖写他用 Three.js 和 Claude Fable 5.2 花三天做了一款受黑暗之魂启发的游戏，可在浏览器运行，有完整光照、特效和声音，不需要构建步骤。技术栈是 Claude Code 里的 Fable 5.2 加 Opus 5.5、Seedream 5.0 Pro 和 Tripo 3D。",
+  "overview": "X 用户 Meng To 的开帖写明这是一条 1/10 的长帖，完整工作流和提示在后面。高清截图还拍到他的第一条回复：第一步是得到能玩的东西；他给 Fable 5.2 一个提示，并配合 @anshuc 的 dream-loop 和他的工作流，包括 score-to-target 和 design-action-combat 技能；再用 6 小时和 12 条提示，得到可玩关卡和一个首领。回复里给出 github.com/achimata/dream 和 github.com/MengTo/Skills。",
+  "background": "开帖日期在页面上显示为 2026-11-15。作者是 Design+Code 创始人，并公开自己的 three.js 模板站。帖子附带一段约 99 秒的 4K 视频。本次没有逐条打开 1/10 之后的全部回复，因此后续九段流程不能补写。",
+  "what_was_built": "一款可在浏览器运行的魂类风格游戏。截图里的画面是带血条和技能图标的第三人称战斗场景。公开文字确认有光照、特效和声音，以及至少一关和一个首领。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Claude Code",
+    "Three.js",
+    "Seedream 5.0 Pro",
+    "Tripo 3D",
+    "作者提到的 dream-loop 与 Skills 仓库"
+  ],
+  "process_steps": [
+    "作者用三天做出可在浏览器运行的游戏。",
+    "他在开帖列出模型、编码代理、出图和三维生成工具。",
+    "第一条回复把第一步写成先做出能玩的版本。",
+    "同一回复写 6 小时、12 条提示后，得到可玩关卡和首领。",
+    "完整十段工作流的其余部分，本次没有全部读取。"
+  ],
+  "prompt_or_method_notes": "开帖承诺公开完整提示，但本次核对到的文字只有开帖和第一条回复。不能把未读到的后九段补成步骤。",
+  "result": "作者公开了可观看的游戏视频，并给出两个相关仓库。本次没有克隆仓库试玩。",
+  "limitations": "长帖未读完。三天和 6 小时分别出现在开帖与回复里，二者如何对应没有进一步解释。没有费用。",
+  "how_to_try": "打开 https://x.com/MengTo/status/2121896633848017145 看开帖和后续回复。回复中的仓库是 https://github.com/achimata/dream 与 https://github.com/MengTo/Skills 。",
+  "who_its_for": "想看 Three.js 魂类游戏如何被作者拆成可玩闭环，并公开工具栈的读者。",
+  "source_notes": "依据公开推文接口返回的开帖文本，以及高清截图上可见的开帖和第一条回复。没有读完全部 10 段。",
+  "sources": [
+    {
+      "url": "https://x.com/MengTo/status/2121896633848017145",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "第 2 到第 10 段回复的全文。",
+    "完整提示。",
+    "三天与 6 小时分别覆盖哪些工作。",
+    "Seedream 和 Tripo 具体产出了哪些资产。"
+  ],
+  "detail_level": "medium"
+}

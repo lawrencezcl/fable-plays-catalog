@@ -1,0 +1,33 @@
+{
+  "slug": "i-threw-1000-at-fable-5-2-to-build-the-coolest-demos-possible-c919f890",
+  "title": "Nick Saraev：用约一千美元额度做一批 Fable 5.2 演示",
+  "dek": "作者说他做了一批 Fable 5.2 演示并记录每项费用，包括浏览器射击、写实模拟、卡通短片和三维落地页。每项会展示 API 花费，以及它占 100 美元和 200 美元套餐的比例。",
+  "overview": "视频于 2026-11-11 发布，时长约 974 秒。章节前几项点名：玻璃下的弹珠台射击、柔和烘焙光照、软木画廊嘉年华射击、纸箱堡垒、Breakwater 军事射击。第 6 到第 15 项在时间轴上只写序号。",
+  "background": "简介说提示方法包括烘焙光照、路径追踪、卡通着色和 Blender。完整提示放在 Maker Zero 链接后。",
+  "what_was_built": "一批演示，文字页能点名的有弹珠台射击、嘉年华射击、纸箱堡垒和 Breakwater。其余项目名称没有写在章节里。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender（简介提到的提示方法之一）"
+  ],
+  "process_steps": [
+    "作者批量做 Fable 5.2 演示。",
+    "按项目记录 API 费用，并对照 100 美元和 200 美元套餐。",
+    "讲解若干提示方向，如烘焙光照。",
+    "把每项提示放到课程资源链接里。"
+  ],
+  "prompt_or_method_notes": "公开简介没有贴各项提示，也没有列出每项具体美元数字。标题里的 1000 美元是作者给这次实验的预算说法。",
+  "result": "视频已公开。文字页不足以复述每项费用或哪项最成功。",
+  "limitations": "没有字幕。第 6 项以后的项目名未写出。提示词不在公开简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=wpFw66kKixU 。",
+  "who_its_for": "想看作者如何按项目核算 Fable 5.2 演示成本的人。",
+  "source_notes": "依据 YouTube 标题、简介和已点名的章节。未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=wpFw66kKixU"
+  ],
+  "unknowns": [
+    "每一项的实际费用和提示词。",
+    "第 6 到第 15 项分别是什么。",
+    "一千美元是否用完。"
+  ],
+  "detail_level": "medium"
+}

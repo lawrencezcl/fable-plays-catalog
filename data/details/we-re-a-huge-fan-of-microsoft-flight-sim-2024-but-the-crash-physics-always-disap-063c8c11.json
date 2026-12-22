@@ -1,0 +1,36 @@
+{
+  "slug": "we-re-a-huge-fan-of-microsoft-flight-sim-2024-but-the-crash-physics-always-disap-063c8c11",
+  "title": "因为不满意商业飞行模拟的坠毁表现，他们用 Fable 5.2 和 Opus 5.5 做了自己的飞行模拟",
+  "dek": "Reddit 用户 Phoenix2333 发帖称，团队用 Fable 5.2 和 Opus 5.5 做了可下载的飞行模拟，并公开源码。帖内写了工期、模型分工和显卡要求。后来的 GitHub 仓库则把成品描述成用 Rust 写成的开放世界飞行模拟。",
+  "overview": "帖子标题直接写出动机：作者很喜欢 Microsoft Flight Simulator 2024，但对坠毁物理一直不满意，于是让 Fable 5.2 和 Opus 5.5 做了自己的飞行模拟。帖子给出源码地址 https://github.com/Rolandjg/fableflight ，并说明游戏需要先下载。实时 Reddit 本次被拦截，帖文来自 2026 年 12 月 11 日存档。本次另外打开了 GitHub 仓库页和 README，用来核对后来公开的产品说明。",
+  "background": "发帖账号是 Phoenix2333，分区标签为 Built with Claude。存档抓到的是发帖后不久的页面，评论还不多。当时可见的讨论已经把焦点放在坠毁场面是否合适：有人认为商业模拟坠毁表现差，是因为授权品牌不愿让飞机以残骸形象出现；也有人认为多数飞行模拟玩家并不是来看坠毁的。自动摘要还提到有人批评坠毁时镜头拉得太远。这些是评论区反应，不是仓库 README 的功能说明。",
+  "what_was_built": "发帖当时，作者把它介绍成可自由下载源码并自行编译的游戏，画面细节较高，需要性能不错的 GPU，演示录制用的是 RTX 3060。作者写明：项目使用了两份 Claude Plus 订阅，并有另外几位开发者参与；主开发大约一周完成；Fable 5.2 用来解决复杂渲染并给飞机建模；Opus 5.5 是让世界显得有生气的主力。后来打开的 GitHub 仓库已转到 FableFlightTeam/FableFlight，README 把它写成纯 Rust 的开放世界飞行模拟，包含真实天气、实时空中交通、全球机场与导航设施、可点击座舱、直升机、多人、进近训练，以及可选的 AI copilot 桥。仓库页当时显示约 507 星、110 次复刻、17 位贡献者、881 次提交，最新版本为 v1.2.1。语言构成约为 Rust 77.6%、Python 11.2%、WGSL 11%。",
+  "tools_and_models": "帖子点名 Fable 5.2 和 Opus 5.5，并写到两份 Claude Plus 订阅。仓库 README 写明项目用 Rust 构建，需要 Rust 1.85 或更新版本；crate 名为 fablegame。可选组件包括 fableflight-mcp，用来连接 AI 助手。数据来源在 README 的致谢中列出，例如 OurAirports、NASA Black Marble、FGAddon 和 NTSB 事故数据。README 本身没有再写“Fable 5.2 负责渲染和飞机建模”这句分工，这句分工目前主要来自发帖正文。",
+  "process_steps": [
+    "作者以对商业飞行模拟坠毁表现不满为起点，发帖说明团队改做自己的飞行模拟。",
+    "帖内把制作条件写成两份 Claude Plus 订阅加若干其他开发者，主开发周期约一周。",
+    "作者把 Fable 5.2 的工作写成复杂渲染和飞机建模，把 Opus 5.5 写成让世界有生气的主力。",
+    "帖子给出 GitHub 地址，要求读者下载源码并自行编译，同时提醒需要较好的显卡。",
+    "本次再打开仓库时，公开说明已经扩展为完整的开放世界飞行模拟：可下载发行版并运行启动器，或按 README 用 cargo 从源码构建。",
+    "仓库还提供进近训练视频命令、多人中继和可选 MCP 桥，这些是后来 README 写明的功能，发帖短文没有逐项列出。"
+  ],
+  "prompt_or_method_notes": "发帖没有公开提示词，也没有给出逐日开发日志。能核对的方法信息只有作者自己的分工句：Fable 5.2 处理复杂渲染和飞机建模，Opus 5.5 负责让世界显得活。仓库后来的 README 更像产品说明书，重点是下载、操控、构建和数据来源，而不是模型会话过程。",
+  "result": "公开结果至少包括：一条写明模型分工和源码地址的 Reddit 帖，以及一个仍在更新的开源飞行模拟仓库和发行版。作者在发帖时强调可下载、可编译，并给出演示录制显卡。评论区对坠毁主题的接受度不高。本次没有下载游戏，也没有在 RTX 3060 上复测帧率或坠毁表现。",
+  "limitations": "发帖正文很短，没有列出当时版本的功能清单，也没有说明坠毁物理具体如何实现。实时帖被拦截，存档是发帖后约三小时的快照，更晚的评论和作者回复这次没有读到。仓库现状比发帖时更完整，不能把今天 README 里的全部功能都回溯成发帖当天已经做完。GitHub 地址会从 Rolandjg/fableflight 转到 FableFlightTeam/FableFlight。README 没有重复模型分工。",
+  "how_to_try": "可先看原帖或存档：https://www.reddit.com/r/ClaudeAI/comments/1yi1z7i/were_a_huge_fan_of_microsoft_flight_sim_2024_but/ 以及 https://web.archive.org/web/20261211064347/https://www.reddit.com/r/ClaudeAI/comments/1yi1z7i/were_a_huge_fan_of_microsoft_flight_sim_2024_but/ 。要运行当前公开版本，按仓库说明下载最新发行版并运行 fableflight-launcher；Windows 安装包被写成不需要管理员权限。从源码构建需要 Rust 1.85 以上。作者提醒画面较细，需要较好的 GPU。",
+  "who_its_for": "适合想看双模型分工做开源飞行模拟、并愿意自己下载桌面程序的读者。对坠毁场面是否合适，原帖评论已经出现明显分歧；当前仓库说明的重点也已经转向开放世界飞行、训练和多人，而不只是坠毁演示。",
+  "source_notes": "主叙述来自 Reddit 存档中的原帖和当时评论。产品功能、下载方式和仓库规模来自随后打开的 GitHub 页与 README。两边时间点不同：帖子记录的是发布时的动机和分工，仓库记录的是后来仍在维护的成品说明。没有把 README 全文译出。",
+  "sources": [
+    "https://www.reddit.com/r/ClaudeAI/comments/1yi1z7i/were_a_huge_fan_of_microsoft_flight_sim_2024_but/",
+    "https://web.archive.org/web/20261211064347/https://www.reddit.com/r/ClaudeAI/comments/1yi1z7i/were_a_huge_fan_of_microsoft_flight_sim_2024_but/",
+    "https://github.com/Rolandjg/fableflight"
+  ],
+  "unknowns": [
+    "发帖没有给出提示词、每周提交记录或两位模型的具体会话分工日志。",
+    "存档快照较早，后来作者是否回复过 VR、浏览器运行或代码审查耗时，这次没有读到。",
+    "发帖当天的坠毁物理实现细节没有写在帖文里。",
+    "本次没有安装或试飞当前发行版。",
+    "仓库后来新增的直升机、事故重飞和进近训练，有多少是发帖之后才加入的，README 没有按日期拆开。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "anthropic-转发-kevin-ngo-用代码逐个细胞器搭出的三维细胞-dc83bb20",
+  "title": "Anthropic 转发 Kevin Ngo 用代码逐个细胞器搭出的三维细胞",
+  "dek": "Claude 官方帖只写了一句：一个完全用代码、一个细胞器一个细胞器搭起来的三维细胞模型，作者是 Kevin Ngo。",
+  "overview": "2026-11-10，@claudeai 发帖介绍 Fable 5.2 的早期实验。其中第一条是 Kevin Ngo 做的三维细胞：整个模型由代码建成，一次搭一个细胞器。帖子附带视频，预览里是一张被切开的细胞剖面。",
+  "background": "这条记录的是官方转发，不是制作日志。公开文字没有提示词、工具链或耗时。",
+  "what_was_built": "能核对的是官方把它描述成代码生成的三维细胞模型，并且按细胞器逐个搭建。视频里如何讲解、能否交互，帖子没有写。",
+  "tools_and_models": [
+    "帖子点名的 Claude Fable 5.2",
+    "作者 @kevin_t_ngo"
+  ],
+  "process_steps": [
+    "公开来源没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示词。官方只说明它是早期实验之一。",
+  "result": "帖子已公开，传播量很高。本次没有看完整视频。",
+  "limitations": "来源极薄。不能从这一句推断是否可交互、是否用于教学，或用了什么库。",
+  "how_to_try": "阅读 https://x.com/claudeai/status/2120174844822298730 。",
+  "who_its_for": "想核对官方转发过的这条细胞模型的人。",
+  "source_notes": "依据 Claude 官方帖原文和帖页预览。",
+  "sources": [
+    "https://x.com/claudeai/status/2120174844822298730"
+  ],
+  "unknowns": [
+    "Kevin Ngo 自己的原帖和提示词。",
+    "是否开源或可在线打开。",
+    "制作时长和工具。"
+  ],
+  "detail_level": "low"
+}

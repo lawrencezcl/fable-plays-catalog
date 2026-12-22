@@ -1,0 +1,37 @@
+{
+  "slug": "fable-5-2-is-insane-for-roblox-and-aaa-game-developers-c4dde66e",
+  "title": "Roblox 开发记录：Fable 5.2 做武器、服装、特效和地图，并对照用量",
+  "dek": "YorusDevs 发布约 9 分钟视频，展示 Claude Fable 5.2 为自己下一款尚未命名的 Roblox FPS 做出的武器、服装、特效和地图，并和概念图并排比较。",
+  "overview": "视频时长 561 秒，查阅时播放约 2.6 万。简介写还会谈到它相对 Opus 5.5、GPT 6 和 Gemini 的基准，以及它用了多少 token、占了作者每周额度的多少，并和 Opus 5.5 比较，最后讨论值不值得。",
+  "background": "作者同时给出自己如何用 Blender 配合 AI、如何绘制特效的完整流程视频，以及开源项目 photocraft。基准来源指向 Anthropic 的 Fable 5.2 发布页。",
+  "what_was_built": "面向一款尚未命名的 Roblox FPS 的资产演示：武器、服装、特效和地图。简介写效果是逐笔绘制的。",
+  "tools_and_models": "Claude Fable 5.2、Roblox、Blender。对照模型包括 Opus 5.5、GPT 6 和 Gemini。",
+  "process_steps": [
+    "介绍下一款尚未命名的 FPS。",
+    "转述 Anthropic 对 Fable 5.2 能力的说法。",
+    "展示武器。",
+    "展示服装。",
+    "展示特效。",
+    "展示地图。",
+    "核对 token 用量。",
+    "比较 Opus 5.5 和 Fable 5.2 的成本。",
+    "讨论 Fable 5.2 是否值得。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。武器和地图如何从概念图做到可用资产，需要看正片。",
+  "result": "公开页确认做了这些资产，并比较了用量。最终是否值得，简介没有写出结论。",
+  "limitations": "没有可玩地址。token 和费用数字在正片章节里，简介没有给出具体数值。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=lnAsAGTUVdI 。",
+  "who_its_for": "想看 Fable 5.2 在 Roblox 资产制作上如何使用，以及作者如何比较额度消耗的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节时间戳。",
+  "sources": [
+    "https://www.youtube.com/watch?v=lnAsAGTUVdI",
+    "https://www.anthropic.com/news/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "提示词",
+    "具体 token 和费用",
+    "作者的最终判断",
+    "游戏是否已发布"
+  ],
+  "detail_level": "source-read"
+}

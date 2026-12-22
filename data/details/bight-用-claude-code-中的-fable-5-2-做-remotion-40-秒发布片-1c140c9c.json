@@ -1,0 +1,39 @@
+{
+  "slug": "bight-用-claude-code-中的-fable-5-2-做-remotion-40-秒发布片-1c140c9c",
+  "title": "Bight：用 Claude Code 中的 Fable 5.2 做绳结落地页和 40 秒 Remotion 发布片",
+  "dek": "仓库把 Bight 写成一次动画工具实验：虚构绳结商店同时有可拖动打结的单文件落地页，以及用 Remotion 做的 40 秒发布视频。绳子、配乐和音效都由代码生成。",
+  "overview": "GitHub 仓库 sainathr19/bight 的说明写得很明确：这是测试项目，用来试验 Claude Fable 5.2 在 Claude Code 里的动画工具；Bight 是虚构商店，没有商品出售。项目分成两部分，并共用同一套绳子绘制代码。落地页上绳子会自己打成五个结，拖动滑条可以系上或解开。另一部分是 40 秒发布视频，成片放在 site/bight-launch.mp4。贡献者记录里同时出现作者与 Claude。",
+  "background": "README 把项目定位为动画实验，而不是真实电商。落地页页脚也写明，这个虚构商店是为了用 Claude Fable 5.2 试验动画工具而做。仓库公开日期对应目录记录为 2026-12-16。星标和复刻在查阅时都很少，但这不影响它作为可打开源码的价值。",
+  "what_was_built": "site/ 是不需要构建的单文件页面，使用 canvas 和 anime.js，绳子会打出五个结。video/ 用 Remotion 做 40 秒发布片。每个结被表示成一条曲线，加上每个交叉处绳子从上面过还是从下面过的列表；代码找出交叉点，再按正确顺序画出扭转的绳股，因此打结就是把曲线画得更长。音乐和绳索音效由 video/scripts/sound.py 生成，仓库写明没有使用音频采样。README 还提醒：这些结是真实结型，但图纸没有经过安全教学检验，涉及安全的结应向真人学习。",
+  "tools_and_models": [
+    "Claude Fable 5.2 in Claude Code",
+    "单文件 HTML、canvas、anime.js",
+    "Remotion",
+    "Python 脚本 sound.py（README 要求 numpy）"
+  ],
+  "process_steps": [
+    "仓库说明这是用 Claude Fable 5.2 in Claude Code 进行的动画工具实验，没有展开逐条提示词。",
+    "同一套绳子绘制逻辑同时服务落地页和 Remotion 成片。",
+    "落地页无需构建，直接打开 site/index.html；拖动滑条可系结或解结。",
+    "视频部分进入 video 目录后 npm install，用 npm run dev 在 Remotion Studio 预览，再用 npx remotion render Launch out/bight-launch.mp4 渲染。",
+    "若要重做配乐，在 video/ 下安装 numpy 并运行 python3 scripts/sound.py。",
+    "成片也可从落地页站点观看：https://bight-lime.vercel.app/bight-launch.mp4 。"
+  ],
+  "prompt_or_method_notes": "公开 README 没有给出生成该项目时使用的完整提示词，也没有写出迭代轮次。能核对的是成品结构、共用绘制代码，以及作者把 Claude 列为贡献者。",
+  "result": "可打开的结果包括 GitHub 仓库、Vercel 落地页，以及 40 秒 MP4。落地页文案把 Bight 写成两根绳子和五张卡片的虚构套装，并标明商店是假的。仓库说明 Remotion 有自己的许可，公司使用前应自行核对。",
+  "limitations": "这是测试项目和虚构品牌，不是真实商品片。README 没有给出耗时、费用或失败次数。本次重写打开了仓库和落地页文字，没有重新渲染视频，也没有逐帧检查成片。",
+  "how_to_try": "打开 https://github.com/sainathr19/bight 阅读 README；打开 https://bight-lime.vercel.app/ 拖动滑条；或直接观看 https://bight-lime.vercel.app/bight-launch.mp4 。",
+  "who_its_for": "想看 Fable 5.2 如何把同一套程序化动画同时做成网页和 Remotion 成片的人；以及需要可运行代码而不是只看演示视频的读者。",
+  "source_notes": "依据 GitHub README、仓库页和落地页公开文字。贡献者列表显示作者与 Claude。未下载完整仓库做本地构建。",
+  "sources": [
+    "https://github.com/sainathr19/bight",
+    "https://bight-lime.vercel.app/",
+    "https://bight-lime.vercel.app/bight-launch.mp4"
+  ],
+  "unknowns": [
+    "生成落地页和视频时使用的提示词未公开。",
+    "制作耗时和费用未写明。",
+    "五个结的具体名称在已读 README 摘要中未逐一列出。"
+  ],
+  "detail_level": "high"
+}

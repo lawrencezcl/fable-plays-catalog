@@ -1,0 +1,45 @@
+{
+  "slug": "claude-fable-5-2-just-changed-construction-forever-d63f4500",
+  "title": "施工图三件事：灯具全对上，水管和造价没有横扫，作者还写明演示单价是编的",
+  "dek": "James Preziosa 在约 90 分钟的一次运行里给 Fable 5.2 三件施工工作。灯具 425 个全数对上，但水管、房间边界和 5D 造价都有保留。",
+  "overview": "YouTube 视频 eBJ0wn9CjP8，作者 James Preziosa，目录日期 2026-11-10。简介说他用真实施工图测试 Anthropic 的新模型。一次大约 90 分钟的运行里给了三件事：跨多套图纸的工程量计算台、用 Blender 从二维平面做出房屋三维模型和漫游并带 IFC 与 5D 造价，以及重做他自己的施工仪表盘。它在一个项目上数对了 425 个灯具中的 425 个，对上了计划表里的每一扇窗和门，房间面积也比他测过的任何模型更接近。作者写这不是横扫：水管洁具在一套 harness 里的分数低于 Opus 5.5 单次调用；房间面积仍需要人来判断房间在哪里结束；5D 造价并不比 Opus 5.5 更好，而且演示里的单价是编出来的；这个模型跑起来也贵。",
+  "background": "简介提到 ContractorOS 上 Tim Fairley 和 Josh Turner 的基准，并带社区和咨询预约链接。章节覆盖计算台头条结果、计数和标注图、只凭图片量房间、门窗计划表、水管的 harness 对单次调用、在乱图上量墙、所有测过的模型并列、计算结论、二维到 Blender 三维、漫游、5D 造价落地、仪表盘重做、设计上做对了什么，以及值不值得这个价钱。",
+  "what_was_built": "一次测试里的三件施工相关产出：工程量计算、房屋三维漫游加 IFC/5D，以及重做后的仪表盘。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender",
+    "IFC",
+    "Opus 5.5（对照）"
+  ],
+  "process_steps": [
+    "作者准备多套真实图纸。",
+    "一次约 90 分钟的运行里完成计算台、三维房屋和仪表盘三件事。",
+    "再把计数、面积、门窗、水管和造价与自己测过的模型比较。",
+    "最后讨论值不值得这个成本。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示。它特别区分了单次调用和 harness 两种测法。",
+  "result": "可核对的作者结论是：灯具、门窗和部分面积表现出色，但水管、房间边界和造价没有全面胜出，演示单价也不是真实报价。",
+  "limitations": "没有转写视频。90 分钟是作者说法。对照模型名单和分数表在视频里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=eBJ0wn9CjP8 。提到的基准页：https://contractoros.build/benchmarks/ 。",
+  "who_its_for": "做施工估算或图纸理解、想看 Fable 在真实图纸上哪里强哪里不够的人。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介和章节。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=eBJ0wn9CjP8",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://contractoros.build/benchmarks/",
+      "role": "mentioned",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和 harness 细节。",
+    "费用金额。",
+    "面积误差的具体数字。",
+    "仪表盘重做的评价细节。"
+  ],
+  "detail_level": "high"
+}

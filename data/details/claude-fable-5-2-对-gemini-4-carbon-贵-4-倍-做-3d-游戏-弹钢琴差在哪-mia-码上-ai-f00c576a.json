@@ -1,0 +1,41 @@
+{
+  "slug": "claude-fable-5-2-对-gemini-4-carbon-贵-4-倍-做-3d-游戏-弹钢琴差在哪-mia-码上-ai-f00c576a",
+  "title": "同一周的两家旗舰：三道题对照 Fable 5.2 和 Gemini 4 Carbon",
+  "dek": "视频简介写同一个 3D 小镇的活，账单差了快十倍。章节把测试分成找照片里的动物、作曲并在网页钢琴上弹出来，以及从零做一个能玩的 3D 小镇。简介没有写出每一关的具体分数。",
+  "overview": "YouTube 视频标题是《Claude Fable 5.2 对 Gemini 4 Carbon：贵 4 倍，做 3D 游戏、弹钢琴差在哪｜Mia 码上 AI》。时长 628 秒，发布于 2026-11-12。两个 AI 做的 3D 送信小镇可以在 https://miaainow.com/lab/twilight-courier/ 试玩，简介提醒手机要横过来。",
+  "background": "章节先比较价格、谁能用和跑分，再进入三关，最后算总账。简介列出照片、Google 博文、模型卡和 Anthropic 发布文作为素材来源。本次没有观看成片。",
+  "what_was_built": "按章节，测试产出包括找动物的回答、一段作曲和网页钢琴演奏，以及两座可玩的 3D 送信小镇。简介没有描述小镇玩法。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Gemini 4 Carbon",
+    "网页钢琴",
+    "3D 送信小镇"
+  ],
+  "process_steps": [
+    "先比较两款模型的价格、可用范围和公开跑分。",
+    "第一关找出照片里的动物。",
+    "第二关作曲，并在网页钢琴上弹出来。",
+    "第三关从零做一个能玩的 3D 小镇。",
+    "最后核对账单，看贵的贵在哪里。"
+  ],
+  "prompt_or_method_notes": "简介没有公布三关提示。标题写贵 4 倍，简介写小镇账单差了快十倍。两句话针对的可能不是同一项费用，本文只并列记录，不自行换算。",
+  "result": "简介只提出问题：是否愿意为那份细致多付十倍。具体哪一关谁更好，要看成片。",
+  "limitations": "没有字幕。小镇试玩页本次没有单独打开。不能把标题里的倍数写成已经核对过的账单。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=bgHu2rZ9LpI 。试玩地址是 https://miaainow.com/lab/twilight-courier/ 。",
+  "who_its_for": "想先知道这期对照测了哪三道题、以及小镇在哪里试玩的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=bgHu2rZ9LpI",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三关的具体提示和得分。",
+    "两边的实际账单。",
+    "“贵 4 倍”和“差了快十倍”分别指哪一项。",
+    "小镇当前是否可玩。"
+  ],
+  "detail_level": "low"
+}

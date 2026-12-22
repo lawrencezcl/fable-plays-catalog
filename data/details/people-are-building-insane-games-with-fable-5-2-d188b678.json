@@ -1,0 +1,37 @@
+{
+  "slug": "people-are-building-insane-games-with-fable-5-2-d188b678",
+  "title": "上线当天的游戏汇编：简介列出费用、世界数量和对照测试",
+  "dek": "视频简介列出 Fable 5.2 上线当天人们做出的东西：一条提示做出的第一人称射击，8 小时、按 API 价格约 550 美元；一个战争机器风格关卡，估算账单 14,710 美元；一部短片渲染花费 5.75 美元；200 美元套餐上的 GTA 风格游戏；代理团队做出的 450 个世界；三次与 Opus 5.5 的同提示对照；以及它在被要求做吃豆人时做出了 Glimmer Grove。",
+  "overview": "YouTube 视频标题是《People Are Building INSANE Games With Fable 5.2!》，作者 ByteForward，时长 493 秒。简介明确写：费用、时间和提示都是创作者自己的数字。作者还写他没有玩这些游戏，也没有重跑这些提示。",
+  "background": "简介把早期访问作品单独说明：它们在正式发布前做成，有的 token 没有计费。船和 1v1 射击里的角色被写成 Tripo3D 模型，由 Fable 绑定骨骼并做动画。",
+  "what_was_built": "这是一条汇编。简介给出的作品链接包括 Felix Rieseberg 的射击游戏、Kevin Ngo 的船和 Gilt & Gutter、Matthew Berman 的战争机器风格关卡、Riley Brown 的 Blender 短片、Ethan Mollick 的传送门世界，以及若干同提示对照。作者声明这些画面属于原作者，只作评论展示。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "对照中的 Opus 5.5",
+    "简介提到的 Tripo3D"
+  ],
+  "process_steps": [
+    "作者收集上线当天的公开游戏和演示。",
+    "按章节讲费用、普通预算下的单提示作品、450 个世界和规则书，以及和 Opus 的对照。",
+    "最后一节讨论它不会直接克隆被点名的游戏。"
+  ],
+  "prompt_or_method_notes": "简介把 Pac-Man 基准里的 Glimmer Grove 运行列为来源之一。作者没有自己重做这些提示。",
+  "result": "简介留下作者的总判断入口，但具体评价要看成片。本文只记录简介已经写出的数字和出处声明。",
+  "limitations": "没有字幕。数字未经本视频作者复测。本次也没有逐条打开全部原帖。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=VsrDiA4y1j4 。若要核对某一件作品，应回到简介列出的原作者链接。",
+  "who_its_for": "想先知道这期汇编点了哪些公开游戏、以及作者是否亲自复测的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=VsrDiA4y1j4",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者对每一件作品的具体评价。",
+    "Glimmer Grove 那次运行的完整经过。",
+    "“不会克隆被点名游戏”在成片里如何展开。"
+  ],
+  "detail_level": "medium"
+}

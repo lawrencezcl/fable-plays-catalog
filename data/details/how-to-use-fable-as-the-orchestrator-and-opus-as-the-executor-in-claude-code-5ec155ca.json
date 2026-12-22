@@ -1,0 +1,44 @@
+{
+  "slug": "how-to-use-fable-as-the-orchestrator-and-opus-as-the-executor-in-claude-code-5ec155ca",
+  "title": "Flavio：让 Fable 5.2 当编排者，Opus 5.5 子代理去执行",
+  "dek": "Flavio Copes 在 2026-11-14 写：Fable 负责读任务、写计划和审阅，Opus 5.5 子代理负责改代码和跑测试。他在自己的 Mac 应用 Clip Joiner 上跑了一次真实任务。编排提示这一轮最贵也最慢。",
+  "overview": "文章《How to use Fable as the orchestrator and Opus as the executor in Claude Code》先说明动机：Fable 5.2 是 Claude Code 里能力最强的模型，但按 API 价格是 Opus 5.5 的两倍。于是他把思考留给 Fable，把执行交给更便宜的 Opus。做法是一个环境变量，加上提示末尾的一段话。",
+  "background": "作者把主会话里的 Fable 叫 orchestrator，把子代理里的 Opus 叫 executor。子代理有自己的上下文，读过的文件和测试输出不会进入主会话，只有最终报告会回来。文章列出子代理选用模型的顺序：启动时传入的模型、代理定义文件、环境变量 CLAUDE_CODE_SUBAGENT_MODEL、最后才是主会话模型。什么都不设时，子代理会落到主会话的 Fable，于是阅读和测试也按 Fable 价格计费。",
+  "what_was_built": "这是一篇方法文章，附带一次真实工程任务。任务来自 Clip Joiner：让引擎和命令行工具学会读取野外相机的 AVI 片段，并拼成一个 .mov。作者回到该功能提交之前的代码，测试已经写好，完成标准是 scripts/test.sh 通过并且应用能构建。",
+  "tools_and_models": [
+    "Claude Fable 5.2，主会话",
+    "Claude Opus 5.5，子代理",
+    "环境变量 CLAUDE_CODE_SUBAGENT_MODEL=claude-opus-5-5",
+    "可选的 CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1",
+    "Claude Code"
+  ],
+  "process_steps": [
+    "用 /model 选 Fable 5.2；作者提醒直接回车会把 Fable 变成之后每场的默认，只想用于当前会话时应按 s。",
+    "启动前设置 CLAUDE_CODE_SUBAGENT_MODEL 为 claude-opus-5-5。若要禁止主会话再改派其他模型，再加上 FORCE。",
+    "按平常方式写任务，并在末尾加上编排提示：Fable 负责计划和架构，把每项任务交给 Opus 5.5 子代理，跟进到完成，等待期间不要自己动手，审阅后再派下一项，只有需要作者决定时才停下来。",
+    "作者用 claude --model claude-fable-5-2 --permission-mode acceptEdits 启动，并预先允许测试和构建命令。",
+    "Fable 读了将近两分钟设计文档和测试，然后启动第一个子代理。它把工作分成四项：AVI 读取和缺失 API 骨架、拼成 .mov、扫描与命令行工具、文档和应用构建。",
+    "作者原本以为会同时开多个工人，但 Fable 选择一次只做一个，因为两个工人共用一个构建目录会互相打断测试。",
+    "运行中可用 /tasks 查看子代理当前模型。如果仍显示 Fable 5.2，说明环境变量没有生效。",
+    "计划实际启动了五个 Opus 工人。任务结束后 Fable 跑测试并写最终报告。作者自己又跑了一遍测试和构建，得到同样结果。"
+  ],
+  "prompt_or_method_notes": "文章逐句解释编排提示要防止的事：防止 Fable 自己写代码、防止一个巨大子代理包办、防止工人做到一半就报完成、防止 Fable 不耐烦地并行做同一件事、防止后一项建立在坏掉的前一项上、防止每一步都来问作者。",
+  "result": "作者把同一任务跑了三种设置，并按 API 标价加总。Fable 单独完成：10.73 美元、18 分 56 秒。Fable 计划、一个 Opus 工人写全部代码：14.00 美元、39 分 55 秒。编排提示：20.70 美元、55 分 17 秒，启动 5 个子代理。三种设置都通过 2472 项引擎检查，应用都能构建。编排这一轮里，Fable 自己的花费从 10.73 美元降到 4.19 美元，结束时上下文字数也大约减半；钱主要花在 Opus 上，其中 16.51 美元里有 6.42 美元是缓存回读。作者提醒每种设置只跑了一次，前两种还是无头模式，时间只能粗看。",
+  "limitations": "样本是一次任务。编排设置在 API 总价上更贵、更慢。作者认为它值得用的场合是：套餐里 Fable 额度先用完，或者你想把任务放下近一小时不管。订阅上的实际扣费不一定等于文中的 API 标价。",
+  "how_to_try": "阅读 https://flaviocopes.com/fable-orchestrator/ 。按文章先设置子代理模型，再在 Fable 主会话末尾加上那段编排提示。运行中用 /tasks 确认工人模型。",
+  "who_its_for": "已经在用 Claude Code、想把昂贵的 Fable 留在计划和审阅、把执行交给 Opus 的开发者。",
+  "source_notes": "依据 2026-12-21 读取的 Flavio 文章正文。高清截图拍的是该文章页。",
+  "sources": [
+    {
+      "url": "https://flaviocopes.com/fable-orchestrator/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "换一个更大或更碎的任务后，费用排序会不会改变。",
+    "五个工人各自的具体报告内容。",
+    "订阅额度下的实际扣费。"
+  ],
+  "detail_level": "high"
+}

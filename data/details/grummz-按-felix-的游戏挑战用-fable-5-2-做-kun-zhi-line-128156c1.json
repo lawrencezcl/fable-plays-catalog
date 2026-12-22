@@ -1,0 +1,36 @@
+{
+  "slug": "grummz-按-felix-的游戏挑战用-fable-5-2-做-kun-zhi-line-128156c1",
+  "title": "Grummz：按 Felix 的游戏挑战，用 Fable 5.2 做 Kun-Zhi-Line",
+  "dek": "作者称跟进 Felix Rieseberg 的游戏挑战，用 Fable 5.2 在 Kun-Zhi 引擎里做第一人称射击。他写用时 2.9 小时，分两阶段完成。",
+  "overview": "2026-11-10 的帖子附演示视频。作者称模型、纹理、声音和光照都由 Fable 生成，除一个明显彩蛋外没有库存素材。",
+  "background": "作者推广自己的 Kun-Zhi 引擎，并写引擎将开源，会员可在次年一月后期拿到 alpha。这些是产品预告，不是这次生成结果本身。",
+  "what_was_built": "名为 Kun-Zhi-Line 的小范围第一人称射击，目标是画面尽量接近 3A。作者回复说 Fable 在 Blender 里做模块化零件，并通过引擎自带的 Blender 桥接受指挥。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Kun-Zhi engine",
+    "Khorvis Blender 插件",
+    "Blender"
+  ],
+  "process_steps": [
+    "作者给出一条 FPS 提示。",
+    "先把 effort 设在 high，作者称它提前停了。",
+    "随后要求做得更像 3A、加上体积光，并把 effort 提到 Extra。",
+    "用 Khorvis 让 Fable 在 Blender 里做资产，作者称这提高了 token，但模型和纹理更好。"
+  ],
+  "prompt_or_method_notes": "作者公开的提示大意是：在 Kun-Zhi 引擎里做 FPS，名叫 Kun-Zhi-Line，画面尽量细、能跟上 3A，关卡要小，但其余部分要有照片级真实感。",
+  "result": "作者称做到可比较阶段时，token 比对照少 30%，完成时间不到原网页版的一半。他同时写 Felix 是一次做成，自己用了两阶段。另一条回复称，提示里没写敌人类型和界面，Fable 仍做出了与 Felix 版本同类的无人机和很像的 UI。",
+  "limitations": "30% 和一半时间是作者自己的比较，没有给出对照原始数字。没有公开费用或仓库。",
+  "how_to_try": "阅读 https://x.com/Grummz/status/2120255060957659498 。引擎介绍页是 http://KunZhiEngine.com 。",
+  "who_its_for": "想看同一类游戏挑战放到现成引擎里会怎样改提示和阶段的人。",
+  "source_notes": "依据原帖和作者回复。未试玩游戏。",
+  "sources": [
+    "https://x.com/Grummz/status/2120255060957659498",
+    "http://KunZhiEngine.com"
+  ],
+  "unknowns": [
+    "2.9 小时对应的费用。",
+    "彩蛋用了哪份现成素材。",
+    "游戏能否公开下载。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "一条提示让-fable-5-2-写出-datasette-的-maplibre-地图插件-42877392",
+  "title": "一条提示让 Fable 5.2 写出 Datasette 的 MapLibre 地图插件",
+  "dek": "Simon Willison 发布 datasette-maplibre 0.1a0，用 MapLibre GL 和 OpenFreeMap 在 Datasette 里看地理数据。他写这个插件大部分由一条给 Fable 5.2 的提示做成。",
+  "overview": "Simon Willison 在 2026 年 11 月 15 日发文，发布 datasette-maplibre 0.1a0。文章说，这是隔了相当一段时间后出现的新 Datasette 地理插件，结合 MapLibre GL 和由 Zsolt Ero 运营的免费矢量地图服务 OpenFreeMap。作者写，插件大部分是用一条给 Claude Fable 5.2 的提示做出来的。提示要求先查看 datasette-cluster-map 和 datasette-leaflet-geojson，再看本地的 openfreemap 示例页，然后做一个使用 MapLibre GL 和 OpenFreeMap、并合并前两个插件能力的新插件，同时主动想还有哪些有用功能。",
+  "background": "作者把这记成一次带提示思路的独立开发。文章还建议支持 OpenFreeMap 的维护者。页面同时提供 GitHub 发布页和 Datasette Lite 演示入口。",
+  "what_was_built": "结果是一个可安装的 Datasette 插件。作者最喜欢的新想法是：先显示 GeoJSON 形状的 SVG 预览，等它们滚进视野后再加载 WebGL 预览。他还让 Claude 做一个能在最新 Datasette Lite 里运行的完整演示，通过 Pyodide 和 WebAssembly 在浏览器里加载插件和演示数据库。另一页演示把 GeoJSON 形状和经纬度点画在同一张地图上。",
+  "tools_and_models": "文章点名 Claude Fable 5.2、Datasette、MapLibre GL、OpenFreeMap、Datasette Lite、Pyodide 和 WebAssembly。参考对象是两个已有插件和一个本地示例 HTML。",
+  "process_steps": [
+    "让模型先阅读两个已有地理插件和本地 OpenFreeMap 示例。",
+    "要求它新建一个结合两者能力的 Datasette 插件。",
+    "允许它主动增加其他有用功能。",
+    "再让模型做一个可在 Datasette Lite 中打开的演示。",
+    "发布 0.1a0，并给出浏览器演示链接。"
+  ],
+  "prompt_or_method_notes": "文章公开了这条提示的完整意图：先看旧插件和本地示例，再合并能力，并鼓励跳出原有功能。作者特别把「要有创造性」和后来出现的 SVG 预览、按需加载 WebGL 联系起来。文章写的是「大部分」由这一条提示完成，没有说后续完全没有人工修改。",
+  "result": "公开结果是 0.1a0 插件、GitHub 发布页，以及可在 Datasette Lite 打开的演示。作者给出了自己喜欢的交互设计，没有给出开发耗时或 token 数。",
+  "limitations": "文章是发布短记，没有写后续修了哪些问题，也没有列出插件的全部功能。版本号带 a0，说明作者按预发布来发。本次读了发布说明和演示链接，没有逐项点开地图图层。",
+  "how_to_try": "阅读 https://simonwillison.net/2026/Nov/15/datasette-maplibre/ 。发布页在 https://github.com/datasette/datasette-maplibre/releases/tag/0.1a0 。文章里的 Datasette Lite 链接可直接加载插件和演示库。",
+  "who_its_for": "适合想看一条带参考材料的提示如何变成可安装插件的开发者，也适合需要在 Datasette 里看地理数据的人。",
+  "source_notes": "主来源是 Simon Willison 的发布短记。详稿转述了提示意图、作者点名的功能和演示方式。",
+  "sources": [
+    "https://simonwillison.net/2026/Nov/15/datasette-maplibre/",
+    "https://github.com/datasette/datasette-maplibre/releases/tag/0.1a0"
+  ],
+  "unknowns": [
+    "这一条提示之后作者还改了哪些代码。",
+    "开发耗时和费用没有写出。",
+    "插件全部功能清单要以仓库文档为准，短记没有列全。",
+    "本次没有在 Datasette Lite 里完整操作演示。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "claude-fable-5-2-changed-motion-graphics-forever-b5e3108a",
+  "title": "Dan Kieft：称 Fable 5.2 改变了动态图形的做法",
+  "dek": "作者在约 11 分 31 秒的视频里介绍用 Claude Fable 5.2 做动态图形，并公开提示词页面。简介没有写出可逐步复述的完整工作流。",
+  "overview": "Dan Kieft 在 2026-12-09 发布视频，标题和简介都把动态图形成果归到 Claude Fable 5.2。简介说可以把想法和素材用提示交给模型，由它协助做出定制动态图形。作者同时给出自己使用的 Higgsfield MCP 入口，以及提示词站点。",
+  "background": "这条视频属于发布后一批动态图形演示。公开页没有章节列表，也没有写出成片时长、费用或软件版本。",
+  "what_was_built": "按简介，作者展示的是用提示和素材做出的定制动态图形。具体有几条成片、用了哪些素材，文字页没有列清。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "作者提到的 Higgsfield MCP",
+    "提示词页面 https://claude-fable-motion-graphics.vercel.app/"
+  ],
+  "process_steps": [
+    "简介描述的做法是：把想法和已有素材通过提示交给 Claude Fable 5.2。",
+    "模型协助生成定制动态图形。",
+    "作者把提示词放在单独页面，并引导观众加入社区。"
+  ],
+  "prompt_or_method_notes": "公开简介没有贴出完整提示，只给出提示词站点。本次没有把该站点的全部提示抄录进来。",
+  "result": "作者把这条视频当作能力展示。页面没有给出可核对的成本或对照实验。",
+  "limitations": "没有章节，没有字幕，没有费用。标题是作者判断，不是独立评测。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=WpoKiroLMj8 。提示词见 https://claude-fable-motion-graphics.vercel.app/ 。",
+  "who_its_for": "想了解作者如何用 Fable 5.2 做动态图形、并愿意自己打开提示词页的创作者。",
+  "source_notes": "依据 YouTube 标题和简介。未获取字幕，未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=WpoKiroLMj8",
+    "https://claude-fable-motion-graphics.vercel.app/"
+  ],
+  "unknowns": [
+    "具体做了几条成片、各用什么软件渲染。",
+    "耗时和费用。",
+    "提示词站点上的全文本次没有逐条核对。"
+  ],
+  "detail_level": "low"
+}

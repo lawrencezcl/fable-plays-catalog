@@ -1,0 +1,40 @@
+{
+  "slug": "matthew-berman-展示用-fable-5-2-做的战争机器风格克隆等作品-29a993f9",
+  "title": "Matthew Berman：早期测试后的长评，并附战争机器风格克隆",
+  "dek": "作者说他早期测试烧掉超过一千亿 token，并认为这是他用过最好的模型。帖子列出自主性、找 bug、三维、速度、完整度和额度成本，同时表示日常仍可能更常用 Opus 5.5。",
+  "overview": "Matthew Berman 在 2026 年 11 月 9 日发帖，附演示视频，抓取时约 14.9 万次浏览。他写自己早期测试烧掉超过 1000 亿 token，并称这是他用过最好的模型。帖子分条：它是迄今最自主的模型，任务方向很少时，它做的假设一百次里有九十九次正是他会做的；它很会找 bug，他让它检查自己全部代码库，找到了其他模型没找到的问题；它是他用过最能做三维生成的模型，很会控制 Unreal Engine 和 Blender，并附上 Gears of War 克隆；它非常快，他并没有开 fast mode，快主要是因为少走弯路；Ultracode 做大型审查很快，他给过大规模代码库审查，10 到 20 分钟做完并找出各类问题，但他大概不会常用，因为会很快烧掉订阅额度；完整度继续让他意外，克隆 Excel 做到功能对齐，克隆战争机器风格游戏，在 Unreal 里做东京复制，他很少需要再发跟进提示。最后他问会不会用它取代 Opus 5.5：他大概仍更常用 Opus，因为几乎可以 24/7 跑、很少额度见底；最难的工作，他会切到 Fable 5.2 做规划。",
+  "background": "这些是个人早期测试，不是对照基准。「99 times out of 100」是作者修辞。",
+  "what_was_built": "一支带多件作品的个人评测。附图演示是战争机器风格克隆。帖子还提到 Excel 克隆和 Unreal 里的东京复制。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "对照中提到的 Opus 5.5",
+    "Unreal Engine",
+    "Blender",
+    "Ultracode"
+  ],
+  "process_steps": [
+    "大量早期使用。",
+    "把观察写成条目。",
+    "附上三维克隆演示。",
+    "说明日常仍可能因额度选择 Opus，难事先用 Fable 做规划。"
+  ],
+  "prompt_or_method_notes": "帖子没有提示全文，也没有仓库。",
+  "result": "公开结果是长评和演示视频。",
+  "limitations": "没有仓库、费用明细或独立复现。",
+  "how_to_try": "https://x.com/MatthewBerman/status/2119871207206158459",
+  "who_its_for": "想看重度用户如何在能力和额度之间取舍的人。",
+  "source_notes": "依据 2026-12-21 打开的 X 帖。高清截图拍的是该帖。",
+  "sources": [
+    {
+      "url": "https://x.com/MatthewBerman/status/2119871207206158459",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "各克隆作品是否公开可玩。",
+    "一千亿 token 的统计口径。",
+    "东京复制和 Excel 克隆的完成度细节。"
+  ],
+  "detail_level": "medium"
+}

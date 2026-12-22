@@ -1,0 +1,40 @@
+{
+  "slug": "claude-fable-5-2-makes-insane-motion-graphics-full-workflow-6f6ac17b",
+  "title": "Higgsfield：用 Claude Code、Fable 5.2 和 Higgsfield MCP 做四条动态图形",
+  "dek": "官方频道用约 12 分钟展示从零做动态图形的流程：2D 讲解、播客 Reel、3D 产品广告和品牌发布片，并在章节里标出早期成片、修改和四条视频的时间与费用。",
+  "overview": "Higgsfield AI 在 2026-11-30 发布视频，说明如何用 Claude Code、Fable 5.2 和 Higgsfield MCP 从零做动态图形。简介写四条视频在 12 小时内完成，并展示早期剪辑、修改，以及每条的时间和金钱成本。作者把全部提示和免费文件放到博客页，并提供 MCP 试用入口。",
+  "background": "章节从“12 小时做四条动态图形视频”开始，依次讲 2D 讲解、加入 Higgsfield MCP 后用 Soul 2.0 做角色、有无 MCP 的对照、2D 讲解成本、从原始录音做播客 Reel、第一版为何失败、先定机位再上文字、4K 成片和 Reel 成本，然后是代码做的 3D 产品广告、30 秒初剪和意见、最终广告、智能眼镜加餐、品牌发布片、先做设计帧再做成片、在 Claude Code 里改一个词，最后汇总四条视频的时间和费用，并说明从哪里开始。",
+  "what_was_built": "四条成片：代码做的 2D 讲解、播客竖屏短视频、代码做的 3D 产品广告，以及品牌发布视频。简介还提到发布片的 SVG 设计帧，以及智能眼镜加餐里的 3D 模型。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2",
+    "Higgsfield MCP",
+    "Soul 2.0（章节写用于角色）"
+  ],
+  "process_steps": [
+    "先做一条用代码完成的 2D 讲解。",
+    "接入 Higgsfield MCP，用 Soul 2.0 加入角色，并对照有无 MCP 的差别。",
+    "公布这条 2D 讲解的成本。",
+    "用一段原始录音做播客 Reel；第一版失败后，改成先定机位再加文字，最后出 4K 成片并公布成本。",
+    "用代码做 3D 产品广告，先看 30 秒初剪和修改意见，再看最终广告。",
+    "加餐展示 3D 智能眼镜。",
+    "做品牌发布片：先出设计帧，再做成片，并在 Claude Code 里修正一个词。",
+    "最后汇总四条视频的时间和费用。"
+  ],
+  "prompt_or_method_notes": "简介让观众到博客页领取每条提示，并把提示当模板改成自己的产品。公开简介没有贴出完整提示词，也没有在文字里写出四条各自的美元数字。",
+  "result": "作者声称四条视频在 12 小时内完成，并在视频里展示成本和修改过程。具体每条花费多少，需要看视频或博客，简介只给出章节位置。",
+  "limitations": "没有字幕。简介中的 12 小时来自作者，未独立计时。本次没有打开博客页逐条核对提示和账单。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=aI3GJhX8rQs 。提示和文件见 https://higgsfield.ai/s/claude-motion-fable-5-2-higgsfieldai-KVdEEx 。",
+  "who_its_for": "想按公开章节了解 Fable 5.2 加 Higgsfield MCP 做动态图形流程的创作者。",
+  "source_notes": "依据 YouTube 简介和章节。未获取字幕，未观看完整视频。",
+  "sources": [
+    "https://www.youtube.com/watch?v=aI3GJhX8rQs",
+    "https://higgsfield.ai/s/claude-motion-fable-5-2-higgsfieldai-KVdEEx"
+  ],
+  "unknowns": [
+    "四条视频各自的具体费用和耗时数字。",
+    "完整提示词正文。",
+    "使用的 effort 档位。"
+  ],
+  "detail_level": "medium"
+}

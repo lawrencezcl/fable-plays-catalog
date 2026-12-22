@@ -1,0 +1,34 @@
+{
+  "slug": "kevin-ngo-再次发布带音效与概念图的浏览器游戏-demo-57e651c4",
+  "title": "Kevin Ngo 再次发布带音效与概念图的浏览器游戏 demo",
+  "dek": "fal 的 creative engineer Kevin Ngo 称 Fable 5.2 做出可在浏览器玩的游戏 demo，音效和概念图在 fal 上生成。",
+  "overview": "2026-11-18，Kevin Ngo 在 X 发布一段约 55 秒、最高 3840×2160 的视频，并写明 Fable 5.2 做出这个游戏 demo。他同时写明音效和概念图走 fal：ElevenLabs SFX 与 GPT Image 2.6。",
+  "background": "作者简介是 creative engineer @fal。这是他再次公开浏览器游戏 demo，正文比玩法说明更短。",
+  "what_was_built": "一个可在浏览器玩的游戏 demo。作者随后回复给出试玩页 Dawnlings：左右倾斜世界来控制生物，向上键把它们合成一只更大的生物，向下键拆开。他说灵感来自 LocoRoco。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "fal",
+    "ElevenLabs SFX",
+    "GPT Image 2.6"
+  ],
+  "process_steps": [
+    "作者用 Fable 5.2 做出可玩的浏览器 demo。",
+    "音效和概念图在 fal 上用其他模型生成。",
+    "发布演示视频，并在回复里给出 itch 试玩地址和操作说明。"
+  ],
+  "prompt_or_method_notes": "主帖没有贴提示词，也没有写耗时或费用。玩法说明出现在作者自己的回复里。",
+  "result": "公开帖把游戏本体和外部素材生成拆开写。回复给出 Dawnlings 的倾斜、合成与拆分操作。",
+  "limitations": "主帖几乎没有玩法细节。本次没有完整试玩，也没有核对 itch 页上的引擎说明。",
+  "how_to_try": "阅读 https://x.com/kevin_t_ngo/status/2122969346935017497 ，作者回复中的试玩地址是 kengoworks.itch.io/dawnlings。",
+  "who_its_for": "想看游戏代码生成和 fal 素材生成如何拆开的人。",
+  "source_notes": "依据原帖、作者回复和 fxtwitter 视频元数据。未完整试玩。",
+  "sources": [
+    "https://x.com/kevin_t_ngo/status/2122969346935017497"
+  ],
+  "unknowns": [
+    "提示词、耗时和费用。",
+    "Fable 5.2 具体写了哪些代码。",
+    "概念图最终如何进入游戏。"
+  ],
+  "detail_level": "medium"
+}

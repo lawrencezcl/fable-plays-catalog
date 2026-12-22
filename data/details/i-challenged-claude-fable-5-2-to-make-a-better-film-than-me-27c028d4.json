@@ -1,0 +1,33 @@
+{
+  "slug": "i-challenged-claude-fable-5-2-to-make-a-better-film-than-me-27c028d4",
+  "title": "Joseph Martin 让 Fable 5.2 重做自己的第一部短片",
+  "dek": "作者给 Claude 与自己当初相同的起点，让它用 Higgsfield MCP 完成镜头生成和剪辑，再和自己用真摄影机拍的《The Life of Ludwig》对照，并比较时间与成本。",
+  "overview": "视频《I Challenged Claude Fable 5.2 to Make a Better Film Than Me》由 Joseph Martin 发布。简介问：Claude Fable 5.2 和 Higgsfield MCP 能否把他的第一部短片做得比他用真摄影机时更好。作者写自己把《The Life of Ludwig》背后的同一个起点交给 Claude，并让它从生成镜头到剪辑都自己处理。他会展示实验设置，播放两部片子，再比较拍法、时间和成本，请观众自己决定更想看哪一部。抓取时片长 884 秒，约 1.48 万次观看，发布日期为 2026-11-16。",
+  "background": "章节从挑战说明、设置 Higgsfield MCP、把相同起点交给 Claude，讲到 Claude 开始做片、原片、Claude 的片子、对照，以及时间和成本拆解。简介开头有 Higgsfield 促销链接，置顶评论也是同一促销。",
+  "what_was_built": "公开材料展示两部短片：作者用真摄影机完成的原片，以及 Claude 根据同一起点生成并剪辑的版本。简介没有写出两部片子的时长、镜头数或作者最终更喜欢哪一部。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Higgsfield MCP 和真摄影机。没有写明是否同时使用其他剪辑软件，也没有写出 Higgsfield 里具体用了哪些生成模型。",
+  "process_steps": [
+    "说明这次对照：让模型重做作者的第一部短片。",
+    "设置 Higgsfield MCP。",
+    "把《The Life of Ludwig》的同一起点交给 Claude。",
+    "让 Claude 从生成镜头做到剪辑。",
+    "播放原片和 Claude 的片子。",
+    "比较拍法、时间和成本。"
+  ],
+  "prompt_or_method_notes": "作者把公平条件写成同一个起点，并让模型负责生成和剪辑。完整提示词、风格参考图和费用数字没有出现在简介文字里。评论里有人追问色彩参考，这不能当作作者已经公开的设置。",
+  "result": "公开结果是一部对照视频。简介把胜负交给观众判断，没有在文字里宣布谁更好，也没有写出时间与成本的具体数字。",
+  "limitations": "没有观看视频，就不能核对两部片子的完成度和简介未写出的费用表。字幕抓取为 0 字。促销链接说明这期视频带有工具推广。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=GexI4PoNvp4 ，按时间戳看设置、两部片子和成本段。公开简介没有提供可下载的工程文件。",
+  "who_its_for": "适合想看同一故事起点下，真人拍摄和模型生成短片会有什么差别的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿依据简介和章节，没有根据标题补写胜负。",
+  "sources": [
+    "https://www.youtube.com/watch?v=GexI4PoNvp4"
+  ],
+  "unknowns": [
+    "完整提示词和风格参考没有公开在简介里。",
+    "两部片子的具体耗时和费用数字要看视频。",
+    "作者自己更喜欢哪一部，简介没有写明。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "anthropic-工程师用较早版本-fable-5-2-把关键生产服务从-python-迁到-rust-91e36df0",
+  "title": "Anthropic：较早版本的 Fable 5.2 代理把关键生产服务从 Python 迁到 Rust",
+  "dek": "发布页只用一段话写这件事：迁移后的服务更有效、更可靠，启动大约快 26 倍。",
+  "overview": "Anthropic 在 2026-11-09 的发布页编程部分写道，一支运行较早版本 Fable 5.2 的代理团队，把一项关键生产服务从 Python 迁移到 Rust。页面没有给出服务名称、代码仓库或迁移前后的测量方法。",
+  "background": "同一段还写，Anthropic 核心代码库里超过 90% 已合并的改动现在由 Claude 在人的指导下写成，并说他们用 Fable 5.2 在几分钟内修过顽固缺陷、优化过各项服务。",
+  "what_was_built": "能核对的只有迁移结果的官方描述：服务仍在生产中使用，并且更有效、更可靠、启动更快。没有公开迁移后的接口或性能表。",
+  "tools_and_models": [
+    "较早版本的 Claude Fable 5.2",
+    "一组代理",
+    "从 Python 到 Rust 的生产服务迁移"
+  ],
+  "process_steps": [
+    "公开来源没有写出迁移步骤。",
+    "发布页只说明这是代理团队完成的生产迁移。"
+  ],
+  "prompt_or_method_notes": "没有提示词、工期或人工审查方式。",
+  "result": "官方称服务启动大约快 26 倍，并且更有效、更可靠。",
+  "limitations": "这是厂商自己的一句话描述。26 倍没有附测量环境。也不能把「较早版本」直接等同于公开发布后的 Fable 5.2。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 编程一节。",
+  "who_its_for": "想核对官方如何描述这次生产迁移的人。",
+  "source_notes": "依据 Anthropic 发布页原文。",
+  "sources": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "被迁移的服务是什么。",
+    "较早版本具体指哪一次内部构建。",
+    "26 倍启动速度如何测量。",
+    "迁移用了多久、多少人审查。"
+  ],
+  "detail_level": "low"
+}

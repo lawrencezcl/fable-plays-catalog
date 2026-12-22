@@ -1,0 +1,35 @@
+{
+  "slug": "simon-willison-用-fable-5-2-做出-datasette-图表插件原型并做成正式插件-481dd6f9",
+  "title": "Simon Willison 用 Fable 5.2 做出 Datasette 图表原型，随后发布 datasette-charts",
+  "dek": "作者想做 Datasette 图表已经一年多，周日让 Fable 5.2 先做原型。原型顺利到他把它做成正式插件，可对任意表或 SQL 查询出图。",
+  "overview": "Simon Willison 在 2026-11-23 发布 datasette-charts 0.1a0。博文第一段就写：他思考这个问题超过一年，那个周日终于打开 Claude Fable 5.2 做初始原型，原型进展顺利，于是变成完整插件。插件可对 Datasette 中任意表或任意 SQL 查询工作。",
+  "background": "作者长期维护 Datasette。他提到更早的图表插件如 datasette-vega 通常只为当前页结果出图，一般最多约 100 行。新插件要解决的是让 Datasette 在用户少做指导的情况下帮助可视化。",
+  "what_was_built": "插件内置多种图表类型，使用打包进来的 D3、Observable Plot 和 topojson-client。每种图有一组启发式，用来判断它是否匹配当前这批行。页面上方的建议缩略图是真实数据可视化，选中后打开完整图表和修改工具，也可以从零手动建图。图表状态写在 URL 的 #fragment 里，便于收藏或分享。最重要的能力是图表考虑全部行：插件把每张图编译成 SQL，用 GROUP BY、时间分桶和窗口函数在整个结果集上聚合，可能涉及数百万行；每次查询最多返回 5000 行供显示。对更大的表，插件用抽样来建议图表，而不评估全部结果。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Datasette",
+    "Datasette Lite 试用入口",
+    "D3、Observable Plot、topojson-client"
+  ],
+  "process_steps": [
+    "作者先让 Fable 5.2 做初始原型。",
+    "原型效果足够好，于是整理成正式插件并发布 0.1a0。",
+    "把试用入口放到浏览器版 Datasette Lite。",
+    "博文展示插件如何建议图表、如何改图，以及如何把状态保存在 URL 中。"
+  ],
+  "prompt_or_method_notes": "博文没有给出当时使用的完整提示词，也没有写出原型花了多久。能核对的是：原型由 Fable 5.2 做出，随后被产品化。",
+  "result": "作者对这个初始版本表示满意，同时明确它仍是 alpha。他认为这是目前最接近“Datasette 在用户少指挥的情况下帮忙可视化”的一次。",
+  "limitations": "博文没有给出完整成本、失败尝试或提示词。alpha 意味着接口和图表类型以后仍可能变。本次没有在本地安装插件实测。",
+  "how_to_try": "阅读 https://simonwillison.net/2026/Nov/23/datasette-charts/ ，并按文中的 Datasette Lite 入口试用。",
+  "who_its_for": "使用 Datasette 的人，以及想看 Fable 5.2 原型如何变成可发布插件的开发者。",
+  "source_notes": "依据 Simon Willison 2026-11-23 博文。未粘贴长段原文。",
+  "sources": [
+    "https://simonwillison.net/2026/Nov/23/datasette-charts/"
+  ],
+  "unknowns": [
+    "原型提示词。",
+    "制作耗时和费用。",
+    "从原型到 0.1a0 之间作者手工改了多少。"
+  ],
+  "detail_level": "high"
+}

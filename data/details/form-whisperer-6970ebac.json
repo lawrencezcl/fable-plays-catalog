@@ -1,0 +1,48 @@
+{
+  "slug": "form-whisperer-6970ebac",
+  "title": "Form Whisperer：用希伯来语对话填纸质表格",
+  "dek": "上传 PDF 或手机照片后，系统用日常希伯来语逐项询问，再把答案写回原表。仓库写明这是 2026 年 11 月 23 日特拉维夫 Fable 5.2 Build Day 的无障碍作品。",
+  "overview": "GitHub 仓库 lironsher/form-whisperer 的简介是：用平常的希伯来语说话，就能填写任何纸质表格；作品完成于 Fable 5.2 Build Day Tel Aviv，主题是无障碍。README 说明：上传任意纸质表格的 PDF 或手机照片，再用希伯来语对话填写。活动信息写 Build Day 日期为 2026 年 11 月 23 日，赛道为 Productive。作者认为表格对老年人、新移民、低视力或认知障碍者是一堵墙，所以要把填表变成谈话。运行时，Claude Fable 5.2 会看表格图像，找出所有该写的位置并阅读小字；先说明表格用途和要准备什么，再一次只问一个简单问题，能选择的地方给出大按钮。回答可以打字、点选或口述，问题可以朗读，也可放慢。一句口语可以填十几个格子，不适用的部分会跳过。若用户不记得邮编，系统会按地址去查。最后根据表格自己的说明告诉用户要签字什么、附什么、交给谁，然后打印填好的原表。",
+  "background": "这是活动作品，也是可本地运行的辅助工具。README 另外提供 Claude Code skill：安装后把表格交给 Claude，在纯对话里完成阅读、访谈，并给出每格该写什么、可能享有什么、下一步做什么；skill 本身不跑代码。若要把答案写回原表，需要运行下面的应用。skill 后来被拆到单独仓库 form-whisperer-skill。提交记录显示 12 月 1 日有与 Fable 5.2 共同署名的说明更新。",
+  "what_was_built": "一个本地 Node 应用和一页无构建前端。server.mjs 对每一页调用一次 Claude 定位字段，使用结构化输出，并从画在图像上的尺规网格读取坐标；每一轮对话再调用一次，并带有靠网页搜索支撑的 find_zip_code 工具。index.html 负责 PDF 渲染、聊天、语音输入输出，以及把字叠回表格。对话提示在 server.mjs 的 chatSystem。DEMO.md 提供两分钟演示脚本。示例可用以色列税表 101。",
+  "tools_and_models": [
+    "Claude Fable 5.2（活动与运行时读表）",
+    "Node.js 本地服务",
+    "ANTHROPIC_API_KEY",
+    "浏览器页面、语音输入输出",
+    "可选的 Claude Code skill"
+  ],
+  "process_steps": [
+    "在 Fable 5.2 Build Day 上按无障碍主题做出该工具。仓库没有逐步写出当天的开发日志。",
+    "本地运行：npm install，把 API key 写入 .env，再启动 server.mjs，打开 localhost:3101。",
+    "放入表格，或用 ?sample 打开示例税表。新表格的第一次分析需要两到三分钟，之后会缓存。",
+    "系统读表、解释、逐项提问，把答案写回原表，并提示签字、附件和下一步。",
+    "若只需要对话协助而不写回原表，可安装单独的 skill 仓库。"
+  ],
+  "prompt_or_method_notes": "README 写明运行时由 Claude Fable 5.2 看图找字段，但没有单独写“全部代码也由该模型在活动当天写成”。提交里出现 Co-Authored-By: Claude Fable 5.2，只能说明至少部分后续修改与该模型有关。对话提示文件路径已给出，本条不粘贴提示全文。",
+  "result": "公开结果是可本地运行的填表助手和一份说明完整的 README。没有公开托管地址。签名仍需手写，作者写这是有意为之。",
+  "limitations": "很小或模糊的照片会降低定位精度。示例表格是公开的以色列政府表格，演示中的个人数据都是编造的。需要自备 API key。本次没有实际跑通填表。",
+  "how_to_try": "打开 https://github.com/lironsher/form-whisperer ，按 README 在本地启动。不要把真实证件或税表上传到不受控环境。skill 安装命令和独立仓库地址也写在 README 里。",
+  "who_its_for": "关心无障碍填表、多模态读表和活动原型如何落地的开发者与公共服务设计者。",
+  "source_notes": "依据 2026-12-21 打开的仓库简介、README 和部分提交说明。高清截图拍的是该 GitHub 仓库页。",
+  "sources": [
+    {
+      "url": "https://github.com/lironsher/form-whisperer",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/lironsher/form-whisperer-skill",
+      "role": "companion-skill-repo",
+      "accessed": "2026-12-21",
+      "note": "README 指向的 skill 仓库。本次没有单独打开其全文。"
+    }
+  ],
+  "unknowns": [
+    "Build Day 当天的提示词、耗时和是否多人协作。",
+    "代码有多少由 Fable 5.2 写成，有多少由作者手写。",
+    "希伯来语以外的表格和语言效果。",
+    "邮编查询依赖哪些外部搜索，失败时如何处理。"
+  ],
+  "detail_level": "high"
+}

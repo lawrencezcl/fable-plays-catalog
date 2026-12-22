@@ -1,0 +1,33 @@
+{
+  "slug": "boring-game-sf-bay-area-transit-2d469c10",
+  "title": "Boring Game：用大约 700 美元接口费用做成可在浏览器里玩的湾区交通游戏",
+  "dek": "仓库 README 写：这是浏览器里的体素旧金山湾区，玩家规划线路、挖隧道、建车站、处理审批。游戏由 Claude Fable 5.2 做成，接口标价大约 700 美元，15 条提示，大约 15 小时，跨 3 天。Hacker News 上的 Show HN 当时是 1 分，页面没有评论。",
+  "overview": "可玩地址由 README 给出。本地开发需要 Node 26 以上和 pnpm 11。世界数据已经提交在仓库里，运行时不必先重建。",
+  "background": "README 把任务流程写成：选任务、读简报、规划、审批、建造、开通。每条线路的目标是成本和时间控制在波兰对照的两倍以内。",
+  "what_was_built": "标题画面覆盖整个湾区。任务包括 the-portal、googleplex-spur、dumbarton-to-meta、siliconBranch 和 sandbox。进度自动存到 IndexedDB。",
+  "tools_and_models": "作者栏写成 Claude Fable 5.2 in Claude Code，由一个人指挥。代码是 TypeScript。",
+  "process_steps": [
+    "README 称一个人用 15 条提示指挥 Fable 5.2，多数提示是口述的。",
+    "工作大约 15 小时，跨 3 天。",
+    "统计写大约 3500 次模型请求和 5300 次工具调用。",
+    "代码约 45000 行 TypeScript，测试约 21000 行。",
+    "游戏发布到 GitHub Pages，标题画面和制作人员页展示同一组数字。"
+  ],
+  "prompt_or_method_notes": "README 没有贴 15 条提示。数字称来自 2026 年 11 月 11 日的 Claude Code 会话记录，推导写在 packages/ui/src/about.ts。",
+  "result": "公开结果是可玩的浏览器游戏和带统计的仓库。测试写 757 个单元测试和 54 个端到端测试。token 写成写出 690 万、缓存读取 8.48 亿、缓存写入 2500 万。",
+  "limitations": "费用是接口标价，不一定等于订阅内实际支出。本次没有实际游玩。",
+  "how_to_try": "打开 https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/ ，源码见 https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game ，讨论见 https://news.ycombinator.com/item?id=50455321 。",
+  "who_its_for": "适合想看一次有账单和测试数字的浏览器游戏项目如何被记录的人。",
+  "source_notes": "事实来自重新打开的 README 和 Hacker News 页面。",
+  "sources": [
+    "https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game",
+    "https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/",
+    "https://news.ycombinator.com/item?id=50455321"
+  ],
+  "unknowns": [
+    "15 条提示的原文没有贴在 README 里。",
+    "本次没有实际游玩各个任务。",
+    "Hacker News 页面当时没有评论可核对。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "fable-5-2-纯靠代码制作动漫-着色器和-glsl-6d7c2847",
+  "title": "转载视频称 Fable 5.2 纯靠代码、着色器和 GLSL 做出一部动漫",
+  "dek": "B 站页面标题写 Fable 5.2 纯靠代码制作了这部动漫，并点出着色器和 GLSL 数学运算。简介只保留原作者 Chetaslua 的来源说明。",
+  "overview": "全是喵事务所上传的视频标题是《Fable 5.2 纯靠代码制作了这部动漫：着色器和 GLSL 数学运算。》简介只有两行：Chetaslua，以及来源 Chetaslua。片长约 115 秒。页面没有写出提示词、制作步骤或成片结构。",
+  "background": "标题把作品归到纯代码、着色器和 GLSL。除此之外，公开文字非常少。同一切片里另有 ChetasLua 的纯代码短片仓库，但那是另一条来源，不能自动当成这部转载视频的制作说明。",
+  "what_was_built": "能核对的只有：这是一部被标题称为动漫的短视频，上传者称其由 Fable 5.2 用代码、着色器和 GLSL 做出。画面内容本次没有逐帧记录。",
+  "tools_and_models": [
+    "Claude Fable 5.2（标题如此写）",
+    "着色器与 GLSL（标题如此写）"
+  ],
+  "process_steps": [
+    "公开来源没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "简介没有提示词，也没有仓库地址。不能从标题反推具体着色器写法。",
+  "result": "视频已公开。标题给出的制作方式未经本次独立核实。",
+  "limitations": "简介极短，没有字幕文本。本次没有观看完整成片。",
+  "how_to_try": "打开 https://www.bilibili.com/video/BV1GNCTzNEfF 观看。",
+  "who_its_for": "想先看到这部转载短片、再去找原作者说明的人。",
+  "source_notes": "依据 B 站标题和简介。未观看完整成片。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1GNCTzNEfF"
+  ],
+  "unknowns": [
+    "原作者完整说明和源码。",
+    "提示词、耗时和费用。",
+    "成片具体情节与是否使用外部素材。"
+  ],
+  "detail_level": "low"
+}

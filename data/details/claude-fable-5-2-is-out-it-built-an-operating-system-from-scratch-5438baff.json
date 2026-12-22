@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-is-out-it-built-an-operating-system-from-scratch-5438baff",
+  "title": "Fire of AI：按 Anthropic 公开材料讲解 Fable 5.2，包括操作系统和设备案例",
+  "dek": "视频简介写：作者根据 Anthropic 自己的页面和影片，对照 Fable 5.2 和 Opus 5.5。公开列出的官方案例包括：从空文件夹出发，由一千多个子代理用八天做出操作系统；经 Claude Code 驱动机械臂；用一段话设计语音助手中枢和另外两台设备；用 30 小时形式化费马大定理；以及 Mythos 5.2 对一种基因治疗衣壳结构的预测。",
+  "overview": "视频标题是 Claude Fable 5.2 Is Out: It Built an Operating System From Scratch，作者 Fire of AI。这是发布讲解，不是作者自己重做这些实验的记录。",
+  "background": "简介列出价格、快速模式、官方对照表、谁能使用，以及作者自己的判断。来源栏指向 Anthropic 发布页和多支官方视频。",
+  "what_was_built": "作者自己做的是一支讲解视频。操作系统、机械臂、设备和衣壳都是被转述的官方案例。本文只记录简介写出的高层次说法。",
+  "tools_and_models": "点名 Fable 5.2、Mythos 5.2、Opus 5.5、GPT-6 Astra 和 Gemini 4 Carbon。",
+  "process_steps": [
+    "作者按 Anthropic 页面和影片整理发布信息。",
+    "作者列出操作系统、机械臂、设备和费马大定理等形式化案例。",
+    "作者单独用一章讲 Mythos 5.2 和衣壳。",
+    "作者称会讲限制、谁能使用，以及自己的判断。"
+  ],
+  "prompt_or_method_notes": "简介没有给出这些官方案例的提示词。机械臂和衣壳只作为发布材料里的公开题目记录，不展开技术步骤。",
+  "result": "公开结果是一条讲解视频。作者的最终判断在最后一章，简介没有写出结论原话。",
+  "limitations": "没有观看视频。官方案例的细节要以 Anthropic 原文为准，本次这篇只核了视频简介。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=l3cZAPTewHM 。简介列出的发布页是 https://www.anthropic.com/claude-fable-and-mythos-5-2 。",
+  "who_its_for": "适合想知道这期讲解引用了哪些官方题目的人。它不能代替官方原文。",
+  "source_notes": "事实来自 YouTube 播放器简介、章节和来源列表。机械臂与衣壳只保留高层次转述。",
+  "sources": [
+    "https://www.youtube.com/watch?v=l3cZAPTewHM",
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  ],
+  "unknowns": [
+    "视频里的具体对照数字没有写在简介里。",
+    "作者自己的判断没有写在简介里。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

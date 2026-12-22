@@ -1,0 +1,33 @@
+{
+  "slug": "fable-5-2-no-hype-full-review-testing-bc590e99",
+  "title": "三项盲测：中央公园、Shopify 页面和可驾驶的飞行 Roadster，Fable 5.2 三次都排第一",
+  "dek": "Pat Simmons 用同一提示，把 Fable 5.2 和 Opus 5.5、Fable 5.1、GPT-6 Astra、Gemini 4 Argon 放在一起盲测。作者页面写三次构建的 API 等价费用合计 998.12 美元，Opus 5.5 为 250.66 美元。",
+  "overview": "视频约 57.5 分钟，发布于 2026-11-09，查阅时播放约 7.3 万。作者另有文字评测页，写明 2026-11-14 只补充了摘要和问答，测试、结果和价格没有改。每个模型使用完全相同的提示，并在各自公司的编程工具里运行：Claude 模型用 Claude Code，GPT-6 Astra 用 Codex，Gemini 4 Argon 用 Antigravity。作者先按列排名，再揭晓模型身份。四个对照模型在十月运行，Fable 5.2 在发布当天运行。作者在 Fable 5.2 进入最后打磨时停止，因此看到的是那个时点的成品。",
+  "background": "三道题分别是：建筑师图纸风格的中央公园历史短片加可点击的三维公园；逐像素重建 Shopify Winter '26 Editions 页面并自制全部图像和三维模型；在 Blender 中从零建模 2026 年 10 月 15 日发布的 Tesla Roadster，并做成可旋转、可飞行、可驾驶的浏览器查看器。前两题分别要求遵循作者公开的 Launch Video Clone 和 Clone App Pat Pro 技能。",
+  "what_was_built": "十五个盲测成品的评测记录。文字页贴出完整提示，并给出每个模型的输入 token、输出 token、费用和构建时间。",
+  "tools_and_models": "Fable 5.2、Opus 5.5、Fable 5.1、GPT-6 Astra、Gemini 4 Argon。工具包括 Claude Code、Codex、Antigravity，以及 Blender。视频由 Lovable 赞助。",
+  "process_steps": [
+    "给所有模型同一条提示，并禁止在成品里写出模型名。",
+    "中央公园题要求先查 1858 年 Greensward Plan 等真实史料，再做 60 到 120 秒短片和可点击的三维公园。",
+    "Shopify 题要求不盗用原站素材，桌面和移动端都重建，并用断言脚本核对样式。",
+    "Roadster 题要求做出飞行模式、驾驶模式，以及提示中列出的展示动作。",
+    "作者盲评排名。",
+    "按公开单价把实际 token 折成 API 等价费用。",
+    "给出结论：把 Fable 5.2 当作调度者，只在真正需要时使用。"
+  ],
+  "prompt_or_method_notes": "文字页公开了三条完整提示。本文只概述任务，不整段复制。费用不是订阅账单，而是按各模型公开单价折算。",
+  "result": "作者三次都把 Fable 5.2 排第一，Opus 5.5 三次都排第二。中央公园费用依次为 273.47、82.33、88.32、34.00、13.33 美元，构建时间 196、166、93、65、94 分钟，列顺序是 Fable 5.2、Opus 5.5、Fable 5.1、GPT-6 Astra、Gemini 4 Argon。Shopify 费用为 382.07、46.24、66.90、449.31、8.53 美元，排名是 Fable 5.2 第一、Opus 5.5 第二、GPT-6 Astra 第三、Fable 5.1 第四、Gemini 第五。Roadster 费用为 342.58、122.10、130.32、985.53、75.90 美元。作者同时写：这不是相对 Opus 5.5 的巨大跃升，若给 Opus 多几轮，结果可能接近。",
+  "limitations": "作者自己称这些是很有限的测试。对照模型早于 Fable 5.2 运行。本文依据文字页和视频简介，没有重新盲评成品。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=SGrwwslkNTo 。文字评测和完整提示在 https://www.aiformortals.co/blog/fable-5-2 。",
+  "who_its_for": "想看带完整提示、盲评和费用表的多模型构建对照的人。",
+  "source_notes": "依据 YouTube 简介、章节，以及作者文字评测页。",
+  "sources": [
+    "https://www.youtube.com/watch?v=SGrwwslkNTo",
+    "https://www.aiformortals.co/blog/fable-5-2"
+  ],
+  "unknowns": [
+    "作者停止 Fable 5.2 运行时，各成品还差哪些打磨",
+    "订阅实际扣费与 API 等价费用的差额"
+  ],
+  "detail_level": "source-read"
+}

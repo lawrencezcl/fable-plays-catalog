@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-built-an-fps-in-8-hours-does-it-actually-reach-aaa-quality-e679472e",
+  "title": "Saltline 实机五分钟：转述 8 小时、约 550 美元，并追问是否接近 3A",
+  "dek": "Erased Stories 发布约 7 分钟视频，称 Anthropic 工程师 Felix Rieseberg 用 Claude Fable 5.2 在大约 8 小时里做出第一人称射击 Saltline。视频主体是 5 分钟无解说实机。",
+  "overview": "视频时长 436 秒，查阅时播放约 770。简介转述：按 Felix 的说法，模型、声音和贴图都从零生成，开发过程中没有人工反馈；报告费用大约是 550 美元的 API 用量。作者放出原始发布帖链接，并说明更细的拆解和与传统 3A 射击的比较会放在下一支视频。",
+  "background": "这是二手展示。Felix 原帖本次也读到了：他想用没有人工反馈的一次提示测试 Fable 5.2 的质量；游戏里的模型、声音和贴图都从零做；按 API 价格大约 550 美元，约 270 万输出 token 和 4.45 亿输入 token，并且大量命中缓存；用时 8 小时。试玩地址是一个 Claude Artifact。",
+  "what_was_built": "一支让观众自己判断 Saltline 手感的实机视频。游戏本身是浏览器 FPS。",
+  "tools_and_models": "Claude Fable 5.2。平台是浏览器。",
+  "process_steps": [
+    "转述原作者的一次提示实验。",
+    "列出时长、费用和从零生成素材的说法。",
+    "播放 5 分钟无解说实机。",
+    "请观众判断是否接近 3A。"
+  ],
+  "prompt_or_method_notes": "这支视频没有公开提示词。原帖也没有贴出提示全文。",
+  "result": "原作者给出的数字是约 550 美元、8 小时、无人工反馈。视频本身不给出 3A 结论，而是把判断留给观众。",
+  "limitations": "视频是二手转述。本次没有完整游玩 Saltline。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=PSVve2wix1U 。原帖 https://x.com/felixrieseberg/status/2119925633564463609 。试玩 https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp 。",
+  "who_its_for": "想先看 Saltline 实机，再决定它离 3A 有多远的人。",
+  "source_notes": "依据 YouTube 简介，以及 Felix Rieseberg 的原帖。",
+  "sources": [
+    "https://www.youtube.com/watch?v=PSVve2wix1U",
+    "https://x.com/felixrieseberg/status/2119925633564463609",
+    "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"
+  ],
+  "unknowns": [
+    "原始提示全文",
+    "观众和作者对 3A 问题的最终判断"
+  ],
+  "detail_level": "source-read"
+}

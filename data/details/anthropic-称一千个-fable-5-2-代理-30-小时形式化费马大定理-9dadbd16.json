@@ -1,0 +1,35 @@
+{
+  "slug": "anthropic-称一千个-fable-5-2-代理-30-小时形式化费马大定理-9dadbd16",
+  "title": "官方账号：一千个 Fable 5.2 代理用 30 小时把费马大定理证明形式化",
+  "dek": "@claudeai 发帖称，一千个 Fable 5.2 代理用 30 小时把费马大定理证明完整形式化。同样设置下，Opus 5.5 在 18 小时只完成 26%，30 小时后几乎不再推进。",
+  "overview": "X 帖 https://x.com/claudeai/status/2119867129751056485 ，接口时间 2026-11-09。正文是：A team of 1,000 Fable 5.2 agents fully formalized Fermat’s Last Theorem in 30 hours, translating the proof into a language a computer can check step by step. With the same setup, Opus 5.5 completed only 26% in 18 hours, and barely made any more progress after 30 hours.",
+  "background": "同一实验还有官方发布页和 claude.dev 技术博文。本条主来源是这条官方帖，帖文只给出 30 小时、1000 个代理和 Opus 对照，没有展开沙箱和数据库细节。那些细节应去读技术博文，不能倒灌进这条短帖。",
+  "what_was_built": "帖文所称的结果是：证明被译成计算机可逐步检查的语言，并且形式化完成。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "Opus 5.5（对照）"
+  ],
+  "process_steps": [
+    "官方称用 1000 个 Fable 5.2 代理运行。",
+    "30 小时后宣布形式化完成。",
+    "同样设置下用 Opus 5.5 对照，18 小时完成 26%。"
+  ],
+  "prompt_or_method_notes": "帖文没有写提示、Lean 或安全措施。",
+  "result": "官方短帖给出的结果和对照数字如上。",
+  "limitations": "帖文极短。30 小时与技术博文中的 28.7 小时不是同一句话，应分开引用。",
+  "how_to_try": "阅读原帖 https://x.com/claudeai/status/2119867129751056485 。更长说明见官方发布页和 claude.dev 博文。",
+  "who_its_for": "需要核对官方账号原话的读者。",
+  "source_notes": "依据 2026-12-21 读取的原帖文本。",
+  "sources": [
+    {
+      "url": "https://x.com/claudeai/status/2119867129751056485",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "帖文未给出的实验设置。",
+    "26% 的计量口径。"
+  ],
+  "detail_level": "medium"
+}

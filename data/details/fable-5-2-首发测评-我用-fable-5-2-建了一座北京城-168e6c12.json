@@ -1,0 +1,30 @@
+{
+  "slug": "fable-5-2-首发测评-我用-fable-5-2-建了一座北京城-168e6c12",
+  "title": "SmartDeng_ 的 97 秒视频：用 Fable 5.2 建了一座北京城",
+  "dek": "B 站标题写这是首发测评，并用 Fable 5.2 建了一座北京城。简介只有一句：首发实测，效果有点震撼。",
+  "overview": "SmartDeng_ 在 2026-11-10 上传视频《Fable 5.2首发测评：我用Fable5.2建了一座北京城》。公开接口记录时长 97 秒。简介没有写工具、提示词、费用或城市范围。",
+  "background": "目录把这条记为发布当天的实测视频。除标题和简介外，公开文字几乎没有补充。",
+  "what_was_built": "标题表明作者展示的是一座用 Fable 5.2 做出的北京城。视频页当前画面能看到从高处俯瞰的城区、远处山影和水面。这些只说明页面上出现了城市景观，不能代替完整观看。",
+  "tools_and_models": [
+    "标题和简介点名的 Fable 5.2"
+  ],
+  "process_steps": [
+    "公开简介没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示词、引擎名称或耗时。",
+  "result": "视频已公开。本次没有看完整段 97 秒内容。",
+  "limitations": "来源很薄。不能从标题推断城市是否可交互、是否用了三维引擎。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1vDWM6CEz5 。",
+  "who_its_for": "想直接看这条短实测视频的人。",
+  "source_notes": "依据 B 站标题、简介、时长和视频页当前画面。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1vDWM6CEz5"
+  ],
+  "unknowns": [
+    "用了什么工具和提示词。",
+    "城市是否可游玩或可飞行。",
+    "制作耗时和费用。",
+    "视频里作者自己的评价细节。"
+  ],
+  "detail_level": "low"
+}

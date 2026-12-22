@@ -1,0 +1,38 @@
+{
+  "slug": "can-fable-5-2-one-shot-a-real-snes-game-721ac3be",
+  "title": "Liora Labs：只给一条提示，让 Fable 5.2 做完整超任游戏",
+  "dek": "作者称给 Fable 5.2 一条提示后离开。4 小时 46 分钟后，花费 72 美元，做出超任动作平台游戏 Emberwake。",
+  "overview": "视频于 2026-11-10 发布，时长约 177 秒。简介写游戏有五个领域、二十个敌人、五个首领、Mode 7 和十二首配乐，并称在真机和模拟器上都以 60 帧运行。",
+  "background": "作者写这不只是写代码：模型还写了美术圣经，雇了五名专职代理，分别负责角色、生物、首领、作曲和背景；用 Blender 做造型；谱写它听不见的音乐；再写一个机器人去试玩它拿不到手柄的游戏。全部在作者的浏览器超任开发环境 ppu.toys 里完成。作者声明未赞助。",
+  "what_was_built": "可在 ppu.toys 试玩的 Emberwake。视频章节从“Emberwake is finished and exported.”开始，经过雇团队、各专职角色，再到从 14 帧拉到 60 帧，最后是玩法预告。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "ppu.toys",
+    "ppu-studio MCP",
+    "Aseprite",
+    "Blender",
+    "Python、numpy、Pillow、ffmpeg"
+  ],
+  "process_steps": [
+    "通过 MCP 接上工作室。",
+    "一条消息交代目标、可用工具和质量要求，之后没有追加人工指令。",
+    "模型组织专职代理分别做角色、生物、首领、音乐和背景。",
+    "作者按运行日志整理时间和费用，并重做了 14 帧画面和行成本图。"
+  ],
+  "prompt_or_method_notes": "完整提示要求做出能和超任晚期名作并列的游戏，类型、世界和故事由模型自选；工具包括像素绘制、Blender 渲染后再量化成超任色板、采样库和旧作参考工具。质量要求覆盖画面、手感、长度、声音和主机特效。必须能在卡带上玩，并在最忙场景测帧。这里只概括要求，不转录全文。",
+  "result": "作者公布 4 小时 46 分钟、72 美元，并给出试玩地址。数字来自作者所说的运行日志，本次没有重跑。",
+  "limitations": "没有字幕。视频只展示提示的第一句。14 帧画面和成本图是按测量数字重做的。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=tucw7tKryBI ，试玩 https://ppu.toys/t/rg3rfnql 。",
+  "who_its_for": "想看一条长提示如何驱动专职代理做复古主机游戏的人。",
+  "source_notes": "依据 YouTube 简介、章节和公开提示的要求摘要。未完整试玩。",
+  "sources": [
+    "https://www.youtube.com/watch?v=tucw7tKryBI",
+    "https://ppu.toys/t/rg3rfnql"
+  ],
+  "unknowns": [
+    "真机实测是否由第三方完成。",
+    "五个专职代理各自消耗多少。",
+    "72 美元是否含全部工具调用。"
+  ],
+  "detail_level": "high"
+}

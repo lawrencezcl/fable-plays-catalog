@@ -1,0 +1,31 @@
+{
+  "slug": "where-is-everybody-c3b46404",
+  "title": "Mollick 请 Fable 5.2 调查费米悖论，页面给出的是假设下的概率而不是定论",
+  "dek": "Ethan Mollick 发帖说，他请 Fable 5.2 和 Gemini Carbon 去求解费米悖论：整理数据、检验假说、对照批评，如果得不到确定结论就给出较可能的答案。他说两者都没有解开，但做了有意思的事，并给出 Fable 的页面。页面写明分析和文字由 Claude 完成，大约两天，没有人核对代码和数字。",
+  "overview": "主页面标题是 Where is everybody?。页面把问题写成：一个能在恒星之间扩张的文明，按理早该多次穿过银河系，但我们没有看见。它用公开数据做模型。",
+  "background": "页面开头写：在页面自己的假设下，我们在银河系里独处、也没有其他星系的文明正在赶来的概率大约是 73%。换上其他常见观点的假设后，这个数字从 13% 到 94%。",
+  "what_was_built": "公开结果是一个可交互说明页，不是一篇经外部专家审过的论文。页面把答案收成三类：我们独处约 73%；其他文明出现过但没有持续扩张约 16%；有文明已经扩张约 11%。",
+  "tools_and_models": "Mollick 的帖文点名 Fable 5.2 和 Gemini Carbon。页面写 Analysis and text by Claude。Gemini 的结果地址没有出现在这条帖文里。",
+  "process_steps": [
+    "Mollick 向两个模型提出同一类请求，并说明得不到定论时要给出较可能的答案。",
+    "他给出 Fable 5.2 的结果页地址。",
+    "页面说明工作由 Claude 完成，Mollick 委托，大约两天。",
+    "页面说明没有人检查代码或数字，复核者是另一次运行的同一模型。"
+  ],
+  "prompt_or_method_notes": "帖文给出了请求大意，没有给出完整系统提示。页面自己写：证据只比较有力地排除了一种解释，就是有人已经明显定居银河系；其余主要取决于一开始的假设。",
+  "result": "Mollick 的判断是没有解开费米悖论。页面给出的是在其假设下的概率，并写明这不是确定答案。",
+  "limitations": "页面自己承认无人核对。73% 依赖页面选择的假设。Gemini Carbon 的结果本次没有读到。",
+  "how_to_try": "阅读 https://where-is-everybody-fermi.netlify.app/ ，并查看 https://x.com/emollick/status/2120359214157603139 。",
+  "who_its_for": "适合想了解这次委托做了什么、以及页面自己如何限定结论的人。",
+  "source_notes": "事实来自 Mollick 帖文和结果页开头。没有把页面后文的计算过程写成已经人工复核的科学结论。",
+  "sources": [
+    "https://where-is-everybody-fermi.netlify.app/",
+    "https://x.com/emollick/status/2120359214157603139"
+  ],
+  "unknowns": [
+    "Gemini Carbon 的结果页地址没有出现在这条帖文里。",
+    "完整提示词没有公开。",
+    "页面数字本次没有独立复算。"
+  ],
+  "detail_level": "source-read"
+}

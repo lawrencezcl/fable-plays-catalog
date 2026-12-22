@@ -1,0 +1,35 @@
+{
+  "slug": "furkan-cavlak-让-fable-5-2-与-opus-5-5-用-hyperframes-和-capcut-对打剪辑-bfbe8a34",
+  "title": "同一段素材：Fable 5.2 与 Opus 5.5 分别用代码和 CapCut 剪辑",
+  "dek": "Furkan Cavlak 让两个模型、两条路径、两个任务，一共交出 8 条剪辑，只比第一次尝试。作者判定胜者是 Opus 5.5 加 HyperFrames。Fable 四次运行合计 121.4 分钟，按 API 价格折合约 51.12 美元，但这不是真实账单。",
+  "overview": "视频标题是 Claude ile Video Editi: Kod mu CapCut mı? 仓库 README 写：同一批原始画面，由 Opus 5.5 和 Fable 5.2 用两种方法剪辑。第一种是 HyperFrames：模型把视频写成代码，并自己导出 mp4。第二种是 CapCut MCP：模型用命令搭 CapCut 草稿，但看不见结果，导出由人完成。",
+  "background": "两个任务是 GTA 6 土耳其主播片段，以及作者为 TikTok 做的洗车游戏宣传。规则是 45 分钟上限、同一启动文本、各自空白会话、不修改、不返工。作者写明这不是广告，他用自己的订阅运行；美元数字是 API 价格折算。",
+  "what_was_built": "公开结果是 8 条成片，放在仓库 Releases 的 v1。GTA 任务成片大约 59 到 69 秒，TikTok 任务大约 27 到 33 秒。作者在比赛中修了 capcut-mcp 的 4 个错误，并新增 10 条命令。",
+  "tools_and_models": "模型是 Claude Opus 5.5 与 Claude Fable 5.2。工具是 HeyGen 的开源 HyperFrames，以及基于 JmsLdrn/capcut-mcp（MIT）修改的 CapCut MCP。测量脚本从 Claude Code 记录里统计 token 和工具调用。",
+  "process_steps": [
+    "设定两个模型、两条工具路径、两个任务，共 8 次运行。",
+    "每次使用同一启动文本、同一规则和 45 分钟上限，只保留第一次尝试。",
+    "HyperFrames 路径由模型写代码并导出视频。",
+    "CapCut 路径由模型发命令搭草稿，人用默认码率导出。",
+    "作者根据成片判定胜者为 Opus 5.5 加 HyperFrames。",
+    "仓库公布每次运行的分钟、回合、工具调用、token 和 API 折算费用。"
+  ],
+  "prompt_or_method_notes": "作者写：HyperFrames 让模型看自己导出的视频再改；CapCut 路径看不见结果，只能盲目搭草稿。CapCut 每次运行的工具调用大约是 HyperFrames 的三倍以上，表中写约 294 对约 88。",
+  "result": "SONUCLAR.md 写：Opus 四次合计 83.0 分钟、API 折合 25.55 美元；Fable 四次合计 121.4 分钟、折合 51.12 美元。Fable 的四次分别是 44.7 分钟/15.90 美元、26.3 分钟/13.50 美元、25.5 分钟/9.77 美元、24.8 分钟/11.95 美元。作者说 Opus 每次都比 Fable 更快，折合费用大约一半。CapCut 成片在两个模型上都更弱。",
+  "limitations": "胜负是作者判断。费用不是真实账单。GTA 素材来自其他主播，权利归原作者。CapCut 导出由人完成。Opus 的 GTA HyperFrames 视频里几处停顿，作者说是源片段自带的，不是模型造成的。",
+  "how_to_try": "阅读 https://github.com/furkancavlak/claude-edit-yarisi 和 SONUCLAR.md。成片在 https://github.com/furkancavlak/claude-edit-yarisi/releases/tag/v1 。视频见 https://youtu.be/9q6swZ6xQa4 。",
+  "who_its_for": "适合比较“用代码剪视频”和“让模型遥控剪辑软件”的人，也适合看 Fable 与 Opus 在同一剪辑任务上的耗时差异。",
+  "source_notes": "规则、胜负、时间表和费用口径来自仓库 README、SONUCLAR.md 和视频简介。",
+  "sources": [
+    "https://github.com/furkancavlak/claude-edit-yarisi",
+    "https://raw.githubusercontent.com/furkancavlak/claude-edit-yarisi/main/SONUCLAR.md",
+    "https://www.youtube.com/watch?v=9q6swZ6xQa4",
+    "https://youtu.be/9q6swZ6xQa4"
+  ],
+  "unknowns": [
+    "启动文本全文在仓库其他文件中，本次没有逐字收录。",
+    "作者如何给 8 条成片打分，结果文件没有给出分数表。",
+    "本次没有重新观看 8 条成片。"
+  ],
+  "detail_level": "source-read"
+}

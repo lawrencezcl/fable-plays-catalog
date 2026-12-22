@@ -1,0 +1,36 @@
+{
+  "slug": "i-tried-fable-5-2-with-blender-is-it-a-game-changer-668d1c3a",
+  "title": "Aryan 的 Blender 视频：简介只有链接，过程没有写出来",
+  "dek": "视频标题是《I tried Fable 5.2 with Blender... Is it a game changer?》。公开简介几乎只有作者的课程、社群和标签，没有写出用 Fable 5.2 在 Blender 里做了什么。",
+  "overview": "这条 YouTube 视频的标题把 Fable 5.2 和 Blender 放在一起，并问这是不是改变游戏规则的一步。能读到的简介没有描述作品、提示、耗时或结果，只有 Buy me a coffee、Instagram、Patreon 汽车建模课、Discord、Blender 课程、电子书、一对一通话和免费拓扑指南等链接，以及 blender、claude、blenderAI 等标签。",
+  "background": "作者在简介里使用的名字线索包括 Aryan3D、arijan3d。目录条目把它收成 Fable 5.2 与 Blender 的使用记录，但视频页文字本身没有提供可核对的制作过程。",
+  "what_was_built": "公开文字没有说明建成了什么模型、场景或动画。不能从标题反推作品内容。",
+  "tools_and_models": [
+    "标题中的 Fable 5.2",
+    "标题中的 Blender"
+  ],
+  "process_steps": [
+    "公开简介没有写出任何制作步骤。",
+    "能确认的只有：存在这样一条视频，标题询问 Fable 5.2 搭配 Blender 是否改变做法。"
+  ],
+  "prompt_or_method_notes": "没有公开提示，也没有说明是 MCP、脚本还是别的接法。",
+  "result": "文字结果为空。成片里可能有演示，但本次没有观看视频，因此不转述画面。",
+  "limitations": "简介极薄。没有字幕。不能把目录摘要或其他视频的 Blender 流程套到这条上。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=IHU9tFhWvnA 观看成片。简介没有给出项目仓库或可下载文件。",
+  "who_its_for": "愿意直接看视频、并且接受文字来源几乎没有制作记录的读者。",
+  "source_notes": "依据公开视频标题和简介。高清截图拍的是该视频页。没有观看完整成片，也没有字幕。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=IHU9tFhWvnA",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "视频里实际做了什么。",
+    "Fable 5.2 如何接入 Blender。",
+    "提示、耗时、失败点和作者结论。",
+    "有没有公开工程文件。"
+  ],
+  "detail_level": "low"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "how-to-use-claude-fable-5-2-in-claude-code-cc768789",
+  "title": "在 Claude Code 里怎么用 Fable 5.2：判断留给它，敲键盘交给更便宜的模型",
+  "dek": "Wavect 的 Kevin Riedl 把 Fable 5.2 的编码用法写成可执行流程：先计划、按任务选 effort、用 skill 和 hook 固定检查，再用子代理和 worktree 把实现拆出去。",
+  "overview": "Wavect 博客《How to Use Claude Fable 5.2 in Claude Code》署名 Kevin Riedl，页面写 19 分钟阅读，初发日期 2026-07-02，最近复核 2026-12-03。文章开头的 TL;DR 写：Fable 5.2 需要 Claude Code v2.1.321 或更高；可重复运行时应固定 claude-fable-5-2；Claude Code 默认 effort 为 medium，Claude Platform API 默认为 high；作者列出的标准 API 价格是每百万输入 8 美元、每百万输出 40 美元。作者建议把 Fable 用在架构、困难调试、迁移规划和独立核验，把机械实现交给更快或更便宜的模型。启动方式是 claude --model claude-fable-5-2，或在账号可用时于选择器中选 Fable 5.2。文章还写：Anthropic 于 2026 年 11 月 9 日发布 Fable 5.2；fable 别名通常解析到 5.2，但 Claude apps gateway 会话可能解析到 Fable 5，因此应固定完整 ID 并用 /model 核对。作者明确说，文中费用表是按 2026 年 12 月 3 日公开标价和假设 token 算出来的，这篇并没有实际跑 Fable。",
+  "background": "文章把 Fable 定位成判断和审查模型，而不是所有按键都由它完成。作者引用自己整理的文档与社区模式，提出“Fable sandwich”：便宜模型先摸清仓库，Fable 做迁移计划和风险，Sonnet 或 Opus 做实现，Fable 再终审。页面后部还有相关服务推广，但不构成技术步骤。文中引用的 FrontierCode 等分数被作者标明是厂商基准，只能提示该比较哪些设置，不能代替自己仓库上的测试。",
+  "what_was_built": "这是一篇操作指南，不是某个生成作品。它给出启动与核对模型的方法、规划提示骨架、effort 起步表、CLAUDE.md 该写与不该写的内容、迁移审查 skill 示例、hook 清单、审查提示、子代理分工、worktree 并行比较、对照工具结果验收、压缩上下文、拒答与提前停止时的处理，以及按任务分流的地图和提示库入口。",
+  "tools_and_models": [
+    "Claude Fable 5.2 / claude-fable-5-2",
+    "Claude Code v2.1.321+",
+    "Sonnet 5.5、Opus、Haiku 5.5（作者建议的分流对象）",
+    "plan mode、/model、/effort、/review、/security-review",
+    "CLAUDE.md、skills、hooks、subagents、git worktree",
+    "/clear、/context、/compact"
+  ],
+  "process_steps": [
+    "确认 Claude Code 版本至少为 v2.1.321，用完整模型 ID 启动或选择 Fable 5.2，再用 /model 核对当前模型。",
+    "把 Fable 留给高代价判断：架构、含糊调试、长迁移、终审；小改动和样板代码交给更便宜的模型。",
+    "大改动先进入只读计划：提高 effort，要求先画受影响文件和依赖，分开实施步骤与验收步骤，并指出哪些部分可交给更便宜的模型。",
+    "按任务选 effort。文章建议交互工作从 Claude Code 默认的 medium 起步；迁移计划或终审用 high；有可复现失败测试的硬 bug 用 xhigh；机械编辑不要用 Fable。",
+    "用 /init 生成并收紧 CLAUDE.md，只保留安装、测试、风格、工作流和仓库陷阱，避免写成冗长教程。",
+    "把可重复流程放进按需加载的 skill，例如迁移审查：找模块和隐患、兼容性、能否拆 PR、测试、回滚，并给出能否发布的建议。",
+    "用 hook 固定必须发生的事：编辑后格式化或 lint，阻止改生成文件和敏感配置，过滤过长测试日志。",
+    "安全审查要明确、防御性、只读，并要求文件行号、影响、修复和回归测试。",
+    "不要要求模型展示隐藏思维链；改要结论、证据、权衡、风险和下一步。",
+    "让便宜模型先写 diff，再让 Fable 审查，并要求它不要重写整个 PR。",
+    "子代理不要全部使用 Fable：Fable 做编排和终审，实现与扫描交给其他模型。",
+    "多种实现方案分别放进 worktree，再把 diff 交回 Fable 比较，先不合并。",
+    "要求完成声明必须对上本次工具输出；切换任务时清理上下文。"
+  ],
+  "prompt_or_method_notes": "文章给出规划提示骨架：指定模型、effort high、进入 plan，要求先不改文件、先映射依赖、标出假设与未知、提出最小安全改动、分开实施与验证，并指出可委派部分。审查提示要求只返回必须修、应该修、要补的测试和能否发布。作者还提醒，Fable 可能因安全审查或索要隐藏推理而拒答或回退；API 上即使 HTTP 200，只要 stop_reason 为 refusal，也应记为未完成。",
+  "result": "文章给出的可执行结果是一套分流工作流，而不是某次实测分数。作者按假设 token 算出：全流程都用 Fable 约 4.53 美元，sandwich 约 2.09 美元；并写明这不是实测，真实账单还取决于 effort 和是否返工。",
+  "limitations": "作者写明没有为这篇文章实际运行 Fable。价格、默认 effort、版本要求和基准分数都以 2026-12-03 复核时的公开材料为准，之后可能变化。页面混有咨询服务介绍。部分命令可能随 Claude Code 版本改名，作者也提醒先看本机 /help。",
+  "how_to_try": "阅读 https://wavect.io/blog/coding-with-claude-fable-5/ ，先按 TL;DR 核对版本和模型 ID，再在自己的仓库用文中的 plan 提示跑一次只读计划。费用请用自己的用量记录替换文中的假设表。",
+  "who_its_for": "准备在 Claude Code 里把 Fable 5.2 用于真实仓库，并希望控制费用、避免它包办所有小改动的开发者和小团队。",
+  "source_notes": "依据 2026-12-21 打开的 Wavect 文章正文整理。费用与基准只按作者自己的限定转述，不写成独立实测。高清截图拍的是该文章页。",
+  "sources": [
+    {
+      "url": "https://wavect.io/blog/coding-with-claude-fable-5/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者自己仓库上的实测费用和质量。",
+    "文章列举的厂商基准是否仍与当前公开数字一致。",
+    "提示库后半部分的每一条示例是否都已按 12 月 3 日版本复核；本条只核到任务地图和提示库入口。",
+    "不同订阅档能否使用文中全部命令。"
+  ],
+  "detail_level": "high"
+}

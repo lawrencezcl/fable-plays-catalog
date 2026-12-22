@@ -1,0 +1,30 @@
+{
+  "slug": "matt-shumer-称-fable-5-2-十二小时做出涩谷复制场景-5e8eebc4",
+  "title": "Matt Shumer：Fable 5.2 用十二小时做出涩谷复制场景",
+  "dek": "Matt Shumer 的帖文写：Fable 5.2 用 12 小时做出涩谷的精确复制，还生成了 NPC 并模拟他们的行为。作者称全部在一部 iPhone 上完成，通过 Higgsfield GPU Harness 使用 8 张 NVIDIA L40S。他以前的曼哈顿渲染花了一周，这次渲染两小时。",
+  "overview": "原帖作者是 Matt Shumer（@mattshumer_）。帖文把作品写成 exact replica of Shibuya，并强调模型还生成了 NPC 和行为模拟。这是一条展示帖，没有仓库链接。",
+  "background": "作者用自己以前的曼哈顿渲染作对照：那次花了一周，这次渲染两小时。帖文语气强烈，但这是作者自己的比较，不是独立基准。",
+  "what_was_built": "公开文字确认的是涩谷复制场景，带 NPC 和行为模拟。场景是否可漫游、是否开源，帖文没有写。",
+  "tools_and_models": "点名 Fable 5.2、iPhone、Higgsfield GPU Harness，以及 8 张 NVIDIA L40S。",
+  "process_steps": [
+    "作者称 Fable 5.2 用 12 小时做出涩谷复制场景。",
+    "作者称模型生成了 NPC 并模拟其行为。",
+    "作者称工作在 iPhone 上完成，并通过 Higgsfield 使用 8 张 L40S。",
+    "作者称这次渲染用了 2 小时，而他的曼哈顿渲染用了一周。"
+  ],
+  "prompt_or_method_notes": "帖文没有贴提示词，也没有说明 12 小时里人做了什么。",
+  "result": "能确认的是作者的公开说法：12 小时做出场景，渲染 2 小时。画面要看帖文媒体。",
+  "limitations": "来源是短帖。没有源码、费用和提示词。曼哈顿对照的条件没有写清。",
+  "how_to_try": "查看 https://x.com/mattshumer_/status/2123538258265075804 。帖文没有给出可打开的场景地址。",
+  "who_its_for": "适合想了解这条公开帖如何描述涩谷场景制作时间和硬件的人。",
+  "source_notes": "正文来自 fxtwitter 返回的帖文。",
+  "sources": [
+    "https://x.com/mattshumer_/status/2123538258265075804"
+  ],
+  "unknowns": [
+    "提示词、源码和费用没有写。",
+    "场景是否可交互下载，帖文没有写。",
+    "12 小时是否包含人工等待，帖文没有拆开。"
+  ],
+  "detail_level": "source-thin"
+}

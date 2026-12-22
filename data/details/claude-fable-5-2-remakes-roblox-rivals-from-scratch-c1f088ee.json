@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-remakes-roblox-rivals-from-scratch-c1f088ee",
+  "title": "Corey Cc 让 Fable 5.2 借助 ForgeGUI 在 Roblox Studio 里重做 RIVALS",
+  "dek": "视频简介写作者挑战模型复刻 Roblox 上很受欢迎的第一人称射击 RIVALS，想看玩法、武器和整体手感能做到哪一步。",
+  "overview": "Corey Cc 的视频标题是 Claude Fable 5.2 Remakes Roblox Rivals From Scratch。简介写他让 Claude Fable 5.2 用 ForgeGUI，在 Roblox Studio 里重做 RIVALS。",
+  "background": "公开文字没有章节，也没有写出复刻范围或成品是否上线。",
+  "what_was_built": "简介只说目标是复刻玩法、武器和整体手感。具体做成了哪些系统，要以成片为准。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "ForgeGUI",
+    "Roblox Studio"
+  ],
+  "process_steps": [
+    "公开简介没有写出制作步骤。"
+  ],
+  "prompt_or_method_notes": "没有提示词，也没有费用。",
+  "result": "视频已公开。本次没有观看成片。",
+  "limitations": "简介很短。不能把标题里的 from scratch 理解成已经核对过的完整复刻。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=oFGVr6sVDXM 。ForgeGUI 地址写在简介里。",
+  "who_its_for": "想看这条 Roblox 复刻演示的人。",
+  "source_notes": "依据 YouTube 简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=oFGVr6sVDXM"
+  ],
+  "unknowns": [
+    "复刻了哪些武器和模式。",
+    "提示词、耗时和费用。",
+    "成品是否公开可玩。"
+  ],
+  "detail_level": "low"
+}

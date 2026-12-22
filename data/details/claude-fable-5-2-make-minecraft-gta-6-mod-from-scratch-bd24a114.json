@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-make-minecraft-gta-6-mod-from-scratch-bd24a114",
+  "title": "Andrew Vikuk 让 Fable 5.2 从零做 Minecraft 里的 GTA 6 模组",
+  "dek": "视频简介写作者请 Claude Fable 5.2 在 Minecraft 里做 GTA 6 模组。章节包括 Minecraft 结果、模组、三个任务和费用拆解。",
+  "overview": "视频标题是 Claude Fable 5.2 Make Minecraft GTA 6 Mod From Scratch。简介写作者请模型做这个模组，并说最后结果很夸张。提示词或试玩要等 500 赞后才发到 Discord。",
+  "background": "这是同一作者另一条 Minecraft 模组视频的同类发布方式：公开页先给结果，提示词不在简介里。",
+  "what_was_built": "章节写到 Minecraft 结果、GTA 6 模组、任务一、追逐任务、抢劫任务和费用拆解。具体城市、车辆和任务内容简介没有展开。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Minecraft"
+  ],
+  "process_steps": [
+    "公开简介只表明作者请模型从零做模组。",
+    "视频按章节展示结果、几个任务和费用。"
+  ],
+  "prompt_or_method_notes": "提示词未公开。费用数字也不在简介里。",
+  "result": "视频已公开。本次没有观看成片，因此不知道作者最后报出的费用。",
+  "limitations": "简介短。没有观看完整视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=XRTQtdf2PDk 。",
+  "who_its_for": "想看这条 Minecraft 模组演示的人。",
+  "source_notes": "依据 YouTube 简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=XRTQtdf2PDk"
+  ],
+  "unknowns": [
+    "提示词。",
+    "费用数字。",
+    "模组是否可下载。"
+  ],
+  "detail_level": "low"
+}

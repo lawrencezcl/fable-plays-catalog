@@ -1,0 +1,32 @@
+{
+  "slug": "i-made-3-games-with-gemini-4-neon-vs-claude-fable-5-2-2d0f8923",
+  "title": "同一组提示做三款游戏：Fable 5.2 比 Gemini 4 Neon 多花 522 美元",
+  "dek": "Stefan 3D AI 的视频简介写：他和 Max 用相同提示、每款大约三小时，各做了三款游戏。Stefan 用 Fable 5.2 和付费的三维、图像、音频工具，整套比对方贵 522 美元。",
+  "overview": "视频标题是 I Made 3 Games With Gemini 4 Neon vs Claude Fable 5.2。简介先问：为人工智能多付钱，是否真能得到更好的游戏。作者写，他和 Max 做了同样三款游戏，他这边贵了 522 美元。",
+  "background": "作者说明分工：两边提示相同，每款游戏大约三小时。Stefan 使用 Claude Fable 5.2，并搭配付费的三维、图像和音频工具。Max 使用 Gemini 4 Neon，工具组合便宜得多。最后两人互相玩对方的成品，看多花的钱体现在哪里、哪里看不出来。项目文件放在 Patreon。视频有 Higgsfield 推广。",
+  "what_was_built": "三款游戏分别是二维弹弓游戏、三维熔岩冲浪游戏，以及生存沙盒。章节按测试分开：先是弹弓的 Max/Neon 与 Stefan/Fable，再是熔岩冲浪，再是生存，最后是结论和成本拆分。",
+  "tools_and_models": "简介点名 Claude Fable 5.2 与 Gemini 4 Neon。Stefan 一侧还用了付费的 3D、image 和 audio tools，但没有逐个写出工具名。",
+  "process_steps": [
+    "两边拿到相同提示，每款游戏大约三小时。",
+    "Stefan 用 Fable 5.2 和付费三维、图像、音频工具制作。",
+    "Max 用 Gemini 4 Neon 和更便宜的工具组合制作。",
+    "三款游戏依次是二维弹弓、三维熔岩冲浪和生存沙盒。",
+    "最后互相试玩，并做最终判断和成本拆分。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出三款游戏的提示词。522 美元是作者自报的差额，没有拆成模型费和素材费。免费项目文件在 Patreon，本次没有打开核对。",
+  "result": "能确认的是一条对照视频，以及作者给出的 522 美元差额。哪边更好玩、钱花在哪一类工具上，要看视频和成本章节，简介没有写出结论。",
+  "limitations": "没有观看成片。工具清单不完整。费用是作者说法，本次没有核对账单。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=VI8JvxE0hfk 。项目文件入口是简介中的 Patreon 链接。",
+  "who_its_for": "适合想看“更贵的模型和付费素材工具，是否换来更好游戏”的人。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。观看页 429。",
+  "sources": [
+    "https://www.youtube.com/watch?v=VI8JvxE0hfk"
+  ],
+  "unknowns": [
+    "三份提示词没有公开在简介里。",
+    "522 美元如何拆到模型和素材，简介没有写。",
+    "作者最终更推荐哪一套，简介没有写。",
+    "本次没有观看视频，也没有打开 Patreon 文件。"
+  ],
+  "detail_level": "source-thin"
+}

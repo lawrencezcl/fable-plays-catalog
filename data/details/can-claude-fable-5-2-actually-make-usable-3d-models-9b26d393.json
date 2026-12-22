@@ -1,0 +1,31 @@
+{
+  "slug": "can-claude-fable-5-2-actually-make-usable-3d-models-9b26d393",
+  "title": "Building Aeon 测试 Fable 5.2 能否做出可用的三维模型",
+  "dek": "作者让 Fable 5.2 和 GPT-6 Astra 用 Blender 与 MCP 重做战士、神庙和商人摊，再用专门的三维生成工具 Tripo 做同样资产，最后放进 Unity 看是否实用。",
+  "overview": "视频《Can Claude Fable 5.2 Actually Make Usable 3D Models?》由 Building Aeon 发布。简介问，Claude 的新模型 Fable 5.2 能否真正做出游戏开发可用的三维资产。作者让 Fable 5.2 和 OpenAI 的 GPT-6 Astra 用 Blender 和 MCP 服务器重做三个差别很大的模型：希腊战士、古代石庙和商人摊。他还用专门的 AI 三维工具 Tripo 生成同样资产，看通用模型能比到哪一步。作者写结果有意思：有的模型出乎意料地好，有的明显不够。随后比较结果，把东西放进 Unity，看 AI 辅助建模已经实用到什么程度。抓取时片长 706 秒，约 1.1 万次观看，发布日期为 2026-11-14。",
+  "background": "简介最后问通用编码模型能否和专门三维生成工具竞争。评论里有人建议先拆部件、用 Tripo 生成再在 Blender 里组装，这是观众方案，不是作者在简介里采用的流程。",
+  "what_was_built": "测试对象是三个资产：希腊战士、古代石庙和商人摊。比较对象包括两个通用模型和 Tripo。最终检查场景是 Unity。简介没有给出每个资产的分数或作者推荐的工作流。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、GPT-6 Astra、Blender、MCP 服务器、Tripo 和 Unity。",
+  "process_steps": [
+    "选定三个不同类型的三维资产作为重做目标。",
+    "让 Fable 5.2 和 GPT-6 Astra 通过 Blender 与 MCP 重建这些模型。",
+    "用 Tripo 生成同样资产作为对照。",
+    "比较结果，并导入 Unity 检查是否适合游戏使用。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出提示词，也没有写每个模型被允许修改几轮。作者明确说有的结果好、有的不够，但没有在文字里点名哪一个资产失败。",
+  "result": "公开结果是一条对照视频。作者没有在简介里宣布哪个工具最适合游戏开发。",
+  "limitations": "字幕抓取为 0 字。没有观看视频，就不能核对 Unity 里的实际可用性。简介没有提供模型文件。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=XHTtJml0sfM 。公开页没有提供资产下载。",
+  "who_its_for": "适合想比较通用模型和专门三维生成工具、并关心能否进游戏引擎的读者。",
+  "source_notes": "主来源是 YouTube 观看页。详稿只写简介列出的测试设计和作者对结果差异的概括。",
+  "sources": [
+    "https://www.youtube.com/watch?v=XHTtJml0sfM"
+  ],
+  "unknowns": [
+    "完整提示词和参考图。",
+    "每个资产的具体成败。",
+    "导入 Unity 后的性能或拓扑问题。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "source-read"
+}

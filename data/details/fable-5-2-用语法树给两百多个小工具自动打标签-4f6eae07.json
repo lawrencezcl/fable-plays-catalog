@@ -1,0 +1,44 @@
+{
+  "slug": "fable-5-2-用语法树给两百多个小工具自动打标签-4f6eae07",
+  "title": "Simon Willison：用剩下的 Fable 额度，给 244 个小工具打标签",
+  "dek": "2026 年 11 月 11 日的短博文写，作者把周额度重置前剩下的 Fable 5.2 credits 用来分析自己的 vibe-coded 工具，并在工具站首页加上标签云。",
+  "overview": "Simon Willison 于 2026 年 11 月 11 日 18:42 发了一条 link blog，标题 Browse tools.simonwillison.net by tag。正文说，他早就想更好地浏览自己收集的 vibe-coded tools，当时是 244 个而且还在增加。他在每周重置前还剩一些 Fable 5.2 credits，于是让模型用 tree-sitter 分析每个工具代码里用到的 JavaScript API、库和网络 API 主机。工具站首页现在按这几类标签给出标签云。",
+  "background": "这是一条很短的链接博文，不是长教程。目录摘要写“两百多个”，与原文 244 接近，但应以原文数字为准。博文没有展开提示、耗时或费用。",
+  "what_was_built": "结果是 tools.simonwillison.net 首页上的三类标签云：JavaScript API、库、网络 API 主机。博文没有列出每一个新标签名。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "tree-sitter",
+    "tools.simonwillison.net"
+  ],
+  "process_steps": [
+    "作者想给自己的工具集一个更好的浏览方式。",
+    "他使用周重置前剩下的 Fable 5.2 credits。",
+    "模型用 tree-sitter 分析每个工具用到的 JavaScript API、库和网络 API 主机。",
+    "首页加上按这些类别浏览的标签云。"
+  ],
+  "prompt_or_method_notes": "博文只写了 tree-sitter 分析这三类信息，没有贴提示，也没有说明是一次对话还是批处理脚本。",
+  "result": "作者宣布首页已经可以按这些标签浏览。这是作者自己的发布说明。",
+  "limitations": "博文极短。没有写 244 个工具是否全部分析成功、标签是否人工校对、用了多少额度。本次打开工具站首页时，可见文本被样式表干扰，没有把首页标签云逐项核对完。",
+  "how_to_try": "读 https://simonwillison.net/2026/Nov/11/tools-tags/ ，再打开 https://tools.simonwillison.net/ 看首页标签云。",
+  "who_its_for": "想看 Fable 被用来给个人工具集做静态分析标签的读者。",
+  "source_notes": "依据 2026-12-21 打开的 Simon Willison 博文。目录里的“两百多个”按原文改回 244。",
+  "sources": [
+    {
+      "url": "https://simonwillison.net/2026/Nov/11/tools-tags/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://tools.simonwillison.net/",
+      "role": "demo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "分析失败或需人工修正的工具。",
+    "实际消耗的 credits。",
+    "首页标签云的完整清单。"
+  ],
+  "detail_level": "medium"
+}

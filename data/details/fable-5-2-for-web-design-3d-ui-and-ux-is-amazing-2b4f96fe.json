@@ -1,0 +1,37 @@
+{
+  "slug": "fable-5-2-for-web-design-3d-ui-and-ux-is-amazing-2b4f96fe",
+  "title": "网页设计四例：简介只列出新站、改版、三维页面和 MCP 调用",
+  "dek": "视频简介写 Fable 5.2 在网页设计和子代理任务上的能力让作者认为它是当时最强的模型，适合更大、更长的复杂工作。章节列出四个例子：网页设计、网站改版、三维网页设计，以及配合 Zapier 的 MCP 和 SDK 使用。",
+  "overview": "YouTube 视频标题是《Fable 5.2 for Web Design, 3D, UI and UX is Amazing》，作者 Codex Community，时长 513 秒。简介先复述发布当天的判断：相对 5.1 像是一大步，比 Opus 5.5 只略好一点。",
+  "background": "这是一条演示加结论的视频。简介附有 Zapier MCP 推广和作者的网页设计课程。本次没有观看成片，因此四个例子的具体网站内容未知。",
+  "what_was_built": "按章节，视频展示了新做网页、改版、三维网页，以及一次 MCP 调用。简介没有给出这些页面的地址。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "章节中的 MCP 与 SDK",
+    "Zapier MCP"
+  ],
+  "process_steps": [
+    "先按 Anthropic 博文概述模型。",
+    "再依次展示四个例子。",
+    "最后给出作者结论。"
+  ],
+  "prompt_or_method_notes": "简介没有提示。作者的“最强”“略好于 Opus”是简介里的判断，不是本文复测结果。",
+  "result": "公开文字没有分项评分。",
+  "limitations": "没有字幕。例子细节不在简介里。含推广链接。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=pvdL7q1EuG4 。",
+  "who_its_for": "只想知道这期视频用哪四类网页任务来演示 Fable 5.2 的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=pvdL7q1EuG4",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "四个例子的提示和成品地址。",
+    "作者最后的具体结论。",
+    "耗时和费用。"
+  ],
+  "detail_level": "low"
+}

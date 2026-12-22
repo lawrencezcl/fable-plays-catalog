@@ -1,0 +1,33 @@
+{
+  "slug": "jungle-loop-标明用-fable-5-2-做的像素无限跑酷-2af2e107",
+  "title": "Jungle Loop：GitHub 说明写成用 Fable 5.2 做的像素跑酷",
+  "dek": "仓库页面说明写 Petit jeu fais avec Fable 5.2，意思是用 Fable 5.2 做的小游戏。main 分支 README 和 godot 分支 README 本次读到的正文没有再写 Fable。游戏是 Godot 像素跑酷，可在 GitHub Pages 游玩，有故事、无尽和对战模式。",
+  "overview": "仓库是 burnout293/Jungle-Loop。GitHub 标题和描述把项目标成用 Fable 5.2 做的小游戏。main README 写：这是像素风无限跑酷，Pépito 偷了神庙遗物，丛林不让他离开。模式有带首领的故事、无尽和多人竞速。",
+  "background": "线上版本在 https://burnout293.github.io/Jungle-Loop/ 。手机横屏可玩，也可装到主屏幕。游戏用 Godot；代码在 godot 分支。main 分支是发布用的站点目录。",
+  "what_was_built": "godot README 写版本 0.67.0，日期 2026-11-28，并称自 11 月 18 日起转换完成。它写自动跑测通过，网页导出在 Edge 中一帧约 1 毫秒、60 帧每秒，但还没有在手机上手动试过。游戏有平衡表、生物志和隐私政策。",
+  "tools_and_models": "Fable 5.2 只出现在 GitHub 仓库说明里。实现是 Godot 4.7.2。发布脚本把网页导出复制到 main。",
+  "process_steps": [
+    "GitHub 仓库说明写这个小游戏是用 Fable 5.2 做的。",
+    "作者把游戏从早期 JavaScript 网页版移植到 Godot。",
+    "作者把网页导出发布到 GitHub Pages。",
+    "作者公开平衡、生物和运行说明。"
+  ],
+  "prompt_or_method_notes": "已读 README 没有提示词，也没有写 Fable 具体做了哪些文件。不能把 Godot 移植过程自动算成 Fable 完成。",
+  "result": "公开结果是可打开的网页游戏，以及两份很详细的工程说明。模型归属目前只能核对到仓库说明这一句。",
+  "limitations": "main 和 godot README 没有写 Fable。GitHub API 本次限流，说明文字来自仓库 HTML 的标题和 description。",
+  "how_to_try": "打开 https://github.com/burnout293/Jungle-Loop 或 https://burnout293.github.io/Jungle-Loop/ 。README 写可在地址后加 ?bac 以免动到存档。",
+  "who_its_for": "适合想玩这款公开的像素跑酷，并核对 Fable 归属目前只写在仓库说明里的读者。",
+  "source_notes": "Fable 句子来自 GitHub 页面说明。玩法和 Godot 版本来自两份 README。",
+  "sources": [
+    "https://github.com/burnout293/Jungle-Loop",
+    "https://raw.githubusercontent.com/burnout293/Jungle-Loop/main/README.md",
+    "https://raw.githubusercontent.com/burnout293/Jungle-Loop/godot/README.md",
+    "https://burnout293.github.io/Jungle-Loop/"
+  ],
+  "unknowns": [
+    "Fable 5.2 参与了原网页版、Godot 移植，还是两者都有，已读文字没有写。",
+    "提示词、耗时和费用没有写。",
+    "本次没有实际游玩。"
+  ],
+  "detail_level": "source-thin"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "music-maker-ef8fa70d",
+  "title": "Music Maker：Hashem Al-Ghaili 用 Fable 5.2 做的隔空拨弦乐器",
+  "dek": "作者在 X 上写这是用 Claude Fable 5.2 做成的乐器。打开浏览器和摄像头后，可以在空中拉出琴弦并用手指弹。",
+  "overview": "仓库把 Music Maker 写成单页、摄像头跟踪的浏览器乐器：在空气里拉弦，给每根弦指定乐器，再用手指弹。可玩页标题显示为 String Mirror。没有摄像头时，开始页可以选择改用鼠标。",
+  "background": "README 本身没有点名 Fable 5.2；作者 2026-11-21 的 X 帖明确写 Made with Claude Fable 5.2。",
+  "what_was_built": "双手拇指和食指捏合、拉开再松开，弦会停在你放下的位置。可选 24 种乐器，以及大调、小调、五声、布鲁斯、多利亚、希贾兹等调式。指尖扫过弦就能弹，按住延音，拉弦可以弯音。作者帖还写可以开六段现成节奏、循环自己的层、用手在空中扫过滤波和回声，并录成视频或音频，横屏或竖屏。录好的循环还可以再导入 Suno。",
+  "tools_and_models": [
+    "Claude Fable 5.2（作者 X 帖）",
+    "MediaPipe Hand Landmarker",
+    "Web Audio",
+    "lamejs（MP3 导出）"
+  ],
+  "process_steps": [
+    "作者用 Fable 5.2 做出浏览器乐器，并公开可玩页和源码。",
+    "使用时打开摄像头，捏合拉弦，选乐器和调式，再弹奏、叠加和录音。"
+  ],
+  "prompt_or_method_notes": "仓库和帖子都没有公开提示词。README 写手部跟踪首次从 CDN 加载 MediaPipe，所有声音在浏览器里合成，没有采样文件。建议用 Chrome 或 Edge，摄像头需要 https。",
+  "result": "可玩页、仓库和作者帖都在。作者把它说成不用安装、不用账号、不用真乐器。",
+  "limitations": "本次没有打开摄像头实测。制作耗时和提示词未知。",
+  "how_to_try": "打开 https://hashem-al-ghaili.github.io/music-maker/ 。源码在 https://github.com/Hashem-Al-Ghaili/music-maker 。",
+  "who_its_for": "想用摄像头在浏览器里隔空做音乐的人。",
+  "source_notes": "依据 README、可玩页和作者 X 帖。",
+  "sources": [
+    "https://hashem-al-ghaili.github.io/music-maker/",
+    "https://github.com/Hashem-Al-Ghaili/music-maker",
+    "https://x.com/HashemGhaili/status/2124135871293329809"
+  ],
+  "unknowns": [
+    "提示词。",
+    "制作耗时。",
+    "24 种乐器的完整名单，README 没有列全。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "garlotic-用-fable-5-2-和-lottiefiles-mcp-做可编辑的主视觉动画-75e9cc76",
+  "title": "Garlotic：用 Fable 5.2 和 LottieFiles Creator MCP 做可改图层的主视觉",
+  "dek": "作者写 Claude Fable 5.2 给他做了一段主视觉动画，并且和普通 AI 动画不同，他还能继续编辑。他连接 LottieFiles 的 Creator MCP，描述一枚浮在发光底座上的等轴测芯片，得到带完整可编辑图层和关键帧的 Lottie 场景。",
+  "overview": "X 用户 garlotic 的帖子附带动画。他写后来只想让圆环脉动得更快，模型只改了那一层，几秒内返回，几乎没用多少 token。导出格式是 dotLottie。文件大小在原文里写成“XX KB”，不是具体数字。",
+  "background": "高清截图还拍到 LottieFiles 的一条回复，内容是 Creator MCP 已经上线。作者简介把自己写成 co-founder，页面上有 garlotic@aiscwork.com 一类的联系方式。",
+  "what_was_built": "一段可编辑的主视觉动画：等轴测芯片浮在发光底座上。公开文字强调图层和关键帧可以改，而不是只能重新生成整段视频。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "LottieFiles Creator MCP",
+    "Lottie 与 dotLottie"
+  ],
+  "process_steps": [
+    "连接 LottieFiles Creator MCP。",
+    "用文字描述等轴测芯片和发光底座。",
+    "得到可编辑的 Lottie 场景。",
+    "只要求加快圆环脉动，模型只改对应图层。",
+    "导出为 dotLottie。"
+  ],
+  "prompt_or_method_notes": "帖子没有贴出完整提示，只转述了描述内容。文件大小仍是占位写法。",
+  "result": "作者称动画可编辑，局部修改很快。本次没有下载 dotLottie 文件检查图层。",
+  "limitations": "没有耗时和费用。文件大小未给出。没有开源仓库地址。",
+  "how_to_try": "打开 https://x.com/garlotic/status/2120499546702717319 查看帖子和动画。",
+  "who_its_for": "想把模型输出接到可继续改的矢量动画，而不是一次性成片的读者。",
+  "source_notes": "依据公开推文接口返回的正文，以及高清截图上可见的帖子和一条回复。",
+  "sources": [
+    {
+      "url": "https://x.com/garlotic/status/2120499546702717319",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "完整提示。",
+    "dotLottie 的实际大小。",
+    "动画时长。",
+    "是否还有人工在 Lottie 编辑器里改过。"
+  ],
+  "detail_level": "medium"
+}

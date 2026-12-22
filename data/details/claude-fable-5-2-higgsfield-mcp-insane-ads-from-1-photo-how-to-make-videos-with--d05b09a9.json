@@ -1,0 +1,41 @@
+{
+  "slug": "claude-fable-5-2-higgsfield-mcp-insane-ads-from-1-photo-how-to-make-videos-with--d05b09a9",
+  "title": "一张产品图做出广告：作者写 Fable 说自己看不见图片",
+  "dek": "视频简介写作者把 Higgsfield MCP 接到 Claude，使用 Fable 5.2，把一张产品照片做成 Meta 广告和一条 30 秒卡通故事广告。他自己注明：Fable 跑在 Claude Code 里，并说它看不见图片，所以每一处标签都由作者亲自检查。第二到第六条工作流是 Higgsfield 媒体包里的例子，不是他本人跑出来的。",
+  "overview": "YouTube 视频标题是《Claude Fable 5.2 + Higgsfield MCP = INSANE Ads From 1 Photo》。作者 Prompt Engineer 48，时长 657 秒。视频由 Higgsfield 赞助。产品 Mintra 被声明为虚构。",
+  "background": "简介详细写了免费试用条款：只有把 Higgsfield MCP 接到 Claude 时才能用，三天 0 美元，需要银行卡，之后会自动变成付费 Ultra。这些条款属于推广说明。",
+  "what_was_built": "作者本人跑过的部分，按简介是从一张产品图做信息流 4:5 和 Stories 9:16 广告，以及创作者视频和卡通故事广告。后面五个工作流包括 AI 创作者、交互三维网站、房产飞越、15 秒发布预告和短视频，但作者写明那些是媒体包例子。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Higgsfield MCP",
+    "一张产品照片"
+  ],
+  "process_steps": [
+    "注册并打开 MCP 页面。",
+    "把 Higgsfield 接到 Claude。",
+    "用一张产品图做 Meta 广告。",
+    "再做创作者视频和卡通故事广告。",
+    "作者逐项检查标签，因为模型说它看不见图片。"
+  ],
+  "prompt_or_method_notes": "简介没有贴出提示。作者把“看不见图片”写成这次运行里的实际情况。",
+  "result": "作者公开了自己检查过的广告流程，并区分了本人运行和媒体包示例。本次没有观看成片。",
+  "limitations": "赞助视频。没有字幕。后半工作流不是作者复现。虚构产品不能当成真实投放案例。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=j67BTHrx-q8 。连接第三方 MCP 和试用前应先读简介里的付费条款。",
+  "who_its_for": "想了解一张产品图如何被做成广告，并需要分清演示与示例的读者。",
+  "source_notes": "依据公开视频标题、简介、章节和作者的诚实说明。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=j67BTHrx-q8",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示原文。",
+    "广告成片质量。",
+    "费用和积分消耗。",
+    "标签错误具体出现在哪里。"
+  ],
+  "detail_level": "medium"
+}

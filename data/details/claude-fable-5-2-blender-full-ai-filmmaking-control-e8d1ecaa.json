@@ -1,0 +1,34 @@
+{
+  "slug": "claude-fable-5-2-blender-full-ai-filmmaking-control-e8d1ecaa",
+  "title": "Claude Fable 5.2 加 Blender：用三维参考控制 AI 影片镜头",
+  "dek": "Mira AI 演示如何用 Claude Fable 5.2 和 Blender 规划镜头运动：先把文字调度做成可检查的三维参考，再把渲染结果和起始图一起送进 Higgsfield。",
+  "overview": "视频标题是《Claude Fable 5.2 + Blender = Full AI Filmmaking Control》。简介把它写成 AI 制片教程：用 Claude 和 Blender 规划镜头运动。示例场景是一架勘探无人机进入废弃飞船。作者要把书面调度变成可以检查和修改的三维参考，再把渲染出的参考和一张起始图一起交给 Higgsfield。抓取时片长 579 秒，约 2 万次观看，发布日期显示为 2026-11-27。本次读了标题、简介和观看页信息，没有把教程对白整段转写。",
+  "background": "频道 Mira AI 发布这条教程。简介写明会演示场面调度、检查镜头路径，并比较有无 Blender 参考时的镜头差别，再调整一次镜头运动的时机，最后把场景扩成短段落。作者还提供提示词包链接。简介开头有 Higgsfield 试用链接，因此这条视频同时是工作流教程和工具导流。",
+  "what_was_built": "公开材料展示的是一套镜头控制流程，而不是一部单独上映的成片。流程产物包括：一个废弃飞船中的科幻场面、可修订的三维镜头参考、送入视频生成器后的镜头，以及扩展后的短序列。作者强调要检查生成结果在哪些地方跟上了镜头计划。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Blender 和 Higgsfield。Claude 被用来把书面调度转成三维参考。Blender 负责可检查的场面和镜头路径。Higgsfield 负责根据参考和起始图生成画面。简介没有写具体用的是 Claude Code 还是网页对话。",
+  "process_steps": [
+    "先确定要拍的场面：勘探无人机进入废弃飞船。",
+    "用 Claude 和 Blender 把书面镜头说明做成三维参考。",
+    "在三维场景里做场面调度，并检查镜头路径。",
+    "渲染出参考画面，连同一张起始图送进 Higgsfield。",
+    "比较有参考和没有参考时的镜头结果。",
+    "调整一次镜头运动的时机。",
+    "把场景扩展成更短的连续段落，并检查结果是否跟随原计划。"
+  ],
+  "prompt_or_method_notes": "作者把方法重点放在给视频生成器更清楚的视觉方向，而不是只靠文字提示。完整提示词被放在外部提示词包里，观看页简介没有贴出全文。本次没有打开该提示词包。",
+  "result": "简介声称，按这个流程可以更清楚地指挥视频生成，并核对结果是否跟随镜头计划。这是作者自己的教程结论。本次没有观看完整视频，也没有复做同一场面。",
+  "limitations": "简介没有给出费用、耗时或失败案例。提示词包和 Higgsfield 链接属于外部材料，本次未核验。评论很少，页面可见评论主要是观感，不是制作日志。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=_lazcVWOuJ0 观看教程。若要复做，公开材料只写到 Claude Fable 5.2、Blender 和 Higgsfield；完整提示需另开作者给出的提示词包。",
+  "who_its_for": "适合想用三维参考约束 AI 视频镜头、而不只靠文字描述运镜的创作者。它是工作流演示，不是已经公开全部参数的实验报告。",
+  "source_notes": "主来源是 YouTube 观看页。详稿依据标题、简介、片长和观看页数据转述，没有观看后补写简介里没有的步骤。",
+  "sources": [
+    "https://www.youtube.com/watch?v=_lazcVWOuJ0"
+  ],
+  "unknowns": [
+    "完整提示词在外部提示词包中，本次没有打开。",
+    "没有公开费用、耗时或所用 Claude 界面。",
+    "有参考和无参考的对比结论，需要看完整视频才能核对。",
+    "本次没有复做这一场面。"
+  ],
+  "detail_level": "source-read"
+}

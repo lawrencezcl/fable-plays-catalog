@@ -1,0 +1,41 @@
+{
+  "slug": "can-claude-fable-5-2-really-build-forza-horizon-6-d9faad1a",
+  "title": "三条提示：Fable 5.2 在 Unity 里做东京街头赛车",
+  "dek": "视频简介写作者给 Claude Fable 5.2 三条提示，在 Unity 里做 Forza Horizon 6 风格赛车，用量花费 180 美元。游戏不公开、也不出售。",
+  "overview": "YouTube 视频《Can Claude Fable 5.2 Really Build Forza Horizon 6?》的简介写：作者用三条提示让 Claude Fable 5.2 在 Unity 里做赛车，成品是带真实地图数据、交通、下雨、车库、全图和上帝模式的东京街头赛车。作者写用量花费 180 美元，并说这钱够买两份正作。简介声明与 Forza、Playground Games、Xbox 及任何汽车品牌无关。",
+  "background": "章节依次是开始做赛车、第一次在东京试驾、修街道并加入交通、最后打磨和定制车库、这笔投入是否值得。制作工具写为 Claude Fable 5.2（Claude Code）加 Unity 6.3。音乐和音效来自 Epidemic Sound；游戏内比赛音乐是 Kevin MacLeod 的 Blown Away，CC BY 4.0。",
+  "what_was_built": "按简介，第一条提示做出块状霓虹东京。第二条提示改到真实东京，使用 PLATEAU 三维城市数据和 OpenStreetMap，并加上交通、天气、富士山路和一场比赛。第三条提示做成更接近 Forza 的界面：带快速旅行的地图、装有真实车辆模型的车库、喷漆和彩虹底盘灯。作者写自己没有改代码。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Unity 6.3",
+    "PLATEAU 3D 城市数据",
+    "OpenStreetMap",
+    "Epidemic Sound"
+  ],
+  "process_steps": [
+    "作者给出第一条提示，得到块状霓虹东京。",
+    "第二条提示把城市重建到真实东京数据，并加入交通、天气、富士山路和比赛。",
+    "第三条提示补上接近正作的界面、地图快速旅行、车库、喷漆和底盘灯。",
+    "作者试玩并在视频后段讨论 180 美元用量是否值得。"
+  ],
+  "prompt_or_method_notes": "简介只概括三条提示各自做成了什么，没有贴出提示全文。作者强调从零开始、自己不改代码。简介把复杂多步提示的高成本写成这次实验的另一面。",
+  "result": "作者声称得到可在视频里试驾的东京赛车，含真实地图、交通、雨、车库、全图和上帝模式，用量 180 美元。游戏不公开。本次没有观看成片，也没有独立核验花费。",
+  "limitations": "没有字幕，驾驶手感、缺陷和作者最后的判断只能看视频。三条提示原文未公开在简介里。成品不提供下载或试玩地址。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=keKctmbza3M 。简介写明游戏不公开、不出售，因此没有可玩链接。",
+  "who_its_for": "想看多轮提示把 Unity 赛车从块状城市推到真实地图数据的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=keKctmbza3M",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三条提示的原文。",
+    "作者试玩后认为哪些部分接近正作、哪些仍差得远。",
+    "180 美元对应的是订阅折算还是直接账单。"
+  ],
+  "detail_level": "medium"
+}

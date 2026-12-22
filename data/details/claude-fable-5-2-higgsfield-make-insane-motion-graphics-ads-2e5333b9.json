@@ -1,0 +1,38 @@
+{
+  "slug": "claude-fable-5-2-higgsfield-make-insane-motion-graphics-ads-2e5333b9",
+  "title": "用 Claude Fable 5.2 和 Higgsfield 做动态图形广告",
+  "dek": "Zubair Trabzada 演示如何通过 Higgsfield MCP 把 Claude 接到 Higgsfield，再用一条提示生成电影感广告，并另做一条直接在 Higgsfield Ad Studio 里出片的路径。",
+  "overview": "视频标题是《Claude Fable 5.2 + Higgsfield Make INSANE Motion Graphics Ads》。简介称，作者会展示如何用 Claude 和 Higgsfield、主要靠一条提示做出看起来专业的 AI 广告。章节从在 Claude 里建项目、选定品牌，讲到连接 Higgsfield、安装 MCP、一条提示出广告、挑选视频模型和动态图形、检查素材和时间线、观看成片，最后改用 Ad Studio。抓取时片长 673 秒，约 1.3 万次观看，发布日期为 2026-11-24。简介写明本视频由 Higgsfield 赞助。本次读了标题、简介和章节，没有把口播转写。",
+  "background": "频道是 Zubair Trabzada | AI Workshop。简介把目标观众写成内容创作者、动态图形设计师、营销人员，以及想给商家提供 AI 广告服务的人。作者同时放了 Higgsfield 促销链接和自己的免费社群链接。评论区有人提到咖啡倾倒转场、要求模型先查看商家网站、以及最后检查闪烁和重叠元素；这些是观众评论，不是简介正文。",
+  "what_was_built": "公开材料展示的是一套广告制作流程，覆盖产品广告、品牌动画宣传和更写实的 AI 视频广告。作者称可以不靠传统制作团队完成。成片之后还有素材检查、时间线回看和最终广告观看。另一条路径是直接在 Higgsfield Ad Studio 里做广告。",
+  "tools_and_models": "简介点名 Claude Fable 5.2、Claude AI、Higgsfield，以及用来连接两者的 Higgsfield MCP。作者还提到会讨论不同的 AI 视频模型和动态图形技法，但简介没有列出具体模型名称。后半段单独演示 Higgsfield Ad Studio。",
+  "process_steps": [
+    "在 Claude 中建立项目。",
+    "为广告选择一个品牌。",
+    "把 Higgsfield AI 连接到 Claude。",
+    "安装并配置 Higgsfield MCP 连接器。",
+    "用一条提示生成广告蓝图和成片。",
+    "比较可选的 AI 视频模型和动态图形做法。",
+    "生成电影感广告素材。",
+    "检查生成素材和时间线。",
+    "观看最终广告。",
+    "另演示如何直接在 Higgsfield Ad Studio 里做广告。"
+  ],
+  "prompt_or_method_notes": "作者把方法概括为一条提示。简介没有贴出那条提示的全文。评论区有人说提示要求 Claude 先查看商家网站，而不是编造店铺信息；本次没有在简介里核到这句话，因此只记为观众转述。完整提示词未公开在观看页。",
+  "result": "作者把结果写成：Claude Fable 5.2 与 Higgsfield 可以一起做出电影感动感图形广告。这是教程作者的说法。本次没有观看完整视频，也没有复做同一条广告。",
+  "limitations": "简介没有给出费用、额度消耗或失败案例。赞助关系写在简介里。评论区有人问这次用了多少额度，页面上没有看到作者回答数字。本次没有核对成片画面质量。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=aZaNU_VoW14 按章节观看。若要复做，公开文字只写到在 Claude 里配置 Higgsfield MCP，或改用 Higgsfield Ad Studio。页面没有给出可直接粘贴的完整提示词。",
+  "who_its_for": "适合想用对话工具加视频生成平台做商品广告和品牌短片的创作者。它是赞助教程，不是一份已经公开全部参数和成本的实验报告。",
+  "source_notes": "主来源是 YouTube 观看页。详稿依据标题、简介、章节和抓取时的观看信息转述，没有观看后补写简介里没有的步骤。评论只在能与简介交叉时作为旁证，不写成作者结论。",
+  "sources": [
+    "https://www.youtube.com/watch?v=aZaNU_VoW14"
+  ],
+  "unknowns": [
+    "一条提示的全文没有出现在简介里。",
+    "所用视频模型的具体名称没有写在简介中。",
+    "费用和额度消耗没有公开。",
+    "Ad Studio 路径与 Claude 路径的效果对比，需要看完整视频才能核对。",
+    "本次没有复做这条广告。"
+  ],
+  "detail_level": "source-read"
+}

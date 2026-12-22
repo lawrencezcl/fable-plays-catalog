@@ -1,0 +1,42 @@
+{
+  "slug": "fable-5-2-creates-aaa-style-games-in-one-shot-38738a8a",
+  "title": "Code Bear 试玩 Saltline：数字全部标明来自 Felix Rieseberg，作者没有独立核对",
+  "dek": "作者下载并玩了据称由一条提示做成的 Saltline。简介把 8 小时、token 和约 550 美元都写成 Felix 的数字，并写明自己没有独立检查。",
+  "overview": "YouTube 视频，目录日期 2026-11-10，作者 Code Bear。简介说 Claude Fable 5.2 用一条提示做成完整第一人称射击，作者下载并玩过。游戏叫 Saltline，场景是夜里下雨的集装箱港口。任务是切断三个上行中继，同时躲避会飞的无人机 Gull 和机器狗 Hound。按 Anthropic 的 Felix Rieseberg 所设的那次运行：一条提示、无人工反馈、大约 8 小时、约 270 万输出 token 和 4.45 亿输入 token（大多为缓存）、按 API 价约 550 美元。每一个三维模型、声音和纹理都由代码做成，没有外部素材。作者写：这些是他的数字，我没有独立检查。整款游戏是一个约 1.4 MB、跑在 three.js 上的 HTML 文件。",
+  "background": "作者提供本地运行镜像，并写明镜像没有改游戏代码，只是改成普通网页可运行。原作功劳归原作者。",
+  "what_was_built": "作者试玩的是 Saltline 本身，外加一个方便本地打开的镜像。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "three.js",
+    "单 HTML"
+  ],
+  "process_steps": [
+    "Felix 设定一次提示运行并公开数字。",
+    "Code Bear 下载游戏并试玩。",
+    "作者把原作数字原样转述，并声明未独立核对。",
+    "作者提供可本地运行的镜像。"
+  ],
+  "prompt_or_method_notes": "简介没有贴原始提示，只转述这是一条提示、没有人工反馈。",
+  "result": "作者确认自己玩过。费用和 token 仍是 Felix 的数字。",
+  "limitations": "作者明确说没有独立检查那些数字。试玩评价细节要看视频。",
+  "how_to_try": "先看作者视频页。本地镜像：https://github.com/realcodebear/saltline-fable-5.2 。原帖和原试玩链接见视频简介。",
+  "who_its_for": "想看第三方试玩 Saltline、并分清数字来源的观众。",
+  "source_notes": "依据 2026-12-21 恢复的 YouTube 简介。目录主来源是该视频。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=BXpw7BtUgmo",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/realcodebear/saltline-fable-5.2",
+      "role": "mirror",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者自己的试玩评价细节。",
+    "镜像与原 artifact 是否逐字节一致，作者只说代码未改。"
+  ],
+  "detail_level": "medium"
+}

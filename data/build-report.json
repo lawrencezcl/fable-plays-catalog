@@ -1,0 +1,20 @@
+{
+  "built_at": "2026-12-22T03:21:28Z",
+  "count": 639,
+  "by_category": {
+    "game": 263,
+    "workflow": 40,
+    "app": 90,
+    "video": 125,
+    "research": 25,
+    "other": 38,
+    "mini-game": 33,
+    "coding": 25
+  },
+  "details": 634,
+  "hd_images": 572,
+  "fallback_screenshots": 67,
+  "missing_images": 0,
+  "source": "data/catalog.json",
+  "catalog_rewritten": false
+}

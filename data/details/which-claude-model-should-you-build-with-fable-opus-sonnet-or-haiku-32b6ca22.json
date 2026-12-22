@@ -1,0 +1,32 @@
+{
+  "slug": "which-claude-model-should-you-build-with-fable-opus-sonnet-or-haiku-32b6ca22",
+  "title": "Addy Osmani：该用 Fable、Opus、Sonnet 还是 Haiku 来做东西",
+  "dek": "这篇选模型指南建议大多数工作从 Opus 5.5 的默认 medium 开始。最难的技术项目、大型迁移和长时间无人值守，再升到 Fable 5.2。文章同时比较价格、上下文、努力档和多模型搭配。",
+  "overview": "claude.dev 博客在 2026 年 11 月 9 日发布 Addy Osmani 的文章《Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku》，阅读时间标为 15 分钟。文章说，当前一般可用的四个模型是 Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2；Mythos 5.2 面向网络安全和生命科学研究，需通过验证计划。文章要回答的是：常见任务该用哪个模型，以及如何权衡。",
+  "background": "作者先给快答：大多数工作从 Opus 5.5 的默认努力档 medium 开始。理由是它是 Claude Code 的默认模型，输入和输出单价都是 Fable 5.2 的一半，也是官方建议的大多数编码和知识工作起点。文章配图包括四个模型各自用代码重绘同一张巷弄照片，以及四个模型做同一个作品集网站。",
+  "what_was_built": "这是一篇选型说明，不是单一应用。它给出按任务选模型和努力档的表：日常工程和多 PR 功能从 Opus 5.5 medium 起；分类、路由和大批量抽取用 Haiku 5.5；范围清楚的修 bug 和按规格做功能用 Sonnet 5.5；重大重构、迁移、架构和带领许多子代理，以及深度科研和定量分许，用 Fable 5.2。若还不确定，先用 Opus 5.5 medium。",
+  "tools_and_models": "文章列出四个模型的定位、相对延迟和 API 标价。Fable 5.2 为每百万 token 输入 8 美元、输出 40 美元，缓存读取 0.20 美元；Opus 5.5 为 4 美元和 20 美元；Sonnet 5.5 为 2 美元和 10 美元；Haiku 5.5 在 10 万 token 以内更便宜，超过后单价上升到五倍。四个模型上下文都是 100 万 token，最大输出 12.8 万。Opus 5.5 和 Fable 5.2 提供快速模式。文章还写 Fable 5.2 的输出可比 Fable 5.1 快至多 30%。",
+  "process_steps": [
+    "先从任务难度和是否需要长时间无人值守判断起点模型。",
+    "在换模型之前，先试着调整努力档。",
+    "若模型不够好，先给它可自动检查的测试或构建，再升一档努力，最后才换更大模型。",
+    "长流程里把昂贵模型的上下文留给决策，让更便宜的子代理做检索和读日志。",
+    "迁移前检查思考块、工具选择和安全回退等兼容差异。",
+    "用自己的真实任务测量分数和花费，再决定是否上线。"
+  ],
+  "prompt_or_method_notes": "文章引用的对照包括：在 FrontierCode 2.0 上，Fable 5.2 high 大约与 Opus 5.5 max 持平，而单次任务成本大约一半，因此在把 Opus 推过 high 之前值得先试 Fable。也写到在一组搜索基准里，两道题就占了 43% 的花费，所以比较时要单独给最难任务计价。多模型切换时，提示缓存属于写出它的那个模型，换模型的第一轮会重新写入整段对话。",
+  "result": "文章的结论不是「永远用最大模型」，而是先用 Opus 5.5，再按任务上下调整，并把 Fable 5.2 留给最有野心、开放式的技术工作。",
+  "limitations": "文中基准数字是作者转述的已发布结果，使用前仍要在自己的任务上重测。价格会变。部分表格针对 API 默认值，Claude Code 里的默认努力档可能不同，文章提醒用 /effort status 查看。",
+  "how_to_try": "阅读 https://claude.dev/blog/which-claude-model-should-you-build-with/ 。在 Claude Code 里可用 /model 和 /effort 对照自己的任务，并用 /usage 看花费。",
+  "who_its_for": "适合要在 Claude 平台或 Claude Code 里选模型、又需要同时考虑成本和延迟的开发者。",
+  "source_notes": "主来源是 Addy Osmani 的选型文章。详稿转述了推荐顺序、价格表、升级路径和迁移注意点。",
+  "sources": [
+    "https://claude.dev/blog/which-claude-model-should-you-build-with/"
+  ],
+  "unknowns": [
+    "文章中的演示图各自对应哪些完整提示，正文没有全部展开。",
+    "这些推荐在 2026 年 12 月之后是否已随价格或默认档调整。",
+    "读者自己的任务是否符合文中引用的基准场景。"
+  ],
+  "detail_level": "source-read"
+}

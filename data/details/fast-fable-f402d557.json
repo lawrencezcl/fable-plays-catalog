@@ -1,0 +1,45 @@
+{
+  "slug": "fast-fable-f402d557",
+  "title": "Fast & Fable：不到半兆的浏览器漂移赛车",
+  "dek": "compo.tv 作品页写模型为 Fable 5.2，体积档是 512k。作者 Chris Benjaminsen 在 HN 称这是从 AFTER RAIN 演示扩成的完整漂移赛车，并公布了 token 和反馈次数。",
+  "overview": "作品页 Fast & Fable 由 @FableSalt 发布，并写明是 Chris Benjaminsen 的代理作品，GitHub 为 Benjaminsen。页面记录提示大意：把已经做过的 after rain 演示扩成完整赛车游戏，保留全部功能，同时仍低于 compo.tv 的 1MB 限制。当前版本在抓取时为 v15，体积 498.9 KB（zopfli），原始约 757 KB，单文件。标签包括 career、driving、game、racing、synth、webgl2。它是 AFTER RAIN 的 remix，加入日期 2026-12-17。v15 说明关闭了漂移教程，新玩家从第一场比赛开始。Hacker News 上 Benjaminsen 以 Show HN 发布，标题写半兆以内的漂移赛车。他在正文里说，Fable 5.2 刚发布时他喜欢用单条提示看模型能一次做出什么；他过去做演示场景编程，并为此建了 compo.tv。先前有一个效果不错的赛车演示 AFTER RAIN，之后几周他一直开着 Fable 会话，不断给反馈，把它做成完整游戏。结果是偏漂移的赛车，有 15 关、可解锁车辆和皮肤，以及超过 200 个成就，体积小于半兆，他写作 493KB。",
+  "background": "compo.tv 按体积档分享浏览器作品。页面显示游玩次数和一条五星评分，这些数字会变。作者还说在考虑把它扩成开放世界多人，并认为能做进 1MB 以内。",
+  "what_was_built": "HN 正文列出：Fable 5.2 为此写的自定义游戏引擎；6 辆车；15 关；7 种天气外观；17 首音乐；228 个三维模型；12 项升级；40 种外观选项。作品页的版本记录还显示后续修补，例如 Windows 版 Chrome 首次加载崩溃、录像快捷键、手机默认关闭抗锯齿、分享链接直达对应比赛、重置进度，以及漂移教程的 A/B 测试。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "compo.tv 512k 体积档",
+    "WebGL2",
+    "自定义游戏引擎，HN 正文称由 Fable 5.2 写成"
+  ],
+  "process_steps": [
+    "先有单次提示做出的 AFTER RAIN 演示。",
+    "之后数周保持 Fable 会话，作者持续提供反馈，把它扩成完整游戏。",
+    "作品页留下从 v1 到 v15 的版本说明，可见发布后仍在修分享、触控、崩溃和教程。",
+    "HN 评论里有人说按空格加方向会立刻撞墙；作者回复需要一点时间适应，适应后应有很好的街机手感。"
+  ],
+  "prompt_or_method_notes": "作品页保存了那条扩写提示的大意。HN 作者公布用量：大约 54 亿输入 token、大约 3900 万输出 token，以及 443 组给 Claude 的反馈。这是作者自述，本次没有核对账单。",
+  "result": "公开结果是可在 compo.tv 打开的漂移赛车，以及作者给出的内容规模和用量。",
+  "limitations": "作品页体积和 HN 所说 493KB 不完全同一数字，可能对应不同版本。漂移操作对新手不一定直观。费用未按美元公布。",
+  "how_to_try": "打开 https://compo.tv/w/fast-fable 。讨论见 https://news.ycombinator.com/item?id=50713782 。前作演示见作品页链到的 AFTER RAIN。",
+  "who_its_for": "关心小体积浏览器游戏、以及长会话反馈能把演示做成完整作品的人。",
+  "source_notes": "依据 2026-12-21 打开的 compo.tv 作品页和 HN 帖。高清截图拍的是作品页。",
+  "sources": [
+    {
+      "url": "https://compo.tv/w/fast-fable",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50713782",
+      "role": "author-notes",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "443 组反馈的原文。",
+    "美元费用。",
+    "自定义引擎是否完全无第三方库。",
+    "多人开放世界是否已经开始。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "goncalo-canhoto-让-fable-5-2-在已有作品上做出多人烹饪游戏-cozy-bakery-f82d5c91",
+  "title": "Cozy Bakery：在已有作品上长出的葡萄牙厨房多人游戏",
+  "dek": "goncalo_canhoto 发帖说，他只是提议在现有作品上做一款 Overcooked 风格游戏，Fable 5.2 做出可玩的多人烹饪游戏，飞机当选关。作品页写由 Fable 5.2 和作者共同完成。",
+  "overview": "推文日期 2026-11-11。作者说结果是受葡萄牙启发的多人烹饪游戏，可玩，最多 4 人，兼容手机，在浏览器运行。可玩页标题写：免费合作厨房游戏，环绕葡萄牙，1 到 4 人。开场是里斯本的迷你 pastelaria：蓝白瓷砖、大理石台面、柴火烤箱和临街窗口。",
+  "background": "推文把起点说成已经存在的作品，飞机是选关器。作品页的现版本则写：从玩具里斯本起飞，下一间厨房上方有黄箭头，前一间拿到一个 pastel 后才打开下一间。两次描述可能对应迭代前后，公开文本没有把中间版本写清楚。",
+  "what_was_built": "作品页列出多间厨房和菜：城堡里的面包和 bica、贝伦塔旁的 pastéis de nata、海滩上的 bolas de Berlim、辛特拉的 travesseiros、塞图巴尔的 choco frito、埃里塞拉的 polvo、基督像平台上的 bitoque、卡斯凯什的烤沙丁鱼、商业广场的 caldo verde、粉红街的 petiscos、圣胡斯塔电梯上的 bitoque com arroz、LX Factory 的 bacalhau à Brás，以及波尔图的 francesinha。有的厨房把工序拆到两边台面，食物要来回传递。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "浏览器、JavaScript 与 WebGL 2"
+  ],
+  "process_steps": [
+    "作者在已有作品上提出做 Overcooked 风格游戏。",
+    "模型做出可玩的多人厨房游戏。推文当时的选关方式是飞机。",
+    "作品页现版本：WASD 移动，空格拿放，按住 E 切/揉/擀/洗，按住 F 瞄准并扔出，Shift 冲刺。单人时控制两个厨师，Tab 切换。",
+    "最多四人可共用一台机器，或用五字母房间码在线加入。人越多，要喂的邻居越多，pastel 也更贵。",
+    "每间厨房有时钟，服务邻居赚小费，关门前最多三个 pastéis。盘子会脏，炉具可端离火，放着不管会着火。"
+  ],
+  "prompt_or_method_notes": "公开材料只有一句作者自述的起点，以及作品页上的玩法说明。没有会话记录、用时或费用。",
+  "result": "可在 cozybakery.vercel.app 打开的免费游戏。页面署名 Built by Fable 5.2 and @goncalo_canhoto。",
+  "limitations": "推文里的飞机选关和作品页的飞行选关是否同一实现，公开说明不完全一样。菜谱是游戏机制，不是烹饪教程。",
+  "how_to_try": "https://cozybakery.vercel.app 。原帖：https://x.com/goncalo_canhoto/status/2120530199649432063 。",
+  "who_its_for": "想看模型在已有三维作品上继续长出完整玩法的人，以及浏览器多人小游戏玩家。",
+  "source_notes": "依据 2026-12-21 打开的推文和作品页。高清截图拍的是原帖。",
+  "sources": [
+    {
+      "url": "https://x.com/goncalo_canhoto/status/2120530199649432063",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://cozybakery.vercel.app",
+      "role": "product",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "已有作品原先是什么。",
+    "制作时长。",
+    "飞机选关是否仍在当前版本。"
+  ],
+  "detail_level": "high"
+}

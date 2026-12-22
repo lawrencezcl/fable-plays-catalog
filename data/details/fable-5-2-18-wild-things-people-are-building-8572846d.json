@@ -1,0 +1,30 @@
+{
+  "slug": "fable-5-2-18-wild-things-people-are-building-8572846d",
+  "title": "Paul J Lipsky：挑了 18 个 Fable 5.2 作品，并说明自己仍会用 Opus 5.5",
+  "dek": "视频简介写：作者挑了 18 个 Fable 5.2 例子，从可玩游戏、动画到视频剪辑和硬件设计，也包括他自己的几件作品。他会展示什么让他印象深、什么还需要改进，以及为什么有些日常任务他仍在用 Opus 5.5。简介列出了部分原作者链接，没有逐条评价。",
+  "overview": "视频标题是 Fable 5.2: 18 Wild Things People Are Building，作者 Paul J Lipsky。章节分为游戏和简单提示、人工智能梦境视频、他自己的动画短片、塞尔达风格游戏、三维模型和动画、剪辑和重建、写作和成本、硬件游戏和音乐。",
+  "background": "简介列出的原帖包括 Felix Rieseberg 的第一人称射击、Kevin 的八个世界乘船、Anabology 的梦境视频、Higgsfield 的僵尸手、会互动的鸟群、伊斯坦布尔重建、吉奥诺西斯战役、Tamagotchi 硬件、Pong、Gilt & Gutter、人工智能音乐视频、粉笔动画和 Clawd 动画。",
+  "what_was_built": "这是一期盘点，不是单一作品。作者自己的作品在章节里写成动画短片和塞尔达风格游戏。",
+  "tools_and_models": "点名 Fable 5.2 和 Opus 5.5。",
+  "process_steps": [
+    "作者挑选 18 个 Fable 5.2 例子。",
+    "作者称会展示自己觉得突出的地方。",
+    "作者称会指出仍需改进的地方。",
+    "作者称会解释为什么有些日常任务仍用 Opus 5.5。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词，也没有写 18 个例子各自的制作步骤。",
+  "result": "公开结果是一期带原帖链接的盘点视频。具体评价要看视频。",
+  "limitations": "简介列出的链接少于 18 个，其余例子要看视频。没有观看视频。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=o8hqvv3Cbls 。原作者链接写在视频简介里。",
+  "who_its_for": "适合想找到这期盘点引用了哪些公开作品的人。",
+  "source_notes": "事实来自 YouTube 播放器简介、链接列表和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=o8hqvv3Cbls"
+  ],
+  "unknowns": [
+    "18 个例子的完整名单和逐条评价没有全部写在简介里。",
+    "作者自己的两件作品的制作细节没有写。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

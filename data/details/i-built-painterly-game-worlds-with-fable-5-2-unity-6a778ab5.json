@@ -1,0 +1,34 @@
+{
+  "slug": "i-built-painterly-game-worlds-with-fable-5-2-unity-6a778ab5",
+  "title": "Unity 里的绘画风沿海小镇：两天三十六次构建，房子和贴图都没有手做",
+  "dek": "Gouache Coder 发布约 8 分钟视频，用 Claude Fable 5.2、Unity 6 和 Blender 做受五渔村启发的可走沿海小镇。简介写没有手工建模房屋，也没有手绘贴图。",
+  "overview": "视频发布于 2026-11-13，时长 470 秒。简介写：从第一批概念图到彩色、可走的游戏环境，两天里做了三十六次构建。作者拆解程序化建筑、笔触贴图、风格化着色器、光照、悬崖、草和植被，并提到自己分享了提示、迭代和放弃的想法。",
+  "background": "这是一条开发日志。关键词包括 painterly、Unity 6、procedural generation、Blender 和 ghibli style。简介把工具写成 Claude Fable 5.2、Unity 6、Blender、GPT Image 和 Tripo AI。",
+  "what_was_built": "一个绘画风、可走的沿海小镇游戏环境。页面没有给出可玩地址或仓库。",
+  "tools_and_models": "Claude Fable 5.2、Unity 6、Blender、GPT Image、Tripo AI。",
+  "process_steps": [
+    "先介绍项目。",
+    "确定概念和设计方法。",
+    "发展着色器系统。",
+    "细化视觉细节。",
+    "制作环境元素。",
+    "接入角色。",
+    "回顾整条工作流。"
+  ],
+  "prompt_or_method_notes": "简介说视频里分享了提示，但提示正文不在页面上。作者把过程概括为寻找正确外观、判断每一次结果并继续细化。",
+  "result": "公开页确认做出了可走环境。查阅时播放约 971。本次没有运行游戏。",
+  "limitations": "没有开源地址。三十六次构建和两天是作者自己的说法。本文没有看完正片，因此不补写被放弃的方案。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=6CmPIqwi004 。没有公开试玩链接。",
+  "who_its_for": "想看 AI 辅助下如何在 Unity 里迭代绘画风环境的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=6CmPIqwi004"
+  ],
+  "unknowns": [
+    "提示词原文",
+    "各工具分别承担哪一步",
+    "是否开源或可玩",
+    "制作费用"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "claude-mogs-motion-designers-make-16-705-month-fable-5-2-3045298c",
+  "title": "用 Claude 和 Higgsfield 在 24 小时内接到动态设计单",
+  "dek": "Sanji Nai-Chien 发布约 21 分钟视频，设定是 24 小时内在 Upwork 接到付费动态设计客户，全程不用 After Effects、不写代码、没有作品集。标题里的每月 16,705 美元出现在标题，简介没有给出这笔账的细项。",
+  "overview": "视频发布于 2026-11-17，时长 1266 秒，查阅时播放约 13.4 万。简介写：SaaS 发布片售价大约 1,500 到 10,000 美元；通过 MCP 把 Higgsfield 接到 Claude；用四个 Upwork 筛选条件找已融资初创公司；再用没有作品集也能获得回复的提案框架。随后 Claude Fable 5.2 用 motion skill 直接从代码做出 30 秒、60fps 的发布片。第一次渲染失败后，用五条一行提示修好，最后有一次客户修改和完整费用拆解。",
+  "background": "这是一条带收入叙事的制作教程。简介把动态设计写成自由职业平台上报酬较高的创意技能之一。完整工作流链接指向 Higgsfield 页面。",
+  "what_was_built": "一条记录接单和出片过程的视频。成片目标是 30 秒、60fps 的 SaaS 发布片。简介没有给出客户名称、成交金额或最终交付文件。",
+  "tools_and_models": "Claude、Claude Fable 5.2、Higgsfield AI、MCP connector、motion skill、Upwork。简介明确说不用 After Effects。",
+  "process_steps": [
+    "设定 24 小时内在 Upwork 接到付费动态设计客户。",
+    "说明发布片为何能卖到 1,500 到 10,000 美元。",
+    "交代三条规则和 1,000 美元赌注。",
+    "免费把 Higgsfield 接到 Claude。",
+    "用四个 Upwork 筛选条件寻找已融资客户。",
+    "写出没有作品集的提案，然后等待回复。",
+    "在 Claude 里从分镜做到渲染。",
+    "交付，并做一次约两分钟的修改。",
+    "拆解收入，并列出开始所需的材料。"
+  ],
+  "prompt_or_method_notes": "简介写第一次渲染坏掉后，用五条一行提示修好。提示正文没有贴在页面上。标题金额 16,705 美元没有在简介里展开。",
+  "result": "公开页确认作者按上述流程做了一条发布片，并给出费用拆解章节。本次没有核对账目，也没有看到客户合同。",
+  "limitations": "收入数字来自标题和章节标题。简介没有写出实际成交价。视频含推广链接。本文没有看完正片。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=-wuREoa4inE 。简介中的完整流程页是 https://higgsfield.ai/s/claude-motion-2-sanji-chien-CDDZGp 。",
+  "who_its_for": "想了解作者如何把 Claude、Higgsfield 和 Upwork 接单串成一条流程的人。",
+  "source_notes": "依据 YouTube 标题、简介和章节。收入细项若只出现在正片，本文不补写。",
+  "sources": [
+    "https://www.youtube.com/watch?v=-wuREoa4inE"
+  ],
+  "unknowns": [
+    "16,705 美元如何算出",
+    "实际接到的客户和成交价",
+    "五条修复提示的原文",
+    "制作费用明细"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "harvest-standoff-9c05167b",
+  "title": "Harvest Standoff：农场主题的五对五浏览器对战",
+  "dek": "可玩站和 GitHub 仓库都指向同一款儿童向回合游戏。GitHub 简介写这是 Fable 5.2 做的农场风格对战。角色由脚本在 Blender 里生成，页面写明需要键鼠。",
+  "overview": "harvest-standoff.vercel.app 的标题是 Harvest Standoff。开场把游戏说成动物对农场工人、五对五，没有人受伤，只是弄得很脏。The Herd 是动物方，开局要把 Stink-Pumpkin 偷运到 A 或 B 点；The Hands 是农场工人，开局守卫两点，并在南瓜被种下后把它塞住。README 的另一种说法是：动物要在时间耗尽前把工人溅脏。两种说明都把胜负放在回合目标上，而不是伤害。",
+  "background": "仓库 andreteow/farm-ca，抓取时 1 星、3 个 fork、10 次提交。公开站由 Vercel 从该仓库构建。这是轻松的农场游戏，不是写实射击教程。",
+  "what_was_built": "两张地图：Sunnyside Farm 和 Applewood Mill。难度 Easy / Medium / Hard。模式含回合目标和 Last Team Standing。商店用玉米币买水枪、面粉、公鸡、泥巴等。赢回合和溅到对手能赚钱，每 5 回合交换身份，先到 6 分获胜。被溅到的人会失去已买物品。",
+  "tools_and_models": [
+    "Claude Fable 5.2，GitHub 简介如此写",
+    "Blender 脚本生成十个角色",
+    "浏览器与 Vercel",
+    "仓库里的无头浏览器测试脚本"
+  ],
+  "process_steps": [
+    "配置数字集中在 src/config.js：速度、发射器强度、价格、回合作和引信时长、难度。",
+    "地图由共享的墙和道具套件拼出，每张图是一个 layout 函数。",
+    "十个角色全部由脚本在 Blender 中成形，没有手工建模；失败时回退到更简单的手写模型。",
+    "tests/ 里有无头浏览器脚本，用来打回合、截图、检查目标和地图两端胜率。",
+    "改完后 npm install 再 node build.mjs，产物是 dist/。"
+  ],
+  "prompt_or_method_notes": "README 详细写了代码分区和重建命令，但没有贴出给 Fable 的原提示，也没有写制作用时。测试版需要键盘和鼠标，手机和平板暂不能玩。",
+  "result": "公开结果是可打开的浏览器游戏和带测试、构建说明的仓库。",
+  "limitations": "作者没有在已抓取文本里说明哪些部分由 Fable 完成、哪些由人完成。页面两处目标描述略有差别，试玩时应以游戏内说明为准。",
+  "how_to_try": "https://harvest-standoff.vercel.app 和 https://github.com/andreteow/farm-ca 。",
+  "who_its_for": "想看浏览器里儿童向回合游戏、以及脚本化角色生产流程的人。",
+  "source_notes": "依据 2026-12-21 打开的游戏页和仓库。高清截图拍的是可玩站。",
+  "sources": [
+    {
+      "url": "https://harvest-standoff.vercel.app",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/andreteow/farm-ca",
+      "role": "repo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "给模型的原提示。",
+    "制作时长和费用。",
+    "美术和音效具体由谁生成。"
+  ],
+  "detail_level": "high"
+}

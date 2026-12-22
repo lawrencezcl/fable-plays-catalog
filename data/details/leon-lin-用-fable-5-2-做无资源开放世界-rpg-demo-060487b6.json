@@ -1,0 +1,37 @@
+{
+  "slug": "leon-lin-用-fable-5-2-做无资源开放世界-rpg-demo-060487b6",
+  "title": "Leon Lin：没有素材、全部由代码生成的开放世界 RPG 演示",
+  "dek": "Leon Lin 在 X 上写他用 Fable 5.2 做了一个开放世界 RPG 游戏演示，并且没有使用素材，画面里看见的一切都由代码做成。他自己回复说提示还在跑，并给出 github.com/Leonxlnx/unsung-vale 和 unsung-vale.vercel.app。",
+  "overview": "开帖只有两句：他用 Fable 5.2 做了开放世界 RPG 演示；没有使用素材，所见一切由代码做成。帖子附带一段约 80 秒、最高 3840×2160 的视频。作者简介写 highschool | creative ai，所在地慕尼黑。开帖时间是 2026-11-13。",
+  "background": "高清截图拍到作者自己的回复。回复写提示仍在运行，并邀请别人到上述地址试玩。链接卡片把仓库写成 Unsung Vale：原创第三人称奇幻 RPG 演示，用 three.js 做成，每一段网格和贴图都由代码生成。卡片文字来自 GitHub 预览，不是开帖正文。",
+  "what_was_built": "一段可观看的游戏演示，以及作者后来给出的可玩地址和仓库。开帖没有写引擎、关卡或操作。仓库卡片补充了第三人称、奇幻和 three.js，但本次没有打开仓库正文。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "GitHub 预览卡片中的 three.js"
+  ],
+  "process_steps": [
+    "作者公开发布演示视频，并声明没有使用素材。",
+    "他在回复里写提示仍在运行。",
+    "他把试玩和源码地址发给提问的人。"
+  ],
+  "prompt_or_method_notes": "提示原文没有出现在开帖或这条可见回复里。不能根据“没有素材”反推出具体生成步骤。",
+  "result": "作者公开了演示，并在回复时说明任务尚未结束。本次没有打开试玩站实际游玩。",
+  "limitations": "开帖极短。没有耗时、费用或人工修改说明。仓库卡片不是完整 README。",
+  "how_to_try": "打开 https://x.com/LexnLin/status/2121253191748669705 。作者回复中的地址是 https://github.com/Leonxlnx/unsung-vale 和 https://unsung-vale.vercel.app 。",
+  "who_its_for": "想看一条“无素材、全代码”的开放世界演示目前公开到哪一步的读者。",
+  "source_notes": "依据公开推文接口返回的开帖文本，以及高清截图上可见的开帖和作者回复。没有播放完整视频，也没有读取仓库 README。",
+  "sources": [
+    {
+      "url": "https://x.com/LexnLin/status/2121253191748669705",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示全文。",
+    "提示跑完后是否改过代码。",
+    "试玩站当前内容和性能。",
+    "费用。"
+  ],
+  "detail_level": "medium"
+}

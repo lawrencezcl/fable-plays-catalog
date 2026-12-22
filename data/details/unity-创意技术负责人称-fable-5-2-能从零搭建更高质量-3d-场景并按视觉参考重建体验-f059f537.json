@@ -1,0 +1,43 @@
+{
+  "slug": "unity-创意技术负责人称-fable-5-2-能从零搭建更高质量-3d-场景并按视觉参考重建体验-f059f537",
+  "title": "Unity 的 Sam Zhang：Fable 5.2 能从零做更高质量三维场景",
+  "dek": "Anthropic 在 2026-11-09 的发布页引用 Sam Zhang：Fable 5.2 能完成以往模型吃力的任务，最清楚的例子是从零搭建更高质量的三维场景，以及按视觉参考重建一段体验。他还写它在更难的游戏开发任务上会持续迭代，而不是卡住。发布页署名是 Creative Technologist；产品页同一段话写成 Creative Technologist, Unity。",
+  "overview": "发布页标题是《Introducing Claude Fable 5.2 and Claude Mythos 5.2》。这句引语出现在早期测试者评价里。目录标题把 Sam Zhang 写成 Unity 创意技术负责人，但发布页本身只写 Creative Technologist；Unity 出现在产品页署名里。",
+  "background": "这不是一篇单独的 Unity 案例文章。引语出现在早期测试者评价里。同一页还写 Fable 与 Mythos 是同一底座，价格为每百万输入 8 美元、输出 40 美元，并建议大多数编程和知识工作先从 Opus 5.5 开始。",
+  "what_was_built": "公开来源没有给出 Sam Zhang 具体做了哪个场景、用了什么引擎或提示。能核对的是他的评价，以及 Unity 出现在测试者标识中。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "引语中的三维场景与视觉参考",
+    "测试者标识中的 Unity"
+  ],
+  "process_steps": [
+    "Anthropic 在发布前把模型交给外部测试者。",
+    "Sam Zhang 写下对三维场景和视觉参考重建的评价。",
+    "发布页把这段话放进测试者引语。"
+  ],
+  "prompt_or_method_notes": "引语没有提示、工期或前后对比图。不能把它扩写成一套 Unity 工作流。",
+  "result": "能确认的结果是这段被官方页面采用的评价。本次没有找到对应的公开演示项目。",
+  "limitations": "引语很短。发布页没有附上他所做场景的链接。高清截图只拍到发布页顶部，没有滚到引语位置。",
+  "how_to_try": "阅读 https://www.anthropic.com/claude-fable-and-mythos-5-2 。产品页 https://www.anthropic.com/claude/fable 也收录了带 Unity 署名的同一段话。",
+  "who_its_for": "想核对这句 Unity 评价原文和出处的读者。",
+  "source_notes": "依据 Anthropic 发布页正文和产品页引语区。高清截图拍的是发布页顶部。",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.anthropic.com/claude/fable",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Sam Zhang 具体做了什么场景。",
+    "使用的工具和提示。",
+    "是否有可公开查看的演示。",
+    "“更高质量”相对哪一次旧结果。"
+  ],
+  "detail_level": "medium"
+}

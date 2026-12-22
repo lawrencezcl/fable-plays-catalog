@@ -1,0 +1,41 @@
+{
+  "slug": "pixel-metroidvania-using-fable-5-2-and-fal-mcp-in-a-day-ed19436e",
+  "title": "HN 转帖：一天内用 Fable 5.2 和 fal MCP 做像素银河城",
+  "dek": "目录主来源是 Hacker News 条目。页面标题与帖名相同，提交者 andai，外链指向 xikhar 的推文。该 HN 页没有正文说明，也没有评论。",
+  "overview": "2026 年 12 月 21 日打开的 Hacker News 条目 id 50866598，标题为 Pixel metroidvania using Fable 5.2 and fal MCP in a day，提交者 andai，抓取时分数为 2，评论数为 0。条目链接到 https://twitter.com/xikhar/status/2127443467651747840 。HN 页本身没有作者自述、玩法说明或制作步骤。同一作品在目录里另有更完整的条目，依据是 xikhar 原帖；本条按目录主来源书写，只把 HN 页实际显示的内容当作本条的主证据。先前打开过的链接推文称：用 Fable 5.2 和 fal MCP 一天做出像素 metroidvania，浏览器运行，不用引擎、库和精灵图，画面由程序化方式经 WebGL2 实时画成像素。本条不把那条推文的后续回复和拆解视频重复写成已经在 HN 页上出现的事实。",
+  "background": "这是一条转帖，不是作者自己的 Show HN。HN 没有补充讨论。标题已经包含模型、工具和“一天”这三个主张，但这些主张来自被链接的推文，而不是 HN 编辑写的评测。",
+  "what_was_built": "HN 页没有嵌入游戏。能确认的公开指向是 xikhar 的推文链接。游戏是否可玩、叫什么名字，HN 页没有写。",
+  "tools_and_models": [
+    "标题写明 Fable 5.2",
+    "标题写明 fal MCP"
+  ],
+  "process_steps": [
+    "andai 把该推文提交到 Hacker News，标题沿用推文主题。",
+    "HN 页提供外链，没有制作日志。",
+    "要看作者自己的说法，需要打开被链接的推文。"
+  ],
+  "prompt_or_method_notes": "HN 条目没有提示词。标题里的一天、fal MCP 和像素银河城，在 HN 页上没有进一步定义。",
+  "result": "公开结果是一条低分、无评论的 HN 转帖，以及指向原推的链接。",
+  "limitations": "本条主来源信息很少。若只读 HN，无法核对一天、无引擎或试玩地址。先前会话打开过原推，但本条不把未在本次重新展开的回复细节补写成 HN 内容。",
+  "how_to_try": "打开 https://news.ycombinator.com/item?id=50866598 ，再进入其中的推文链接。",
+  "who_its_for": "从 HN 看到这条转帖、想找到原作者说法的读者。",
+  "source_notes": "依据 2026-12-21 打开的 HN 条目。高清截图拍的是该 HN 页。目录中另一条 xikhar 条目写的是原帖，不在本切片重写。",
+  "sources": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50866598",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://twitter.com/xikhar/status/2127443467651747840",
+      "role": "linked-original",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "HN 页没有制作步骤、提示词、试玩地址和费用。",
+    "转帖时原推的完整回复线程。",
+    "游戏完成度和是否仍可打开。"
+  ],
+  "detail_level": "low"
+}

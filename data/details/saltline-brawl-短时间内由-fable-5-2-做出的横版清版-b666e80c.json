@@ -1,0 +1,45 @@
+{
+  "slug": "saltline-brawl-短时间内由-fable-5-2-做出的横版清版-b666e80c",
+  "title": "Saltline Brawl：一句提示、中等 effort、7 分 26 秒做出的横版清版",
+  "dek": "README 写提示是 “Create demo version of the Cadillacs and Dinosaurs game.”，模型是 Claude Fable 5.2，推理强度 Medium，工具是 Claude Code，做成用时 7 分 26 秒。成品被写成原创清版游戏，不使用任何现成游戏的角色、美术、音乐或关卡。",
+  "overview": "仓库 Mythfinity/saltline-brawl-fable 的描述是：原创浏览器清版动作游戏，由 Claude Fable 5.2 制作，并发布在 Smashi Arcade。README 介绍玩法：一名渡轮机械师在黄昏的九号码头对抗走私团伙，最后面对港务长。可玩地址写为 https://smashi.app/arcade/saltline-brawl-fable/ 。",
+  "background": "提示点名了一款现成游戏，但 README 明确说成品是原创清版，不使用那款游戏的角色、美术、音乐或关卡。仓库同时给出构建页地址，路径里仍留有原提示所涉游戏的名字。",
+  "what_was_built": "纯 HTML5 canvas 和原生 JavaScript，无依赖。文件是 index.html、引擎 src/game.js、敌人决策 src/ai.js。全部美术用代码绘制，音效用 WebAudio 合成。操作包括移动、攻击、跳跃、特殊技、开始和暂停。攻击键连按三次可连招，空中攻击是跳踢。特殊技命中时消耗生命。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Code",
+    "Medium reasoning effort",
+    "HTML5 canvas 与原生 JavaScript",
+    "WebAudio"
+  ],
+  "process_steps": [
+    "作者给出一句提示，要求做那款清版游戏的演示版。",
+    "在 Claude Code 中使用 Fable 5.2，推理强度为 Medium。",
+    "README 记录做成用时 7 分 26 秒。",
+    "成品以静态文件夹或直接打开 index.html 的方式运行，并发布到 Smashi。"
+  ],
+  "prompt_or_method_notes": "公开提示只有那一句英文。README 没有说明作者是否又改过代码。它把 effort、工具和用时写在同一段 Build 说明里。",
+  "result": "得到可在浏览器玩的原创清版，并公开了源码和操作表。本次没有打开试玩页实际游玩。",
+  "limitations": "没有说明 7 分 26 秒是否含人工检查。没有费用。提示点名现成游戏，但作者声明成品是原创，本文按 README 的声明记录，不代替版权判断。",
+  "how_to_try": "打开 https://github.com/Mythfinity/saltline-brawl-fable 阅读说明，或到 https://smashi.app/arcade/saltline-brawl-fable/ 试玩。本地可静态托管该文件夹，或直接打开 index.html。",
+  "who_its_for": "想看极短时间、单句提示能做出什么浏览器清版的读者。",
+  "source_notes": "依据 2026-12-21 读取的 GitHub 描述和 README。高清截图拍的是该 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/Mythfinity/saltline-brawl-fable",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Mythfinity/saltline-brawl-fable/HEAD/README.md",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "作者是否修改过模型写出的代码。",
+    "费用。",
+    "试玩手感和关卡长度。"
+  ],
+  "detail_level": "high"
+}

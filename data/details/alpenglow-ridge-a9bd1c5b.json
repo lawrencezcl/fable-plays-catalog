@@ -1,0 +1,33 @@
+{
+  "slug": "alpenglow-ridge-a9bd1c5b",
+  "title": "Alpenglow Ridge：Fable 5.2 写代码、Nano Banana 3 出图的虚构滑雪场站",
+  "dek": "Code Bear 公开了一个可滚动浏览的虚构滑雪场网站。仓库写明代码由 Claude Fable 5.2 在 Claude Code 里完成，图像主要由 Nano Banana 3 经 Higgsfield 生成。",
+  "overview": "线上页标题为 Alpenglow Ridge，导航有 Mountain、Film、Shop、Stay、Summer 和 Book。页脚写明这是 Demo page，Alpenglow Ridge 是虚构度假村。仓库 README 给出同一线上地址，并写作者用平常话提出需求，两个模型完成其余工作。仓库创建于 2026-12-10，主语言 HTML。",
+  "background": "作者此前做过一版 Qwen 4 滑雪场站，本页复用了其中 10 张照片和 2 段 Seedance 2.5 视频。新站目标是滚动驱动的森林飞入、缆车、商店和夜景，而不是真实订票系统。",
+  "what_was_built": "单文件站点 index.html，无框架、无 CDN、无网络字体。页面包含第一人称式滚动进山、海拔与雪量数字、雪道介绍、缆车、商店五套造型、住宿和夏季段落。README 写整页连同照片和森林飞入约 26 MB。商店展示同一对人物的五套衣服；README 称参考图让五张照片保持了相同面孔和服装。",
+  "tools_and_models": "Claude Fable 5.2 在 Claude Code 中写代码。Nano Banana 3 通过 Higgsfield MCP 出图。第一版六个场景曾只用 SVG；后来改成带透明背景的照片分层。另有一张 GPT Image 2.6 的分层山脊 SVG，build.py 用它做森林飞入上的山脊线、等高线和收尾画面。线上页脚还写照片和片段来自 Qwen 4 那次建站，分层场景和商店照片用 Nano Banana 3，收尾图画用 GPT Image。",
+  "process_steps": [
+    "作者把 Higgsfield 接到 Claude Code，作为 MCP 服务器，让 Fable 能自己出图、等待并查看额度。",
+    "第一版只用 Nano Banana 3 的分层 SVG 做场景并随滚动动画，作者认为效果偏平、像卡通。",
+    "第二版让模型按同样场景生成透明背景的照片抠图层，Fable 再写 Python 把照片放进 SVG 骨架。",
+    "雪、烟、雾、月亮和窗灯由代码叠在照片上；动画只做移动和淡入淡出。",
+    "Fable 在隐藏的 Chrome 窗口里自己滚动页面并测量：1,440 帧、60 fps，最慢一帧 16.8 ms。作者注明这是在自己的 Mac 上测的，不是真机手机。",
+    "用 page.src.html 和 build.py 生成最终 index.html。"
+  ],
+  "prompt_or_method_notes": "仓库公开了 art/nb3/prompts.json 和 prompts-photo.json，声称是 SVG 场景和每张照片层的提示词原文。本文不转贴这些长提示。作者强调第一版 SVG 留下作为每层深度的骨架，照片再填进去。",
+  "result": "线上站可打开。费用方面，README 写新图共 26.25 Higgsfield credits，按充值价约 1.40–1.50 美元；加上复用素材后全页约 103.75 credits、约 5.50–5.80 美元，其中两段视频占三分之二。Fable 5.2 按会话日志估算约 0.6M 输出、1.9M 一小时缓存写入、85.5M 缓存读取，API 标价合计约 71 美元。套餐用户则从套餐额度里扣。",
+  "limitations": "场馆、价格和人物都是虚构的。自测帧率来自作者的 Mac。首次加载约 26 MB。本次打开了仓库说明和线上页文字，没有把整段滚动动画逐段核对。",
+  "how_to_try": "打开 https://realcodebear.github.io/fable-5-2-alpenglow-ridge-ski-resort-website/ 。本地可克隆仓库后运行 python3 -m http.server 8000。桌面或笔记本效果更好。",
+  "who_its_for": "想看 Fable 5.2 如何和图像模型一起做滚动品牌站，并核对公开费用账的人。",
+  "source_notes": "依据 GitHub README、仓库元数据和线上页可见文字。费用与帧率均来自作者自己的记录。",
+  "sources": [
+    "https://realcodebear.github.io/fable-5-2-alpenglow-ridge-ski-resort-website/",
+    "https://github.com/realcodebear/fable-5-2-alpenglow-ridge-ski-resort-website"
+  ],
+  "unknowns": [
+    "作者最初输入的完整自然语言需求",
+    "人工改稿轮次",
+    "手机真机上的加载和滚动表现"
+  ],
+  "detail_level": "source-read"
+}

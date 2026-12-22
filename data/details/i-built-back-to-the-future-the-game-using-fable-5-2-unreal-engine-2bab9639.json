@@ -1,0 +1,38 @@
+{
+  "slug": "i-built-back-to-the-future-the-game-using-fable-5-2-unreal-engine-2bab9639",
+  "title": "用 Fable 5.2 和虚幻引擎做《回到未来》游戏：简介只给章节和试玩地址",
+  "dek": "视频简介写作者用 Fable 5.2 和 Unreal Engine 做了自己的《回到未来》游戏，并且可以免费游玩。试玩地址是 https://playbacktothefuture.com 。章节从游戏介绍走到 1985 年序章、困在 1955 年、闪电奔跑、抵达 2015 年、悬浮滑板追逐，最后是开发说明。",
+  "overview": "YouTube 视频标题是《I Built Back to the Future The Game Using Fable 5.2 & Unreal Engine!》。简介很短，只说明游戏已经可玩，并附课程和 Gamuki 平台链接。章节名描述了成片里出现的情节段落，没有写制作步骤。",
+  "background": "这是一条作品展示视频。公开文字没有说明提示、耗时、费用，也没有说明作者在虚幻里改了多少。课程链接指向作者自己的游戏课程站。",
+  "what_was_built": "按标题和简介，成品是一款用 Fable 5.2 和虚幻引擎做成的《回到未来》风格游戏。章节列出的段落包括 1985 年序章、滞留 1955 年、附魔舞会、闪电奔跑、抵达 2015 年、悬浮滑板追逐和保住未来。本次没有观看成片，因此不能描述画面质量。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Unreal Engine",
+    "简介提到的 Gamuki"
+  ],
+  "process_steps": [
+    "作者声明用 Fable 5.2 和虚幻引擎做成游戏。",
+    "他把可玩地址写在简介里。",
+    "视频按章节展示游戏段落，并以开发说明收尾。"
+  ],
+  "prompt_or_method_notes": "简介没有提示。不能把章节名写成制作日志。",
+  "result": "作者称游戏可免费游玩。本次没有打开试玩站，也没有观看完整视频。",
+  "limitations": "简介极薄。没有字幕。没有说明与原作的资产关系。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=XrD_TRSR-w4 。简介给出的试玩地址是 https://playbacktothefuture.com 。",
+  "who_its_for": "只想知道这条视频声称做成了什么、以及去哪里试玩的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=XrD_TRSR-w4",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示和迭代次数。",
+    "耗时和费用。",
+    "虚幻里哪些部分由模型完成。",
+    "试玩站当前是否可访问。"
+  ],
+  "detail_level": "low"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "gpt-6-3-astra-vs-fable-5-2-made-a-nuke-mod-in-minecraft-ca93bfd1",
+  "title": "Roch Dev：同一提示下比较 GPT-6.3 Astra 与 Fable 5.2 做 Minecraft 模组",
+  "dek": "作者把同一条模组任务和自己的 Minecraft Skills 文件夹分别交给两个模型，并在视频页写下完成时间、修复轮次和用量。两边都把结果发到了 CurseForge。",
+  "overview": "Roch Dev 在 2026-12-14 发布约 21 分 31 秒的公开视频，比较 GPT-6.3 Astra 与 Claude Fable 5.2 在 extra high effort 下完成同一项 Minecraft 模组任务。简介写明作者给了同一条提示和 Minecraft Skills 文件夹。页面列出的时间是：Astra 约 50 分钟完成并经过两轮修复；Fable 5.2 工作约 3 小时，碰到两次 5 小时额度限制，并留下 39% 的每周 Fable 用量。这些数字来自作者页面，本次没有独立核验，也没有观看完整成片去复述模组内部实现。",
+  "background": "视频章节从对照介绍开始，随后是提示、Astra 完成与测试、模型和破坏效果修复、再次测试、把效果做大、最终测试，然后才轮到 Fable 5.2 的完成、测试、驾驶飞行器和投放，最后是谁赢了。作者在简介里放了 Skills 课程入口、Discord，以及两个 CurseForge 页面。",
+  "what_was_built": "公开页把两边的产出都称为 Minecraft 模组，并分别给出 CurseForge 地址。章节显示作者分别测试了两边结果，并对 Astra 一侧做了模型和效果修复后再测。本条只记录这次公开对照本身，不展开模组如何实现爆炸、飞行或投放。",
+  "tools_and_models": [
+    "GPT-6.3 Astra，extra high effort",
+    "Claude Fable 5.2，extra high effort",
+    "Minecraft",
+    "作者提供的 Minecraft Skills 文件夹",
+    "CurseForge 发布页"
+  ],
+  "process_steps": [
+    "作者给两个模型同一条提示，并附上自己的 Minecraft Skills 文件夹。",
+    "两边都设为 extra high effort。",
+    "按视频章节，先看 Astra 完成与测试，再针对模型和效果做修复并重测。",
+    "随后测试 Fable 5.2 的完成结果，章节包括驾驶与投放相关段落。",
+    "最后由作者给出谁赢了的判断。"
+  ],
+  "prompt_or_method_notes": "简介只概括了任务目标，没有贴出完整提示词。作者另外推广自己的 Minecraft Skills，说明这次任务不是完全空白环境，而是带着既有技能材料进行。本文不转述或扩写任何模组制作步骤。",
+  "result": "作者页面声称两边都做出了可发布模组，并给出 CurseForge 链接。完成时间和修复轮次以简介为准：Astra 更快并经过两轮修复，Fable 更久且消耗了更多额度。谁最终获胜要看视频结尾，简介没有直接写出胜者。",
+  "limitations": "没有完整字幕可供核对。时间、用量和修复次数都来自作者自述。本次没有安装模组，也没有下载 CurseForge 包。任务内容涉及游戏内爆炸物表现，公开讨论应停在对照结果，而不是复现制作方法。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=ytX-Kc2-K4s 。模组页面见简介中的两个 CurseForge 链接。若只关心对照方法，可先看章节里的提示、完成时间和谁赢了。",
+  "who_its_for": "想看两个前沿模型在同一 Minecraft 模组任务上耗时和修复差异的观众；不适合当作模组开发教程。",
+  "source_notes": "依据 YouTube 观看页标题、简介和章节，以及 oEmbed 作者信息。未获取到字幕。未观看完整视频，也未安装模组。",
+  "sources": [
+    "https://www.youtube.com/watch?v=ytX-Kc2-K4s",
+    "https://www.curseforge.com/minecraft/mc-mods/astra-nuke",
+    "https://www.curseforge.com/minecraft/mc-mods/fable-nuke"
+  ],
+  "unknowns": [
+    "完整提示词未在简介中给出。",
+    "视频结尾的胜负判断未写在文字简介里。",
+    "两个模组的实际可玩性和完整性未独立测试。",
+    "Skills 文件夹具体包含哪些材料，简介只给了课程入口。"
+  ],
+  "detail_level": "medium"
+}

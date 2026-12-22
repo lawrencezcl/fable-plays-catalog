@@ -1,0 +1,30 @@
+{
+  "slug": "humanoidharness-让-claude-fable-5-2-指挥人形机器人抓取-8ae523d5",
+  "title": "humanoidHarness：Fable 5.2 在仿真里指挥人形机器人抓放，真机还没有完成一次抓取",
+  "dek": "仓库 README 写：这是一套让大模型指挥人形机器人做抓放的装置。仿真可以工作，真机部署仍在进行。演示指令要求只把圆柱体放进蓝色托盘，每个圆柱用一只手。README 写这次用了 3 次接口调用，大约 0.10 美元。真机部分写明还没有一次成功的完整抓取。",
+  "overview": "仓库是 EMendezJ/humanoidHarness。README 用西班牙语写成。仿真在 MuJoCo 里。真机一节标题就是进行中。",
+  "background": "README 把分工写成：Fable 5.2 看头部相机，决定拿什么、放到哪里；本地代码负责怎么移动。本文只记录这个公开的高层次分工，不整理控制步骤。",
+  "what_was_built": "公开演示是仿真里的一次抓放。README 写 Fable 能把圆柱和盒子、球分开，并按指令把圆柱放进托盘。真机已经做到相机、标定和左臂相关工作，但还没有成功完成一次真机抓取。",
+  "tools_and_models": "点名 Claude Fable 5.2、Unitree G1 和 BrainCo Revo2。仿真使用 MuJoCo。许可证是 MIT。",
+  "process_steps": [
+    "作者发布一套让 Fable 5.2 做抓放决策的公开仓库。",
+    "README 给出一条仿真演示：只把圆柱体放进蓝色托盘，每个用一只手。",
+    "README 写这次演示用了 3 次接口调用，大约 0.10 美元。",
+    "README 写仿真可用，真机部署仍在进行，并且还没有成功的真机抓取。"
+  ],
+  "prompt_or_method_notes": "演示指令出现在 README 里。具体控制、标定和安全实现属于仓库里的工程细节。本文不复述操作步骤，也不把它当成可照做的机器人配方。",
+  "result": "能公开确认的结果是：仿真演示存在，真机尚未完成一次成功抓取。README 写仿真是运动学的，用来测试感知、运动和 Fable 的决定，不测试真实抓取物理。",
+  "limitations": "真机仍是进行中。本文没有运行仿真，也没有核对演示视频的每一帧。",
+  "how_to_try": "阅读 https://github.com/EMendezJ/humanoidHarness 。仿真录像在仓库的 docs/media 目录。真机步骤不在本文展开。",
+  "who_its_for": "适合想了解这个项目公开声称做到哪一步、以及真机还缺什么的读者。它不是机器人操作手册。",
+  "source_notes": "事实来自重新打开的 README。为避免提供可直接用于控制实体机器人的操作细节，本文只保留高层次说明和作者自己写下的结果与限制。",
+  "sources": [
+    "https://github.com/EMendezJ/humanoidHarness"
+  ],
+  "unknowns": [
+    "真机何时能完成第一次成功抓取，README 没有给出日期。",
+    "演示视频本次没有逐秒核对。",
+    "仓库后续是否更新了真机结果，本次阅读时仍写着进行中。"
+  ],
+  "detail_level": "source-read"
+}

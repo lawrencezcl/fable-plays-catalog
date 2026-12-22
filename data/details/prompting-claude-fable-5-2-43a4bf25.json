@@ -1,0 +1,39 @@
+{
+  "slug": "prompting-claude-fable-5-2-43a4bf25",
+  "title": "官方提示指南：把 Fable 5.2 的常见偏差逐项对应到可改的提示和 harness",
+  "dek": "Anthropic 文档页写明，这页针对 Fable 5.2 和 Mythos 5.2：effort、提前收工、审批、代码归属、进度更新、子代理、谨慎堆积、旧模型提示、终稿可读性和拒答。",
+  "overview": "文档地址是 platform.claude.com 上的 Prompting Claude Fable 5.2。页面说明覆盖 effort、early stopping、approvals、code ownership、progress updates、subagents、caution that builds up、prompts and harnesses designed for earlier models、final reports 和 refusals。文首提醒：建议加上的文字只应在新对话里改；在 Fable 5.2 上，若恢复旧对话时改了 system、tools 或更早消息，请求可能因 prefix check 失败。",
+  "background": "页面先给一张问题对照：回答太长、回合太长、简单请求也在想、长任务提前停、别人的代码库想少改、编码代理照搬旧代码、长回合看起来沉默、子代理开太多、不必要的审批、从 5.1 或 Opus 5.5 迁过来的提示，以及拒答。然后建议按文末 Where to start 的顺序迁移。",
+  "what_was_built": "这是官方操作文档，不是生成作品。它给出各档 effort 的用途、防止提前收工的系统提示方向、审批要写具体、代码归属句的效果和代价、如何让长回合对用户可见、如何限制子代理、如何清掉堆积的谨慎规则、迁移时要重审的旧做法、终稿可读性文字，以及拒答类别。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Mythos 5.2",
+    "effort 档 low 到 max",
+    "thinking.display",
+    "mid-conversation system messages"
+  ],
+  "process_steps": [
+    "先把 effort 明确设为 high，再在自己的评测上试 medium 和 xhigh。",
+    "阅读迁过来的系统提示、skill、代理文件、记忆和 harness 文字，去掉或测试过时指令。",
+    "跑最长的代理任务，记下提前停、乱要审批、沉默、过度委派或不该重构却重构的地方。",
+    "每次只加一类对策，并测量效果和 token 成本。"
+  ],
+  "prompt_or_method_notes": "文档写 API 上 Fable 5.2 的默认 effort 是 high。low 适合来回快、规格清楚和高流量；medium 适合交互编码和日常知识工作；high 适合难编码、研究和长的无人值守运行；xhigh 留给已测到收益的最难长任务；max 用于测上限或数学、科学发现这类少见任务。文档给出的测试数字包括：完成任务提示在 medium 回放里大约把未完成就结束的会话减半，输出 token 约增 30%；代码归属句让合并重复代码的比例从不到 10% 升到约 75%，同时输出 token 上升约 70% 到 80%；开场与收束说明让编码任务每次都先说话，但输出 token 约增 20%；强调子代理成本的更长工具描述，在 high 上大约把子代理数量减半。这些都是 Anthropic 自己的测试，不是独立复现。",
+  "result": "页面给出的可执行结果是一套按观察到的行为逐项修补的迁移顺序，而不是某次应用分数。",
+  "limitations": "文档中的示例提示较长，本条只概括用途，不整段照录。部分能力是 beta，并依赖特定请求头。拒答部分列出 cyber、cryptanalysis、bio、frontier_llm、reasoning_extraction、general_harms 和 null，并说明良性安全或生命科学工作也可能触发。",
+  "how_to_try": "阅读 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2 ，先按 Where to start 在自己的任务上测量，再决定加哪一段文字。",
+  "who_its_for": "正在把提示或 harness 迁到 Fable 5.2 的开发者和平台作者。",
+  "source_notes": "依据 2026-12-21 读取的官方 markdown/文档正文。测试数字按文档自己的限定转述。",
+  "sources": [
+    {
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "这些测试在读者自己任务上能否复现。",
+    "beta 请求头在各平台的现行可用性。"
+  ],
+  "detail_level": "high"
+}

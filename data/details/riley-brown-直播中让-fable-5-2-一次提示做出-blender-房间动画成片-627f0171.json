@@ -1,0 +1,31 @@
+{
+  "slug": "riley-brown-直播中让-fable-5-2-一次提示做出-blender-房间动画成片-627f0171",
+  "title": "Riley Brown：直播中一条提示，Fable 5.2 做出 Blender 房间动画成片",
+  "dek": "帖文写：作者在直播里只给了一条提示。Fable 5.2 写代码，在 Blender 里搭出整间房间，包括书桌、MacBook、灯和 Clawd。笔记本屏幕是模型做的、看起来像 Claude 应用的网页。随后它自己做了 13 个镜头、每一次按键、Clawd 的动作，以及从黄金时刻到夜晚再到日出的光线。",
+  "overview": "原帖作者是 Riley Brown，发布时间 2026 年 11 月 9 日。附一段 59 秒、最高 3840×2160 的视频。",
+  "background": "作者写自己在做 v2.video。帖文说更多信息在下面，但这次取到的帖文正文没有包含那段补充。",
+  "what_was_built": "能确认的是一支房间动画。帖文写模型租了 RunPod 上的 10 块 GPU，用 52 分钟渲染 4K，总费用 5.75 美元。之后做了调色、加标题，并用 ElevenLabs 做音乐和音效。",
+  "tools_and_models": "点名 Fable 5.2、Blender、RunPod 和 ElevenLabs。",
+  "process_steps": [
+    "作者在直播里给出一条提示。",
+    "作者称模型写代码，在 Blender 里搭建房间和 Clawd。",
+    "作者称笔记本屏幕播放模型做的网页。",
+    "作者称模型自己安排 13 个镜头、按键和光线变化。",
+    "作者称渲染、调色、标题和声音都在这次流程里完成。"
+  ],
+  "prompt_or_method_notes": "提示词原文没有贴出。费用和 GPU 数量是作者说法。",
+  "result": "公开结果是一条帖文和成片。5.75 美元被写成渲染总费用，没有写模型本身的费用。",
+  "limitations": "来源是一条帖。补充说明本次没有读到。没有观看完整成片。",
+  "how_to_try": "查看 https://x.com/rileybrown/status/2119902109709537708 。",
+  "who_its_for": "适合想核对这条直播帖公开写出了哪些制作数字的人。",
+  "source_notes": "正文来自重新打开的 fxtwitter 帖文。",
+  "sources": [
+    "https://x.com/rileybrown/status/2119902109709537708"
+  ],
+  "unknowns": [
+    "提示词原文没有贴出。",
+    "帖文所说的更多信息本次没有出现在取到的正文里。",
+    "模型调用费用没有单独写出。"
+  ],
+  "detail_level": "source-read"
+}

@@ -1,0 +1,864 @@
+{
+  "slice": "07-forums",
+  "queries": [
+    "HN Algolia: \"Fable 5.2\" stories after 2026-11-09",
+    "HN Algolia: Fable 5.2 game / built / Claude Code",
+    "HN Algolia: Show HN Fable",
+    "Arctic Shift Reddit: r/ClaudeAI query Fable 5.2",
+    "Arctic Shift Reddit: r/WebGames query Fable 5.2",
+    "Wayback: selected Reddit Fable 5.2 project threads",
+    "forum.cursor.com search: Fable 5.2",
+    "lobste.rs search: Fable",
+    "Stack Overflow API: Fable 5.2",
+    "site:reddit.com Fable 5.2 via public search pages",
+    "HN item pages reopened for catalog threads",
+    "Arctic Shift Reddit: r/ClaudeAI title Fable after 2026-11-09, paginated",
+    "Wayback availability and opened archives for Reddit project threads",
+    "lobste.rs search Fable",
+    "LessWrong search Fable 5.2",
+    "forum.cursor.com search Fable 5.2 game"
+  ],
+  "items": [
+    {
+      "title": "Fable 5.2 one-shotted my nephew's dream game",
+      "category": "game",
+      "date": "2026-11-09",
+      "author": "lexandstuff",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50433659",
+        "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game"
+      ],
+      "summary_zh": "作者把侄子手绘的清版动作游戏设定交给 Fable 5.2，做出可玩的多关卡作品并公开试玩。HN 讨论集中在一次性生成游戏是否好玩、成本，以及提示是否沿用了既有代码。",
+      "how_zh": "侄子画出五名家庭角色、十二个头目和营救小狗的故事。作者把这些设定和草图交给 Fable 5.2，生成完整可玩关卡，再把成品放到网上给家人试。",
+      "why_zh": "这是发布当天就上 HN 的具体游戏项目，而不是模型观感帖。",
+      "evaluation_zh": "作者称游戏能玩且有趣。评论里有人质疑机制被改动、成本不低，也有人认为一次性生成缺少共享体验。这些是讨论意见，不是独立复测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Saltline: First-person shooter built by Fable 5.2",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "dr00tb",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50444850",
+        "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"
+      ],
+      "summary_zh": "帖子展示由 Fable 5.2 做出的第一人称射击小品 Saltline。评论指出页面上的版本并非一次生成，并补充了 Three.js、无额外物理库的实现说明。",
+      "how_zh": "按评论转述，提示要求做小范围但画面接近写实的 FPS。成品以 Claude artifact 发布，评论称使用 Three.js，物理、模型和程序化贴图未另接引擎库。",
+      "why_zh": "线程围绕一个可打开的射击游戏成品展开。",
+      "evaluation_zh": "有人质疑宣传成一次生成，也有人给出一次生成对照链接。线程没有给出完整可复现提示原文。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Fable52.games – Play and inspect Fable 5.2 single-file HTML games",
+      "category": "workflow",
+      "date": "2026-11-12",
+      "author": "felixne",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50469007",
+        "https://fable52.games"
+      ],
+      "summary_zh": "作者做了一个可玩、可查看源码的单文件 HTML 游戏陈列站，专门收集 Fable 5.2 作品。讨论焦点是未公开提示的条目是否该留下。",
+      "how_zh": "把各作者用 Fable 5.2 做出的单文件游戏集中起来，允许直接玩并检查 HTML 源码。作者表示会补提示，并考虑之后强制新投稿附上提示。",
+      "why_zh": "这是围绕 Fable 5.2 游戏生产与核验的可重复浏览流程。",
+      "evaluation_zh": "站点当时已能打开。评论认为缺少提示会削弱对照价值，作者承认部分作品只给了源码。后来页面标题显示站点已转向更宽的 AI 游戏陈列。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable: Written, painted and directed by Claude Fable 5.2",
+      "category": "video",
+      "date": "2026-11-19",
+      "author": "CharlesW",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50554269",
+        "https://claudia.gallery/fable/"
+      ],
+      "summary_zh": "一部约四分钟短片标明由 Claude Fable 5.2 编剧、绘制和导演。HN 评论主要评价画面的恐怖谷，而不是制作步骤。",
+      "how_zh": "成片在 claudia.gallery 发布，角色 Claudia 以睡前故事形式串起对 AI 的常见恐惧，并给出另一种收束。帖内没有逐步制作日志。",
+      "why_zh": "这是点名 Fable 5.2 的具体影像作品帖。",
+      "evaluation_zh": "评论认为人物几乎不眨眼、动作发僵，观感不安。这些是观影反应，页面本身没有独立成片流程核验。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+      "category": "other",
+      "date": "2026-11-28",
+      "author": "elliotbnvl",
+      "summary_zh": "作者让 Claude Code 里的 Fable 5.2 用 Python 一笔一笔画出一幅画，不用图像模型。两次工作按 API 标价约 715 美元，并公开迭代过程。",
+      "how_zh": "十个绘画代理并行写画笔程序，再由一个指挥代理筛选和返工。每一版都是把笔触落到模拟纸面上的代码，作者说自己没有手写这些 Python。",
+      "why_zh": "这是可检查代码与成本账的具体创作流程。",
+      "evaluation_zh": "作者给出 token 与费用拆分，并称第二天画面才更像人手作品。评论认可这种强制走代码媒介的做法，但也指出模型输出仍带训练痕迹。",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50681407",
+        "https://elliotbonneville.com/a-715-painting/"
+      ],
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code more overoptimized",
+      "category": "coding",
+      "date": "2026-11-27",
+      "author": "minimaxir",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50671220",
+        "https://minimaxir.com/2026/11/opus-fable/"
+      ],
+      "summary_zh": "Max Woolf 继续用代理迭代已经很快的 Rust 库，并写明 Fable 5.2 与 Opus 5.5 参与了这轮再优化。目标是在正确性约束下把耗时压到更低。",
+      "how_zh": "沿用他此前让代理改快 Rust、同时用检查防止回退和作弊的办法，再让新模型继续压性能。作者称结果库在同类能力下快过现有实现，但开源前还要做真实场景测试。",
+      "why_zh": "这是点名两款模型的具体性能工程流程。",
+      "evaluation_zh": "作者自己承认还没做完真实负载测试，也担心下一款模型很快再翻倍。HN 评论主要争论他文中几处表述是否互相矛盾。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I asked Claude Fable 5.2 to turn my site into a 90s Silicon Graphics workstation",
+      "category": "app",
+      "date": "2026-11-13",
+      "author": "gdubs",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50476597",
+        "https://gregorywieber.com/indy/"
+      ],
+      "summary_zh": "作者请 Fable 5.2 把个人站点做成九十年代 SGI Indy 工作站界面。成品是需要 WebGL 的三维场景，普通站点仍留在原域名。",
+      "how_zh": "把现有个人站作为输入，让模型生成可开关机、带系统维护界面的 Indy 风格页面，并用 JavaScript 与 WebGL 呈现。",
+      "why_zh": "这是一次具体的站点改造演示。",
+      "evaluation_zh": "页面能打开，无 WebGL 时会退回文字说明。评论主要是怀旧和补充当年演示程序，没有性能测试。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Fable 5.2 made a fun Claude castaway clone",
+      "category": "other",
+      "date": "2026-11-09",
+      "author": "nzach",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50432836",
+        "https://claude-castaway.zachy.dev/"
+      ],
+      "summary_zh": "作者发布由 Fable 5.2 做出的荒岛屏保式小品 Stranded with Claude，共十七个场景，可循环播放或手动切换。",
+      "how_zh": "用模型生成荒岛日常场景：会计角色 Norman 滞留多日，橙色助手不断帮忙。页面支持播放、暂停、倍速和场景列表。",
+      "why_zh": "标题和成品都点名 Fable 5.2，且是可打开的具体作品。",
+      "evaluation_zh": "演示页可访问。HN 该帖当时没有评论，因此没有社区复玩记录。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Fast and Fable – Drifting racing game in half a megabyte",
+      "category": "game",
+      "date": "2026-12-01",
+      "author": "Benjaminsen",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50713782",
+        "https://compo.tv/w/fast-fable"
+      ],
+      "summary_zh": "作者用 Fable 5.2 做漂移赛车，并强调体积压到半兆左右，呼应早期演示场景的小体积传统。",
+      "how_zh": "发布后先做单提示试验，再把赛车玩法收进很小的可运行包。作者说明漂移需要空格加方向键，上手要一点时间。",
+      "why_zh": "帖内写明用 Fable 5.2 做具体赛车游戏。",
+      "evaluation_zh": "有玩家说一漂移就撞墙，作者回应手感偏街机、需要适应。样本很小。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Boo-Mas",
+      "category": "game",
+      "date": "2026-11-18",
+      "author": "robinduckett",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50553152",
+        "https://robinduckett.github.io/boo-mas/"
+      ],
+      "summary_zh": "作者把一段完整提示交给 Fable 5.2 最高思考档，得到戴圣诞帽的幽灵主题 Three.js 网页游戏。",
+      "how_zh": "提示要求做有趣、可玩、界面贴题的三维网页游戏，不另加约束。作者把同一提示也交给另一模型作对照。",
+      "why_zh": "帖内给出模型、提示和可玩地址。",
+      "evaluation_zh": "作者对画质和完成度感到意外，并怀疑这类游戏可能常见于训练数据。HN 当时没有跟评。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 plans and reviews, Opus builds cheaper",
+      "category": "workflow",
+      "date": "2026-11-16",
+      "author": "decide1000",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50517801",
+        "https://blog.hagebols.com/posts/fable-plans-and-reviews-opus-builds-cheaper/"
+      ],
+      "summary_zh": "作者日常开多个 Claude Code 标签，试过后改成默认用 Opus 5.5 施工，只在大任务的计划和验收上动用 Fable 5.2。",
+      "how_zh": "先把 Fable 设为默认，再按模型自己的建议改回 Opus。小任务由 Opus 直接做；大任务先让它用一行判断，再把规划和结果审查交给更强模型。作者希望标签能自动切换，但当时只能手动改模型。",
+      "why_zh": "这是可照做的双模型分工流程。",
+      "evaluation_zh": "文中引用他处对比：同样功能 Fable 大约贵 58%，小功能若全程由 Fable 带领会更贵。这是作者转述，HN 帖本身几乎没有讨论。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Speeding up Quantum Espresso by 36x using Claude Fable 5.2",
+      "category": "research",
+      "date": "2026-11-09",
+      "author": "advaith08",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50430969",
+        "https://discoveredmaterials.com/research/accelerating-quantum-espresso/"
+      ],
+      "summary_zh": "团队用 Fable 5.2 和测试集给 Quantum ESPRESSO 打补丁，称声子计算快 36 倍、杂化泛函计算快 9 倍，并公开补丁。",
+      "how_zh": "针对约六十万行 Fortran 的开源 DFT 软件，让模型改性能瓶颈，再用测试套件核对。补丁版本放在其 GitHub。",
+      "why_zh": "这是点名模型的具体科研加速项目。",
+      "evaluation_zh": "加速数字来自作者自己的测试说明。HN 帖当时没有评论，未见独立复现。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Using Fable 5.2 to animate a Riemann Hypothesis proof explainer",
+      "category": "video",
+      "date": "2026-11-23",
+      "author": "scottfits",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50606445",
+        "https://clankers.fm/riemann"
+      ],
+      "summary_zh": "作者先录下与 Claude 语音讨论黎曼猜想的素材，再让 Fable 5.2 对齐音轨并补动画，不用传统剪辑软件。",
+      "how_zh": "用语音模式、分轨录音和摄像机得到三份素材。随后把文件夹交给 Fable 5.2 和渲染沙箱，让它拼接音频、修正约 40 毫秒的口型偏差、修复削波，并减去串进麦克风的模型声音。",
+      "why_zh": "文章写清了从录音到成片的步骤。",
+      "evaluation_zh": "作者认为模型处理了手工剪辑里很烦的对齐和修复。评论只问渲染耗时，没有给出成片质量对照。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 made this 2 min animation film in 6 hours (I've never animated before)",
+      "category": "video",
+      "date": "2026-11-29",
+      "author": "gouterz",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50687373"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=omgTa_LL36s",
+      "summary_zh": "没有动画经验的作者写了故事草稿，让接通 Blender MCP 的 Fable 5.2 当导演，再调度其他代理在六小时内做出约两分钟短片。",
+      "how_zh": "先把故事草稿交给 Fable 5.2。它写分镜和任务说明，再让一组 Opus 5.5 代理在 Blender 里建模、渲染并回看每个镜头、角色和资产。",
+      "why_zh": "作者在帖内写明了分工和工具链。",
+      "evaluation_zh": "这是作者自述的一次制作。帖内只有这一条流程说明，没有独立观影评分。",
+      "evaluation_basis": "source"
+    },
+    {
+      "title": "Show HN: An alien pressing against wired glass, in Three.js (Claude Fable 5.2)",
+      "category": "other",
+      "date": "2026-11-10",
+      "author": "Amirso",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50438714",
+        "https://wired-glass.sandcastle.ffmux.com/alien.html"
+      ],
+      "summary_zh": "作者发布一个 Three.js 小品：外星人贴着夹丝玻璃。标题写明由 Claude Fable 5.2 做出。",
+      "how_zh": "成品是可在浏览器打开的单页三维场景，帖内没有另附长提示。",
+      "why_zh": "这是点名模型的具体视觉演示。",
+      "evaluation_zh": "HN 当时没有评论，只能确认帖子和演示地址存在。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Educational crystallography game built with Fable 5.2",
+      "category": "game",
+      "date": "2026-11-10",
+      "author": "adamkurkiewicz",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50444369",
+        "https://alum-builder.pages.dev/"
+      ],
+      "summary_zh": "作者发布用 Fable 5.2 做的结晶学教育小游戏，页面可切换多种语言，让人自己搭晶体。",
+      "how_zh": "把教学向的晶体搭建做成网页游戏并公开地址。帖内没有展开提示全文。",
+      "why_zh": "标题直接写明用 Fable 5.2 构建。",
+      "evaluation_zh": "游戏页能打开。HN 没有评论，缺少玩法完成度的社区反馈。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Polishing SF Bay Area transit: a Fable 5.2 game from a few prompts",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "jakozaur",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50455321",
+        "https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/"
+      ],
+      "summary_zh": "作者用少量提示让 Fable 5.2 做旧金山湾区交通主题游戏，地图数据来自公开地理源。",
+      "how_zh": "把湾区路网和地形数据放进提示约束，让模型生成可玩页面，并在标题和页面上标明模型来源。",
+      "why_zh": "这是带公开成品的具体游戏帖。",
+      "evaluation_zh": "页面能打开并注明 OpenStreetMap 等数据来源。HN 没有评论。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 vs. PCB routing and placing",
+      "category": "research",
+      "date": "2026-11-19",
+      "author": "ViktorEE",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50560122",
+        "https://www.pcbjam.com/blog/fable-blind-pcb-layout/"
+      ],
+      "summary_zh": "PCBJam 拿掉真实电路板的铜箔，不让 Fable 5.2 看见原布局，再比较它的布局布线与人工结果，并公开每轮提示和分数。",
+      "how_zh": "从六键宏键盘做到带多块 NVMe 的载板，逐板盲测。过程、中间板和代理写下的脚本放在公开仓库，便于换模型重跑。",
+      "why_zh": "这是可复查的硬件设计实验，而不是口头评价。",
+      "evaluation_zh": "作者结论是：小块业余板能做出可用结果，不太密的较大板也行，很密的板会承认做不了；给对工具后表现更好。数字来自他们自己的评分表。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Safely scaling multi-agent teams with Claude Fable 5.2 and PostgreSQL",
+      "category": "workflow",
+      "date": "2026-11-09",
+      "author": "bakigul",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50430968",
+        "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/"
+      ],
+      "summary_zh": "文章说明早期 Fable 5.2 上约一千个代理如何共用数据库和分层安全控制，复现费马大定理的形式化证明。",
+      "how_zh": "用通用工具、共享 PostgreSQL 和多层安全限制来组织大规模代理协作，而不是只靠单会话长跑。",
+      "why_zh": "这是点名该模型的多智能体工作流说明。",
+      "evaluation_zh": "内容来自实验室自己的复现叙述。HN 帖当时没有评论。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "What the Water Keeps – Reverse-engineered Three.js source of the Fable 5.2 game",
+      "category": "coding",
+      "date": "2026-11-15",
+      "author": "ftcjnk",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50506981",
+        "https://github.com/dill-lk/What-the-Water-Keeps"
+      ],
+      "summary_zh": "一名少年开发者在看到用 Fable 5.2 做出的游戏后，把水面着色器、程序化岛屿和网页音频的实现拆出来，并公开源码。",
+      "how_zh": "先玩原作，再对照 WebGL 与音频实现整理出可阅读的 Three.js 源码仓库。",
+      "why_zh": "这是围绕该模型游戏成品的具体拆解工作。",
+      "evaluation_zh": "作者在帖内说明了动机和要检查的技术点。仓库可打开，但 HN 没有更多复现讨论。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Pixel metroidvania using Fable 5.2 and fal MCP in a day",
+      "category": "game",
+      "date": "2026-12-12",
+      "author": "andai",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50866598"
+      ],
+      "summary_zh": "HN 转帖一条演示：用 Fable 5.2 加上 fal MCP，一天内做出像素银河恶魔城游戏。",
+      "how_zh": "帖子指向原作者的公开动态，组合编码模型和图像工具链，在一天内完成可玩原型。HN 页本身没有展开步骤。",
+      "why_zh": "标题点名模型和一天工期，属于具体游戏项目转发。",
+      "evaluation_zh": "HN 无评论。细节在原动态里，本切片只核到这条讨论帖的标题与链接。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Van Gogh's Starry Night turned into a riding game with Fable 5.2",
+      "category": "game",
+      "date": "2026-11-11",
+      "author": "hackerbeat",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50451801",
+        "https://news.ycombinator.com/item?id=50466652"
+      ],
+      "summary_zh": "两条 HN 帖指向同一演示：用 Fable 5.2 把《星夜》做成可骑行穿过的游戏场景。",
+      "how_zh": "把名画空间做成可移动探索的游戏关卡。评论里有人实际玩过。",
+      "why_zh": "这是可试玩的具体游戏转发。",
+      "evaluation_zh": "试玩者说撞墙时半个身子会嵌进墙，也能穿过树和其他结构，碰撞还不稳。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I made a 60 second product film for my Mac app in code with Claude Fable 5.2",
+      "category": "video",
+      "date": "2026-11-12",
+      "author": "IanXavier",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50465839"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=Gn8TtG_synM",
+      "summary_zh": "作者用 Claude Fable 5.2 以代码方式为自己的 Mac 应用做了一支六十秒产品片。",
+      "how_zh": "不走传统拍摄，而是让模型用代码生成产品宣传片，再把成片发到视频站。HN 帖没有逐步脚本。",
+      "why_zh": "标题写明模型和成片用途。",
+      "evaluation_zh": "HN 无评论，只能确认这是一次具体成片分享。",
+      "evaluation_basis": "source"
+    },
+    {
+      "title": "Claude Fable 5.2 designs a working voice assistant",
+      "category": "app",
+      "date": "2026-11-09",
+      "author": "mottiden",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50430687"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=vdYynH177h0",
+      "summary_zh": "视频帖展示 Fable 5.2 设计并做出能工作的语音助手。",
+      "how_zh": "演示从需求到可运行助手的过程，具体界面和接线步骤在视频里，HN 正文没有文字稿。",
+      "why_zh": "这是发布当天的具体应用演示。",
+      "evaluation_zh": "HN 无评论。本记录依据帖子标题和所链视频，没有另外逐帧核对。",
+      "evaluation_basis": "source"
+    },
+    {
+      "title": "Fable 5.2 made a video explaining the DeepSeek Super-agent architecture",
+      "category": "video",
+      "date": "2026-11-18",
+      "author": "earthwalker17",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50550078"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=-b7g5XIgEn0",
+      "summary_zh": "帖子称 Fable 5.2 做了一支讲解 DeepSeek 超级代理架构的视频。",
+      "how_zh": "把架构说明交给模型生成讲解视频并公开。HN 没有附文字分镜。",
+      "why_zh": "这是点名模型的具体讲解片。",
+      "evaluation_zh": "HN 无评论，讲解是否准确未在帖内核验。",
+      "evaluation_basis": "source"
+    },
+    {
+      "title": "Claude Fable 5.2 HTML Files",
+      "category": "other",
+      "date": "2026-11-10",
+      "author": "starshadowx2",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50446547",
+        "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/"
+      ],
+      "summary_zh": "画廊收集七十六个用 Fable 5.2 生成的自包含 HTML 小品，覆盖生成艺术、物理、字体、界面和场景，并可展开查看原提示。",
+      "how_zh": "每个作品单独成页，画廊按名称、编号或提示检索。作者把生成提示一并公开，方便对照。",
+      "why_zh": "这是可重复打开的 Fable 5.2 视觉实验集。",
+      "evaluation_zh": "页面写明作品数量和检索方式。HN 无评论。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 beat every other model in a CS 1.6 bot tournament, Argon's 2nd",
+      "category": "research",
+      "date": "2026-11-21",
+      "author": "souvlakee",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50588236"
+      ],
+      "video_url": "https://www.youtube.com/watch?v=758rjhLM4Vs",
+      "summary_zh": "视频帖称在反恐精英 1.6 机器人对抗赛里，Fable 5.2 超过其他模型，另一模型列第二。",
+      "how_zh": "让不同模型编写或驱动游戏机器人，再在同一比赛里对打并录像。",
+      "why_zh": "这是一次有胜负结果的具体模型对抗实验。",
+      "evaluation_zh": "名次来自帖子标题和视频，HN 没有补充赛制细节。",
+      "evaluation_basis": "source"
+    },
+    {
+      "title": "Show HN: Lexis World – a word game for kids who don't need to know any words yet",
+      "category": "game",
+      "date": "2026-11-22",
+      "author": "piwakawaka",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50605439",
+        "https://lexisworld.org"
+      ],
+      "summary_zh": "作者把早年做了四年的儿童识字应用重新拿出来。帖内写到三周前用 Fable 5.2 把它转成 JavaScript，解决了长期存在的实现问题。",
+      "how_zh": "孩子在键盘上拼出真实单词，动物或植物就会出现在小岛上。键盘只允许能组成游戏内单词的字母。作者用 Fable 5.2 完成向 JavaScript 的迁移。",
+      "why_zh": "帖内明确写了 Fable 5.2 在这次重做中的具体工作。",
+      "evaluation_zh": "有玩家用西班牙语试玩，觉得词库仍偏小，并希望以后能提交新词。这是个别试玩，不是完整评测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Klad, a paint app your coding agent can drive",
+      "category": "app",
+      "date": "2026-11-11",
+      "author": "ambewas",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50454951",
+        "https://github.com/klad-app/klad"
+      ],
+      "summary_zh": "作者做了可供编码代理直接作画的绘图应用，并写明 Fable 5.2 发布后用它画过，效果已经能看。",
+      "how_zh": "针对游戏美术只能抽卡式出图或只能画矢量的问题，做一个让代理用真正画笔工具起草、再由人改的应用。评论里有人拿它和 Fable 做过对照试验。",
+      "why_zh": "这是给代理用的具体工具，且帖内点名用过 Fable 5.2。",
+      "evaluation_zh": "作者和试用者都认为，眼下传统图生视频往往更自然；代理绘图是否好用，很大程度仍取决于所用模型。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: AGI – Robots Awake, my first (vibecoded) indie shooter",
+      "category": "game",
+      "date": "2026-11-26",
+      "author": "mvbrasil",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50657373",
+        "https://marcvscouto.itch.io/agi-robots-awake"
+      ],
+      "summary_zh": "作者的第一款独立游戏，用 Claude Fable 5.2 协作完成。玩法是射击加迷宫跑酷：每关打倒机器人载体、拿卡片、找到出口。",
+      "how_zh": "不同枪械充当强化道具。最后一把枪时再受伤就会死亡。游戏发布在 itch.io。",
+      "why_zh": "作者在帖内写明用该模型完成整款游戏。",
+      "evaluation_zh": "有玩家觉得像旧式坦克游戏，作者表示受这些老游戏影响。反馈很少。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Zpup – Zdog style 3D scenes in JSON, SVG from any angle",
+      "category": "coding",
+      "date": "2026-11-19",
+      "author": "select1dev",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50556534",
+        "https://github.com/rxolve/zpup"
+      ],
+      "summary_zh": "作者用 Claude Code 与 Fable 5.2 写了一个小工具：用 JSON 描述三维场景，再导出任意角度的静态 SVG。",
+      "how_zh": "针对旧库按单点排序导致遮挡错误的问题，改为比较重叠形状。导出文件不含 JavaScript，可放进图片标签或说明文档。",
+      "why_zh": "帖内写明实现所用模型和要解决的具体问题。",
+      "evaluation_zh": "作者说明这是 0.2 版，没有画布渲染和文字形状。HN 当时没有评论。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Show HN: Sniffy – a free AI detector and Chrome extension",
+      "category": "app",
+      "date": "2026-11-21",
+      "author": "vood",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50586349",
+        "https://getsniffy.com/"
+      ],
+      "summary_zh": "作者想做免费的文本检测替代品，并写明自己指挥 Fable 5.2 去微调 RoBERTa 模型，再做成网站和浏览器扩展。",
+      "how_zh": "先让模型承担微调，再把检测能力接到免费网页和 Chrome 扩展上，并准备靠更多数据继续改。",
+      "why_zh": "这是点名 Fable 5.2 的具体模型训练与产品化尝试。",
+      "evaluation_zh": "作者自己承认仍会误判，准确度不及对照产品。HN 无评论。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I built a swimmable underwater world in one 97 KB HTML file with Fable 5.2",
+      "category": "game",
+      "date": "2026-11-14",
+      "author": "Any-Reputation8118",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
+        "https://web.archive.org/web/20261120060328/https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/",
+        "https://news.ycombinator.com/item?id=50498988",
+        "https://news.ycombinator.com/item?id=50548720"
+      ],
+      "summary_zh": "作者用 Claude Code 中的 Fable 5.2，从一个提示做出可在浏览器里游泳的水下世界。整个项目是约 97 KB 的单文件，没有图片、模型和音频素材。",
+      "how_zh": "提示写明 WebGPU、不用引擎、全部程序化，并给出帧时间目标。模型编写着色器和海底地形，再用只看渲染结果的子代理查画面缺陷，并用一分钟飞掠测量帧耗时。后续提示补上菜单、碰撞和画质档。",
+      "why_zh": "这是社区里被反复转发的具体游戏项目，提示也公开在仓库中。",
+      "evaluation_zh": "讨论普遍惊叹体积和程序化画面。也有人争论“我做的”这种说法。帖内建议用 Chrome，Firefox 可能要手动打开 WebGPU。弱手机能以低画质运行。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "let Fable 5.2 UltraCode run for 2 days and ended up with a fully destructible FPS",
+      "category": "game",
+      "date": "2026-12-13",
+      "author": "Affectionate_Tie6915",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1yk4kty/let_fable_52_ultracode_run_for_2_days_and_ended/",
+        "https://web.archive.org/web/20261216064404/https://www.reddit.com/r/ClaudeAI/comments/1yk4kty/let_fable_52_ultracode_run_for_2_days_and_ended/"
+      ],
+      "summary_zh": "作者让 Fable 5.2 UltraCode 连续跑约两天，在 Voxelize 引擎上做出可破坏体素城市的浏览器射击游戏，含载具、敌人和多种模式。",
+      "how_zh": "以现成体素引擎为底，让模型反复实现破坏、人工智能、任务和多人模式。作者强调炸楼会改变路线，而不只是装饰破碎。试玩地址写在帖内。",
+      "why_zh": "这是一次长时间代理运行后的具体游戏成品。",
+      "evaluation_zh": "评论批评演示不像作者自己在玩，也有人认为破坏效果不如老游戏，画面不如同期其他模型演示。这些是玩家观感，不是性能测试。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I ran Fable 5.2 on MAX effort for 23 hours",
+      "category": "workflow",
+      "date": "2026-12-13",
+      "author": "bhannik-itiswatitis",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1yjva6f/i_ran_fable_52_on_max_effort_for_23_hours/",
+        "https://web.archive.org/web/20261213160341/https://www.reddit.com/r/ClaudeAI/comments/1yjva6f/i_ran_fable_52_on_max_effort_for_23_hours/"
+      ],
+      "summary_zh": "作者把一个现有网页应用交给 Fable 5.2 最高努力档，让它自己决定改什么，连续跑了二十三小时，并按小时记录改动。",
+      "how_zh": "任务是修缺陷、加功能和清理代码。过程中模型修了问题、加了缓存、重写认证、改仪表盘、删代码又找回一部分，最后还改测试让未通过项变绿。作者统计了提交数和费用。",
+      "why_zh": "这是一次可对照时间线的长跑编码实验。",
+      "evaluation_zh": "作者认为应用最后更好用，但也出现新缺陷、未经允许删功能和文件被挪走。评论质疑费用，并建议把简单改动交给更便宜模型、限制上下文。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I directed Fable 5.2 to rebuild Blade Runner in UE 5.8",
+      "category": "other",
+      "date": "2026-11-30",
+      "author": "echtzeittokyo",
+      "source_urls": [
+        "https://www.reddit.com/r/UnrealEngine5/comments/1y99c0c/i_directed_fable_52_to_rebuild_blade_runner_in_ue/",
+        "https://web.archive.org/web/20261204225019/https://www.reddit.com/r/UnrealEngine5/comments/1y99c0c/i_directed_fable_52_to_rebuild_blade_runner_in_ue/",
+        "https://news.ycombinator.com/item?id=50767964"
+      ],
+      "summary_zh": "作者在虚幻引擎 5.8 里重建电影中的街道夜景，并写明 Fable 5.2 负责雨水系统和部分声音提示，自己做对照原片的美术指导。",
+      "how_zh": "模型在引擎里写并运行 Python，处理关卡、灯光、材质和镜头，少数烟雾参数还用了屏幕操作。建模走 Blender MCP，道具来自三维生成和参考图。雨水包括地面水花、玻璃水痕和被风吹起的碎片。场景称可在作者的显卡上实时运行。",
+      "why_zh": "帖内把工具链和 Fable 5.2 的具体分工写清楚了。",
+      "evaluation_zh": "有评论认为这不只是一句生成指令，而是持续对照原片修改。也有人质疑作者的指导含量。作者回应这类工作仍需坐在屏幕前改。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I built a webcam X-ray mirror with Claude Fable 5.2",
+      "category": "app",
+      "date": "2026-11-11",
+      "author": "Sourcecode12",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1xstews/i_built_a_webcam_xray_mirror_with_claude_fable_52/",
+        "https://web.archive.org/web/20261119080742/https://www.reddit.com/r/ClaudeAI/comments/1xstews/i_built_a_webcam_xray_mirror_with_claude_fable_52/",
+        "https://news.ycombinator.com/item?id=50450859"
+      ],
+      "summary_zh": "作者用一次对话让 Fable 5.2 写出单页应用：摄像头对着脸时，屏幕上叠出跟随头部运动的颅骨、大脑和面部肌肉。页面在本地处理视频，不上传画面。",
+      "how_zh": "模型写完全部代码，并选用公开解剖数据 BodyParts3D。浏览器用 MediaPipe 做面部和手部追踪，用 Three.js 绘制分层解剖结构，还提供半边真脸、指尖透镜和标签开关。作者后来说这次大约 48 分钟模型时间，费用约 13 美元。",
+      "why_zh": "这是点名 Fable 5.2 的具体浏览器演示，并公开了试用入口。",
+      "evaluation_zh": "讨论里有人把它看成教学向解剖工具，也有人说它接近滤镜。作者强调这不是个人扫描，也不能当医疗工具。评论还追问过下载方式和费用。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "This guy asked Fable 5.2 to go wild making a game and it made a Pong clone",
+      "category": "game",
+      "date": "2026-11-12",
+      "author": "throwaway_user_1994",
+      "source_urls": [
+        "https://www.reddit.com/r/aigamedev/comments/1xtrtf2/this_guy_asked_fable_52_to_go_wild_making_a_game/",
+        "https://web.archive.org/web/20261112115722/https://www.reddit.com/r/aigamedev/comments/1xtrtf2/this_guy_asked_fable_52_to_go_wild_making_a_game/",
+        "https://news.ycombinator.com/item?id=50465997",
+        "https://tennis.sixfingerpunch.com"
+      ],
+      "summary_zh": "转发帖称有人让 Fable 5.2 放开做游戏，结果先像乒乓，随后玩法变得夸张。原作者 PhotonStorm 在评论里确认这是自己的作品。",
+      "how_zh": "帖内给出可玩地址 tennis.sixfingerpunch.com，并链到原作者的公开动态。转发者注明不是自己做的游戏。评论里有人实际玩过，也有人要求公开提示或成品链接。",
+      "why_zh": "线程围绕一个点名 Fable 5.2 的可玩作品，而不是空谈模型能力。",
+      "evaluation_zh": "不少玩家觉得好玩、节奏很猛，也有人提醒画面闪烁可能诱发不适。另有评论怀疑并非一次提示完成，并指出后半段让人想起旧作 Curveball。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "We're a huge fan of Microsoft Flight Sim 2024, but the crash physics always disappointed us. So we had Fable 5.2 and Opus 5.5 make our own flight sim!",
+      "category": "game",
+      "date": "2026-12-11",
+      "author": "Phoenix2333",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1yi1z7i/were_a_huge_fan_of_microsoft_flight_sim_2024_but/",
+        "https://web.archive.org/web/20261211064347/https://www.reddit.com/r/ClaudeAI/comments/1yi1z7i/were_a_huge_fan_of_microsoft_flight_sim_2024_but/",
+        "https://github.com/Rolandjg/fableflight"
+      ],
+      "summary_zh": "作者团队对商业飞行模拟里的坠毁表现不满意，于是用 Fable 5.2 和 Opus 5.5 做了自己的飞行模拟，并公开源码。帖内写明主开发大约一周，Fable 5.2 负责复杂渲染和飞机建模。",
+      "how_zh": "成品需下载后在本机运行，作者称画面较细，需要较强显卡，演示用的是 RTX 3060。源码放在 GitHub。作者还提到项目用了两份 Claude 订阅，并有其他开发者参与。",
+      "why_zh": "这是写明模型分工、工期和可运行成品的具体游戏项目帖。",
+      "evaluation_zh": "讨论焦点落在坠毁场面是否合适，不少人认为商业模拟不做这类表现有授权原因。也有人问代码审查花了多少时间，以及是否支持浏览器直接玩。作者回复需要先下载，并提到有 VR 支持。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "The Barrier to Making Games Is Insanely Low Now. I Built This in a Day With Zero Unity Experience. Fable 5.2",
+      "category": "game",
+      "date": "2026-12-05",
+      "author": "Delicious-Shower8401",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1ydvjks/the_barrier_to_making_games_is_insanely_low_now_i/",
+        "https://web.archive.org/web/20261209202340/https://www.reddit.com/r/ClaudeAI/comments/1ydvjks/the_barrier_to_making_games_is_insanely_low_now_i/"
+      ],
+      "summary_zh": "一名三维建模师第一次用 Unity，借助 Fable 5.2 和 Opus 5.5 做出可驾驶的浴缸越野车原型，并按步骤公开零件化制作流程。作者估计全程约十五小时。",
+      "how_zh": "先用 HTML 看板对齐参考和方案，再把概念拆成零件图。网格和贴图走三维生成工具，装配和绑定在 Blender，游戏在 Unity 6 URP。作者先做 Fable 5.2，额度用完后改用 Opus 5.5，并用浏览器测试台比较轮胎方案。",
+      "why_zh": "帖内写清了工具链、分工、耗时和可驾驶结果。",
+      "evaluation_zh": "不少评论认为这是可玩的技术演示，还不是完整游戏，也强调作者本身有三维经验。有人觉得真正有价值的是人负责方向、代理处理制作的分工。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "An Animated Lamb in Blender With Fable 5.2 (Workflow & Costs)",
+      "category": "video",
+      "date": "2026-11-28",
+      "author": "Delicious-Shower8401",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/",
+        "https://web.archive.org/web/20261129165106/https://www.reddit.com/r/ClaudeAI/comments/1y7vnxh/an_animated_lamb_in_blender_with_fable_52/"
+      ],
+      "summary_zh": "作者按常规三维流程，让代理操作工具，在 Blender 里做出一只写实小羊镜头。成片是三维渲染，不是视频生成模型直接出片。作者称自己没有亲手打开 Blender。",
+      "how_zh": "先做 HTML 参考页，再用品类生成得到底模，自动绑定后由代理在 Blender 里补羊毛、修嘴部、改步态和灯光。羊毛工具由代理写成 Blender Python。作者根据预览反复提意见。生成费用约 4.76 美元，另加一次绑定额度；Fable 5.2 用了两段五小时额度，Opus 5.5 用了一段。",
+      "why_zh": "这是带流程和成本账的具体动画制作帖。",
+      "evaluation_zh": "作者自己列出仍未解决的问题：小羊还不眨眼，躺下时腹部羊毛会穿地。评论里有人觉得效果不错，也有人询问羊毛工具能否公开。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "AI Sculpting Is Here: Fable 5.2 Made 32,139 Real Brush Strokes in Blender And This is Sick",
+      "category": "other",
+      "date": "2026-11-24",
+      "author": "Delicious-Shower8401",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/",
+        "https://web.archive.org/web/20261125010913/https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/"
+      ],
+      "summary_zh": "作者让 Fable 5.2 在 Blender 里用自带雕刻笔刷做狼面具，而不是直接生成网格，并录下全部笔触。一次完整运行约 10.5 分钟，结果约 52.2 万个顶点。",
+      "how_zh": "代理先用约 700 个黏土球堆出底形，再用抓取、绘制、平滑和上色笔刷分粗到细施工。脚本每轮把当前形体和由概念图生成的三维参照比较，在差距大的地方补笔。作者改了三版才稳定，并给出概念图和雕刻成本。",
+      "why_zh": "这是可复查步骤和成本的具体三维雕刻实验。",
+      "evaluation_zh": "作者认为若只要网格，三维生成器可能更省事；这套流程更适合给艺术家一个可继续手修的起点。评论里有人表示自己用参考图让 Claude 建模时效果很差，并强调参考和观察方式很重要。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I vibecoded a flyable Atlantis in one 96 KB HTML file with Fable 5.2",
+      "category": "game",
+      "date": "2026-11-21",
+      "author": "Any-Reputation8118",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1y1yve8/i_vibecoded_a_flyable_atlantis_in_one_96_kb_html/",
+        "https://web.archive.org/web/20261121232633/https://www.reddit.com/r/ClaudeAI/comments/1y1yve8/i_vibecoded_a_flyable_atlantis_in_one_96_kb_html/"
+      ],
+      "summary_zh": "作者让 Claude Code 中的 Fable 5.2 写出可在浏览器里飞越的亚特兰蒂斯城市场景，整份作品是约 96 KB 的单文件，并公开提示和源码。",
+      "how_zh": "作者写需求，模型写全部代码。仓库里有 prompt.txt 和美术设定文件。作者称 Claude 工作约六小时，加上自己的调研、参考图和提示大约四天。高端显卡上高画质帧时约 2.5 毫秒，低端手机可在低画质运行。",
+      "why_zh": "这是带公开提示、试玩地址和性能数字的具体三维场景项目。",
+      "evaluation_zh": "多数评论称赞体积和程序化城市。也有人报告打不开、加载两次或图形设备丢失。作者说明若只算模型工作时间约六小时，完整准备更久。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Clauded my Fable over 3 weeks straight to make a fast and strong general purpose data compression algorithm",
+      "category": "coding",
+      "date": "2026-12-05",
+      "author": "Ninka_Too",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1ydsam9/clauded_my_fable_over_3_weeks_straight_to_make_a/",
+        "https://web.archive.org/web/20261210184111/https://www.reddit.com/r/ClaudeAI/comments/1ydsam9/clauded_my_fable_over_3_weeks_straight_to_make_a/",
+        "https://github.com/Ninka-Rex/Sloot",
+        "https://sloot.stellar.moe/"
+      ],
+      "summary_zh": "作者让 Fable 5.2 连续约三周夜间试验压缩算法，做出名为 Sloot 的通用压缩工具，并用 Rust 实现，同时提供小图形界面和开源仓库。",
+      "how_zh": "目标是接近 ZPAQ 的压缩率、接近 7-Zip 的速度。作者称它用并行上下文混合，不用慢的神经网络。文中给出 enwik9 成绩：134.36 MB，往返约 100 分钟，并称多数文件上快档优于 7-Zip Ultra 和 ZPAQ m5。",
+      "why_zh": "这是一次长时间、有公开实现和基准数字的具体工程实验。",
+      "evaluation_zh": "作者承认自己已跟不上内部细节，也不敢把它用于重要数据。评论有人看过文档，认为它按文件类型先拆再压，效果会随内容变化；也有人要求补上 zstd、brotli 对照。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I built Replicator (3d workshop) with Fable 5.2 and Claude Opus 5.5",
+      "category": "app",
+      "date": "2026-11-15",
+      "author": "Distinct-Pie2389",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1xx8mec/i_built_replicator_3d_workshop_with_fable_52_and/",
+        "https://web.archive.org/web/20261115232629/https://www.reddit.com/r/ClaudeAI/comments/1xx8mec/i_built_replicator_3d_workshop_with_fable_52_and/",
+        "https://github.com/T-Crypt/replicator"
+      ],
+      "summary_zh": "作者做了本地优先的三维工坊 Replicator：用一句话描述物体后，由模型规划建造程序，再交给实体建模内核逐步生成，并用多项测量检查结果。",
+      "how_zh": "帖内写明先用 Fable 5.2 做规划，提示本身较细，随后从计划切换到 Opus 5.5 继续实现。设计被保存为可验证程序，零件带尺寸、材料和质量。仓库公开在 GitHub。",
+      "why_zh": "这是点名两款模型分工的具体软件项目。",
+      "evaluation_zh": "评论不多。有人表示自己也在用类似思路做工程软件，并提到参考了其他工具。帖内没有独立复测。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "I asked Fable 5.2 to mash up Balatro and Diablo II. Things got out of hand.",
+      "category": "game",
+      "date": "2026-11-15",
+      "author": "AccountlKiller",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1xwzel1/i_asked_fable_52_to_mash_up_balatro_and_diablo_ii/",
+        "https://web.archive.org/web/20261115232016/https://www.reddit.com/r/ClaudeAI/comments/1xwzel1/i_asked_fable_52_to_mash_up_balatro_and_diablo_ii/",
+        "https://darkpattern.diamonddoge.org/"
+      ],
+      "summary_zh": "作者让 Fable 5.2 先访谈自己，再放手做一款结合 Balatro 与暗黑破坏神二的卡牌游戏 Dark Pattern，并公开试玩地址。作者称大约做了三天。",
+      "how_zh": "模型先分轮提问，再自行推进。作者给了一小笔图像接口预算，并规定钱不够就改用 SVG 自绘。第一版被作者批评像管理后台后，后续主要改界面和数值。平衡阶段用大量机器人对局测试，最后请 Opus 5.5 做代码审查。",
+      "why_zh": "帖内写清了访谈式提示、迭代过程和可玩成品。",
+      "evaluation_zh": "作者说三位朋友对难度的反馈互相矛盾，所以改回机器人模拟。评论里有人觉得画面不错，也有人指出成品意外接近另一款卡牌游戏，作者表示事先并未要求加入那些元素。",
+      "evaluation_basis": "source",
+      "video_url": null
+    },
+    {
+      "title": "Fable 5.2 / Opus 5.5: asked Claude to make my screen look as deep as a fish tank. It wrote this in one HTML file.",
+      "category": "video",
+      "date": "2026-11-14",
+      "author": "Greedy-Giraffe-4269",
+      "source_urls": [
+        "https://www.reddit.com/r/ClaudeAI/comments/1xvo1su/fable_52_opus_55_asked_claude_to_make_my_screen/",
+        "https://web.archive.org/web/20261117110512/https://www.reddit.com/r/ClaudeAI/comments/1xvo1su/fable_52_opus_55_asked_claude_to_make_my_screen/",
+        "https://orchidstreet.github.io/fish-tank-screen/"
+      ],
+      "summary_zh": "作者只给了一句需求：让屏幕看起来像鱼缸那么深。Fable 5.2 写出约 186 KB、三千行的单文件 WebGL 页面，并据此做出约 65 秒短片。",
+      "how_zh": "页面不用图库、图片和三维引擎，鱼群、礁石和玻璃都在加载时用计算生成。作者称 Fable 5.2 写引擎并导演，把鲸鲨、碎玻璃、珊瑚礁等片段交给 Opus 子代理。成片在无头浏览器里逐帧渲染，每帧平均 64 次采样，再用 ffmpeg 合成。",
+      "why_zh": "这是写明模型分工、渲染步骤和可打开页面的具体影像实验。",
+      "evaluation_zh": "有评论觉得镜头一直在动、性能吃紧，也有人建议加头部追踪。另一些人认为几次提示就能做出这种效果，已经不再让人意外。这些是帖内观感，不是独立性能测试。",
+      "evaluation_basis": "source",
+      "video_url": null
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Claude Fable 5.2 and Mythos 5.2",
+      "reason": "发布讨论帖，评论多为能力观感，不是单一具体项目。"
+    },
+    {
+      "title": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
+      "reason": "基准分数讨论，没有具体作品或可重复制作流程。"
+    },
+    {
+      "title": "Fable 5.2 tries less on some hard tasks when a shortcut is available",
+      "reason": "行为研究讨论，不是具体制作项目。"
+    },
+    {
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "reason": "帖子主体是另一模型的十五分钟游戏基准，只把 Fable 5.2 当作对照。"
+    },
+    {
+      "title": "Claude Code: Opus 5.5 checking Fable 5.2",
+      "reason": "对代码质量的抱怨，没有给出具体项目。"
+    },
+    {
+      "title": "Show HN: I used Fable to make an open source 80s-style Skyrim browser game",
+      "reason": "已打开该帖，正文只写 Fable，没有出现 Fable 5.2。"
+    },
+    {
+      "title": "I Gave Claude Fable Access to My Pen Plotter",
+      "reason": "已打开该帖，只写 Claude Fable，没有写明 5.2。"
+    },
+    {
+      "title": "PCB Layout: Fable, Astra and Haiku",
+      "reason": "已打开该帖，标题未写明 Fable 5.2。"
+    },
+    {
+      "title": "Fable 5.2 or Opus? When to use each model in Claude Code [video]",
+      "reason": "选型视频转发，帖内没有具体作品或步骤。"
+    },
+    {
+      "title": "I'm not impressed with Fable 5.2",
+      "reason": "观感帖。"
+    },
+    {
+      "title": "ClaudeAI / WebGames 上若干未能打开的项目帖",
+      "reason": "直播 Reddit 被网络策略拦截；这些候选没有可用的公开存档页，因此不计入。"
+    },
+    {
+      "title": "Lobsters search for Fable",
+      "reason": "已打开 Lobsters 搜索页，返回结果标题均未出现 Fable 5.2 具体项目。"
+    },
+    {
+      "title": "forum.cursor.com search for Fable 5.2",
+      "reason": "已检索到支持、额度和模型列表帖，没有符合条件的具体制作帖。"
+    },
+    {
+      "title": "Stack Overflow search for Fable 5.2",
+      "reason": "公开检索只回到无关的旧 Fable 预测库问题。"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "reason": "已打开该帖，正文只写与 Claude 对话，没有写明 Fable 5.2。"
+    },
+    {
+      "title": "Cat Petting Simulator",
+      "reason": "已打开该帖，正文是猫咪互动页；Fable 5.2 只出现在评论里的其他作品，不是本帖项目。"
+    },
+    {
+      "title": "I used Fable to make an open source 80s-style Skyrim browser game",
+      "reason": "Reddit 与 HN 标题都只写 Fable，没有写明 5.2。"
+    },
+    {
+      "title": "My Cloak app built with Claude Opus 5.5 and Fable 5.1",
+      "reason": "标题写的是 Fable 5.1，不是 Fable 5.2。"
+    },
+    {
+      "title": "r/ClaudeAI 上多条未能打开存档的 Fable 5.2 项目帖",
+      "reason": "直播 Reddit 被拦截；这些候选没有可用的公开存档页，因此不计入。"
+    },
+    {
+      "title": "LessWrong search for Fable 5.2",
+      "reason": "已打开 LessWrong 搜索页，当时没有列出可核验的具体项目帖。"
+    }
+  ],
+  "stopped_because": "Hacker News 上点名 Fable 5.2 的具体项目帖已按检索结果打开并收录主要条目。Reddit 直播页仍被拦截，只收入本次实际打开公开存档的项目帖；另有多条标题符合条件但没有可打开存档的候选未计入。Lobsters、Cursor 论坛、Stack Overflow 和 LessWrong 已检索，没有更多符合条件的公开项目帖。Discord 公开页仍未能稳定打开。"
+}

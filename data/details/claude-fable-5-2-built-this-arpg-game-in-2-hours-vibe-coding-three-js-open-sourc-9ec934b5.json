@@ -1,0 +1,34 @@
+{
+  "slug": "claude-fable-5-2-built-this-arpg-game-in-2-hours-vibe-coding-three-js-open-sourc-9ec934b5",
+  "title": "两小时直播做出的浏览器 ARPG：视频指向 The Lost Storm 仓库",
+  "dek": "Mergestorm AI 发布 44 秒视频，称在直播中用 Claude Fable 5.2 大约两小时做出浏览器 ARPG。简介把游戏写成 MIT 开源，并给出仓库地址。",
+  "overview": "视频发布信息对应目录日期 2026-11-11，查阅时播放约 791。简介写风格接近 Diablo 和 Path of Exile：骷髅、法术效果、技能、背包、物品、技能升级和升级，用 three.js 和 TypeScript 从零搭建。Fable 5.2 运行在 extra reasoning effort。三维模型是免费的 CC0 和 CC BY 资源包，致谢写在游戏里；Fable 写了游戏、战斗、骷髅设定和地图。",
+  "background": "视频很短，更像成品展示。当前仓库 README 描述的是后来的开放测试版：三幕等距黑暗奇幻 ARPG，可选刀、弩、法杖或重武器，最多三人合作，支持桌面和触控。这份后期说明没有再次写出两小时或 Fable 5.2，因此不能把当前完整游戏直接当成直播当天的成品。",
+  "what_was_built": "直播当时的公开说法是一款可玩的浏览器 ARPG。仓库后来演变成 The Lost Storm，可玩地址包括 https://theloststorm.com/play/ 。",
+  "tools_and_models": "Claude Fable 5.2、extra reasoning effort、three.js、TypeScript、Mergestorm。模型包为 CC0 和 CC BY。",
+  "process_steps": [
+    "作者在直播中使用 Fable 5.2。",
+    "大约两小时内做出带战斗、物品和升级的浏览器 ARPG。",
+    "使用现成的免费三维模型包。",
+    "把代码以 MIT 许可公开。",
+    "后来仓库继续发展成可合作的开放测试版。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。两小时是作者自己的说法。",
+  "result": "仓库和试玩入口可打开。当前游戏功能以仓库说明为准，已经超出视频简介列出的最小功能集。",
+  "limitations": "44 秒视频几乎没有过程。当前 README 不再重复 Fable 署名。本次没有完整游玩。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=0TOiQlLCVaM 。仓库 https://github.com/marginsystems/the-lost-storm 。当前试玩 https://theloststorm.com/play/ 。",
+  "who_its_for": "想核对这条两小时 ARPG 声明，并区分直播初版和后来仓库版本的人。",
+  "source_notes": "依据 YouTube 简介和当前仓库 README。两者时间点不同，文章分开写。",
+  "sources": [
+    "https://www.youtube.com/watch?v=0TOiQlLCVaM",
+    "https://github.com/marginsystems/the-lost-storm",
+    "https://theloststorm.com/play/"
+  ],
+  "unknowns": [
+    "直播当天的提示词",
+    "两小时内人工说了多少话",
+    "当前仓库还有多少代码由 Fable 5.2 写成",
+    "制作费用"
+  ],
+  "detail_level": "source-read"
+}

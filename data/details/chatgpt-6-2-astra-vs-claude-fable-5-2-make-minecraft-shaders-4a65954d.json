@@ -1,0 +1,32 @@
+{
+  "slug": "chatgpt-6-2-astra-vs-claude-fable-5-2-make-minecraft-shaders-4a65954d",
+  "title": "ChatGPT 6.2 Astra 与 Claude Fable 5.2 从头写 Minecraft 光影",
+  "dek": "Viral Echoes 把两个模型放在一起，看谁能从零做出更漂亮、更独特的 Minecraft 光影。公开简介只写了对照目的和两个分段时间，没有写出胜负或光影参数。",
+  "overview": "视频标题是《ChatGPT 6.2 Astra vs Claude Fable 5.2 Make Minecraft Shaders》。简介只有一句话：今天让 ChatGPT 6.2 Astra 和 Claude Fable 5.2 正面对比，看谁能从零做出最漂亮、最独特的 Minecraft 光影。章节是片头、Astra 段和 Fable 段。抓取时片长 673 秒，约 16 万次观看，发布日期为 2026-11-23。本次打开了观看页，字幕抓取结果为 0 字。",
+  "background": "频道 Viral Echoes 发布这条对照视频。置顶评论说，全部光影和提示词文件只对频道会员开放。评论里有人要求测试其他模型，也有人提醒这类光影还不能代替真实的底层开发。这些评论不能代替视频里的实验结论。",
+  "what_was_built": "按公开文字，双方各自从零制作 Minecraft 光影。简介没有写出光影包名称、画面风格、安装方式或最终对比结论。",
+  "tools_and_models": "简介点名 ChatGPT 6.2 Astra、Claude Fable 5.2 和 Minecraft。没有写明是否使用 Claude Code、哪个 Minecraft 版本，或是否依赖 Iris、OptiFine 等加载器。",
+  "process_steps": [
+    "片头交代这是一次从零制作 Minecraft 光影的对照。",
+    "约从 0:19 开始展示 ChatGPT 6.2 Astra 的制作过程。",
+    "约从 7:17 开始展示 Claude Fable 5.2 的制作过程。",
+    "简介没有再写出评分、安装或胜负步骤。"
+  ],
+  "prompt_or_method_notes": "作者把任务写成从零做出最漂亮、最独特的光影。完整提示词没有出现在公开简介里，置顶评论把提示词文件放在会员内容中。本次没有打开会员内容。",
+  "result": "公开页没有写出哪个模型获胜，也没有给出性能数字。能确定的结果只有：这是一条已经发布的对照视频，Fable 5.2 占后半段。",
+  "limitations": "简介极短，不能据此还原制作步骤、提示词或画面质量。字幕未能抓到。会员专属文件本次未核验。评论不能当作实验结果。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=RjfwpxVw6bg 观看对照。公开页没有提供可直接下载的光影包或完整提示词。",
+  "who_its_for": "适合想看两个模型在 Minecraft 光影任务上各自表现的观众。若要复做，目前公开文字不够。",
+  "source_notes": "主来源是 YouTube 观看页。因为公开简介几乎只有对照目的和章节时间，详稿把未知项单独列出，没有根据标题补写实验结论。",
+  "sources": [
+    "https://www.youtube.com/watch?v=RjfwpxVw6bg"
+  ],
+  "unknowns": [
+    "哪个模型的光影被作者判为更好。",
+    "完整提示词和光影文件，置顶评论称仅对会员开放。",
+    "所用 Minecraft 版本和光影加载器。",
+    "两个光影的性能或兼容性数据。",
+    "本次没有观看完整视频。"
+  ],
+  "detail_level": "thin-source"
+}

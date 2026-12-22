@@ -1,0 +1,47 @@
+{
+  "slug": "ai-sculpting-is-here-fable-5-2-made-32-139-real-brush-strokes-in-blender-and-thi-ac4ea40f",
+  "title": "Reddit：Fable 5.2 经 Hermes Agent 在 Blender 里用真笔刷雕出狼面具",
+  "dek": "归档帖标题写 Fable 5.2 在 Blender 里做了 32,139 次真实笔触。作者要求的是雕刻，不是直接建模或生成网格，并录下全过程。设置是本机上的 Fable 5.2 加 Hermes Agent、Blender 4.5 自带雕刻笔刷，以及一块 RTX 5080。",
+  "overview": "原帖在 Reddit 上直接打开时返回 403。Internet Archive 在 2026-11-25 的快照可以打开，页面上有捐赠条，但帖子标题和开头正文可见。发帖用户是 Delicious-Shower8401。作者写：他让自己的 AI 代理在 Blender 里雕一个面具，不是建模，也不是生成，而是用真正的笔刷去雕，并拍下每一笔；视频就是那段延时。",
+  "background": "作者列出的设置是：Claude Fable 5.2 通过 Hermes Agent 跑在他的电脑上，代码全由它写并执行全部过程；Blender 4.5，使用软件自带的雕刻笔刷；一台配 RTX 5080 的电脑。高清截图只覆盖到过程开头，后文被截图范围截断。目录里出现过的运行时长和顶点数，在这次能看见的正文里没有出现，因此不写入本文。",
+  "what_was_built": "按可见正文，作者从 24 张概念图里挑了一张咆哮的狼。随后代理的脚本接手，后面就是黏土和笔刷。它自己搭出底模：700 个黏土球挤成面具形状并融成一块。然后是 32,139 笔，使用 Grab、Draw、Smooth 和 Paint 笔刷，先大笔后小笔。视频区域在截图里仍在加载，不能描述成片画面。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Hermes Agent",
+    "Blender 4.5 自带雕刻笔刷",
+    "RTX 5080"
+  ],
+  "process_steps": [
+    "作者准备 24 张概念图，并选定其中一张咆哮的狼。",
+    "Fable 5.2 经 Hermes Agent 写代码并执行。",
+    "先用 700 个黏土球做出并融合底模。",
+    "再用四种笔刷完成 32,139 笔，大笔在前、小笔在后。",
+    "全过程被录成延时视频。"
+  ],
+  "prompt_or_method_notes": "可见正文没有贴出提示原文。作者强调的方法是让代理使用 Blender 自带雕刻笔刷，而不是直接生成网格。",
+  "result": "作者把这次运行写成已经发生的雕刻过程，标题给出 32,139 笔。视频在归档截图里没有加载出来。本次没有复现雕刻。",
+  "limitations": "原站 403。归档页有捐赠遮罩，截图没有覆盖全文。运行时间、网格规模、失败重试和提示都不在可见范围内。",
+  "how_to_try": "原帖地址是 https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/ 。可读的归档是 https://web.archive.org/web/20261125010913/https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/ 。",
+  "who_its_for": "关心模型能否像人一样在 Blender 里一笔一笔雕刻，而不是直接吐出网格的读者。",
+  "source_notes": "Reddit 原文 403。事实来自 2026-11-25 的 Wayback 快照，以及该快照的高清截图上能读到的标题和开头正文。截图上方有 Internet Archive 捐赠条。",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20261125010913/https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "帖子后半写了什么。",
+    "提示原文。",
+    "一次完整运行用了多久、最终网格多大。",
+    "视频是否仍可播放。",
+    "有没有公开脚本仓库。"
+  ],
+  "detail_level": "medium"
+}

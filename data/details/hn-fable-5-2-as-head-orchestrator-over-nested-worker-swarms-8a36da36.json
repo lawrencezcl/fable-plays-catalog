@@ -1,0 +1,39 @@
+{
+  "slug": "hn-fable-5-2-as-head-orchestrator-over-nested-worker-swarms-8a36da36",
+  "title": "HN：Fable 5.2 当总协调，下面再套子协调和工人",
+  "dek": "nickalaso 在 Hacker News 描述自己的多层编排：Claude Code 上的 Fable 5.2 做总协调，再拉起 Opus 子协调，由子协调通过自定义 MCP 启动其他编码代理。",
+  "overview": "这是一条经验帖。作者说目前用 Claude Code 里的 Fable 5.2 当 head-orch，让它拉起 Opus high 子协调；子协调再用自定义 MCP 启动 Codex、Antigravity、DeepSeek、Z.ai 等代理。他称当时有十多个子协调，每个最多再带约二十个 Sol 6.1 high 工人。",
+  "background": "帖子出现在讨论 Anthropic 把 Claude Code Projects 升级为可并行运行的话题下。作者问这套官方项目能力比他现有编排多出什么。评论里有人追问如何给约两百个工人生成任务。",
+  "what_was_built": "作者没有给出可打开的仓库。他描述的是一套工作方式，并称已经用它推进面向消费者的商店、一个求职分析 SaaS，以及一个用自写 Rust 引擎做、即将发布的 Steam 游戏。",
+  "tools_and_models": [
+    "Claude Fable 5.2 作为总协调",
+    "Claude Opus high 作为子协调",
+    "自定义 MCP",
+    "Sol 6.1 high 工人",
+    "Codex、Antigravity、DeepSeek、Z.ai",
+    "GitHub issue、worktree、PR",
+    "Hetzner 服务器和 CI/CD"
+  ],
+  "process_steps": [
+    "先准备一份大规格。",
+    "总协调审规格，用 git 跟踪工作，并把边界清楚、各有独立仓库的模块分给子协调。",
+    "子协调按模块规格继续拆任务，再拉起下层工人。",
+    "用 GitHub issue 分配工作，用 worktree 和 PR 避免互相覆盖。",
+    "作者自建 CI/CD 和 Git，用来避开高额的 GitHub Actions 费用；测试套件速度是进度瓶颈，因为他观察到 Fable 喜欢很大的测试套件。"
+  ],
+  "prompt_or_method_notes": "作者把用法说成：先有大规格，再让 Fable 当架构师或技术负责人。订阅来源他写成 Google、OpenAI 和 Claude，并说 Fable 留给总协调，工人多用更便宜的模型。",
+  "result": "作者称这套做法目前运转很好，并举例一次测试里用 DeepSeek v4.1 flash、在低缓存未命中下，约两小时花掉 40 美元。他估计各家订阅合计约每月 1000 美元，对应大约 4 万美元可用推理额度。这些都是当事人自述。",
+  "limitations": "没有公开仓库、提交记录或对照数据。评论里也有人质疑这么多代理是否只是在烧额度。SaaS 自动申请功能被作者自己限制成 Chrome 扩展，因为自动取验证码和过验证码仍有条款与法律问题。",
+  "how_to_try": "阅读 https://news.ycombinator.com/item?id=50493545 上 nickalaso 的原评论和后续回复。",
+  "who_its_for": "想看个人开发者如何把 Fable 5.2 放在多层代理编排最上层的人。",
+  "source_notes": "依据 Hacker News 原帖和作者回复。未打开作者声称的商店、SaaS 或 Steam 游戏。",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50493545"
+  ],
+  "unknowns": [
+    "各项目的公开地址和完成度。",
+    "自定义 MCP 的实现。",
+    "费用数字能否复算。"
+  ],
+  "detail_level": "medium"
+}

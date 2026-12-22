@@ -1,0 +1,39 @@
+{
+  "slug": "pathogen-defence-047f97d9",
+  "title": "Pathogen Defence：身体内部的塔防游戏",
+  "dek": "仓库简介写这是由 Claude Fable 5.2 Max 设计和制作的塔防游戏。玩法停在游戏层：沿路径前进的敌人、可升级的防御，以及三张地图和三种难度。",
+  "overview": "README 把游戏设定在身体内部：敌人沿路径走向重要器官，玩家布置防御。这是游戏包装，不是生物学实验说明。GitHub 仓库 DraftRelic275/Claude-Tower-Defence-Game，抓取时 1 星、1 个 fork、1 次提交。",
+  "background": "Mac 应用因体积不放在仓库里，需要用 tools/release.sh 构建。不安装也可以直接打开 dist/index.html。",
+  "what_was_built": "三张地图：Bloodstream、Airway Spiral、Gut Twist。三种难度对应不同生命和波数，开局都有 500 ATP。六种防御，各有力量、速度、射程三条升级，每条四级。十二种敌人，含两个首领。通关后有无尽模式，另有音效、倍速和自动开波。",
+  "tools_and_models": [
+    "Claude Fable 5.2 Max，仓库简介如此写"
+  ],
+  "process_steps": [
+    "公开材料没有给出制作提示或过程。",
+    "README 主要说明如何在 Mac 上构建、安装，以及浏览器如何直接打开单文件版本。",
+    "玩法是选防御、放在路径旁、开始波次、升级或卖掉。"
+  ],
+  "prompt_or_method_notes": "本文只记录公开的游戏说明，不展开实现细节或任何生物学操作。",
+  "result": "一个可构建或在浏览器打开的塔防游戏仓库。",
+  "limitations": "没有制作过程。名称使用病原体主题，容易被误读成科学内容，实际是塔防规则。",
+  "how_to_try": "https://github.com/DraftRelic275/Claude-Tower-Defence-Game 。也可打开仓库中的 dist/index.html。",
+  "who_its_for": "想看 Fable 做出的完整塔防样本、并接受文档以游玩说明为主的人。",
+  "source_notes": "依据 2026-12-21 打开的仓库和 README。高清截图拍的是 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/DraftRelic275/Claude-Tower-Defence-Game",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DraftRelic275/Claude-Tower-Defence-Game/main/README.md",
+      "role": "readme",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "原提示和制作时长。",
+    "Max 档的具体设置。"
+  ],
+  "detail_level": "medium"
+}

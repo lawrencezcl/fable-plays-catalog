@@ -1,0 +1,40 @@
+{
+  "slug": "splitting-a-coding-task-across-models-cost-me-more-than-using-one-78fa22dd",
+  "title": "把编码任务拆给多个模型，比让 Fable 5.2 单独做完更贵",
+  "dek": "Flavio Copes 在同一款 Mac 应用的两项真实任务上对比“Fable 5.2 单独完成”和“拆给子代理”。两次拆分都更贵；他建议按整项任务选一个能做完的最便宜模型。",
+  "overview": "2026-12-06，Flavio 发文讨论 Fable 5.2 发布后流行的拆分做法：大模型做协调，小模型做搜索、改代码或跑测试。他先回顾社区常见配置和 Anthropic 的建议，再用自己正在做的 Clip Joiner 做对照。重排片段任务上，Haiku 子代理拆分比 Fable 单独完成贵约 40%，耗时约两倍。AVI 拼接任务上，Haiku 拆分贵约 16%，Opus 实现者拆分贵约 30%。三种结果他都重新跑过测试和构建。",
+  "background": "作者写到，Fable 5.2 于 2026-11-09 发布后，讨论很快从“用哪个模型”变成“哪一段工作用哪个模型”。Fable 能力强，也最快消耗套餐。文章列出当时的 API 标价：Haiku 5.5 输入/输出为每百万 token 0.10/0.50 美元，Sonnet 5.5 为 2/10，Opus 5.5 为 4/20，Fable 5.2 为 8/40。作者也转述他人对 Ultra 套餐折合用量的不同估算，并指出数字并不一致。",
+  "what_was_built": "对照本身不是新产品，而是两次可复查的编码实验，对象是作者的 Mac 应用 Clip Joiner。第一项任务是给拼接前的片段增加拖动或右键重排，作者已发布版本改动 14 个文件、增加 414 行。第二项是读取野外相机的 AVI 并拼成 .mov，已发布提交触及 33 个文件、增加 3565 行，其中约 1300 行是测试，另有两份设计文档和超过 2500 行的测试日志。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2",
+    "Claude Haiku 5.5 子代理",
+    "Claude Opus 5.5 实现者子代理",
+    "claude -p 与 --output-format json",
+    "scripts/test.sh 与应用构建"
+  ],
+  "process_steps": [
+    "先选定有明确终点的任务，例如测试通过、构建成功。",
+    "回到功能提交之前的 commit，把同一任务交给 Claude Code，每次使用仓库的独立副本。",
+    "一种跑法是 Fable 5.2 单独完成：claude -p 读取 prompt.txt，指定 claude-fable-5-2，并用 json 输出汇总费用。",
+    "另一种跑法仍用 Fable 5.2，但在提示里加两段说明，并加上两个 Haiku 5.5 子代理：搜索代理找代码，测试代理跑测试和构建并回报失败行。Fable 负责计划、设计和全部编辑。",
+    "更大的 AVI 任务再加第三种设置：Fable 5.2 计划、决策和审查，Opus 5.5 实现者子代理写全部代码并跑测试。",
+    "用 json 输出按模型汇总 API 等价费用，再由作者亲自重跑测试和构建。",
+    "作者另外用一个很小的书签搜索缺陷，经 OpenRouter 让四个 Claude 模型在 medium effort 下各跑三次；十二次都通过 8 个验收用例，Fable 5.2 完成同一修复的费用是 Haiku 5.5 的 77 倍。"
+  ],
+  "prompt_or_method_notes": "文章给出子代理定义示例和交接要求：子代理应返回改动路径、diff 和测试输出，不要自行做设计决定。作者区分两类工作：计划、设计决策和最终审查留给大模型；搜索、跑测试和读日志可以交给小模型。他也提醒，机械编辑未必适合下放，Anthropic 指南把改代码留在主模型。文章建议按整项任务选一个模型，而不是默认按步骤拆开。",
+  "result": "重排任务：Fable 单独完成花费 2.15 美元、3 分 45 秒；Haiku 拆分花费 3.02 美元、7 分 54 秒。拆分后 Fable 输出 token 从 11,069 升到 22,242，Haiku 部分只花约 3 美分。AVI 任务：Fable 单独 10.73 美元、18 分 56 秒；Haiku 拆分 12.49 美元、22 分 18 秒；Opus 写代码 14.00 美元、39 分 55 秒。三种设置都通过 2,472 项检查并成功构建。作者的结论是：任务很小时，小模型就能做完且便宜得多；任务已经需要大模型时，再拆给更便宜的模型，在他这两次测量里都更贵。",
+  "limitations": "每种设置每项任务只跑一次。前两个对照在同一台 Mac 上同时跑，Opus 那次是单独跑，所以时间只能粗看。费用是 Claude Code 按 API 标价估算，不是作者实际账单。小缺陷对照没有 agent 循环，不能代表长会话。作者也承认，Anthropic 报告过在约 2200 万 token 代码上做缺陷搜索时，拆分曾经更省；他准备以后再测那种“要读的内容多得多”的任务。",
+  "how_to_try": "阅读 https://flaviocopes.com/one-model-for-everything/ 。若要自己复测，作者建议选一个有明确终点的任务，分别用单模型和拆分设置各跑一次，并记录费用、是否完成，以及测试和构建是否通过。",
+  "who_its_for": "已经在 Claude Code 里用子代理拆分工作、想核对这种拆法是否真的省钱的开发者。",
+  "source_notes": "依据 Flavio Copes 2026-12-06 博文。文中价格、耗时、token 和通过情况均来自作者自述，本次没有重跑 Clip Joiner。未粘贴完整提示或 JSON 账单。",
+  "sources": [
+    "https://flaviocopes.com/one-model-for-everything/"
+  ],
+  "unknowns": [
+    "两次任务使用的完整 prompt.txt 未在正文全部展开。",
+    "作者没有公布仓库地址供读者直接检出同一 commit。",
+    "每种设置只跑一次，方差未知。"
+  ],
+  "detail_level": "high"
+}

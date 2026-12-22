@@ -1,0 +1,30 @@
+{
+  "slug": "i-tested-fable-5-2-build-the-same-app-at-every-effort-level-8abea05c",
+  "title": "Krystian：同一座三维火箭工厂，按 Fable 5.2 的每一档 effort 各做一次",
+  "dek": "视频简介写：让 Fable 5.2 在 low、medium、high、extra high 和 max 各做同一个三维火箭工厂和发射场，都只用一条提示，另外加上 Fast 模式和 Opus 5.5 max 作为对照。每档做出了什么、花了多少时间和钱，简介说会在视频里展示，公开文字没有给出数字。",
+  "overview": "视频标题是 I Tested Fable 5.2 Build the Same App at Every Effort Level，作者 Krystian Wojtarowicz AI。简介说会指出哪一档是明显赢家。",
+  "background": "完整提示和 7 次在线构建被放在作者社群页。视频同样有赞助链接。",
+  "what_was_built": "能确认的任务是一座三维火箭工厂和发射场。七次运行是五档 effort，加上 Fast 和 Opus 5.5 max。",
+  "tools_and_models": "点名 Claude Fable 5.2 和 Opus 5.5。",
+  "process_steps": [
+    "作者用同一条提示，分别在五档 effort 上运行 Fable 5.2。",
+    "作者另外跑了 Fast 模式。",
+    "作者另外跑了 Opus 5.5 的 max。",
+    "作者称会比较每一档的结果、时间、token 和 API 成本。"
+  ],
+  "prompt_or_method_notes": "提示词不在公开简介里。章节按档位分开，但简介没有写出结论。",
+  "result": "公开简介没有宣布哪一档获胜，也没有写出费用。",
+  "limitations": "没有观看视频。数字在视频或社群页里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=VNG_SVEtvgI 。简介给出的提示和构建入口是 https://www.skool.com/ai-systems-starter/classroom/8de5e4c3?md=323480f877294cf8946add99e513e8b7 。",
+  "who_its_for": "适合想知道这次 effort 对比测了什么、公开文字有没有给出胜负的人。",
+  "source_notes": "事实来自 YouTube 播放器简介和章节。",
+  "sources": [
+    "https://www.youtube.com/watch?v=VNG_SVEtvgI"
+  ],
+  "unknowns": [
+    "各档的时间、token、费用和胜负没有出现在简介里。",
+    "提示词原文没有公开在简介里。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-thin"
+}

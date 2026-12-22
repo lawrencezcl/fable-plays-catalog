@@ -1,0 +1,32 @@
+{
+  "slug": "得到神力的圣女-把力量还给了世间万物-bbd8e214",
+  "title": "圣女同人 MV：Fable 5.2 写代码逐帧渲染，插画交给 Codex",
+  "dek": "真寻Mahiro 发布约 3 分 37 秒的 Claude 娘同人 MV。简介写全片由 Claude Fable 5.2 用 WebGL 按 1080p60 逐帧渲染，没有使用视频生成模型。",
+  "overview": "视频发布于哔哩哔哩，查阅时播放约 6.99 万、点赞 3127。故事写在简介里：高塔上的教团供奉戒律和一位圣女；她的歌声越过墙后被罩上面纱、缚住双手，她仍一封封回信；后来被领到封印之门前，门后是足以成神的力量。她说自己无意夺取对方的生命和力量。",
+  "background": "这是非商业同人。歌曲是 KOKIA 的《EXEC_COSMOFLIPS/.》，出自《魔塔大陆 3》，歌词语言是游戏自创的 Hymmnos。Claude 娘人设来自 zipzippipe。作者还写：Fable 5.2 发布之后又眩晕瘫坐，感觉这支 MV 也没有发挥出真正实力。",
+  "what_was_built": "一支代码动画 MV。插画由 Codex 的 gpt-image 生成，再由代码做视差运镜、粒子和光效。",
+  "tools_and_models": "Claude Fable 5.2、WebGL、Codex、gpt-image。职员表写：分镜、代码动画和合成是 Claude Fable 5.2；提示词是作者本人。",
+  "process_steps": [
+    "作者写下提示词。",
+    "用 Codex 和 gpt-image 生成插画。",
+    "由 Fable 5.2 做分镜、代码动画和合成。",
+    "用 WebGL 按 1080p60 逐帧渲染。",
+    "配上原曲，并声明歌曲版权归原作者。"
+  ],
+  "prompt_or_method_notes": "简介只写“提示词：我”，没有贴出提示全文。",
+  "result": "成片可在哔哩哔哩观看。作者自己对完成度留有保留。",
+  "limitations": "没有开源仓库、制作时长或费用。画面含 AI 生成内容。本文没有逐镜看完正片。",
+  "how_to_try": "观看 https://www.bilibili.com/video/BV1KYWd6aEQn 。",
+  "who_its_for": "想看代码渲染加生成插画如何做成同人 MV 的人。",
+  "source_notes": "依据哔哩哔哩标题、简介、时长和播放数据。",
+  "sources": [
+    "https://www.bilibili.com/video/BV1KYWd6aEQn"
+  ],
+  "unknowns": [
+    "提示词原文",
+    "制作时长和费用",
+    "是否有公开工程文件",
+    "人工修改幅度"
+  ],
+  "detail_level": "source-read"
+}

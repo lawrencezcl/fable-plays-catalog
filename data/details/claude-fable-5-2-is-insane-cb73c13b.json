@@ -1,0 +1,37 @@
+{
+  "slug": "claude-fable-5-2-is-insane-cb73c13b",
+  "title": "WeeklyHow：简介只列出 MacOS、Hollow Knight 和 Blender 动画三段",
+  "dek": "视频标题是《Claude Fable 5.2 is INSANE》。简介几乎没有描述实验，只给出章节：基准、价格、提示方法，然后是 Fable 5.2 做 MacOS、做 Hollow Knight、做 Blender 三维动画，最后问所以呢。",
+  "overview": "这是 WeeklyHow 的 YouTube 视频。简介开头只有一句“Fable 5.2 is here and oh boy I was not ready for this.”，后面是周边、会员、Discord 和建站链接。能核对的内容结构来自章节时间点。",
+  "background": "章节显示视频先讲基准和价格，再讲提示，然后连续做三个演示。公开文字没有说明这三个演示是一次提示完成，还是多轮修改。",
+  "what_was_built": "按章节标题，演示包括一个 MacOS 风格的东西、一个 Hollow Knight 风格的东西，以及一段 Blender 三维动画。它们是网页、游戏还是别的形态，简介没有写。",
+  "tools_and_models": [
+    "标题和章节中的 Claude Fable 5.2",
+    "章节中的 Blender"
+  ],
+  "process_steps": [
+    "视频先介绍基准、价格和提示。",
+    "然后展示 MacOS、Hollow Knight 和 Blender 动画三段。",
+    "最后给出作者的总体判断。判断内容不在简介里。"
+  ],
+  "prompt_or_method_notes": "简介没有提示原文，也没有工具链细节。",
+  "result": "公开文字没有给出三段演示的结果评价。本次没有观看成片。",
+  "limitations": "简介极薄。没有字幕。不能从章节标题推断成品质量。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=Ctwpe-aCHiU 。简介没有给出演示的试玩或下载地址。",
+  "who_its_for": "只想知道这条视频按章节测了哪几类任务的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=Ctwpe-aCHiU",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三段演示实际做成了什么。",
+    "提示、耗时和费用。",
+    "作者最后的判断。",
+    "是否使用 Claude Code。"
+  ],
+  "detail_level": "low"
+}

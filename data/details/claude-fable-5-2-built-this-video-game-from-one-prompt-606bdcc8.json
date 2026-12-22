@@ -1,0 +1,37 @@
+{
+  "slug": "claude-fable-5-2-built-this-video-game-from-one-prompt-606bdcc8",
+  "title": "94 秒汇编：简介列出单提示射击、Blender 场景和手绘风游戏",
+  "dek": "视频简介写 Fable 5.2 于 2026-11-09 发布后，人们已经做出可在浏览器玩的单提示射击游戏 Saltline、在 Blender 里做的 4K 三维场景、看起来像手绘的游戏，以及由二维平面图生成的三维漫游。标题说“一条提示做成这款游戏”，但简介没有点名标题所指的是哪一款。",
+  "overview": "YouTube 视频标题是《Claude Fable 5.2 Built This Video Game From One Prompt》，作者 Mr. Paid Social，时长 94 秒。简介把 Saltline 写成由一位 Anthropic 工程师做出的浏览器射击游戏。它还写：在一次四模型测试里，Fable 得分最高，但费用大约是最便宜那个的三倍；Anthropic 仍建议大多数工作从 Opus 5.5 开始。",
+  "background": "这是一条短汇编，不是作者自己做游戏的制作日志。公开文字没有试玩地址，也没有提示原文。",
+  "what_was_built": "视频展示的是别人已经公开的几类作品。本次没有观看成片，因此不能确认标题画面属于哪一个作品。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "简介提到的 Blender",
+    "四模型对照，具体模型名未写"
+  ],
+  "process_steps": [
+    "作者收集发布后很快出现的公开作品。",
+    "简介列出射击游戏、Blender 场景、手绘风游戏和平面图漫游。",
+    "作者补上一句费用观察，并转述官方的模型选择建议。"
+  ],
+  "prompt_or_method_notes": "标题强调一条提示。简介只对 Saltline 使用了“一条提示”这种说法。",
+  "result": "简介没有给出作者自己的复测结果。",
+  "limitations": "没有字幕。标题和简介没有对齐到同一款游戏。四模型测试的来源没有写在简介里。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=rzmJLPAaKlY 。简介没有给出这些作品的试玩地址。",
+  "who_its_for": "只想知道这条短视频点名了哪些公开作品的读者。",
+  "source_notes": "依据公开视频标题和简介。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=rzmJLPAaKlY",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "标题所指的游戏是哪一款。",
+    "四模型测试的出处和数字。",
+    "成片里实际展示了哪些画面。"
+  ],
+  "detail_level": "low"
+}

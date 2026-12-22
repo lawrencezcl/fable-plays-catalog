@@ -1,0 +1,31 @@
+{
+  "slug": "matt-shumer-让-fable-5-2-设计可在公寓里动手做的机器人-c3ffb703",
+  "title": "Matt Shumer：让 Fable 5.2 设计一台能在公寓里做出来的机器人",
+  "dek": "作者请 Fable 5.2 设计一台他能在自己公寓里实际做出来的机器人，并问大家觉得怎么样。",
+  "overview": "2026-11-10 的帖子附一张或一段机器人画面。回复里作者请大家给它起个好名字。",
+  "background": "帖子没有零件清单、图纸或制作步骤。",
+  "what_was_built": "一个被展示出来的小型机器人设计。公开文字没有写尺寸、材料或它会做什么动作。",
+  "tools_and_models": [
+    "Claude Fable 5.2"
+  ],
+  "process_steps": [
+    "作者提出可在公寓制作的设计要求。",
+    "发布结果并征求意见。",
+    "再请网友起名。"
+  ],
+  "prompt_or_method_notes": "公开要求只有这一句。没有后续制作记录。",
+  "result": "帖子公开。本次没有看到作者是否真的按设计做出来。",
+  "limitations": "没有仓库、材料表或费用。画面不能代替可制造图纸。",
+  "how_to_try": "阅读 https://x.com/mattshumer_/status/2119889518564147409 。",
+  "who_its_for": "想看一句实物约束会引出什么样的设计展示的人。",
+  "source_notes": "依据原帖和作者起名回复。未制作实物。",
+  "sources": [
+    "https://x.com/mattshumer_/status/2119889518564147409"
+  ],
+  "unknowns": [
+    "设计是否包含可下载图纸。",
+    "作者有没有动手做。",
+    "模型是否还写了装配说明。"
+  ],
+  "detail_level": "low"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "i-tested-fable-5-2-vs-opus-5-5-on-motion-design-ui-and-3d-games-963a7243",
+  "title": "三项设计任务对照：无人机游戏、20 秒产品视频和界面复刻",
+  "dek": "视频简介写作者把 Fable 5.2 与 Opus 5.5、GPT-6 Astra 放在设计师常做的三件事上比较：迈阿密背景的三维无人机竞速、一条 20 秒产品视频，以及用 Mobbin MCP 复刻界面。他写有一个结果出乎意料：Opus 5.5 在视频质量上追平 Fable，价格大约只有一半。",
+  "overview": "YouTube 视频标题是《I Tested Fable 5.2 vs Opus 5.5 on Motion Design, UI and 3D Games》，作者 Lukas Margerie，时长 996 秒。简介先指出 Anthropic 在发布文里仍建议大多数工作从 Opus 5.5 开始。Fable 的无人机游戏可在 https://miami-drone-race.vercel.app/ 试玩。",
+  "background": "章节从发布背景讲到三项测试，最后问是否值得。工具列表包括 Claude Code 里的 Fable 5.2 和 Opus 5.5、ChatGPT 里的 GPT-6 Astra、Mobbin MCP 和 MagicPath。简介还出售作者在动态图形测试里用过的技能包。",
+  "what_was_built": "按简介，三项测试分别留下可玩的无人机游戏、一条产品视频，以及一次界面复刻。GPT-6 Astra 的无人机游戏和主视觉另有试玩地址。本次没有打开这些地址。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "GPT-6 Astra",
+    "Claude Code",
+    "Mobbin MCP"
+  ],
+  "process_steps": [
+    "用同一类任务分别交给三个模型。",
+    "先做三维无人机竞速游戏。",
+    "再做 20 秒产品视频。",
+    "再用 Mobbin MCP 做界面复刻。",
+    "最后比较质量和价格。"
+  ],
+  "prompt_or_method_notes": "简介没有公布三项测试的提示。视频结论“质量追平、价格约一半”是作者在简介里写下的判断。",
+  "result": "作者在简介里给出的明确结论目前只有视频这一项。无人机游戏和界面复刻的胜负要看成片。",
+  "limitations": "没有字幕。含付费技能包推广。本次没有试玩无人机游戏。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=H0OeHaQ3L84 。Fable 无人机游戏地址是 https://miami-drone-race.vercel.app/ 。",
+  "who_its_for": "想看同一位作者如何用三件具体设计任务比较这几款模型的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=H0OeHaQ3L84",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "三项测试的提示。",
+    "无人机游戏和界面复刻谁更好。",
+    "具体费用数字。",
+    "产品视频的题材。"
+  ],
+  "detail_level": "medium"
+}

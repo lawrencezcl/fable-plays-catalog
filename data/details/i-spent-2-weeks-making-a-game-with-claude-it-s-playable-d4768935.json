@@ -1,0 +1,40 @@
+{
+  "slug": "i-spent-2-weeks-making-a-game-with-claude-it-s-playable-d4768935",
+  "title": "Hinomori：两周做出的武士动作游戏，代码几乎都由 Claude 写",
+  "dek": "视频简介写作者用两周在 Unreal Engine 5.8 里做武士动作游戏，Claude Fable 5.2 和 Opus 5.5 几乎写了全部代码。游戏可从 itch 下载。简介有花费章节，但没有写出金额。",
+  "overview": "YouTube 视频《I Spent 2 Weeks Making A Game With Claude... It's Playable》的简介写 Hinomori 1.3 已可在 itch 直接下载。游戏受 Ghost of Tsushima 和 Sekiro 启发，是一部短的武士动作游戏，有刀战、处决和两阶段首领战。玩家扮演独行武士，从安静村子走进竹林，再上到旧寺，一路打倒挡路的人；山顶有一名红甲武士等着，他能化成灰并从任意方向出手。",
+  "background": "视频由 Aura 赞助，简介提供试用链接和邀请码。章节包括开场、开始、玩家、世界、首领、花费、赞助、结尾和完整通关。本次没有观看成片。",
+  "what_was_built": "可下载的游戏 Hinomori。公开描述覆盖路线、战斗和最终首领，但没有列出关卡数量、操作键或系统需求。版本号写为 1.3。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Claude Opus 5.5",
+    "Unreal Engine 5.8",
+    "itch.io 发布页"
+  ],
+  "process_steps": [
+    "作者用两周制作。",
+    "简介写几乎全部代码由 Claude 写出，并同时点名 Fable 5.2 与 Opus 5.5。",
+    "视频按玩家、世界、首领、花费的顺序展示。",
+    "完成后把可玩版本放到 itch。"
+  ],
+  "prompt_or_method_notes": "简介没有说明两个模型如何分工，也没有公布提示。花费章节存在，但金额不在文字简介里。",
+  "result": "作者称游戏可玩，并已提供下载页。本次没有下载或试玩。",
+  "limitations": "没有字幕，不能从简介知道实际手感、缺陷和花费。两个模型的分工未知。视频含赞助内容。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=rAht11qJka0 。下载页是 https://clydiie.itch.io/hinomori 。",
+  "who_its_for": "想看两周、双模型、虚幻武士游戏能做到哪一步的读者。",
+  "source_notes": "依据公开视频标题、简介和章节。高清截图拍的是该视频页。没有观看完整成片，也没有下载游戏。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=rAht11qJka0",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "Fable 5.2 与 Opus 5.5 各自写了什么。",
+    "花费金额。",
+    "提示和人工修改程度。",
+    "1.3 相对早期版本改了什么。"
+  ],
+  "detail_level": "medium"
+}

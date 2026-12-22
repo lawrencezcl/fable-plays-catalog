@@ -1,0 +1,1225 @@
+{
+  "shard": "shard-2",
+  "updated_at": "2026-12-21T03:25:07Z",
+  "count": 40,
+  "ok": 37,
+  "skip": 3,
+  "fail": 0,
+  "entries": [
+    {
+      "slug": "ai-sculpting-is-here-fable-5-2-made-32-139-real-brush-strokes-in-blender-and-thi-ac4ea40f",
+      "title": "AI Sculpting Is Here: Fable 5.2 Made 32,139 Real Brush Strokes in Blender And This is Sick",
+      "status": "ok",
+      "screenshot": "media/screenshots/ai-sculpting-is-here-fable-5-2-made-32-139-real-brush-strokes-in-blender-and-thi-ac4ea40f.jpg",
+      "capture_url": "https://web.archive.org/web/20261125010913/https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/",
+      "attempts": [
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/",
+          "ok": false,
+          "reason": "blocked:http-403",
+          "status": 403,
+          "title": ""
+        },
+        {
+          "url": "https://web.archive.org/web/20261125010913/https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Reddit - The heart of the internet"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:18:12Z",
+      "final_url": "https://web.archive.org/web/20261125010913/https://www.reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/?solution=900cdee78655e3ea900cdee78655e3ea&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c33167f09a352ee852b0e78dc62ed34214e2&jsc_orig_r=",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 102563,
+        "avg": [
+          148.0,
+          156.5,
+          164.6
+        ],
+        "var": 32104.8
+      },
+      "page_title": "Reddit - The heart of the internet",
+      "bytes": 102563
+    },
+    {
+      "slug": "hn-fable-5-2-as-head-orchestrator-over-nested-worker-swarms-8a36da36",
+      "title": "HN: Fable 5.2 as head orchestrator over nested worker swarms",
+      "status": "skipped-existing",
+      "screenshot": "media/screenshots/hn-fable-5-2-as-head-orchestrator-over-nested-worker-swarms-8a36da36.jpg",
+      "bytes": 167034,
+      "reason": null
+    },
+    {
+      "slug": "同一作者用-fable-5-2-做的多项目仓库-9bb65adc",
+      "title": "同一作者用 Fable 5.2 做的多项目仓库",
+      "status": "ok",
+      "screenshot": "media/screenshots/同一作者用-fable-5-2-做的多项目仓库-9bb65adc.jpg",
+      "capture_url": "https://github.com/h4ni0/fable-5.2-projects",
+      "attempts": [
+        {
+          "url": "https://github.com/h4ni0/fable-5.2-projects",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "GitHub - h4ni0/fable-5.2-projects: Projects built with Claude Fable 5.2 · GitHub"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:18:39Z",
+      "final_url": "https://github.com/h4ni0/fable-5.2-projects",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 73314,
+        "avg": [
+          229.7,
+          230.6,
+          231.0
+        ],
+        "var": 11992.4
+      },
+      "page_title": "GitHub - h4ni0/fable-5.2-projects: Projects built with Claude Fable 5.2 · GitHub",
+      "bytes": 100027
+    },
+    {
+      "slug": "claude-fable-5-2-across-every-effort-level-3c8c534b",
+      "title": "Claude Fable 5.2 across every effort level",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-across-every-effort-level-3c8c534b.jpg",
+      "capture_url": "https://vulcanbench.com/benchmarks/swe-v4-fable52-v330.html",
+      "attempts": [
+        {
+          "url": "https://vulcanbench.com/benchmarks/swe-v4-fable52-v330.html",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 across effort levels | VulcanBench"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:18:42Z",
+      "final_url": "https://vulcanbench.com/benchmarks/swe-v4-fable52-v330.html",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 127390,
+        "avg": [
+          234.6,
+          231.1,
+          223.9
+        ],
+        "var": 790.8
+      },
+      "page_title": "Claude Fable 5.2 across effort levels | VulcanBench",
+      "bytes": 127390
+    },
+    {
+      "slug": "得到神力的圣女-把力量还给了世间万物-bbd8e214",
+      "title": "得到神力的圣女，把力量还给了世间万物",
+      "status": "skipped-existing",
+      "screenshot": "media/screenshots/得到神力的圣女-把力量还给了世间万物-bbd8e214.jpg",
+      "bytes": 65800,
+      "reason": null
+    },
+    {
+      "slug": "the-truth-about-claude-fable-5-2-in-roblox-studio-they-lied-dd6216a3",
+      "title": "The Truth About Claude Fable 5.2 In Roblox Studio (They Lied)",
+      "status": "ok",
+      "screenshot": "media/screenshots/the-truth-about-claude-fable-5-2-in-roblox-studio-they-lied-dd6216a3.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=swS4TY-Ontw",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=swS4TY-Ontw",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "The Truth About Claude Fable 5.2 In Roblox Studio (They Lied) - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:18:46Z",
+      "final_url": "https://www.youtube.com/watch?v=swS4TY-Ontw",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 120427,
+        "avg": [
+          191.5,
+          178.9,
+          177.8
+        ],
+        "var": 22333.4
+      },
+      "page_title": "The Truth About Claude Fable 5.2 In Roblox Studio (They Lied) - YouTube",
+      "bytes": 108186
+    },
+    {
+      "slug": "leon-lin-用-fable-5-2-在-three-js-里做写实卧室-d6a34805",
+      "title": "Leon Lin 用 Fable 5.2 在 Three.js 里做写实卧室",
+      "status": "ok",
+      "screenshot": "media/screenshots/leon-lin-用-fable-5-2-在-three-js-里做写实卧室-d6a34805.jpg",
+      "capture_url": "https://x.com/LexnLin/status/2120910879361548565",
+      "attempts": [
+        {
+          "url": "https://x.com/LexnLin/status/2120910879361548565",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Leon Lin：“I built a realistic bedroom with Fable 5.2 in threejs everything you see is code! (no pre-made 3d assets/textures were used)” / X"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:18:52Z",
+      "final_url": "https://x.com/LexnLin/status/2120910879361548565",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 81547,
+        "avg": [
+          212.6,
+          213.5,
+          214.2
+        ],
+        "var": 19613.9
+      },
+      "page_title": "X 上的 Leon Lin：“I built a realistic bedroom with Fable 5.2 in threejs everything you see is code! (no pre-made 3d assets/textures were used)” / X",
+      "bytes": 81547
+    },
+    {
+      "slug": "cold-boot-28256b8c",
+      "title": "Cold Boot",
+      "status": "skipped-existing",
+      "screenshot": "media/screenshots/cold-boot-28256b8c.jpg",
+      "bytes": 105870,
+      "reason": null
+    },
+    {
+      "slug": "claude-fable-5-2-can-do-so-much-more-than-build-apps-13fe361f",
+      "title": "Claude Fable 5.2 Can Do So Much More Than Build Apps",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-can-do-so-much-more-than-build-apps-13fe361f.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=5cZontQjBH4",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=5cZontQjBH4",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 Can Do So Much More Than Build Apps - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:01Z",
+      "final_url": "https://www.youtube.com/watch?v=5cZontQjBH4",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 149585,
+        "avg": [
+          198.6,
+          196.9,
+          192.4
+        ],
+        "var": 10936.1
+      },
+      "page_title": "Claude Fable 5.2 Can Do So Much More Than Build Apps - YouTube",
+      "bytes": 149585
+    },
+    {
+      "slug": "3-行-prompt-做出-战争机器-claude-fable-5-2-的-1-5-万美元游戏实验-e238f0cf",
+      "title": "3 行 Prompt，做出《战争机器》？Claude Fable 5.2 的 1.5 万美元游戏实验",
+      "status": "ok",
+      "screenshot": "media/screenshots/3-行-prompt-做出-战争机器-claude-fable-5-2-的-1-5-万美元游戏实验-e238f0cf.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=IE6TXR86WjQ",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=IE6TXR86WjQ",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "3 行 Prompt，做出《战争机器》？Claude Fable 5.2 的 1.5 万美元游戏实验 - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:04Z",
+      "final_url": "https://www.youtube.com/watch?v=IE6TXR86WjQ",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 136621,
+        "avg": [
+          143.0,
+          142.5,
+          141.4
+        ],
+        "var": 27473.9
+      },
+      "page_title": "3 行 Prompt，做出《战争机器》？Claude Fable 5.2 的 1.5 万美元游戏实验 - YouTube",
+      "bytes": 163590
+    },
+    {
+      "slug": "pingouh-用-fable-5-2-做可编程行为的双足机器人并迁到虚幻-3ba135fe",
+      "title": "pingouh 用 Fable 5.2 做可编程行为的双足机器人并迁到虚幻",
+      "status": "ok",
+      "screenshot": "media/screenshots/pingouh-用-fable-5-2-做可编程行为的双足机器人并迁到虚幻-3ba135fe.jpg",
+      "capture_url": "https://x.com/pingouh/status/2120636604624560229",
+      "attempts": [
+        {
+          "url": "https://x.com/pingouh/status/2120636604624560229",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Julien Martorell：“I wanted to test Fable 5.2 on something that felt impossible for me to code: complex behaviours for a creature. The starting point: a Three.js prototype. A l"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:26Z",
+      "final_url": "https://x.com/pingouh/status/2120636604624560229",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 108857,
+        "avg": [
+          233.0,
+          231.0,
+          229.8
+        ],
+        "var": 4608.1
+      },
+      "page_title": "X 上的 Julien Martorell：“I wanted to test Fable 5.2 on something that felt impossible for me to code: complex behaviours for a creature. The starting point: a Three.js prototype. A l",
+      "bytes": 108857
+    },
+    {
+      "slug": "show-hn-klad-a-paint-app-your-coding-agent-can-drive-f2d4521a",
+      "title": "Show HN: Klad, a paint app your coding agent can drive",
+      "status": "ok",
+      "screenshot": "media/screenshots/show-hn-klad-a-paint-app-your-coding-agent-can-drive-f2d4521a.jpg",
+      "capture_url": "https://news.ycombinator.com/item?id=50454951",
+      "attempts": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50454951",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Show HN: Klad, a paint app your coding agent can drive (source-available) | Hacker News"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:30Z",
+      "final_url": "https://news.ycombinator.com/item?id=50454951",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 165581,
+        "avg": [
+          237.0,
+          233.4,
+          225.8
+        ],
+        "var": 1675.2
+      },
+      "page_title": "Show HN: Klad, a paint app your coding agent can drive (source-available) | Hacker News",
+      "bytes": 165581
+    },
+    {
+      "slug": "ironvale-8982d71f",
+      "title": "Ironvale",
+      "status": "ok",
+      "screenshot": "media/screenshots/ironvale-8982d71f.jpg",
+      "capture_url": "https://sharpwizard.github.io/ironvale/ironvale.html",
+      "attempts": [
+        {
+          "url": "https://sharpwizard.github.io/ironvale/ironvale.html",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Ironvale"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:32Z",
+      "final_url": "https://sharpwizard.github.io/ironvale/ironvale.html",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 130396,
+        "avg": [
+          54.1,
+          51.8,
+          31.9
+        ],
+        "var": 1213.2
+      },
+      "page_title": "Ironvale",
+      "bytes": 130774
+    },
+    {
+      "slug": "i-asked-fable-5-2-to-build-the-same-app-at-every-effort-level-8ee820f2",
+      "title": "I Asked Fable 5.2 to Build the Same App at Every Effort Level",
+      "status": "ok",
+      "screenshot": "media/screenshots/i-asked-fable-5-2-to-build-the-same-app-at-every-effort-level-8ee820f2.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=IjHdgHDYCvI",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=IjHdgHDYCvI",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "I Asked Fable 5.2 to Build the Same App at Every Effort Level - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:19:41Z",
+      "final_url": "https://www.youtube.com/watch?v=IjHdgHDYCvI",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 186142,
+        "avg": [
+          143.2,
+          141.1,
+          151.3
+        ],
+        "var": 25122.5
+      },
+      "page_title": "I Asked Fable 5.2 to Build the Same App at Every Effort Level - YouTube",
+      "bytes": 186142
+    },
+    {
+      "slug": "fable-5-2-is-insane-for-roblox-and-aaa-game-developers-c4dde66e",
+      "title": "Fable 5.2 is insane for Roblox and AAA game developers",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-is-insane-for-roblox-and-aaa-game-developers-c4dde66e.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=lnAsAGTUVdI",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=lnAsAGTUVdI",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2 对 Roblox 和 AAA 游戏开发者来说太疯狂了 - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:20:05Z",
+      "final_url": "https://www.youtube.com/watch?v=lnAsAGTUVdI",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 200686,
+        "avg": [
+          173.9,
+          174.9,
+          178.2
+        ],
+        "var": 14001.8
+      },
+      "page_title": "Fable 5.2 对 Roblox 和 AAA 游戏开发者来说太疯狂了 - YouTube",
+      "bytes": 200686
+    },
+    {
+      "slug": "claude-fable-5-2-built-this-arpg-game-in-2-hours-vibe-coding-three-js-open-sourc-9ec934b5",
+      "title": "Claude Fable 5.2 built this ARPG game in 2 hours (vibe coding, three.js, open source)",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-built-this-arpg-game-in-2-hours-vibe-coding-three-js-open-sourc-9ec934b5.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=0TOiQlLCVaM",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=0TOiQlLCVaM",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 built this ARPG game in 2 hours (vibe coding, three.js, open source) - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:20:27Z",
+      "final_url": "https://www.youtube.com/watch?v=0TOiQlLCVaM",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 167220,
+        "avg": [
+          148.2,
+          145.0,
+          143.3
+        ],
+        "var": 23074.3
+      },
+      "page_title": "Claude Fable 5.2 built this ARPG game in 2 hours (vibe coding, three.js, open source) - YouTube",
+      "bytes": 155239
+    },
+    {
+      "slug": "cayley-067d106f",
+      "title": "Cayley",
+      "status": "ok",
+      "screenshot": "media/screenshots/cayley-067d106f.jpg",
+      "capture_url": "https://lauramionel.github.io/cayley-flight-simulator/",
+      "attempts": [
+        {
+          "url": "https://lauramionel.github.io/cayley-flight-simulator/",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Cayley"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:20:49Z",
+      "final_url": "https://lauramionel.github.io/cayley-flight-simulator/",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 41901,
+        "avg": [
+          20.5,
+          19.5,
+          19.2
+        ],
+        "var": 8725.5
+      },
+      "page_title": "Cayley",
+      "bytes": 40476
+    },
+    {
+      "slug": "谷一徳用-fable-5-2-和-hyperframes-skill-做纯代码着色器短片-91eddc42",
+      "title": "谷一徳用 Fable 5.2 和 HyperFrames skill 做纯代码着色器短片",
+      "status": "ok",
+      "screenshot": "media/screenshots/谷一徳用-fable-5-2-和-hyperframes-skill-做纯代码着色器短片-91eddc42.jpg",
+      "capture_url": "https://x.com/tankazunori0914/status/2120012834461646927",
+      "attempts": [
+        {
+          "url": "https://x.com/tankazunori0914/status/2120012834461646927",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 kazu / 谷 一徳@AI顧問：“続き。今度は「コードだけで作る動画」を、Fable 5.2に作ってもらいました。（音量注意） ・1つの点が、線、面、立体、世界へ育っていく構成 ・絵は数式（シェーダー）だけ。流れている曲もコードで合成 ・画像素材0、音声素材0、コードは1,076行。私が書いた行は0 同じモデルでも、頼み方で出てくるものが大きく変"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:20:57Z",
+      "final_url": "https://x.com/tankazunori0914/status/2120012834461646927",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 96228,
+        "avg": [
+          211.9,
+          211.6,
+          211.3
+        ],
+        "var": 19991.5
+      },
+      "page_title": "X 上的 kazu / 谷 一徳@AI顧問：“続き。今度は「コードだけで作る動画」を、Fable 5.2に作ってもらいました。（音量注意） ・1つの点が、線、面、立体、世界へ育っていく構成 ・絵は数式（シェーダー）だけ。流れている曲もコードで合成 ・画像素材0、音声素材0、コードは1,076行。私が書いた行は0 同じモデルでも、頼み方で出てくるものが大きく変",
+      "bytes": 96228
+    },
+    {
+      "slug": "中崎工房用-claude-code-hyperframes-做日语-ai-虚拟形象讲解片-50fc695d",
+      "title": "中崎工房用 Claude Code + HyperFrames 做日语 AI 虚拟形象讲解片",
+      "status": "ok",
+      "screenshot": "media/screenshots/中崎工房用-claude-code-hyperframes-做日语-ai-虚拟形象讲解片-50fc695d.jpg",
+      "capture_url": "https://x.com/nakazakifam/status/2119946561941606493",
+      "attempts": [
+        {
+          "url": "https://x.com/nakazakifam/status/2119946561941606493",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 中崎工房 | AIで1時間の仕事を5分で終わらせる人：“Fable 5.2に取り急ぎいい感じのAIアバターの動画作成をお願いしてみました。 台本、編集、曲、差し込みの3D映像まで作ってもらってます。もしかするとOpus 5.5でもできるような気がしなくもありませんが😅 ツール 編集: Claude Fable 5.2 / 声: Gemini TTS"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:02Z",
+      "final_url": "https://x.com/nakazakifam/status/2119946561941606493",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 107825,
+        "avg": [
+          216.0,
+          215.0,
+          214.2
+        ],
+        "var": 16370.0
+      },
+      "page_title": "X 上的 中崎工房 | AIで1時間の仕事を5分で終わらせる人：“Fable 5.2に取り急ぎいい感じのAIアバターの動画作成をお願いしてみました。 台本、編集、曲、差し込みの3D映像まで作ってもらってます。もしかするとOpus 5.5でもできるような気がしなくもありませんが😅 ツール 編集: Claude Fable 5.2 / 声: Gemini TTS",
+      "bytes": 108475
+    },
+    {
+      "slug": "whizra-用代码和-fable-5-2-做-60-秒-mac-应用产品片-39839a30",
+      "title": "Whizra 用代码和 Fable 5.2 做 60 秒 Mac 应用产品片",
+      "status": "ok",
+      "screenshot": "media/screenshots/whizra-用代码和-fable-5-2-做-60-秒-mac-应用产品片-39839a30.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=Gn8TtG_synM",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=Gn8TtG_synM",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Introducing Whizra: type it, your Mac does it - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:06Z",
+      "final_url": "https://www.youtube.com/watch?v=Gn8TtG_synM",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 167036,
+        "avg": [
+          205.7,
+          192.9,
+          183.7
+        ],
+        "var": 10409.6
+      },
+      "page_title": "Introducing Whizra: type it, your Mac does it - YouTube",
+      "bytes": 136278
+    },
+    {
+      "slug": "rehan-sheikh-用-fable-5-2-在-patch-上做命运风格开源-fps-0f67ac40",
+      "title": "Rehan Sheikh 用 Fable 5.2 在 patch 上做命运风格开源 FPS",
+      "status": "ok",
+      "screenshot": "media/screenshots/rehan-sheikh-用-fable-5-2-在-patch-上做命运风格开源-fps-0f67ac40.jpg",
+      "capture_url": "https://x.com/rehan_shei/status/2119994607291584962",
+      "attempts": [
+        {
+          "url": "https://x.com/rehan_shei/status/2119994607291584962",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Rehan Sheikh：“I was addicted to Destiny growing up, so I built an FPS inspired by it on patch using Fable 5.2! This model is actually insane! The game is opensource and anyone"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:28Z",
+      "final_url": "https://x.com/rehan_shei/status/2119994607291584962",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 99332,
+        "avg": [
+          224.6,
+          221.5,
+          224.5
+        ],
+        "var": 10163.5
+      },
+      "page_title": "X 上的 Rehan Sheikh：“I was addicted to Destiny growing up, so I built an FPS inspired by it on patch using Fable 5.2! This model is actually insane! The game is opensource and anyone",
+      "bytes": 99332
+    },
+    {
+      "slug": "i-tried-fable-5-2-inside-blender-and-it-s-incredible-aef515e8",
+      "title": "I tried Fable 5.2 inside Blender and it's incredible",
+      "status": "ok",
+      "screenshot": "media/screenshots/i-tried-fable-5-2-inside-blender-and-it-s-incredible-aef515e8.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=C-yXR0zisvk",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=C-yXR0zisvk",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "I tried Fable 5.2 inside Blender and it's incredible - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:32Z",
+      "final_url": "https://www.youtube.com/watch?v=C-yXR0zisvk",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 152416,
+        "avg": [
+          145.5,
+          135.7,
+          162.7
+        ],
+        "var": 26649.6
+      },
+      "page_title": "I tried Fable 5.2 inside Blender and it's incredible - YouTube",
+      "bytes": 160870
+    },
+    {
+      "slug": "how-to-create-insane-scenes-in-blender-fable-5-2-higgsfield-7accafd2",
+      "title": "How To Create INSANE Scenes In Blender + Fable 5.2 + Higgsfield",
+      "status": "ok",
+      "screenshot": "media/screenshots/how-to-create-insane-scenes-in-blender-fable-5-2-higgsfield-7accafd2.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=OjzMYjFh-Co",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=OjzMYjFh-Co",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "How To Create INSANE Scenes In Blender + Fable 5.2 + Higgsfield - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:21:53Z",
+      "final_url": "https://www.youtube.com/watch?v=OjzMYjFh-Co",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 169084,
+        "avg": [
+          143.8,
+          145.2,
+          157.2
+        ],
+        "var": 26247.6
+      },
+      "page_title": "How To Create INSANE Scenes In Blender + Fable 5.2 + Higgsfield - YouTube",
+      "bytes": 124846
+    },
+    {
+      "slug": "fable-5-2-测试作品-复刻塞尔达-8e294948",
+      "title": "Fable 5.2 测试作品，复刻塞尔达？",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-测试作品-复刻塞尔达-8e294948.jpg",
+      "capture_url": "https://www.bilibili.com/video/BV1BvWP6MEcn",
+      "attempts": [
+        {
+          "url": "https://www.bilibili.com/video/BV1BvWP6MEcn",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "地表最强模型Fable5.2测试作品 完美复刻塞尔达？吓哭了！_哔哩哔哩bilibili_塞尔达传说_演示"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:15Z",
+      "final_url": "https://www.bilibili.com/video/BV1BvWP6MEcn/",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 94827,
+        "avg": [
+          186.9,
+          190.6,
+          198.6
+        ],
+        "var": 14113.2
+      },
+      "page_title": "地表最强模型Fable5.2测试作品 完美复刻塞尔达？吓哭了！_哔哩哔哩bilibili_塞尔达传说_演示",
+      "bytes": 94827
+    },
+    {
+      "slug": "fable-5-2-is-an-absolute-monster-769bb06b",
+      "title": "Fable 5.2 is An Absolute Monster",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-is-an-absolute-monster-769bb06b.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=OpqQAXRr0t0",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=OpqQAXRr0t0",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2 is An Absolute Monster - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:20Z",
+      "final_url": "https://www.youtube.com/watch?v=OpqQAXRr0t0",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 148483,
+        "avg": [
+          132.8,
+          135.7,
+          135.6
+        ],
+        "var": 27085.9
+      },
+      "page_title": "Fable 5.2 is An Absolute Monster - YouTube",
+      "bytes": 148483
+    },
+    {
+      "slug": "fast-forward-fable-5-2-导演并逐帧渲染的动画短片-ef176c76",
+      "title": "FAST FORWARD：Fable 5.2 导演并逐帧渲染的动画短片",
+      "status": "ok",
+      "screenshot": "media/screenshots/fast-forward-fable-5-2-导演并逐帧渲染的动画短片-ef176c76.jpg",
+      "capture_url": "https://github.com/sn3hhaa/fastforward",
+      "attempts": [
+        {
+          "url": "https://github.com/sn3hhaa/fastforward",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "GitHub - sn3hhaa/fastforward: FAST FORWARD — a 90-second cel-shaded anime short directed and built end to end by an AI coding agent (Claude Fable 5.2), rendered frame by frame in T"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:24Z",
+      "final_url": "https://github.com/sn3hhaa/fastforward",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 76365,
+        "avg": [
+          229.5,
+          230.5,
+          230.9
+        ],
+        "var": 11994.1
+      },
+      "page_title": "GitHub - sn3hhaa/fastforward: FAST FORWARD — a 90-second cel-shaded anime short directed and built end to end by an AI coding agent (Claude Fable 5.2), rendered frame by frame in T",
+      "bytes": 110858
+    },
+    {
+      "slug": "claude-fable-5-2-vs-opus-5-5-one-prompt-website-who-wins-b6329184",
+      "title": "Claude Fable 5.2 vs Opus 5.5 = One Prompt Website (Who Wins?)",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-vs-opus-5-5-one-prompt-website-who-wins-b6329184.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=iTnq8ZwT_-k",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=iTnq8ZwT_-k",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 vs Opus 5.5 = One Prompt Website (Who Wins?) - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:27Z",
+      "final_url": "https://www.youtube.com/watch?v=iTnq8ZwT_-k",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 147169,
+        "avg": [
+          203.1,
+          200.4,
+          196.4
+        ],
+        "var": 9401.9
+      },
+      "page_title": "Claude Fable 5.2 vs Opus 5.5 = One Prompt Website (Who Wins?) - YouTube",
+      "bytes": 147169
+    },
+    {
+      "slug": "claude-fable-5-2-built-an-fps-in-8-hours-does-it-actually-reach-aaa-quality-e679472e",
+      "title": "Claude Fable 5.2 Built an FPS in 8 Hours — Does It Actually Reach AAA Quality?",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-built-an-fps-in-8-hours-does-it-actually-reach-aaa-quality-e679472e.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=PSVve2wix1U",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=PSVve2wix1U",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 Built an FPS in 8 Hours — Does It Actually Reach AAA Quality? - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:31Z",
+      "final_url": "https://www.youtube.com/watch?v=PSVve2wix1U",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 237108,
+        "avg": [
+          154.5,
+          146.2,
+          138.6
+        ],
+        "var": 23567.6
+      },
+      "page_title": "Claude Fable 5.2 Built an FPS in 8 Hours — Does It Actually Reach AAA Quality? - YouTube",
+      "bytes": 237108
+    },
+    {
+      "slug": "50-insane-fable-5-2-demos-you-need-to-see-terrifying-2f027d19",
+      "title": "50+ Insane Fable 5.2 Demos You Need To See... (Terrifying)",
+      "status": "ok",
+      "screenshot": "media/screenshots/50-insane-fable-5-2-demos-you-need-to-see-terrifying-2f027d19.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=rTMZ-O2skv0",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=rTMZ-O2skv0",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "50+ Insane Fable 5.2 Demos You Need To See... (Terrifying) - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:22:53Z",
+      "final_url": "https://www.youtube.com/watch?v=rTMZ-O2skv0",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 129997,
+        "avg": [
+          209.8,
+          210.1,
+          213.8
+        ],
+        "var": 13494.8
+      },
+      "page_title": "50+ Insane Fable 5.2 Demos You Need To See... (Terrifying) - YouTube",
+      "bytes": 129997
+    },
+    {
+      "slug": "techfren-记录-fable-5-2-在-claude-code-里无界面用-blender-做骑车鹈鹕-9a763b56",
+      "title": "techfren 记录 Fable 5.2 在 Claude Code 里无界面用 Blender 做骑车鹈鹕",
+      "status": "ok",
+      "screenshot": "media/screenshots/techfren-记录-fable-5-2-在-claude-code-里无界面用-blender-做骑车鹈鹕-9a763b56.jpg",
+      "capture_url": "https://x.com/techfren/status/2119926681716834440",
+      "attempts": [
+        {
+          "url": "https://x.com/techfren/status/2119926681716834440",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Tech Friend AJ：“Technical details: Fable 5.2 built this pelican on a bicycle in Blender without opening the interface. It wrote about 4,800 lines of Python and rendered all 44"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:15Z",
+      "final_url": "https://x.com/techfren/status/2119926681716834440",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 91037,
+        "avg": [
+          227.6,
+          227.4,
+          226.4
+        ],
+        "var": 9016.7
+      },
+      "page_title": "X 上的 Tech Friend AJ：“Technical details: Fable 5.2 built this pelican on a bicycle in Blender without opening the interface. It wrote about 4,800 lines of Python and rendered all 44",
+      "bytes": 91037
+    },
+    {
+      "slug": "what-the-water-keeps-d16825cb",
+      "title": "What the Water Keeps",
+      "status": "ok",
+      "screenshot": "media/screenshots/what-the-water-keeps-d16825cb.jpg",
+      "capture_url": "https://what-the-water-keeps.vercel.app/",
+      "attempts": [
+        {
+          "url": "https://what-the-water-keeps.vercel.app/",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "What the water keeps"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:21Z",
+      "final_url": "https://what-the-water-keeps.vercel.app/",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 109954,
+        "avg": [
+          174.7,
+          130.0,
+          66.3
+        ],
+        "var": 5919.1
+      },
+      "page_title": "What the water keeps",
+      "bytes": 109954
+    },
+    {
+      "slug": "show-hn-fable-5-2-made-a-fun-claude-castaway-clone-1460e3ee",
+      "title": "Show HN: Fable 5.2 made a fun Claude castaway clone",
+      "status": "ok",
+      "screenshot": "media/screenshots/show-hn-fable-5-2-made-a-fun-claude-castaway-clone-1460e3ee.jpg",
+      "capture_url": "https://news.ycombinator.com/item?id=50432836",
+      "attempts": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50432836",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Show HN: Fable 5.2 made a fun Claude castaway clone | Hacker News"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:38Z",
+      "final_url": "https://news.ycombinator.com/item?id=50432836",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 28966,
+        "avg": [
+          252.0,
+          248.5,
+          244.9
+        ],
+        "var": 1598.5
+      },
+      "page_title": "Show HN: Fable 5.2 made a fun Claude castaway clone | Hacker News",
+      "bytes": 28966
+    },
+    {
+      "slug": "micky-用-fable-5-2-做-convex-动态图形讲解片-b03c329c",
+      "title": "Micky 用 Fable 5.2 做 Convex 动态图形讲解片",
+      "status": "ok",
+      "screenshot": "media/screenshots/micky-用-fable-5-2-做-convex-动态图形讲解片-b03c329c.jpg",
+      "capture_url": "https://x.com/Rasmic/status/2119919466163093768",
+      "attempts": [
+        {
+          "url": "https://x.com/Rasmic/status/2119919466163093768",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Micky：“Fable 5.2 is so good with motion graphics... it cooked this explainer of Convex I'm so impressed” / X"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:43Z",
+      "final_url": "https://x.com/Rasmic/status/2119919466163093768",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 74371,
+        "avg": [
+          213.6,
+          213.3,
+          212.0
+        ],
+        "var": 20440.5
+      },
+      "page_title": "X 上的 Micky：“Fable 5.2 is so good with motion graphics... it cooked this explainer of Convex I'm so impressed” / X",
+      "bytes": 74371
+    },
+    {
+      "slug": "kieran-klaassen-用-fable-5-2-约一周做出环境音乐-daw-f9e1a3c8",
+      "title": "Kieran Klaassen 用 Fable 5.2 约一周做出环境音乐 DAW",
+      "status": "ok",
+      "screenshot": "media/screenshots/kieran-klaassen-用-fable-5-2-约一周做出环境音乐-daw-f9e1a3c8.jpg",
+      "capture_url": "https://x.com/kieranklaassen/status/2119868196773929160",
+      "attempts": [
+        {
+          "url": "https://x.com/kieranklaassen/status/2119868196773929160",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 Kieran Klaassen：“Fable 5.2 is crazy creative. I’ve made music my whole life and used to be a film composer. So I vibe coded my dream ambient DAW, at night, in about a week. Ab"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:48Z",
+      "final_url": "https://x.com/kieranklaassen/status/2119868196773929160",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 110919,
+        "avg": [
+          234.5,
+          233.9,
+          233.0
+        ],
+        "var": 5402.3
+      },
+      "page_title": "X 上的 Kieran Klaassen：“Fable 5.2 is crazy creative. I’ve made music my whole life and used to be a film composer. So I vibe coded my dream ambient DAW, at night, in about a week. Ab",
+      "bytes": 110919
+    },
+    {
+      "slug": "i-tested-claude-fable-5-2-in-blender-475cedde",
+      "title": "I Tested Claude Fable 5.2 In Blender",
+      "status": "ok",
+      "screenshot": "media/screenshots/i-tested-claude-fable-5-2-in-blender-475cedde.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=eUmiy54xhqQ",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=eUmiy54xhqQ",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "I Tested Claude Fable 5.2 In Blender - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:23:52Z",
+      "final_url": "https://www.youtube.com/watch?v=eUmiy54xhqQ",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 179527,
+        "avg": [
+          167.1,
+          160.5,
+          153.6
+        ],
+        "var": 19520.4
+      },
+      "page_title": "I Tested Claude Fable 5.2 In Blender - YouTube",
+      "bytes": 179527
+    },
+    {
+      "slug": "fable-5-2-no-hype-full-review-testing-bc590e99",
+      "title": "Fable 5.2: NO-HYPE Full Review (& Testing)",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-no-hype-full-review-testing-bc590e99.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=SGrwwslkNTo",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=SGrwwslkNTo",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2: NO-HYPE Full Review (& Testing) - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:14Z",
+      "final_url": "https://www.youtube.com/watch?v=SGrwwslkNTo",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 176743,
+        "avg": [
+          190.6,
+          179.2,
+          173.9
+        ],
+        "var": 14814.0
+      },
+      "page_title": "Fable 5.2: NO-HYPE Full Review (& Testing) - YouTube",
+      "bytes": 176743
+    },
+    {
+      "slug": "fable-5-2-animates-a-formula-1-race-in-a-single-html-file-c094f7d0",
+      "title": "Fable 5.2 animates a formula 1 race in a single html file.",
+      "status": "ok",
+      "screenshot": "media/screenshots/fable-5-2-animates-a-formula-1-race-in-a-single-html-file-c094f7d0.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=bLHBTKuWkuI",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=bLHBTKuWkuI",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Fable 5.2 animates a formula 1 race in a single html file. - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:36Z",
+      "final_url": "https://www.youtube.com/watch?v=bLHBTKuWkuI",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 170793,
+        "avg": [
+          160.3,
+          155.2,
+          145.1
+        ],
+        "var": 23773.4
+      },
+      "page_title": "Fable 5.2 animates a formula 1 race in a single html file. - YouTube",
+      "bytes": 170793
+    },
+    {
+      "slug": "claude-fable-5-2-发布-更强-更便宜-实测造出操作系统-0720db65",
+      "title": "Claude Fable 5.2 发布：更强、更便宜，实测造出操作系统！",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-发布-更强-更便宜-实测造出操作系统-0720db65.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=UGJ3Sj7K_h8",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=UGJ3Sj7K_h8",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 发布：更强、更便宜，实测造出操作系统！ - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:24:57Z",
+      "final_url": "https://www.youtube.com/watch?v=UGJ3Sj7K_h8",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 140588,
+        "avg": [
+          140.7,
+          134.2,
+          135.5
+        ],
+        "var": 31432.2
+      },
+      "page_title": "Claude Fable 5.2 发布：更强、更便宜，实测造出操作系统！ - YouTube",
+      "bytes": 140588
+    },
+    {
+      "slug": "claude-fable-5-2-builds-insane-10k-websites-in-minutes-404571c9",
+      "title": "Claude Fable 5.2 Builds INSANE 10K Websites in Minutes",
+      "status": "ok",
+      "screenshot": "media/screenshots/claude-fable-5-2-builds-insane-10k-websites-in-minutes-404571c9.jpg",
+      "capture_url": "https://www.youtube.com/watch?v=0wJ8h68DG4U",
+      "attempts": [
+        {
+          "url": "https://www.youtube.com/watch?v=0wJ8h68DG4U",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "Claude Fable 5.2 Builds INSANE 10K Websites in Minutes - YouTube"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:25:00Z",
+      "final_url": "https://www.youtube.com/watch?v=0wJ8h68DG4U",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 162242,
+        "avg": [
+          174.6,
+          169.5,
+          171.1
+        ],
+        "var": 16555.5
+      },
+      "page_title": "Claude Fable 5.2 Builds INSANE 10K Websites in Minutes - YouTube",
+      "bytes": 162242
+    },
+    {
+      "slug": "amir-mushich-用-claude-code-和-fable-5-2-做出纯代码游戏-worm-rider-61ac2fbb",
+      "title": "Amir Mushich 用 Claude Code 和 Fable 5.2 做出纯代码游戏 worm-rider",
+      "status": "ok",
+      "screenshot": "media/screenshots/amir-mushich-用-claude-code-和-fable-5-2-做出纯代码游戏-worm-rider-61ac2fbb.jpg",
+      "capture_url": "https://x.com/AmirMushich/status/2119937977426338283",
+      "attempts": [
+        {
+          "url": "https://x.com/AmirMushich/status/2119937977426338283",
+          "ok": true,
+          "reason": null,
+          "status": 200,
+          "title": "X 上的 AmirMušić：“Claude Fable 5.2 produced this game - fully in code 220kb, 3400 lines of code, 10 prompts every model built from scratch in Claude Code Code: https://t.co/09r1SsA8A"
+        }
+      ],
+      "reason": null,
+      "captured_at": "2026-12-21T03:25:03Z",
+      "final_url": "https://x.com/AmirMushich/status/2119937977426338283",
+      "stats": {
+        "width": 1280,
+        "height": 800,
+        "bytes": 99591,
+        "avg": [
+          237.0,
+          230.4,
+          226.3
+        ],
+        "var": 6179.4
+      },
+      "page_title": "X 上的 AmirMušić：“Claude Fable 5.2 produced this game - fully in code 220kb, 3400 lines of code, 10 prompts every model built from scratch in Claude Code Code: https://t.co/09r1SsA8A",
+      "bytes": 99591
+    }
+  ]
+}

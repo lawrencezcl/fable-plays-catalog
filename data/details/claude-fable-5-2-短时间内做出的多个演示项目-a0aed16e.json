@@ -1,0 +1,31 @@
+{
+  "slug": "claude-fable-5-2-短时间内做出的多个演示项目-a0aed16e",
+  "title": "一次会话里的八个单文件演示",
+  "dek": "仓库说明只有一句：Claude Fable 5.2 made 8 projects in 40 minutes。随后打开的 index.html 写：八个演示由 Fable 5.2 在单次会话中写成，每个都是无库、无下载素材的单个 HTML 文件，每个像素和每个声音都在浏览器里实时计算。",
+  "overview": "仓库是 bibinjacobm/Claude-Fable-5.2-Demo-Projects。GitHub 页和 README 都只重复那句 40 分钟做 8 个项目。仓库里有 demos 目录、README.md 和 index.html。展示页标题是 Fable 5.2 showcase。",
+  "background": "这是一份很薄的公开仓库。作者没有在 README 里解释八个项目分别是什么，也没有贴提示词。",
+  "what_was_built": "展示页写：八个演示，单次会话，每个都是单个 HTML 文件，没有库，没有下载素材。每个像素和每个声音都在浏览器里实时计算。八个演示分别是 Event Horizon（光线追踪黑洞）、Gambit（从零写的国际象棋引擎）、Pulsefall（霓虹竞技场射击）、Aurora（用原始波形合成的音乐工作室）、Synapse（手写反向传播的神经网络）、Loom（可拉扯切割的布料）、Terraform（逐像素计算的无限风景）、FableOS（浏览器标签里的桌面）。操作是按 1 到 8 选择演示，回车打开，空格停住轮播；演示内按 H 隐藏控制以便录制。",
+  "tools_and_models": "公开文字只点名 Claude Fable 5.2。实现被描述为单文件 HTML，在浏览器中实时计算画面和声音。",
+  "process_steps": [
+    "仓库声明 Fable 5.2 在 40 分钟里做出 8 个项目。",
+    "展示页声明这八个演示来自单次会话。",
+    "每个演示被写成无库、无下载素材的单个 HTML 文件。",
+    "展示页提供按键选择、打开、轮播和隐藏控制。"
+  ],
+  "prompt_or_method_notes": "没有提示词，没有每个项目的制作记录。40 分钟是仓库说明里的说法。",
+  "result": "公开结果是一个可打开的八演示展示页，以及一句制作时间和模型归属。八个演示的具体名称，展示页可见文本没有逐条列出。",
+  "limitations": "来源薄。40 分钟和单次会话是作者声明。本次没有把八个演示逐个玩完。GitHub API 列目录时遇到限流，项目名单改从仓库页和 index.html 核对。",
+  "how_to_try": "打开 https://github.com/bibinjacobm/Claude-Fable-5.2-Demo-Projects 。若仓库提供 Pages 或直接打开 index.html，可用 1 到 8 选择演示。",
+  "who_its_for": "适合想快速浏览一组号称由单次会话生成的单文件演示的人。它不够用来学习制作方法。",
+  "source_notes": "一句话 README 来自仓库。八个演示的单文件、无库、实时计算说明来自随后打开的 index.html。",
+  "sources": [
+    "https://github.com/bibinjacobm/Claude-Fable-5.2-Demo-Projects",
+    "https://raw.githubusercontent.com/bibinjacobm/Claude-Fable-5.2-Demo-Projects/main/index.html"
+  ],
+  "unknowns": [
+    "提示词、是否人工修改、费用都没有写。",
+    "提示词、是否人工修改、费用都没有写。",
+    "本次没有逐个打开八个演示。"
+  ],
+  "detail_level": "source-thin"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "fable-5-2-blender-makes-the-most-cinematic-scenes-b3f03c2f",
+  "title": "用 Blender 镜头参考，让 Fable 5.2 协助做电影感场景",
+  "dek": "Chris Ajtony 的教程写：即使用户没用过 Blender，也可以让 Fable 5.2、Blender 和 Higgsfield 一起做电影感镜头。示例是五个人围坐餐桌、镜头环绕。作者把 Blender 动画导出成参考视频，再交给 Seedance 2.5。本片属于付费 Higgsfield 创作者活动。",
+  "overview": "视频标题是 Fable 5.2 + Blender Makes the most Cinematic Scenes。简介说核心想法很简单：把想要的镜头运动先给模型看。从 Blender 导出一段基础动画作为视频参考，可以更清楚地告诉模型取景、运动和人物位置，减少只靠文字提示时的猜测。",
+  "background": "章节包括注册 Higgsfield、连接 Higgsfield MCP 和 Blender、搭建场景和镜头、制作写实人物与场景图、用 Seedance 2.5 生成视频。作者列出可学到的步骤：通过 MCP 连接三者、用对话细化三维场景、规划多人环绕镜头、在相机视图里预览构图、导出 1080p 24fps 动画作为运动参考、制作建立写实风格的图片，再把图片和 Blender 参考一起交给 Seedance 2.5。",
+  "what_was_built": "公开文字确认的示例是五名角色围坐餐桌、镜头环绕的场景。最终画面由图像资产和 Blender 参考在 Seedance 2.5 里合成。简介没有给出成片时长。",
+  "tools_and_models": "点名 Claude Fable 5.2、Blender、Higgsfield MCP、Seedance 2.5。",
+  "process_steps": [
+    "连接 Higgsfield MCP 到 Claude，并连接 Blender。",
+    "让 Claude 在 Blender 里搭建并调整五人餐桌场景和环绕镜头。",
+    "在 Blender 相机视图里预览构图。",
+    "导出 1080p、24fps 动画作为运动参考。",
+    "制作写实的人物和场景图片。",
+    "把图片和 Blender 参考一起交给 Seedance 2.5 生成视频。"
+  ],
+  "prompt_or_method_notes": "简介没有贴具体提示词。方法重点是先用 Blender 做出镜头参考，而不是只写文字。",
+  "result": "公开结果是一条教程视频和一套被作者写成可跟做的步骤。画面质量要看片子。",
+  "limitations": "付费推广已标明。没有观看成片。费用、耗时和提示全文没有写。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=VCRE4yX5spI 。Higgsfield MCP 地址在简介中给出。",
+  "who_its_for": "适合想用三维预演镜头、再交给视频模型生成的人。需要接受这是赞助教程。",
+  "source_notes": "步骤和赞助声明来自 YouTube 播放器简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=VCRE4yX5spI"
+  ],
+  "unknowns": [
+    "提示词、费用和耗时没有写。",
+    "Fable 具体改了 Blender 里的哪些部分，简介没有逐步列出。",
+    "本次没有观看视频。"
+  ],
+  "detail_level": "source-read"
+}

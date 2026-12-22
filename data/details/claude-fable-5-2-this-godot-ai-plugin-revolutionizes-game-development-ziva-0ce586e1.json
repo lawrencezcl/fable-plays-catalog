@@ -1,0 +1,33 @@
+{
+  "slug": "claude-fable-5-2-this-godot-ai-plugin-revolutionizes-game-development-ziva-0ce586e1",
+  "title": "Carved Colossus：在 Godot 里用 Fable 5.2 和 Ziva 做出抢杯子的三维动作游戏",
+  "dek": "视频简介写作者从空项目出发，带上设计文档、概念图和 8 个免费素材包，从第一版迭代到第四版。",
+  "overview": "Letta Corporation 的视频介绍游戏 Carved Colossus：一只巨大的 Imp 偷走玩家的杯子。作者写他用 Godot、Claude Fable 5.2 和运行在 Godot 编辑器里的 AI 插件 Ziva 做成这款游戏。",
+  "background": "简介把玩法写成先穿过充满岩浆的第三人称平台段，再转到侧面镜头打首领：把 Imp 的带刺棍棒弹回去，拿回杯子。",
+  "what_was_built": "简介列出 AI 做成的内容：开场对话里 Imp 偷走杯子；熔岩上的第三人称平台段和自由镜头；平滑转到侧面首领战；带刺棍棒、警告区和砸地的巨大 Imp；能把棍棒弹回去的格挡；以及拿回杯子的结局。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Godot",
+    "Ziva"
+  ],
+  "process_steps": [
+    "从空的 Godot 项目开始，提供设计文档、概念图和 8 个免费素材包。",
+    "在编辑器内让插件创建场景和节点、写 GDScript、运行游戏、截图并按看到的问题修改。",
+    "从第一版迭代到第四版。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。Ziva 被写成直接在真实项目上工作，而不是只在聊天窗口给代码。",
+  "result": "视频已公开。本次没有进入游戏实测。",
+  "limitations": "没有费用和耗时。简介带有插件推广。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=-FiB6vj6NsM 。Ziva 入口写在简介中。",
+  "who_its_for": "想看 Godot 编辑器内 AI 插件如何迭代一款三维动作游戏的人。",
+  "source_notes": "依据 YouTube 简介。",
+  "sources": [
+    "https://www.youtube.com/watch?v=-FiB6vj6NsM"
+  ],
+  "unknowns": [
+    "四次版本之间具体改了什么。",
+    "提示词、耗时和费用。",
+    "游戏是否公开可下载。"
+  ],
+  "detail_level": "medium"
+}

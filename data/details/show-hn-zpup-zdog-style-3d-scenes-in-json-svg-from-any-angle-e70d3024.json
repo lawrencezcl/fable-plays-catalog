@@ -1,0 +1,44 @@
+{
+  "slug": "show-hn-zpup-zdog-style-3d-scenes-in-json-svg-from-any-angle-e70d3024",
+  "title": "Zpup：用 JSON 写小三维场景，从任意角度看都导出 SVG",
+  "dek": "作者在 HN 说，Zpup 受 Zdog 启发，用 Claude Code 和 Fable 5.2 写成。场景是 JSON，输出是不含 JavaScript 的 SVG，因此能放进 img 标签或 README。",
+  "overview": "Show HN 由 select1dev 发布，仓库在 rxolve/zpup。作者需要给公司小项目做三维，Zdog 给他很深印象，但多年没有新版本，于是做现代版本。和 Zdog 的差别是：Zdog 按每个形状的一个点排序，大地面上的小物件一转就可能被盖住；Zpup 比较屏幕上重叠的形状。当时作者写还没有 canvas 渲染器和文字形状，版本是 0.2。",
+  "background": "仓库后来继续更新。抓取时约 26 星、122 次提交，主页是游乐场。README 读音写作 zee-pup。后续提交还出现 Claude Opus 5.5 的共同作者标记，说明项目并非停在最初那一版。",
+  "what_was_built": "灯塔示例：十一个单色实体加门窗，四个角度来自同一场景，单张约 5.5 KB。游乐场可改 JSON、拖动旋转、导出 SVG。另有用它画的小游戏和拼图页。MCP 服务器让模型写场景、看图再改。",
+  "tools_and_models": [
+    "Claude Code",
+    "Claude Fable 5.2",
+    "TypeScript / SVG",
+    "可选 MCP：npx -y @zpup/mcp"
+  ],
+  "process_steps": [
+    "作者因工作需要和 Zdog 的启发开始做。",
+    "用 Fable 5.2 写出把 JSON 场景变成任意角度 SVG 的工具。",
+    "在 README 里用同一灯塔对比 Zdog 与 Zpup 的遮挡。",
+    "基准里，Zdog 两次运行错误绘制比例中位数为 2.9% 和 4.2%，Zpup 为 0.4% 和 0.3%。",
+    "HN 发布时版本仍是 0.2，之后仓库继续加拼图、MCP 等。"
+  ],
+  "prompt_or_method_notes": "作者没有贴提示。他明确当时没有 canvas 和文字形状。后来仓库结构已经超出 0.2 的自我描述。",
+  "result": "开源库、游乐场和 HN 讨论。HN 当时 17 分，可见评论很少。",
+  "limitations": "HN 主帖很短，截图因此留白较多，但页面本身就是来源。0.2 的限制不能直接套到后来的仓库。",
+  "how_to_try": "HN：https://news.ycombinator.com/item?id=50556534 。仓库：https://github.com/rxolve/zpup 。游乐场：https://rxolve.github.io/zpup/ 。",
+  "who_its_for": "需要无脚本 SVG 插画、精灵图，或想让模型通过看图改三维示意的人。",
+  "source_notes": "依据 2026-12-21 打开的 HN 帖和仓库 README。高清截图拍的是 HN 主帖。",
+  "sources": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50556534",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/rxolve/zpup",
+      "role": "repo",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "最初提示和会话长度。",
+    "0.2 之后哪些改动仍由 Fable 完成。"
+  ],
+  "detail_level": "high"
+}

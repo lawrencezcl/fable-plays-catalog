@@ -1,0 +1,37 @@
+{
+  "slug": "3d-showdeck-980d2fec",
+  "title": "3D Showdeck：像电影一样播放的单文件演示，示例分别来自 Fable 与 Opus",
+  "dek": "仓库把 3D Showdeck 写成一套 Claude 技能：给主题和材料，产出可离线打开的单文件演示。示例第 1 轮和 stage-kit 标明由 Fable 5.2 做出；第 2 轮、world-kit、技能方法和本仓库标明由 Opus 5.5 做出。",
+  "overview": "项目是 dr-jun/3d-showdeck。README 的目标是：给技能一个主题及其材料，例如职业规划、产品发布、研究结果、讲座或路演，它产出一场像电影一样播放的主题演讲，并用 22 条可检查项目约束。输出是一个离线 HTML 文件，零网络请求；自定义着色器，零模型文件；转场把一个画面变成下一个想法；合成配乐；并提供讲者备注、总览和自动播放。",
+  "background": "README 强调这是方法，不是模板。没有可复制的场景。每一份演示的故事、三维世界、物体、转场和声音都按自己的主题设计。示例被明确写成记录，不是模板，并且在若干处达不到 22 条标准。",
+  "what_was_built": "技能目录包括 SKILL.md、质量标准、分镜、外观、可读性、校验和公开发布说明，以及两套渲染库：stage-kit 用 Node 构建，提供粒子、PBR 道具、13 种转场、讲者界面和程序化音频；world-kit 用 Python 构建，提供 HDR 世界、单应门户、碎裂、翻页和完整校验器。示例第 1 轮世界是粒子银河、金奖杯、三维书、机器人实验室和黎明道路，10 场 38 拍。第 2 轮是一片云海被一道光线穿过，8 场 31 拍，并展示碎裂、门户、翻页和光线转场。",
+  "tools_and_models": "徽章写 Built with Claude Fable 5.2 和 Built with Claude Opus 5.5。许可说明写：示例第 1 轮和 stage-kit 由 Claude Fable 5.2 完成；示例第 2 轮和 world-kit 由 Claude Opus 5.5 完成；技能方法、质量标准分析和这个仓库由 Claude Opus 5.5 完成。输出要求 WebGL 2，单文件，零网络请求。许可证 MIT。",
+  "process_steps": [
+    "先定 22 条标准。若带来参考演示，就在浏览器里记下每一拍如何渲染、动画和发声，只取技法，不取内容。",
+    "先收集带出处的事实，屏幕上每个数字都要有来源。",
+    "把每条信息变成一个物理想法：真实尺度的数量、每场一个物体、每拍一个操作。",
+    "写故事表：第一分钟要有意外，每场一个主拍，转场专门设计，结尾回到开头。",
+    "做原创性门槛：如果一场可以原样换进另一份演示，就重做。",
+    "在渲染库上从零搭建场景，并补上库还没有的效果。",
+    "核对每一拍，再按 22 条打分，有缺口就回去改。",
+    "使用时把 skills/3d-showdeck 复制到 Claude Code 技能目录，再让模型根据笔记先提出物理想法和故事表，同意后再建造。"
+  ],
+  "prompt_or_method_notes": "README 给出的示例请求是：Make a 3D showdeck about our product launch from these notes。质量标准举例包括 8 到 15 场、每场 2 到 4 拍、主拍 9 到 14 秒、60 秒内出现意外、至少 70% 专门转场。演示字体 Paperlogy 和 Nanum 不在仓库里。两份示例都做了匿名化，文件页和封面是生成样例，不是真实文件。",
+  "result": "公开结果是可安装的技能、两套引擎，以及两轮可在线播放的示例。演示页写：同一份匿名研究职业主题演讲，交给两个模型各跑一次。第 1 轮标明 Claude Fable 5.2，第 2 轮标明 Claude Opus 5.5。",
+  "limitations": "README 自己说示例在若干处达不到 22 条标准。不能把整个仓库都写成 Fable 5.2 的作品。技能方法本身被标明是 Opus 5.5 做的。本次没有逐条给示例打分。",
+  "how_to_try": "克隆 https://github.com/dr-jun/3d-showdeck ，把技能目录复制到 ~/.claude/skills/ 。示例可在 https://dr-jun.github.io/3d-showdeck/demo/ 打开。播放控制包括方向键、全屏、声音、备注、总览和自动播放。",
+  "who_its_for": "适合想做离线三维主题演讲，并需要一套可检查质量标准的人。阅读示例时要分清哪一轮出自 Fable，哪一部分出自 Opus。",
+  "source_notes": "模型分工、示例规模和质量标准来自仓库 README 和演示索引页。没有把目录旧摘要里未核对的句子补进去。",
+  "sources": [
+    "https://github.com/dr-jun/3d-showdeck",
+    "https://dr-jun.github.io/3d-showdeck/demo/",
+    "https://dr-jun.github.io/3d-showdeck/demo/fable/vision2030.en.html",
+    "https://dr-jun.github.io/3d-showdeck/demo/opus/vision2030.en.html"
+  ],
+  "unknowns": [
+    "两轮示例各自的耗时和费用 README 没有写。",
+    "22 条标准里示例具体缺了哪几条，README 指向缺口表，本次没有逐条展开。",
+    "本次没有安装技能重新生成一份演示。"
+  ],
+  "detail_level": "source-read"
+}

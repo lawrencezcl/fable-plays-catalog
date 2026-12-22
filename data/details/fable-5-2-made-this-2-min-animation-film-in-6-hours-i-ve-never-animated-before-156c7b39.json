@@ -1,0 +1,45 @@
+{
+  "slug": "fable-5-2-made-this-2-min-animation-film-in-6-hours-i-ve-never-animated-before-156c7b39",
+  "title": "OPTIMAL：不会动画的作者用 Fable 5.2 当导演，Opus 5.5 代理在 Blender 里做完",
+  "dek": "Hacker News 标题写这部两分钟动画用了 6 小时，作者从未做过动画。作者在帖子里写：Fable 5.2 通过 Blender MCP 当导演，给一组 Opus 5.5 代理写 brief，由它们在 Blender 里搭建、渲染并审看每个镜头、角色和资产。",
+  "overview": "Hacker News 条目链到 YouTube 短片《OPTIMAL - 2 minute story of a person in a room (made with Claude Fable 5.2)》。HN 标题是《Fable 5.2 made this 2 min animation film in 6 hours (I've never animated before)》。发帖人 gouterz 写道：他先做了心里那个故事的粗稿，把它交给能使用 Blender MCP 的 Fable 5.2。YouTube 简介写这是一部实验短片，故事在两分钟里展开；故事是作者自己写的，动画借助在 Blender 里的 Fable 5.2。",
+  "background": "YouTube 简介把作者写成没有动画经验的人，类型标签包括 dark comedy。HN 页面抓取时显示 2 分和 1 条评论。6 小时只出现在 HN 标题，YouTube 简介没有重复这个时长。",
+  "what_was_built": "一部约两分钟的实验动画，故事是一个房间里的人。作者称故事由他本人撰写。制作上，Fable 5.2 负责导演和给工人代理写 brief，Opus 5.5 代理在 Blender 中完成场景、角色和资产的搭建、渲染与审看。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Blender MCP",
+    "Opus 5.5 代理",
+    "Blender"
+  ],
+  "process_steps": [
+    "作者先写出故事粗稿。",
+    "把粗稿交给能访问 Blender MCP 的 Fable 5.2。",
+    "Fable 5.2 担任导演，为 Opus 5.5 代理写 brief。",
+    "这些代理在 Blender 里构建、渲染并审看每个场景、角色和资产。"
+  ],
+  "prompt_or_method_notes": "HN 帖没有贴出故事全文或 brief。能确认的方法是：人写故事，Fable 当导演，Opus 代理做 Blender 执行。",
+  "result": "公开结果是这部可在 YouTube 观看的两分钟短片。HN 标题声称 6 小时完成。本次没有观看成片，不能描述镜头质量。",
+  "limitations": "制作细节主要来自 HN 上作者的一段话。没有仓库、没有提示全文、没有费用。YouTube 简介没有写 6 小时，也没有写 Opus 5.5。",
+  "how_to_try": "先看 HN 讨论 https://news.ycombinator.com/item?id=50687373 ，再看短片 https://www.youtube.com/watch?v=omgTa_LL36s 。",
+  "who_its_for": "想看“人写故事、一个模型当导演、另一个模型做动画执行”这种分工的读者。",
+  "source_notes": "依据打开的 HN 帖、作者评论，以及 YouTube 标题和简介。高清截图拍的是 HN 页面。没有观看完整成片。",
+  "sources": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50687373",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=omgTa_LL36s",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "6 小时是否包含渲染等待。",
+    "用了多少个 Opus 5.5 代理。",
+    "故事全文和 brief。",
+    "费用，以及作者对成片哪里不满意。"
+  ],
+  "detail_level": "medium"
+}

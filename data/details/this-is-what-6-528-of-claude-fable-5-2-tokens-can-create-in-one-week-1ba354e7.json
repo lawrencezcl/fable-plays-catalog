@@ -1,0 +1,38 @@
+{
+  "slug": "this-is-what-6-528-of-claude-fable-5-2-tokens-can-create-in-one-week-1ba354e7",
+  "title": "Stefan 给 Fable 5.2 一周，在虚幻引擎里做 MMORPG 世界 World of Old Crafts",
+  "dek": "视频简介写作者给 Claude Fable 5.2 一周和 100 亿 token，在 Unreal Engine 5.9 里从零做整个 MMORPG 世界。结束时表上是 126.6 亿 token，按 API 价约 6528 美元。",
+  "overview": "Stefan 3D AI 的视频标题直接写出 6528 美元的 Fable 5.2 token 能在一周里做出什么。简介写世界名叫 World of Old Crafts，跑在 24GB 显存的云电脑上，烧掉五份 Claude Ultra 订阅，并用 Codex 里的 GPT-6.2 Astra 做第二意见。",
+  "background": "作者把完整项目、源文件、构建和开发报告放到 Patreon。简介还链到他此前的 3D 测试视频。",
+  "what_was_built": "简介写世界里有五个种族，每种有男女；16 个带战斗的任务；AI 玩家；一座 265 栋房子的城市；滑翔翼，以及六种带脚部 IK 的坐骑，腿能跟着台阶和坡走。章节从 10 亿 token 的第一版原型，写到 47 亿时的画面大改，再到 100 亿时的角色创建和任务，以及组队战斗、坐骑、首领、动态光照、瀑布、城市、滑翔、拍照模式和报告。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Unreal Engine 5.9",
+    "GPT-6.2 Astra in Codex",
+    "24GB 显存云电脑",
+    "五份 Claude Ultra"
+  ],
+  "process_steps": [
+    "按章节先搭 AI、云电脑和三维资产流程。",
+    "到 10 亿 token 做出第一版原型。",
+    "到 47 亿 token 做画面大改。",
+    "到 100 亿 token 做角色创建和任务。",
+    "继续补组队战斗、坐骑、首领、光照、瀑布、城市、滑翔和报告。",
+    "最后汇总费用、token 和结论。"
+  ],
+  "prompt_or_method_notes": "简介没有贴提示词。费用和 token 是作者自己的表。完整报告在 Patreon，本次没有打开付费页。",
+  "result": "作者公开了视频和 Patreon 入口。简介写结束时 12.66 billion tokens，API 价 6528 美元。",
+  "limitations": "本次没有观看完整成片，也没有打开 Patreon 报告。6528 美元是 API 等价，作者实际用的是订阅。",
+  "how_to_try": "观看 https://www.youtube.com/watch?v=19bPFaUszM0 。完整项目入口见简介中的 Patreon 链接。",
+  "who_its_for": "想看长时程、高费用条件下 Fable 5.2 能把虚幻 MMORPG 世界推到哪一步的人。",
+  "source_notes": "依据 YouTube 简介和章节。未观看完整成片。",
+  "sources": [
+    "https://www.youtube.com/watch?v=19bPFaUszM0"
+  ],
+  "unknowns": [
+    "完整提示词和一周里的人工介入。",
+    "Patreon 报告里的细账。",
+    "游戏现在是否可公开游玩。"
+  ],
+  "detail_level": "medium"
+}

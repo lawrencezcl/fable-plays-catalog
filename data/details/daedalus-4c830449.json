@@ -1,0 +1,41 @@
+{
+  "slug": "daedalus-4c830449",
+  "title": "Daedalus：仓库标明用 Fable 5.2 做的希腊神话解谜",
+  "dek": "GitHub 仓库 S77FFY/daedalus 的简介就是「用 Fable 5.2 做的希腊神话解谜游戏」。README 几乎只有标题。可玩页写着：神造谜，凡人造机器，攀登奥林匹斯。",
+  "overview": "抓取时仓库公开，简介为 Greek Mythology Puzzle Game (built using Fable 5.2)。文件很少：README.md、index.html 和 builds 文件夹。提交历史显示 5 次提交。星标和 fork 都很少。index 或线上构建能打开一个标题为 DAEDALUS 的页面，界面上有 Replay intro、Undo、Wait、Reset、Continue the ascent、Begin，版本号 v1.0.0。",
+  "background": "神话解谜是仓库给出的类型。除此之外，公开 README 没有玩法、关卡数、提示词或制作过程。",
+  "what_was_built": "目前能确认的是一个已编号版本的解谜界面，以及可撤销、等待、重置和继续攀登的按钮。具体谜题内容需要打开游戏才能看到，本次抓取到的文本没有展开关卡说明。",
+  "tools_and_models": [
+    "Claude Fable 5.2，仓库简介如此标注",
+    "HTML，仓库语言栏如此显示"
+  ],
+  "process_steps": [
+    "公开材料没有逐步制作记录。",
+    "仓库里有可运行的 index.html 和 builds 目录，说明至少发布过构建产物。"
+  ],
+  "prompt_or_method_notes": "没有公开提示。不能从版本号反推模型做了多少轮。",
+  "result": "一个标明由 Fable 5.2 构建的神话解谜仓库和可打开的 v1.0.0 界面。",
+  "limitations": "来源很薄。README 没有玩法说明。GitHub API 在先前抓取中曾返回空字段，页面文本更可靠。",
+  "how_to_try": "https://github.com/S77FFY/daedalus 。可从仓库打开 index.html 或 builds。",
+  "who_its_for": "想收集 Fable 小游戏样本、并能接受文档很少的人。",
+  "source_notes": "依据 2026-12-21 打开的仓库页、README 和游戏标题文本。高清截图拍的是 GitHub 仓库页。",
+  "sources": [
+    {
+      "url": "https://github.com/S77FFY/daedalus",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/S77FFY/daedalus/main/README.md",
+      "role": "readme",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "关卡规则和谜题数量。",
+    "是否单次提示完成。",
+    "作者是谁、用了什么工具链。",
+    "有没有可玩的公开网址。"
+  ],
+  "detail_level": "thin"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "fable-5-2-remakes-hyper-realistic-ragdoll-0a4f93cc",
+  "title": "Oofzyx 测试 Fable 5.2 能否重做 Roblox 游戏 Hyper Realistic Ragdoll",
+  "dek": "视频说明把任务写成重做该游戏的真实物理、布娃娃机制和地图，并测试有多接近原作。说明没有写出结论，只说看到最后能知道游戏做成什么样。",
+  "overview": "Oofzyx 在 2026 年 11 月 29 日发布约 19 分 42 秒的视频。说明提出的问题是：Claude Fable 5.2 能否重做 Roblox 上的 Hyper Realistic Ragdoll。作者说会让它重建该作的写实物理、布娃娃机制和地图，再测试重制有多接近原作，以及 Claude 是否真能做到。说明请观众看到最后。页面还放了抽奖 Discord、几位 YouTube 作者链接、作者自己的 Roblox 主页，以及 ForgeGUI 链接。说明没有给出重制是否成功、像不像、或游戏地址。本次没有看完近二十分钟的测试过程。",
+  "background": "这是一条能力测试视频，题目是已有的 Roblox 物理游戏，而不是从零发明的新类型。ForgeGUI 只以链接出现，说明没有解释它在这次测试里的角色。",
+  "what_was_built": "按说明，目标成品是带写实物理、布娃娃和地图的 Roblox 重制。完成度和是否可公开游玩，文字页没有写。",
+  "tools_and_models": [
+    "Claude Fable 5.2",
+    "Roblox / Roblox Studio（说明与标签）",
+    "ForgeGUI（说明仅给出链接）"
+  ],
+  "process_steps": [
+    "说明写的测试范围是物理、布娃娃机制和地图。",
+    "作者称会把结果和原作比较。",
+    "结论被放在影片结尾，说明没有文字复述。"
+  ],
+  "prompt_or_method_notes": "说明没有提示词，没有写用了几次对话，也没有写是否允许人工改 Studio。",
+  "result": "公开结果是这段测试视频。文字说明没有胜负或完成度结论。",
+  "limitations": "近二十分钟内容未看完，不能把画面评价写成事实。没有仓库和试玩链接。",
+  "how_to_try": "打开 https://www.youtube.com/watch?v=coJf8WP5oSY 。",
+  "who_its_for": "想看模型重做已有 Roblox 物理游戏能接近到什么程度的观众。",
+  "source_notes": "依据 2026-12-21 打开的视频说明。高清截图拍的是该视频页。",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=coJf8WP5oSY",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "提示词、客户端和是否使用 ForgeGUI 的具体步骤。",
+    "重制完成度和作者最终评价。",
+    "游戏是否发布。",
+    "费用与耗时。"
+  ],
+  "detail_level": "low"
+}

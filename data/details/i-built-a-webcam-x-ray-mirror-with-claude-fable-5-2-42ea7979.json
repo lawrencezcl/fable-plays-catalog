@@ -1,0 +1,49 @@
+{
+  "slug": "i-built-a-webcam-x-ray-mirror-with-claude-fable-5-2-42ea7979",
+  "title": "摄像头 X 光镜：归档页只露出标题和第一句说明",
+  "dek": "Reddit 原帖本次返回 403。Internet Archive 的页面高清截图能看到标题《I built a webcam X-ray mirror with Claude Fable 5.2》，作者 Sourcecode12。正文第一句写：他做了一个像 X 光镜的网页，把摄像头对着脸，就能看到颅骨、大脑和面部肌肉。视频当时仍在加载。",
+  "overview": "目录还列出 HN 讨论 https://news.ycombinator.com/item?id=50450859 。HN 标题是《Realtime X-ray camera/mirror effect》，提交者 SweetSoftPillow，只有 1 分，没有评论正文。",
+  "background": "实时 Reddit 打不开。归档截图顶部有 Internet Archive 的捐助提示，下面是原帖标题和尚未播放的视频框。正文更后面的句子在截图里被裁掉，因此不能补写。",
+  "what_was_built": "按可见的第一句，成品是一个网页：摄像头对着脸时，显示颅骨、大脑和面部肌肉。标题把它叫做 webcam X-ray mirror。实现方式、是否本地处理、用了哪些库，可见文字都没有写到。",
+  "tools_and_models": [
+    "标题中的 Claude Fable 5.2",
+    "摄像头",
+    "网页"
+  ],
+  "process_steps": [
+    "作者发帖展示这个网页。",
+    "可见文字只说明使用方式和看到的内容。",
+    "本次没有读到制作步骤。"
+  ],
+  "prompt_or_method_notes": "提示和对话轮次未知。不能从标题推断作者只发了一条消息。",
+  "result": "能确认的结果是这个演示的用途。视频内容和完整说明本次没有看到。",
+  "limitations": "来源只打开了一部分。HN 页几乎没有补充信息。目录摘要里关于本地处理的说法，本次可见文字没有出现，因此不写入正文。",
+  "how_to_try": "若能打开，可看 https://www.reddit.com/r/ClaudeAI/comments/1xstews/i_built_a_webcam_xray_mirror_with_claude_fable_52/ 。归档地址是 https://web.archive.org/web/20261119080742/https://www.reddit.com/r/ClaudeAI/comments/1xstews/i_built_a_webcam_xray_mirror_with_claude_fable_52/ 。",
+  "who_its_for": "想先知道这个演示被描述成什么、以及目前公开页面能读到多少的读者。",
+  "source_notes": "实时 Reddit 返回 403。依据 Wayback 高清截图上可见的标题、作者和正文第一句，以及 HN 标题。没有看到演示视频内容。",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20261119080742/https://www.reddit.com/r/ClaudeAI/comments/1xstews/i_built_a_webcam_xray_mirror_with_claude_fable_52/",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xstews/i_built_a_webcam_xray_mirror_with_claude_fable_52/",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50450859",
+      "role": "secondary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "帖子全文。",
+    "提示和制作过程。",
+    "视频画面和跟踪是否稳定。",
+    "画面是否离开本机。",
+    "演示是否仍可打开。"
+  ],
+  "detail_level": "low"
+}

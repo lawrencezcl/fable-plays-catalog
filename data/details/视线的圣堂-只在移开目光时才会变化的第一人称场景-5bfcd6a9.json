@@ -1,0 +1,40 @@
+{
+  "slug": "视线的圣堂-只在移开目光时才会变化的第一人称场景-5bfcd6a9",
+  "title": "视线的圣堂：只在移开目光时才会变化的第一人称场景",
+  "dek": "仓库写明场景代码由 Claude Fable 5.2 在无人值守下写成，推理档 xhigh，2026-11-11，约 86 分钟。看着的时候什么都不变，转头或眨眼后雕像靠近、封印门裂开。",
+  "overview": "韩文仓库名是「시선의 성당」。README 说明：场景代码由 Fable 5.2 在没有人插手时写成；运行准备、画面核验和公开整理（README、LICENSE、第三方声明）由 Claude Opus 5.5 完成。没有 3D 模型、图片或声音文件，形态、材质和声音都在运行时用 three.js 和手写着色器生成，结果是单个 index.html。",
+  "background": "同一提示的 GPT-6 Astra 结果放在另一个仓库。仓库主人选择了主题并审阅结果。项目与 Anthropic 无隶属，MIT 许可，内含 three.js r187。",
+  "what_was_built": "玩家站在原地环视。鼠标是视线，点击或空格是眨眼。看着时场景冻结；视野外或闭眼时，雕像靠近，祭坛下的封印门裂开，楼梯多一级，蜡烛朝地下倾斜。变化分多阶段累积，不用对白，只暗示地下被封印的东西正在醒来。要求优先画质：烛光、阴影、AO、尘埃散射、彩窗和调色。",
+  "tools_and_models": [
+    "Claude Fable 5.2，xhigh",
+    "Claude Code 2.1.322 无头模式",
+    "Claude Opus 5.5，用于准备、核验和文档",
+    "three.js"
+  ],
+  "process_steps": [
+    "关掉仓库主人的个人说明和记忆，文件写入限制在工作目录和临时目录，运行中不能回答问题。",
+    "同一时刻用同一提示启动 GPT-6 Astra 对照。",
+    "提示要求不问问题、自行判断做到结束；光照和后期具备后截取中间画面。",
+    "约 86 分钟墙钟，含模型自己的测试。",
+    "之后由 Opus 5.5 在 Apple M4 Pro 的 Chrome 里验证，并整理公开文件。"
+  ],
+  "prompt_or_method_notes": "README 贴出了完整提示，并说明这是会话里第一条也是唯一一条消息。本文只转述要求，不整段粘贴。运行：桌面浏览器需 WebGL2，点击眼睛开始。",
+  "result": "可打开的单文件圣堂场景，以及制作记录表。",
+  "limitations": "仓库星标为 0。对照 Astra 仓库的结果不在本条展开。画质评价属于制作者设定的目标，不是独立评测。",
+  "how_to_try": "https://github.com/sidoyu/gaze-cathedral-claude-fable-5.2 。打开 index.html。",
+  "who_its_for": "关心无人值守长提示、程序化场景和「不看才变化」交互的人。",
+  "source_notes": "依据 2026-12-21 打开的仓库 README。高清截图拍的是 GitHub 页。",
+  "sources": [
+    {
+      "url": "https://github.com/sidoyu/gaze-cathedral-claude-fable-5.2",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "费用。",
+    "中间截图里模型自己改了哪些画质问题。",
+    "Astra 对照的用时和完成度，需另开对照仓库。"
+  ],
+  "detail_level": "high"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "fable-5-2-指挥一堆-opus-5-5-48-小时做出浏览器-fps-3ecaf452",
+  "title": "四十八小时浏览器 FPS：B 站转述只核对了编排说法",
+  "dek": "eddieliugd 的 26 秒视频转述 X 用户 @davis7：Fable 5.2 指挥多个 Opus 5.5，每轮交给另外几个模型评审，48 小时、约 120 亿 token 后交出浏览器 FPS。",
+  "overview": "B 站视频 BV1rWWo64EqF，作者 eddieliugd，时长 26 秒。接口标题写：Fable 5.2 指挥一堆 Opus 5.5，三个模型逐轮评审死磕 48 小时，120 亿 token 换来一个浏览器 FPS。简介写：每轮交给 Astra、Sol、Fable 5.5 审；摊开是每小时 2.5 亿 token；多少花在评审、多少是 Opus 真写代码，他没算过。简介还写，同样的编排要拆三台机器才扛得住，瓶颈在算力；三个评审最容易互相挑刺到天亮；素材还被指撞脸另一个 Fable 做的 FPS。来源标为 X @davis7。",
+  "background": "这是转述，不是原作者仓库说明。本次没有打开 @davis7 的原帖全文。评审模型名称按简介原词记录：Astra、Sol、Fable 5.5。",
+  "what_was_built": "转述的成品是一个浏览器 FPS。简介没有给试玩链接、仓库或操作说明。",
+  "tools_and_models": [
+    "Fable 5.2",
+    "Opus 5.5",
+    "评审侧：Astra、Sol、Fable 5.5（按简介）"
+  ],
+  "process_steps": [
+    "按转述，Fable 5.2 负责指挥多个 Opus 5.5。",
+    "每一轮交给另外三个模型评审。",
+    "运行约 48 小时，消耗约 120 亿 token。",
+    "转述者指出评审消耗和写代码消耗没有被算清。"
+  ],
+  "prompt_or_method_notes": "没有提示原文。转述者自己承认没有把评审成本和写代码成本分开。",
+  "result": "公开结果是一条短转述视频。游戏是否可玩、画面如何，简介没有提供入口。",
+  "limitations": "26 秒内容未转写。原帖、机器配置、是否一次提示，都未独立核对。撞脸说法也只是转述。",
+  "how_to_try": "看 https://www.bilibili.com/video/BV1rWWo64EqF ，若要核对原始说法，需另找 X @davis7 的原帖。",
+  "who_its_for": "想看中文作者如何转述多模型评审编排，并知道哪些数字尚未拆开的读者。",
+  "source_notes": "依据 2026-12-21 读取的 B 站标题和简介。",
+  "sources": [
+    {
+      "url": "https://www.bilibili.com/video/BV1rWWo64EqF",
+      "role": "primary",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unknowns": [
+    "原帖全文和试玩地址。",
+    "评审与编码各自消耗。",
+    "撞脸所指的另一款 FPS。",
+    "三台机器的具体配置。"
+  ],
+  "detail_level": "thin"
+}
